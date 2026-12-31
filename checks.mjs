@@ -11,7 +11,7 @@ globalThis.fetch=async url=>{
 }
 assert.deepEqual(paths.flatMap(p=>p.ids).sort(),Object.keys(plots).sort())
 for(const group of paths)assert.ok(group.ids.includes(group.lead))
-const same=['route09', 'nape', 'scenebc', 'stalls', 'delayed', 'seams09', 'wrap','half','midplay','resident','poster','guides','blocks','transfer09','arc','clocks','preload','neutral','gpu09','taper','sustain','prime','rates','framing','seat','sound09','threads','actor','decoded','prop','socket','morph','strength','filament','retry','spacing','layers','preference','hinge','subhair','mute','quathair','clearance','elbow','grip','studio','hair','hairfit','rig','blade','revision','mount','wings','gaze','ground','transport','clock','sync']
+const same=['pivot','profile','falloff','sleeve','route09', 'nape', 'scenebc', 'stalls', 'delayed', 'seams09', 'wrap','half','midplay','resident','poster','guides','blocks','transfer09','arc','clocks','preload','neutral','gpu09','taper','sustain','prime','rates','framing','seat','sound09','threads','actor','decoded','prop','socket','morph','strength','filament','retry','spacing','layers','preference','hinge','subhair','mute','quathair','clearance','elbow','grip','studio','hair','hairfit','rig','blade','revision','mount','wings','gaze','ground','transport','clock','sync']
 const cases={}
 for(const [id,plot] of Object.entries(plots)){
  const directory=new URL(id+'/',root)
@@ -31,6 +31,16 @@ for(const [id,plot] of Object.entries(plots)){
  if(same.includes(id))assert.deepEqual(actual,raw,id+' baseline')
  cases[id]=actual
 }
+for(const end of [cases.pivot.collar,cases.pivot.rail])assert.deepEqual(end.tests.map(t=>t.misses),[829,96,0,0,0])
+for(const k of ['standard','fine']){
+ const [a,b]=cases.profile.trials.map(t=>t[k])
+ assert.ok(a.silhouettePeakMM2<b.silhouettePeakMM2&&a.peakFaceDegrees>b.peakFaceDegrees)
+}
+const {rows:poses}=(await import('./sleeve/samples.mjs')).default
+assert.ok(poses.every(r=>Math.abs(r[3]-(19-r[2]))<1e-9))
+assert.equal(poses.filter(r=>r[2]>=18).length,109)
+assert.equal(cases.sleeve.unintended.length+cases.sleeve.attachmentFailures.length+cases.sleeve.strokeFailures.length,0)
+assert.ok(cases.falloff.trials.every(r=>r.addedPoses===0&&r.seamDeltaMM<1e-5))
 assert.equal(cases.route09.alternate.frames.length+cases.route09.failures.length,0)
 assert.equal(cases.nape.trial.samples,0)
 assert.ok(cases.wrap.groups.filter(g=>g.guard).every(g=>g.maxRegionPercent.every(n=>n===0)))

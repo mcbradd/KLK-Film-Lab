@@ -1,0 +1,26 @@
+{
+  "slug": "sleeve",
+  "title": "A sliding sleeve for the right wing foot",
+  "question": "How much does the relocated foot stretch, and can two sliding pieces retain its attachments?",
+  "method": "Rebuild the alternate revision 09 connector at 829 poses. Measure the foot span in the back socket and divide by collar scale to recover its local length. Use frame 169 as the reference for stretch. Compare the successive sample speeds of the foot and three neighboring arms. Replace the foot with a 9.5 mm octagonal pin of radius 0.25 mm and a coaxial hollow sleeve of the same length. Use a 0.36 mm bore and 0.6 mm outer radius. Scale both pieces with the collar. Check the pin against the right enamel and the sleeve against the rail. Test all other shell, connector, seat and visible actor crossings in both directions. Measure overlap and the minimum radial gap between the aligned octagons.",
+  "finding": "The nominal foot span varied from 1.232 to 18.279 mm in socket space. Removing reveal scale gave a 12.738 to 18.279 mm span and 5.541 mm of travel. Relative to frame 169 the foot compressed by up to 6.94 percent and stretched by up to 33.54 percent. Peak longitudinal speed was 0.118 m/s in the socket and 0.094 m/s in collar units. The three arms reached 0.177, 0.267 and 0.446 m/s in socket space. The pin remained inside the sleeve with 0.721 to 6.262 mm of overlap and at least 0.102 mm local radial clearance. All 829 poses retained both attachments without unintended crossings or stroke failures.",
+  "limitation": "Both parts inherit the collar reveal scale and follow the sampled axis. The test does not simulate bearing loads, friction, joint limits or independent rotation. The measured peak angular speed was 940 degrees per second. Speeds use finite differences between sampled poses. Edge tests can miss containment, coplanar overlap and crossings between samples. Existing collisions elsewhere on the actor remain outside the sleeve test.",
+  "next": "Inspect the pin and sleeve during the fast turn. Check whether an articulated end cap can retain the measured clearance while making the sliding motion readable.",
+  "sources": [
+    {
+      "title": "Alternate wing attachment",
+      "url": "./route09/result.json",
+      "note": "The original tapered foot supplies the moving endpoints for the sleeve."
+    },
+    {
+      "title": "Joint samples",
+      "url": "./sleeve/samples.mjs",
+      "note": "The first four columns give frame, socket span, local span and overlap in millimeters."
+    },
+    {
+      "title": "Collision checks",
+      "url": "./sleeve/extract.mjs",
+      "note": "Rebuilds the two coaxial parts and checks their surroundings."
+    }
+  ]
+}

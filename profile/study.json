@@ -1,0 +1,16 @@
+{
+  "title": "The shoulder correction from exposed angles",
+  "question": "Which falloff preserves the projected outline and the visible surface directions at frame 33?",
+  "method": "Run Blender 5.2 with --factory-startup -b Senketsu-09.blend --python-exit-code 1 -P measure.py. Apply the same 1.35 mm tip adjustment with 24 and 44 mm smooth falloffs along mesh edges. Project all active mesh triangles into a 120 mm square centered on the original tip. Use CPU depth tests at 0.25 mm spacing for 14 directions that exposed the crossing and the directed camera direction. Repeat five exposed angles and the directed direction at 0.125 mm. Count changes in foreground coverage and portrait ownership. Compare face normals geometrically and interpolated corner normals at matching image samples on the same visible triangle.",
+  "finding": "The 24 mm trial changed the projected silhouette in six of 14 exposed views, with a maximum changed area of 2.31 mm². The 44 mm trial changed seven views and reached 4.63 mm². Neither changed the directed silhouette. The finer samples gave maxima of 2.39 and 4.50 mm². The wider falloff reduced the largest visible face rotation from 1.78 to 1.09 degrees. The median of the same-triangle normal differences at the 95th percentile rose from 4.84 to 5.98 degrees across views. The shorter falloff preserved more of the projected outline.",
+  "limitation": "These orthographic projections use the directed camera's direction without reproducing its perspective. Geometry is opaque and double-sided. The measurement covers one pose and a local crop. Interpolated normal differences include the change in sampled position on the triangle. They do not measure lighting, texture normals or perceived contrast.",
+  "next": "Use the 24 mm trial for a close inspection of the shoulder at yaw 150 degrees and the directed angle. Check the outline during the surrounding motion.",
+  "sources": [
+    {"title":"Skinned geometry","url":"./profile/geometry.py","note":"Checks the master hash and evaluates the original surfaces."},
+    {"title":"Edge-path distances","url":"./profile/topology.py","note":"Treats coincident vertices as connected at zero distance."},
+    {"title":"Adjustment","url":"./profile/adjust.py","note":"Converts the shoulder normal through the skinning transform."},
+    {"title":"CPU projection","url":"./profile/measure.py","note":"Projects the original and both temporary variants without a render or saved mesh."},
+    {"title":"Angle comparisons","url":"./profile/trace.json","note":"Records local coverage and normal measurements at both sampling densities."},
+    {"title":"Summary worker","url":"./profile/test.mjs","note":"Computes the maxima and view medians from the stored observations."}
+  ]
+}

@@ -1,0 +1,317 @@
+{
+  "frameCount": 613,
+  "sourceSha256": "7dbff29e62b56fee556ac509433f756eccdecca2b1842e49e65c7c22021bd84f",
+  "verification": {
+    "0": [
+      {
+        "frame": 0,
+        "errorMM": 0.00003648251924195656,
+        "added": 0,
+        "removed": 0
+      },
+      {
+        "frame": 15,
+        "errorMM": 0.00012861004083530845,
+        "added": 0,
+        "removed": 0
+      },
+      {
+        "frame": 32.875,
+        "errorMM": 0.00007276106624269516,
+        "added": 0,
+        "removed": 0
+      },
+      {
+        "frame": 33,
+        "errorMM": 0.00008122923007222605,
+        "added": 0,
+        "removed": 0
+      },
+      {
+        "frame": 33.0625,
+        "errorMM": 0.00021794224659172628,
+        "added": 0,
+        "removed": 0
+      },
+      {
+        "frame": 67,
+        "errorMM": 0.00009274082965382415,
+        "added": 0,
+        "removed": 0
+      },
+      {
+        "frame": 120,
+        "errorMM": 0.0002450567480346045,
+        "added": 0,
+        "removed": 0
+      },
+      {
+        "frame": 218,
+        "errorMM": 0.000015003186914820507,
+        "added": 0,
+        "removed": 0
+      },
+      {
+        "frame": 259,
+        "errorMM": 0.00004713534041028788,
+        "added": 0,
+        "removed": 0
+      },
+      {
+        "frame": 300,
+        "errorMM": 0.000025600735773970358,
+        "added": 0,
+        "removed": 0
+      },
+      {
+        "frame": 360,
+        "errorMM": 0.00006516266397603783,
+        "added": 0,
+        "removed": 0
+      }
+    ],
+    "24": [
+      {
+        "frame": 0,
+        "errorMM": 0.00015378619709697315,
+        "added": 0,
+        "removed": 0
+      },
+      {
+        "frame": 15,
+        "errorMM": 0.0002515393377223762,
+        "added": 0,
+        "removed": 0
+      },
+      {
+        "frame": 32.875,
+        "errorMM": 0.0001279820661887201,
+        "added": 0,
+        "removed": 0
+      },
+      {
+        "frame": 33,
+        "errorMM": 0.00015194738294026182,
+        "added": 0,
+        "removed": 0
+      },
+      {
+        "frame": 33.0625,
+        "errorMM": 0.00021794224659172628,
+        "added": 0,
+        "removed": 0
+      },
+      {
+        "frame": 67,
+        "errorMM": 0.00014874722057298394,
+        "added": 0,
+        "removed": 0
+      },
+      {
+        "frame": 120,
+        "errorMM": 0.0002450567480346045,
+        "added": 0,
+        "removed": 0
+      },
+      {
+        "frame": 218,
+        "errorMM": 0.00014327175959560158,
+        "added": 0,
+        "removed": 0
+      },
+      {
+        "frame": 259,
+        "errorMM": 0.00012289422646473332,
+        "added": 0,
+        "removed": 0
+      },
+      {
+        "frame": 300,
+        "errorMM": 0.00022450554391145058,
+        "added": 0,
+        "removed": 0
+      },
+      {
+        "frame": 360,
+        "errorMM": 0.00019099847282625087,
+        "added": 0,
+        "removed": 0
+      }
+    ],
+    "44": [
+      {
+        "frame": 0,
+        "errorMM": 0.0002064784514653625,
+        "added": 0,
+        "removed": 0
+      },
+      {
+        "frame": 15,
+        "errorMM": 0.00017824311085886193,
+        "added": 0,
+        "removed": 0
+      },
+      {
+        "frame": 32.875,
+        "errorMM": 0.00027884544774159684,
+        "added": 0,
+        "removed": 0
+      },
+      {
+        "frame": 33,
+        "errorMM": 0.00019171441794258928,
+        "added": 0,
+        "removed": 0
+      },
+      {
+        "frame": 33.0625,
+        "errorMM": 0.00021794224659172628,
+        "added": 0,
+        "removed": 0
+      },
+      {
+        "frame": 67,
+        "errorMM": 0.00018413425520461956,
+        "added": 0,
+        "removed": 0
+      },
+      {
+        "frame": 120,
+        "errorMM": 0.0002450567480346045,
+        "added": 0,
+        "removed": 0
+      },
+      {
+        "frame": 218,
+        "errorMM": 0.00024183402751227242,
+        "added": 0,
+        "removed": 0
+      },
+      {
+        "frame": 259,
+        "errorMM": 0.0002376565622059322,
+        "added": 0,
+        "removed": 0
+      },
+      {
+        "frame": 300,
+        "errorMM": 0.00027153988746852613,
+        "added": 0,
+        "removed": 0
+      },
+      {
+        "frame": 360,
+        "errorMM": 0.00021308650051475936,
+        "added": 0,
+        "removed": 0
+      }
+    ]
+  },
+  "trials": [
+    {
+      "radiusMM": 0,
+      "points": 2,
+      "edgePercent": 39.77366603079684,
+      "edgeMM": 1.2353243944094607,
+      "areaPercent": 45.653062087526365,
+      "normalDegrees": 25.07666820685541,
+      "flips": 0,
+      "seamDeltaMM": 0,
+      "maxShiftMM": 1.3503030199346353,
+      "added": 0,
+      "gapMM": 0.28895064269394066,
+      "total": 0,
+      "addedPoses": 0
+    },
+    {
+      "radiusMM": 5,
+      "points": 10,
+      "edgePercent": 27.453596922231505,
+      "edgeMM": 0.8526514573290447,
+      "areaPercent": 27.286134720017607,
+      "normalDegrees": 13.752969474891428,
+      "flips": 0,
+      "seamDeltaMM": 0,
+      "maxShiftMM": 1.3503030199346353,
+      "added": 0,
+      "gapMM": 0.28895064269394066,
+      "total": 0,
+      "addedPoses": 0
+    },
+    {
+      "radiusMM": 10,
+      "points": 10,
+      "edgePercent": 11.60156265826201,
+      "edgeMM": 1.0216891670051762,
+      "areaPercent": 11.713105749811891,
+      "normalDegrees": 4.193960315957872,
+      "flips": 0,
+      "seamDeltaMM": 0,
+      "maxShiftMM": 1.3503030199346353,
+      "added": 0,
+      "gapMM": 0.28895064269394066,
+      "total": 0,
+      "addedPoses": 0
+    },
+    {
+      "radiusMM": 16,
+      "points": 18,
+      "edgePercent": 11.238170100735868,
+      "edgeMM": 1.0340115005935575,
+      "areaPercent": 11.23777249499829,
+      "normalDegrees": 2.95467418257511,
+      "flips": 0,
+      "seamDeltaMM": 0,
+      "maxShiftMM": 1.3503030199346353,
+      "added": 0,
+      "gapMM": 0.28895064269394066,
+      "total": 0,
+      "addedPoses": 0
+    },
+    {
+      "radiusMM": 24,
+      "points": 26,
+      "edgePercent": 7.685806695032726,
+      "edgeMM": 0.6750073782599773,
+      "areaPercent": 8.030439098817387,
+      "normalDegrees": 2.0509691073081138,
+      "flips": 0,
+      "seamDeltaMM": 0,
+      "maxShiftMM": 1.3503030199346353,
+      "added": 0,
+      "gapMM": 0.28895064269394066,
+      "total": 0,
+      "addedPoses": 0
+    },
+    {
+      "radiusMM": 32,
+      "points": 34,
+      "edgePercent": 6.453214159786402,
+      "edgeMM": 0.47862046170322503,
+      "areaPercent": 6.584166736701791,
+      "normalDegrees": 1.7091659922007951,
+      "flips": 0,
+      "seamDeltaMM": 0,
+      "maxShiftMM": 1.3503030199346353,
+      "added": 0,
+      "gapMM": 0.28895064269394066,
+      "total": 0,
+      "addedPoses": 0
+    },
+    {
+      "radiusMM": 44,
+      "points": 52,
+      "edgePercent": 4.444711594931561,
+      "edgeMM": 0.3947684029184766,
+      "areaPercent": 5.355813122067154,
+      "normalDegrees": 1.1198122862018016,
+      "flips": 0,
+      "seamDeltaMM": 0,
+      "maxShiftMM": 1.3503030199346353,
+      "added": 0,
+      "gapMM": 0.28895064269394066,
+      "total": 0,
+      "addedPoses": 0
+    }
+  ]
+}

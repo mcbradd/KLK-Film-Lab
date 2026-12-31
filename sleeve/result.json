@@ -1,0 +1,46 @@
+{
+  "actorSHA": "662b8fde07732f973ac4c61738236b0b315d3538bb939140f19531ae0f58b0d7",
+  "wingSHA": "a87c44bf13669a20513d525e5a77050a57a1d3110448f83a494c9f60fd5f89b8",
+  "sourceSHA": "1f77344cdb3205e4ee753cfb0f4432d9b614e74c7ce143d7d679cf5274773955",
+  "three": "188",
+  "maxTransform": 8.213042579363616e-8,
+  "maxSkinCheck": 8.899114524108741e-16,
+  "poses": 829,
+  "referenceFrame": 169,
+  "referenceLengthMM": 13.68843,
+  "spanMM": [
+    1.23195,
+    18.27916
+  ],
+  "localSpanMM": [
+    12.73834,
+    18.27916
+  ],
+  "relativeStrainPct": [
+    -6.94082,
+    33.53728
+  ],
+  "localStrokeMM": 5.54082,
+  "peakSpanSpeedMps": 0.11827,
+  "peakLocalSpanSpeedMps": 0.09366,
+  "peakRelativeSpeedMps": 0.20922,
+  "peakAngleSpeedDegPerS": 940.23055,
+  "peakEndpointSpeedMps": [
+    1.38464,
+    1.39553
+  ],
+  "peakArmLengthSpeedMps": [
+    0.17656,
+    0.26739,
+    0.44616
+  ],
+  "overlapLocalMM": [
+    0.72084,
+    6.26166
+  ],
+  "minBoreGapLocalMM": 0.10163,
+  "maxAttachmentRadiusLocalMM": 0.74381,
+  "attachmentFailures": [],
+  "unintended": [],
+  "strokeFailures": []
+}

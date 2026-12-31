@@ -1,0 +1,21 @@
+{
+  "slug": "pivot",
+  "title": "Joint travel at both ends of the sliding sleeve",
+  "question": "How wide must each joint open to retain the measured sleeve endpoints?",
+  "method": "Replay the 829 revision 09 poses with the relocated foot and sliding sleeve. Transform the sleeve direction into the right enamel parent space and its reverse into the rail parent space. Compare the anchor face normal and the outward rail axis with a fixed axis halfway between the two most widely separated directions. Their separation sets a lower bound on the cone diameter. Check all poses against that bound. Clamp the direction to each tested cone at fixed foot length and measure the resulting endpoint error. Evaluate the angular rate from the smooth rail key intervals at 1024 subdivisions per interval.",
+  "finding": "The extreme directions occurred at frames 265.625 and 271.25. The smallest enclosing half-angle at either end was 34.118314 degrees. The optimized axis tilts 41.611394 degrees from the mounting normal. A 34 degree cone missed 96 poses with up to 0.037746 mm of local endpoint error. A 40 degree cone around the normal missed all 829 poses with up to 5.751528 mm error. A 40 degree cone around the optimized axis retained every pose with 5.88 degrees of margin. The largest sampled angular rate was 940.23 degrees per second. The keyed path reached 949.02 degrees per second at frame 270.375.",
+  "limitation": "The cone test measures direction and fixed-length endpoint error. It does not include the outer housing, a mechanical stop, shaft twist, friction or a dynamic solver. The optimized axis assumes the current rail travel and mounting orientation. A different attachment or animation requires a new fit.",
+  "next": "Prototype an angled socket at each end with a 40 degree half-angle. Check the housing against the gorget, rail and hair at the extreme directions and the fastest turn.",
+  "sources": [
+    {
+      "title": "Sliding sleeve",
+      "url": "./sleeve/result.json",
+      "note": "The sleeve establishes the moving endpoints, insertion and overlap."
+    },
+    {
+      "title": "Alternate attachment",
+      "url": "./route09/result.json",
+      "note": "The enamel attachment and keyed rail supply the alignment geometry."
+    }
+  ]
+}

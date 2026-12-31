@@ -1,0 +1,53 @@
+{
+  "frame": 33,
+  "cropMM": 120,
+  "objects": 83,
+  "trials": [
+    {
+      "radius": 24,
+      "standard": {
+        "directions": 14,
+        "silhouetteViews": 6,
+        "silhouettePeakMM2": 2.3125,
+        "medianExchangedMM2": 5.25,
+        "peakFaceDegrees": 1.7772918939590454,
+        "medianSameFaceP95": 4.840472032007538,
+        "directedSilhouetteMM2": 0,
+        "directedSameFaceP95": 2.889107325929056
+      },
+      "fine": {
+        "directions": 5,
+        "silhouetteViews": 4,
+        "silhouettePeakMM2": 2.390625,
+        "medianExchangedMM2": 4.828125,
+        "peakFaceDegrees": 1.7772918939590454,
+        "medianSameFaceP95": 8.568631677674057,
+        "directedSilhouetteMM2": 0,
+        "directedSameFaceP95": 3.0085196500886404
+      }
+    },
+    {
+      "radius": 44,
+      "standard": {
+        "directions": 14,
+        "silhouetteViews": 7,
+        "silhouettePeakMM2": 4.625,
+        "medianExchangedMM2": 7.40625,
+        "peakFaceDegrees": 1.0918152332305908,
+        "medianSameFaceP95": 5.978270074327598,
+        "directedSilhouetteMM2": 0,
+        "directedSameFaceP95": 1.9113153840265287
+      },
+      "fine": {
+        "directions": 5,
+        "silhouetteViews": 4,
+        "silhouettePeakMM2": 4.5,
+        "medianExchangedMM2": 7.203125,
+        "peakFaceDegrees": 1.0918152332305908,
+        "medianSameFaceP95": 10.10992131293658,
+        "directedSilhouetteMM2": 0,
+        "directedSameFaceP95": 1.902822922966651
+      }
+    }
+  ]
+}

@@ -1,4 +1,8 @@
 export const plots={
+ pivot:d=>['Poses outside pivot range · collar',d.collar.tests.map((t,i)=>[(i?'Tilt ':'Normal ')+Number(t.halfAngleDeg.toFixed(3))+'°',t.misses])],
+ profile:d=>['Peak change in projected outline · mm²',d.trials.map(t=>[t.radius+' mm',t.standard.silhouettePeakMM2])],
+ sleeve:d=>['Local dimensions · mm',[['Travel',d.localStrokeMM],['Min overlap',d.overlapLocalMM[0]],['Max overlap',d.overlapLocalMM[1]],['Bore gap',d.minBoreGapLocalMM]]],
+ falloff:d=>['Maximum edge length change · %',d.trials.map(r=>[r.radiusMM?r.radiusMM+' mm':'Tip only',r.edgePercent])],
  route09:d=>['Poses with connector crossings',[['Taper',d.original.frames.length],['Split',d.split.frames.length],['Shell',d.alternate.frames.length]]],
  nape:d=>['Nearby samples with contact',[['Original',d.source.samples],['Adjusted',d.trial.samples]]],
  scenebc:d=>['Portrait pixels changing by 32 or more',d.trials.map(t=>[t.name,t.portrait32])],

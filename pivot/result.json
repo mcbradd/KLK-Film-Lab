@@ -1,0 +1,163 @@
+{
+  "actorSHA": "662b8fde07732f973ac4c61738236b0b315d3538bb939140f19531ae0f58b0d7",
+  "wingSHA": "a87c44bf13669a20513d525e5a77050a57a1d3110448f83a494c9f60fd5f89b8",
+  "sourceSHA": "1f77344cdb3205e4ee753cfb0f4432d9b614e74c7ce143d7d679cf5274773955",
+  "three": "188",
+  "maxTransform": 8.213042579363616e-8,
+  "maxSkinCheck": 8.899114524108741e-16,
+  "maxModeledError": 5.636389536091745e-7,
+  "normal": [
+    0,
+    0,
+    -1
+  ],
+  "keys": [
+    [
+      155,
+      0
+    ],
+    [
+      263,
+      0
+    ],
+    [
+      265.625,
+      8
+    ],
+    [
+      265.875,
+      8
+    ],
+    [
+      267.75,
+      0
+    ],
+    [
+      269.5,
+      0
+    ],
+    [
+      271.25,
+      -10
+    ],
+    [
+      272.25,
+      -10
+    ],
+    [
+      275,
+      0
+    ],
+    [
+      297.5,
+      0
+    ]
+  ],
+  "poses": 829,
+  "analyticRate": {
+    "degreesPerSecond": 949.018106,
+    "frame": 270.375
+  },
+  "collar": {
+    "axis": [
+      0.629614,
+      0.211143,
+      -0.747666
+    ],
+    "extremeFrames": [
+      271.25,
+      265.625
+    ],
+    "minimumHalfAngleDeg": 34.118314,
+    "axisTiltDeg": 41.611394,
+    "normalAlignedHalfAngleDeg": 58.103299,
+    "peakDegreesPerSecond": 940.230548,
+    "peakInterval": [
+      270.25,
+      270.5
+    ],
+    "tests": [
+      {
+        "name": "Normal aligned",
+        "halfAngleDeg": 40,
+        "misses": 829,
+        "maxGapMM": 5.751528
+      },
+      {
+        "name": "Near miss",
+        "halfAngleDeg": 34,
+        "misses": 96,
+        "maxGapMM": 0.037746
+      },
+      {
+        "name": "Minimum",
+        "halfAngleDeg": 34.118314,
+        "misses": 0,
+        "maxGapMM": 0
+      },
+      {
+        "name": "Rounded",
+        "halfAngleDeg": 35,
+        "misses": 0,
+        "maxGapMM": 0
+      },
+      {
+        "name": "Margin",
+        "halfAngleDeg": 40,
+        "misses": 0,
+        "maxGapMM": 0
+      }
+    ]
+  },
+  "rail": {
+    "axis": [
+      -0.629614,
+      -0.211143,
+      0.747666
+    ],
+    "extremeFrames": [
+      265.625,
+      271.25
+    ],
+    "minimumHalfAngleDeg": 34.118314,
+    "axisTiltDeg": 41.611394,
+    "normalAlignedHalfAngleDeg": 58.103299,
+    "peakDegreesPerSecond": 940.230548,
+    "peakInterval": [
+      270.25,
+      270.5
+    ],
+    "tests": [
+      {
+        "name": "Normal aligned",
+        "halfAngleDeg": 40,
+        "misses": 829,
+        "maxGapMM": 5.751528
+      },
+      {
+        "name": "Near miss",
+        "halfAngleDeg": 34,
+        "misses": 96,
+        "maxGapMM": 0.037746
+      },
+      {
+        "name": "Minimum",
+        "halfAngleDeg": 34.118314,
+        "misses": 0,
+        "maxGapMM": 0
+      },
+      {
+        "name": "Rounded",
+        "halfAngleDeg": 35,
+        "misses": 0,
+        "maxGapMM": 0
+      },
+      {
+        "name": "Margin",
+        "halfAngleDeg": 40,
+        "misses": 0,
+        "maxGapMM": 0
+      }
+    ]
+  }
+}

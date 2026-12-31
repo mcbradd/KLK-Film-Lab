@@ -30,6 +30,19 @@ with sync_playwright() as p:
   print(name,len(value),flush=True)
   page.wait_for_selector('#plot>div',timeout=5000)
   assert json.loads(value)
+  if name=='#sleeve':
+   joint=page.locator('#joint')
+   joint.locator('output').wait_for()
+   assert '0.721 overlap' in joint.inner_text()
+   length=joint.get_by_label('Length of each piece')
+   for _ in range(10):length.press('ArrowLeft')
+   assert '109 of 829' in joint.inner_text() and '0.279 gap' in joint.inner_text()
+   joint.get_by_label('Sampled pose').press('Home')
+   assert 'Frame 155' in joint.inner_text() and '4.312 overlap' in joint.inner_text()
+   for w in [320,390,1440]:
+    page.set_viewport_size({'width':w,'height':900})
+    assert joint.evaluate('e=>e.scrollWidth<=e.clientWidth')
+    if w==320:joint.screenshot(path='joint-phone.png')
   if name in ('#poster','#blocks'):
    chart=page.locator('#plot')
    chart.get_by_label('Compare').select_option('overBudget' if name=='#poster' else 'download')

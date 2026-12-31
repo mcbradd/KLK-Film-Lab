@@ -47,7 +47,7 @@ export const lessons = [
     why:['The feather roots sit on the pin. From the side you can see how tightly the layers are packed.','There is space between the layers, but their roots now float behind the pin. Turn to a side view.'],
     tip:'Clearing an overlap can break an attachment. Check the roots throughout the fold. The front view alone can hide a large gap.',
     test:'This model exaggerates the offset. The measured mount held the feathers together, but its connectors hit the actor. Check the body as well as the hinge.',
-    studies:['layers','hinge','wings','spacing','socket','actor','carrier','seat','taper','arc','guides','route09']
+    studies:['layers','hinge','wings','spacing','socket','actor','carrier','seat','taper','arc','guides','route09','sleeve','pivot']
   },{
     id:'hair',title:'Hair clearance',accent:'#e6a5cc',
     ask:'Follow the highlighted lock past the shoulder. Can you lift it clear without moving the rest of the hair?',
@@ -55,7 +55,7 @@ export const lessons = [
     why:['Part of the strand sinks through the shoulder. Turn sideways to see where it disappears.','The gold lock lifts away from the shoulder. Scrub to check for a pink contact marker.'],
     tip:'Correct the smallest area that fixes the contact. Raising all the hair can introduce new collisions elsewhere. Check the full width of a strand between poses.',
     test:'The rounded shoulder stands in for the collision surface. This authored bend illustrates a local correction. The earlier film test needed a local lift. The newer hair passed its shoulder checks without one.',
-    studies:['filament','hair','hairfit','quathair','subhair','strength','morph','decoded','nape']
+    studies:['filament','hair','hairfit','quathair','subhair','strength','morph','decoded','nape','falloff','profile']
   },{
     id:'lens',title:'Lens choice',accent:'#ff9772',
     ask:'Zoom in on the gate. Watch where the mountain sits behind it as the edges of the shot fall away.',

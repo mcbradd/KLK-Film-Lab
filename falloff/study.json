@@ -1,0 +1,17 @@
+{
+  "title": "Spreading a shoulder clearance adjustment",
+  "question": "Can a small tip displacement clear the right shoulder without distorting the portrait surface or opening a seam?",
+  "method": "Run Blender 5.2 with --factory-startup -b Senketsu-09.blend --python-exit-code 1 -P measure.py and repeat with verify.py. Move the two coincident tip vertices 1.35 mm along the shoulder normal at frame 33. Convert the displacement to rest space using skin weights. Compare tip-only movement with smoothstep falloff over edge paths of 5, 10, 16, 24, 32 and 44 mm. Link coincident vertices at zero cost. Measure changes against the untreated surface at 361 whole frames and 252 additional times from frames 31 through 35. Reapply the tip-only, 24 mm and 44 mm variants directly to Blender geometry at 11 poses.",
+  "finding": "All seven variants cleared the sampled body contacts. The minimum signed tip gap was 0.289 mm. The tip-only change altered edge length by up to 39.8 percent, triangle area by 45.7 percent and face direction by 25.1 degrees. The 24 mm variant moved 26 vertices and reduced those maxima to 7.7 percent, 8.0 percent and 2.1 degrees. The 44 mm variant moved 52 vertices and reduced them to 4.4 percent, 5.4 percent and 1.1 degrees. Coincident seams stayed closed. Direct Blender checks agreed within 0.00028 mm and added no local self-intersections.",
+  "limitation": "The radii follow mesh edges and are not spatial spheres. The test measures local geometry against the active body. It does not establish the preferred silhouette or compare rendered highlights. The self-contact check covers 11 poses and excludes triangles sharing a vertex or coincident endpoint. No correction was saved to the master.",
+  "next": "Compare the 24 mm and 44 mm choices from the exposed orbital directions to weigh locality against reduced distortion.",
+  "sources": [
+    {"title":"Skinned geometry","url":"./falloff/geometry.py","note":"Pins the source and evaluates portrait and costume meshes."},
+    {"title":"Surface distances","url":"./falloff/topology.py","note":"Uses shortest edge paths with coincident vertices linked."},
+    {"title":"Displacement study","url":"./falloff/measure.py","note":"Compares edge lengths, triangle areas, normals, seams and body contacts."},
+    {"title":"Editable mesh check","url":"./falloff/verify.py","note":"Applies and restores the trial positions in memory."},
+    {"title":"Per-pose measurements","url":"./falloff/trace.json","note":"Records each trial at all 613 distinct sampled times."},
+    {"title":"Blender verification","url":"./falloff/verify.json","note":"Lists position errors and changed local self-contact counts at 11 poses."},
+    {"title":"Summary worker","url":"./falloff/test.mjs","note":"Recomputes extrema and contact counts from the stored evidence."}
+  ]
+}
