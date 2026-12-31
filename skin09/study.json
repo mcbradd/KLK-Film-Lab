@@ -1,0 +1,21 @@
+{
+  "slug": "skin09",
+  "title": "Dual quaternion displacement in the revision 09 viewer",
+  "question": "How much would a global skinning change move the body, left hand and elbow in the current performance?",
+  "method": "Set FILM_ROOT to the private revision 09 workspace and THREE_VENDOR to the local Three.js r188 studies folder. Run node extract.mjs to evaluate the embedded actor with the film pose function and texture placeholders. Verify the actor clock at frame plus one and the wing clock at the displayed frame. For eleven poses across all three looks, compare the viewer's CPU vertex positions with a dual quaternion blend of the same bone matrices and weights. Align quaternion signs to the first nonzero influence. Normalize the blend and transform through the same bind and world matrices. Record the maximum body displacement, maximum for vertices weighted to a left hand bone, maximum within 45 mm of the posed left forearm pivot, and mean across the body. Run the exported test.mjs function against samples.mjs to reproduce result.json.",
+  "finding": "The largest body displacement was 93.416 mm at frame 13.5 in Start. The largest displacement for a vertex weighted to the left hand was 13.943 mm at frame 298 in Final. The posed elbow region moved by up to 12.756 mm at frame zero. The highest whole-body mean was 5.606 mm at frame 100.9375. The largest sampled bone orthogonality error was 0.00000301. A global skinning change can therefore move surfaces well outside the target joint even when the sampled bone transforms are nearly rigid.",
+  "limitation": "These are distances between two deformation methods. They do not measure visual improvement, hand contact or the quality of an alternative correction. The test covers the visible body mesh in each costume at eleven times. It excludes separate costume parts, shared hair, the blade and wing geometry. It does not benchmark GPU performance or change the viewer shader.",
+  "next": "Compare a localized bind-space correction with the original at the elbow extremes. Verify the same positions in the surface and shadow passes, and check hand contact at the opening grip.",
+  "sources": [
+    {
+      "title": "Three.js skinned vertex evaluation",
+      "url": "https://github.com/mrdoob/three.js/blob/r188/src/objects/SkinnedMesh.js",
+      "note": "The reference positions use the viewer's skeletal mesh vertex query."
+    },
+    {
+      "title": "Elbow deformation",
+      "url": "./elbow/result.json",
+      "note": "The earlier study motivates a local patch near the joint."
+    }
+  ]
+}

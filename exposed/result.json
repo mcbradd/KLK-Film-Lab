@@ -1,0 +1,57 @@
+{
+  "directions": 384,
+  "coarseDirections": 64,
+  "frames": [
+    {
+      "frame": 5,
+      "severeEdges": 21,
+      "peakStrainPct": 104.55,
+      "worstEdgeMeanPct": 34.11,
+      "worstEdgeAnyPct": 100,
+      "severeEdgeAnyPct": 35.79,
+      "severeAreaPct": 11.63,
+      "severeVisibleAnyPct": 37.38,
+      "severeVisibleMeanPct": 9.55,
+      "severeVisiblePeakPct": 32.98,
+      "severeLocalAnyPct": 85.32,
+      "allVisibleAnyPct": 67.96,
+      "allVisibleMeanPct": 19.76,
+      "coarseSevereVisibleAnyPct": 36.98,
+      "coarseSevereVisibleMeanPct": 9.69
+    },
+    {
+      "frame": 7,
+      "severeEdges": 18,
+      "peakStrainPct": 92.17,
+      "worstEdgeMeanPct": 51.04,
+      "worstEdgeAnyPct": 100,
+      "severeEdgeAnyPct": 87.17,
+      "severeAreaPct": 11.38,
+      "severeVisibleAnyPct": 76.04,
+      "severeVisibleMeanPct": 23.73,
+      "severeVisiblePeakPct": 51.13,
+      "severeLocalAnyPct": 96.61,
+      "allVisibleAnyPct": 80.16,
+      "allVisibleMeanPct": 26.22,
+      "coarseSevereVisibleAnyPct": 76.04,
+      "coarseSevereVisibleMeanPct": 23.78
+    },
+    {
+      "frame": 115,
+      "severeEdges": 12,
+      "peakStrainPct": 71.89,
+      "worstEdgeMeanPct": 40.8,
+      "worstEdgeAnyPct": 100,
+      "severeEdgeAnyPct": 43.48,
+      "severeAreaPct": 10.05,
+      "severeVisibleAnyPct": 28.63,
+      "severeVisibleMeanPct": 8.7,
+      "severeVisiblePeakPct": 26.44,
+      "severeLocalAnyPct": 93.28,
+      "allVisibleAnyPct": 66.38,
+      "allVisibleMeanPct": 20.37,
+      "coarseSevereVisibleAnyPct": 26.7,
+      "coarseSevereVisibleMeanPct": 8.81
+    }
+  ]
+}

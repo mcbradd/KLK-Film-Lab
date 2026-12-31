@@ -1,0 +1,152 @@
+[
+  {
+    "frame": 5,
+    "directions": 64,
+    "uniqueEdges": 279,
+    "severeEdges": 21,
+    "worstStrain": 104.54943259676259,
+    "areaMM2": 12924.1162109375,
+    "severeAreaMM2": 1503.079833984375,
+    "severeAreaShare": 0.11630038917064667,
+    "worstEdge": {
+      "samples": 3,
+      "weightedAny": 1.0,
+      "weightedLocalAny": 1.0,
+      "mean": 0.36979166666666663,
+      "peak": 1.0,
+      "median": 0.0,
+      "directions": 24,
+      "buried": 0
+    },
+    "edges": {
+      "samples": 63,
+      "weightedAny": 0.33810389041900635,
+      "weightedLocalAny": 0.573407769203186,
+      "mean": 0.10337615013122559,
+      "peak": 0.3032906651496887,
+      "median": 0.08037964999675751,
+      "directions": 40,
+      "buried": 36
+    },
+    "severe": {
+      "samples": 160,
+      "weightedAny": 0.36975592374801636,
+      "weightedLocalAny": 0.7173740863800049,
+      "mean": 0.09691669791936874,
+      "peak": 0.32293805480003357,
+      "median": 0.08358138054609299,
+      "directions": 40,
+      "buried": 101
+    },
+    "all": {
+      "samples": 1064,
+      "weightedAny": 0.6755431294441223,
+      "weightedLocalAny": 0.9272974133491516,
+      "mean": 0.20038679242134094,
+      "peak": 0.42841029167175293,
+      "median": 0.23246783018112183,
+      "directions": 56,
+      "buried": 323
+    }
+  },
+  {
+    "frame": 7,
+    "directions": 64,
+    "uniqueEdges": 279,
+    "severeEdges": 18,
+    "worstStrain": 92.16946013489395,
+    "areaMM2": 12924.1162109375,
+    "severeAreaMM2": 1470.23046875,
+    "severeAreaShare": 0.11375869065523148,
+    "worstEdge": {
+      "samples": 3,
+      "weightedAny": 1.0,
+      "weightedLocalAny": 1.0,
+      "mean": 0.5364583333333333,
+      "peak": 1.0,
+      "median": 1.0,
+      "directions": 35,
+      "buried": 0
+    },
+    "edges": {
+      "samples": 54,
+      "weightedAny": 0.8717083930969238,
+      "weightedLocalAny": 0.9673671722412109,
+      "mean": 0.37360912561416626,
+      "peak": 0.8389137983322144,
+      "median": 0.44589269161224365,
+      "directions": 49,
+      "buried": 6
+    },
+    "severe": {
+      "samples": 188,
+      "weightedAny": 0.7604103684425354,
+      "weightedLocalAny": 0.8934434652328491,
+      "mean": 0.2378404438495636,
+      "peak": 0.5062285661697388,
+      "median": 0.26449334621429443,
+      "directions": 53,
+      "buried": 33
+    },
+    "all": {
+      "samples": 1064,
+      "weightedAny": 0.7997203469276428,
+      "weightedLocalAny": 0.9277529716491699,
+      "mean": 0.26078373193740845,
+      "peak": 0.5452057123184204,
+      "median": 0.30029863119125366,
+      "directions": 54,
+      "buried": 172
+    }
+  },
+  {
+    "frame": 115,
+    "directions": 64,
+    "uniqueEdges": 279,
+    "severeEdges": 12,
+    "worstStrain": 71.88532498903994,
+    "areaMM2": 12924.1162109375,
+    "severeAreaMM2": 1298.7772216796875,
+    "severeAreaShare": 0.10049253702163696,
+    "worstEdge": {
+      "samples": 3,
+      "weightedAny": 1.0,
+      "weightedLocalAny": 1.0,
+      "mean": 0.4427083333333333,
+      "peak": 1.0,
+      "median": 0.0,
+      "directions": 30,
+      "buried": 0
+    },
+    "edges": {
+      "samples": 36,
+      "weightedAny": 0.43481016159057617,
+      "weightedLocalAny": 0.9314343333244324,
+      "mean": 0.16269686818122864,
+      "peak": 0.43481016159057617,
+      "median": 0.08802121132612228,
+      "directions": 33,
+      "buried": 15
+    },
+    "severe": {
+      "samples": 120,
+      "weightedAny": 0.2669795751571655,
+      "weightedLocalAny": 0.789671003818512,
+      "mean": 0.08812673389911652,
+      "peak": 0.25231465697288513,
+      "median": 0.08179547637701035,
+      "directions": 42,
+      "buried": 87
+    },
+    "all": {
+      "samples": 1064,
+      "weightedAny": 0.6383655071258545,
+      "weightedLocalAny": 0.9711604118347168,
+      "mean": 0.20538736879825592,
+      "peak": 0.48090872168540955,
+      "median": 0.1806972622871399,
+      "directions": 57,
+      "buried": 371
+    }
+  }
+]

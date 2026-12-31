@@ -1,0 +1,164 @@
+{
+  "actorSHA": "662b8fde07732f973ac4c61738236b0b315d3538bb939140f19531ae0f58b0d7",
+  "wingSHA": "a87c44bf13669a20513d525e5a77050a57a1d3110448f83a494c9f60fd5f89b8",
+  "sourceSHA": "1f77344cdb3205e4ee753cfb0f4432d9b614e74c7ce143d7d679cf5274773955",
+  "three": "188",
+  "poses": 11,
+  "maxRigidityError": 0.0000030108523891847483,
+  "peaks": {
+    "bodyMM": {
+      "frame": 13.5,
+      "look": "Start",
+      "value": 93.41616
+    },
+    "handMM": {
+      "frame": 298,
+      "look": "Final",
+      "value": 13.94273
+    },
+    "elbowMM": {
+      "frame": 0,
+      "look": "Start",
+      "value": 12.75603
+    },
+    "meanMM": {
+      "frame": 100.9375,
+      "look": "Start",
+      "value": 5.60619
+    }
+  },
+  "rows": [
+    {
+      "frame": 0,
+      "look": "Start",
+      "vertices": 5609,
+      "bodyMM": 50.45607,
+      "handMM": 11.53559,
+      "elbowMM": 12.75603,
+      "meanMM": 3.78927,
+      "elbowVertices": 22,
+      "handVertices": 720,
+      "rigidity": 0.0000015321111932636233
+    },
+    {
+      "frame": 13.5,
+      "look": "Start",
+      "vertices": 5609,
+      "bodyMM": 93.41616,
+      "handMM": 8.4806,
+      "elbowMM": 0.68815,
+      "meanMM": 4.16515,
+      "elbowVertices": 22,
+      "handVertices": 720,
+      "rigidity": 0.0000030108523891847483
+    },
+    {
+      "frame": 37.5,
+      "look": "Start",
+      "vertices": 5609,
+      "bodyMM": 37.07512,
+      "handMM": 8.58403,
+      "elbowMM": 2.73449,
+      "meanMM": 2.5556,
+      "elbowVertices": 22,
+      "handVertices": 720,
+      "rigidity": 0.0000016943361107824365
+    },
+    {
+      "frame": 100.9375,
+      "look": "Start",
+      "vertices": 5609,
+      "bodyMM": 88.79046,
+      "handMM": 8.67648,
+      "elbowMM": 0.67598,
+      "meanMM": 5.60619,
+      "elbowVertices": 22,
+      "handVertices": 720,
+      "rigidity": 0.0000017187274232996009
+    },
+    {
+      "frame": 101,
+      "look": "Mid",
+      "vertices": 6552,
+      "bodyMM": 69.15043,
+      "handMM": 7.64566,
+      "elbowMM": 1.77622,
+      "meanMM": 5.49668,
+      "elbowVertices": 22,
+      "handVertices": 1188,
+      "rigidity": 0.0000017188514600348836
+    },
+    {
+      "frame": 155,
+      "look": "Mid",
+      "vertices": 6552,
+      "bodyMM": 26.92355,
+      "handMM": 7.64959,
+      "elbowMM": 10.02485,
+      "meanMM": 1.97793,
+      "elbowVertices": 38,
+      "handVertices": 1188,
+      "rigidity": 0.000001748525599299568
+    },
+    {
+      "frame": 169,
+      "look": "Mid",
+      "vertices": 6552,
+      "bodyMM": 27.646,
+      "handMM": 7.63898,
+      "elbowMM": 0.86674,
+      "meanMM": 2.3942,
+      "elbowVertices": 22,
+      "handVertices": 1188,
+      "rigidity": 0.0000017431037181276195
+    },
+    {
+      "frame": 265,
+      "look": "Mid",
+      "vertices": 6552,
+      "bodyMM": 44.89485,
+      "handMM": 7.64949,
+      "elbowMM": 1.84337,
+      "meanMM": 4.70527,
+      "elbowVertices": 22,
+      "handVertices": 1188,
+      "rigidity": 0.000002346886716964036
+    },
+    {
+      "frame": 298,
+      "look": "Final",
+      "vertices": 6443,
+      "bodyMM": 26.05372,
+      "handMM": 13.94273,
+      "elbowMM": 5.81976,
+      "meanMM": 1.7846,
+      "elbowVertices": 31,
+      "handVertices": 1072,
+      "rigidity": 0.0000015368523741399187
+    },
+    {
+      "frame": 305,
+      "look": "Final",
+      "vertices": 6443,
+      "bodyMM": 30.58013,
+      "handMM": 13.94265,
+      "elbowMM": 8.51579,
+      "meanMM": 1.84596,
+      "elbowVertices": 35,
+      "handVertices": 1072,
+      "rigidity": 0.000001188265654763742
+    },
+    {
+      "frame": 360,
+      "look": "Final",
+      "vertices": 6443,
+      "bodyMM": 29.35592,
+      "handMM": 13.94264,
+      "elbowMM": 10.43299,
+      "meanMM": 1.81434,
+      "elbowVertices": 35,
+      "handVertices": 1072,
+      "rigidity": 0.000001171811844795123
+    }
+  ]
+}

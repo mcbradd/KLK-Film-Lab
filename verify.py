@@ -56,6 +56,23 @@ with sync_playwright() as p:
    assert box.evaluate('e=>e.scrollWidth<=e.clientWidth')
    box.screenshot(path='private-clock.png')
    page.set_viewport_size({'width':1440,'height':900})
+  if name=='#worn':
+   plot=page.locator('#plot')
+   values=plot.locator('div>span:last-child')
+   assert values.all_inner_texts()==['63.36','63.36']
+   plot.get_by_role('button',name='Start · 7').click()
+   assert values.all_inner_texts()==['26.95','0.908']
+   plot.get_by_role('button',name='Final · 298').click()
+   plot.get_by_label('Movie sample').press('ArrowLeft')
+   assert 'Mid · frame 297.9375' in plot.locator('output').inner_text()
+   page.set_viewport_size({'width':320,'height':640})
+   assert plot.evaluate('e=>e.scrollWidth<=e.clientWidth')
+   plot.screenshot(path='private-worn.png')
+   page.set_viewport_size({'width':1440,'height':900})
+  if name=='#pose':
+   plot=page.locator('#plot')
+   plot.get_by_label('Compare').select_option('peakAfter')
+   assert '58.91' in plot.inner_text()
   if name=='#start':
    plot=page.locator('#plot')
    plot.get_by_label('Compare').select_option('lateCount')

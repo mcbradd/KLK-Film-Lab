@@ -1,0 +1,152 @@
+[
+  {
+    "frame": 5,
+    "directions": 384,
+    "uniqueEdges": 279,
+    "severeEdges": 21,
+    "worstStrain": 104.54943259676259,
+    "areaMM2": 12924.1162109375,
+    "severeAreaMM2": 1503.079833984375,
+    "severeAreaShare": 0.11630038917064667,
+    "worstEdge": {
+      "samples": 3,
+      "weightedAny": 1.0,
+      "weightedLocalAny": 1.0,
+      "mean": 0.3411458333333333,
+      "peak": 1.0,
+      "median": 0.0,
+      "directions": 135,
+      "buried": 0
+    },
+    "edges": {
+      "samples": 63,
+      "weightedAny": 0.35791337490081787,
+      "weightedLocalAny": 0.7738336324691772,
+      "mean": 0.10440049320459366,
+      "peak": 0.3279716372489929,
+      "median": 0.09511822462081909,
+      "directions": 246,
+      "buried": 35
+    },
+    "severe": {
+      "samples": 160,
+      "weightedAny": 0.37383124232292175,
+      "weightedLocalAny": 0.8531689047813416,
+      "mean": 0.09546472877264023,
+      "peak": 0.32975655794143677,
+      "median": 0.08619275689125061,
+      "directions": 260,
+      "buried": 100
+    },
+    "all": {
+      "samples": 1064,
+      "weightedAny": 0.6795591711997986,
+      "weightedLocalAny": 0.9722528457641602,
+      "mean": 0.19761502742767334,
+      "peak": 0.4236545264720917,
+      "median": 0.21391209959983826,
+      "directions": 334,
+      "buried": 320
+    }
+  },
+  {
+    "frame": 7,
+    "directions": 384,
+    "uniqueEdges": 279,
+    "severeEdges": 18,
+    "worstStrain": 92.16946013489395,
+    "areaMM2": 12924.1162109375,
+    "severeAreaMM2": 1470.23046875,
+    "severeAreaShare": 0.11375869065523148,
+    "worstEdge": {
+      "samples": 3,
+      "weightedAny": 1.0,
+      "weightedLocalAny": 1.0,
+      "mean": 0.5104166666666666,
+      "peak": 1.0,
+      "median": 1.0,
+      "directions": 198,
+      "buried": 0
+    },
+    "edges": {
+      "samples": 54,
+      "weightedAny": 0.8717083930969238,
+      "weightedLocalAny": 1.0,
+      "mean": 0.37360215187072754,
+      "peak": 0.8717084527015686,
+      "median": 0.4289521872997284,
+      "directions": 292,
+      "buried": 6
+    },
+    "severe": {
+      "samples": 188,
+      "weightedAny": 0.7604103684425354,
+      "weightedLocalAny": 0.9661470055580139,
+      "mean": 0.23727703094482422,
+      "peak": 0.5112844109535217,
+      "median": 0.28266558051109314,
+      "directions": 311,
+      "buried": 33
+    },
+    "all": {
+      "samples": 1064,
+      "weightedAny": 0.8015583157539368,
+      "weightedLocalAny": 0.9648157358169556,
+      "mean": 0.2622392475605011,
+      "peak": 0.5692912340164185,
+      "median": 0.29498550295829773,
+      "directions": 328,
+      "buried": 170
+    }
+  },
+  {
+    "frame": 115,
+    "directions": 384,
+    "uniqueEdges": 279,
+    "severeEdges": 12,
+    "worstStrain": 71.88532498903994,
+    "areaMM2": 12924.1162109375,
+    "severeAreaMM2": 1298.7772216796875,
+    "severeAreaShare": 0.10049253702163696,
+    "worstEdge": {
+      "samples": 3,
+      "weightedAny": 1.0,
+      "weightedLocalAny": 1.0,
+      "mean": 0.4079861111111111,
+      "peak": 1.0,
+      "median": 0.0,
+      "directions": 161,
+      "buried": 0
+    },
+    "edges": {
+      "samples": 36,
+      "weightedAny": 0.43481016159057617,
+      "weightedLocalAny": 1.0,
+      "mean": 0.1572747826576233,
+      "peak": 0.43481016159057617,
+      "median": 0.043976180255413055,
+      "directions": 200,
+      "buried": 15
+    },
+    "severe": {
+      "samples": 120,
+      "weightedAny": 0.2862907350063324,
+      "weightedLocalAny": 0.9327929019927979,
+      "mean": 0.08701092004776001,
+      "peak": 0.26441529393196106,
+      "median": 0.08798441290855408,
+      "directions": 255,
+      "buried": 86
+    },
+    "all": {
+      "samples": 1064,
+      "weightedAny": 0.6637742519378662,
+      "weightedLocalAny": 0.9908809661865234,
+      "mean": 0.2036750763654709,
+      "peak": 0.4980136454105377,
+      "median": 0.18887107074260712,
+      "directions": 324,
+      "buried": 350
+    }
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "title": "Which elbow strains are exposed?",
+  "question": "Can a viewer see the worst strain on the transferred armor rig, or does nearby geometry hide it?",
+  "method": "Transfer the motion to the armor rig with linear skinning. Compare frame 5 for peak edge strain, frame 7 for peak 95th percentile strain and frame 115 for the most local intersections. Select edges and triangles centered within 45 mm of the rest elbow. Weld duplicate physical edges. Sample each severe edge at 25, 50 and 75 percent of its length. Sample each triangle at the centers of four equal subtriangles. Severe means more than 50 percent absolute area change for a triangle or at least 50 percent absolute length change for an edge. Cast orthographic rays toward 384 evenly distributed directions against all 24,293 two-sided triangles. Count intersections beyond one micrometer. Repeat with blockers restricted to triangle centers within 90 mm of the rest elbow. Weight the samples by rest length or area. Check the accelerated search against exhaustive intersections and repeat with 64 directions.",
+  "finding": "The worst edge in each pose had all three sample points visible together in at least one direction. The peak strain at frame 5 was 104.55 percent. Its three samples averaged 34.11 percent exposure across directions. At frame 7, 76.04 percent of the severe area was visible from at least one direction and 23.73 percent in an average direction. At frames 5 and 115 the corresponding any-direction shares were 37.38 and 28.63 percent. Restricting blockers to the elbow raised these shares to 85.32 and 93.28 percent.",
+  "limitation": "Visibility is a geometric line of sight in sampled directions. Whole-surface estimates use four samples per triangle and do not account for screen size, film cameras, materials or lighting. The 64-direction pass changed the severe area mean by under 0.15 percentage points and the any-direction estimate by up to 1.94 points. Local-only exposure is more sensitive to narrow gaps.",
+  "next": "Use the visible frame 7 patch to compare the existing weight adjustment with the baseline under a matched inspection camera.",
+  "sources": [
+    {"title":"Private input runner","url":"./exposed/run.py","note":"Pass the armor folder, OBJ archive folder, lead GLB, local meshopt decoder module and a new output directory. Requires Node, Python, NumPy and SciPy."},
+    {"title":"Ray and area test","url":"./exposed/exposed.py","note":"Pose selection, projected candidate search and exhaustive ray checks."},
+    {"title":"Dense measurements","url":"./exposed/visibility-384.json","note":"Fractions are weighted by rest area or length. The any measure counts samples visible in at least one tested direction."},
+    {"title":"Coarse measurements","url":"./exposed/visibility-64.json","note":"Independent direction count for sensitivity."}
+  ]
+}

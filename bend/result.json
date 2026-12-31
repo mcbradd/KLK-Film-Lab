@@ -1,0 +1,67 @@
+{
+  "poses": 361,
+  "edges": 293,
+  "elbowFaces": 283,
+  "bendDeg": 128.41093882327053,
+  "uniqueP95Pct": 56.2730561379977,
+  "constantWeightPct": 49.90057243686122,
+  "areaOver50Pct": 11.375868529453212,
+  "linear": {
+    "frame7Pct": 56.48495374764121,
+    "peakP95Pct": 56.48495374764121,
+    "frame7AreaPct": 76.32869333472641,
+    "frame7NegativeNormals": 16,
+    "frame7Pairs": 42,
+    "frame7NewPairs": 0,
+    "pairSamples": 9265,
+    "newPairFrames": 0,
+    "handDriftMM": 0,
+    "elbowDriftMM": 0,
+    "globalDriftMM": 0
+  },
+  "weight": {
+    "changedVertices": 100,
+    "maxWeightPoints": 3.8976684636538277,
+    "frame7Pct": 49.2346641867449,
+    "peakP95Pct": 52.72066463663529,
+    "handDriftMM": 0,
+    "elbowDriftMM": 1.3812161493867405,
+    "worseFrames": 19,
+    "normalReversalFrames": 25
+  },
+  "full": {
+    "frame7Pct": 88.58296391094129,
+    "peakP95Pct": 88.58296391094129,
+    "frame7AreaPct": 115.71533245746312,
+    "frame7NegativeNormals": 9,
+    "frame7Pairs": 55,
+    "frame7NewPairs": 44,
+    "pairSamples": 7866,
+    "newPairFrames": 194,
+    "handDriftMM": 3.2687783993544755,
+    "elbowDriftMM": 17.239879349263465,
+    "globalDriftMM": 73.23080766140124
+  },
+  "feather": {
+    "frame7Pct": 76.63792717264234,
+    "peakP95Pct": 77.59005203376924,
+    "frame7AreaPct": 109.64761970546448,
+    "frame7NegativeNormals": 11,
+    "frame7Pairs": 41,
+    "frame7NewPairs": 24,
+    "pairSamples": 8288,
+    "newPairFrames": 171,
+    "handDriftMM": 0,
+    "elbowDriftMM": 12.06231545762905,
+    "globalDriftMM": 12.06231545762905
+  },
+  "checks": {
+    "adjustment": 0.0000024084396469392644,
+    "rigid": 0.000004460722154542296,
+    "det": 4.251154983592187e-12,
+    "signed": 365956,
+    "signErrorMM": 0,
+    "rigidErrorMM": 1.3410747668632836e-12,
+    "minNorm": 0.7950114276962102
+  }
+}

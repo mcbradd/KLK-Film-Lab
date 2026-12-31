@@ -1,0 +1,55 @@
+{
+  "title": "Elbow compression under a deep bend",
+  "question": "Can a local weight adjustment or dual quaternion skinning reduce elbow strain without moving the hand or creating new crossings?",
+  "method": "Copy the scripts to scratch space with NumPy and SciPy. Set STUDIO_DIRECTORY to the folder containing 0.glb and 1.glb, OBJ_DIRECTORY to the folder containing 2.zip, LEAD_GLB to the r09 Lead.glb, MESHOPT_LIBRARY to Blender 5.2 meshoptimizer.dll and RIG to armor. Run python -B elbow.py and python -B dq.py. Transfer 361 poses through rest axes. Measure the 95th percentile absolute length change of 293 polygon sides centered within 45 mm of the left elbow. Fit two-bone weights on eight poses inside 33 mm using a fourth-power strain penalty and bounded offsets. Compare linear skinning with full dual quaternion skinning and a smooth blend from full at 20 mm to zero at 45 mm. Project rotations onto proper rotation matrices for all three methods in the quaternion test. Align quaternion signs to the strongest influence. Check single-influence transforms and alternating signs. Test 283 local triangles against the entire armor for proper nonadjacent crossings.",
+  "finding": "At frame 7 the relative arm rotation was 128.4°. Removing duplicate sides changed p95 from 56.48% to 56.27%. Of 19 sides changing by at least half, 15 measured at least 5 mm and 10 had no split endpoint. The weight trial lowered p95 to 49.23% but worsened 19 poses and rotated a face normal more than 90° from baseline in 25 poses. Full and feathered quaternion skinning raised frame 7 p95 to 88.58% and 76.64%. They introduced new crossing pairs in 194 and 171 poses. Full skinning moved hand-weighted vertices up to 3.27 mm. Feathering and the weight trial preserved those vertices.",
+  "limitation": "The weight and quaternion tests use different normal references. The weight test compares posed normals against linear skinning. The quaternion test compares against the mean of the three quaternion-rotated rest normals. The crossing test excludes shared vertices, coplanar touches and intermediate times. Hand drift is a positional proxy for contact. The weight test did not measure intersections.",
+  "next": "Retain the original rig and examine the local bend geometry before another deformation trial.",
+  "sources": [
+    {
+      "title": "inputs.py",
+      "url": "./bend/inputs.py",
+      "note": "Pinned input decoding"
+    },
+    {
+      "title": "transfer.py",
+      "url": "./bend/transfer.py",
+      "note": "Rest-axis motion transfer"
+    },
+    {
+      "title": "baseline.py",
+      "url": "./bend/baseline.py",
+      "note": "Polygon side correspondence"
+    },
+    {
+      "title": "geometry.py",
+      "url": "./bend/geometry.py",
+      "note": "Triangle intersection checks"
+    },
+    {
+      "title": "elbow.py",
+      "url": "./bend/elbow.py",
+      "note": "Bounded weight trial"
+    },
+    {
+      "title": "dq.py",
+      "url": "./bend/dq.py",
+      "note": "Quaternion and feathered comparisons"
+    },
+    {
+      "title": "weights.json",
+      "url": "./bend/weights.json",
+      "note": "Baseline and weight measurements"
+    },
+    {
+      "title": "dq.json",
+      "url": "./bend/dq.json",
+      "note": "Pose and intersection evidence"
+    },
+    {
+      "title": "test.mjs",
+      "url": "./bend/test.mjs",
+      "note": "Numeric summary"
+    }
+  ]
+}

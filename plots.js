@@ -2,6 +2,11 @@ const swapArea=d=>['Median reduction in held swap area · %',d.groups.filter(g=>
 const primeBars=(d,k='peakGapMS')=>[({peakGapMS:'Longest callback gap · ms',restoreMS:'Preparation through frame zero · ms',openingSamples:'Callbacks during contact',keyToFirstMS:'Play to first callback return · ms'})[k],d.trials.map(r=>[({'2':'F2','14':'F14',both:'Both',none:'None',off:'Hidden',peak:'Ring'})[r.prime]+' '+(r.profile+1),r[k]])]
 const ringLabels=['Wrist','By 6.2','By 8']
 export const plots={
+ worn:d=>['Worst body strain · p95 (%)',Object.entries(d.looks).map(([name,v])=>[name,v.bodyP95.value])],
+ skin09:(d,k='elbowMM')=>['Peak displacement · mm',d.rows.map(r=>[r.look+' '+r.frame,r[k]])],
+ pose:(d,k='addedSamples')=>[({addedSamples:'Samples with new crossings · %',higherStrain:'Samples with higher p95 strain · %',peakAfter:'Worst corrected strain · p95 (%)'})[k],d.slice().sort((a,b)=>a.step-b.step).map(r=>[(r.name.startsWith('outer')?'Lock':'Fit')+' ×'+r.step,k==='peakAfter'?r[k]:r[k]*100/r.samples])],
+ exposed:(d,k='severeVisibleAnyPct')=>['Severely strained area in view · %',d.frames.map(f=>['F'+f.frame,f[k]])],
+ bend:(d,k='frame7Pct')=>[({frame7Pct:'Frame 7 edge strain · p95 (%)',peakP95Pct:'Worst pose · p95 (%)',handDriftMM:'Peak hand drift · mm'})[k],['linear','weight','full','feather'].map((m,i)=>[['Original','Weights','Full DQ','Local DQ'][i],d[m][k]])],
  start:(d,k='peakGapMS')=>[({peakGapMS:'Longest gap · ms',prepMS:'Preparation · ms',firstMotionMS:'Input to change · ms',lateCount:'Gaps over 41.67 ms'})[k],d.trials.map(r=>[(r.mode==='prime'?'Short':'Full')+' '+r.pair,r[k]])],
  topology:d=>['Peak 95th percentile edge length change · %',Object.entries(d).flatMap(([k,m])=>Object.entries(m.regions).map(([joint,r])=>[(k==='armor'?'Armor':'Suit')+' '+({LeftForeArm:'L',RightForeArm:'R',Neck:'neck'})[joint],r.peakP95Pct]))],
  early:d=>['Input to first changed capture · ms',d.trials.filter(t=>t.playing).map(t=>[({ready:'Ready',queue:'Queued',full:'Prepared'})[t.mode],t.firstMotionMS])],
@@ -133,6 +138,11 @@ export const plots={
 export async function plot(id,host){
  host.replaceChildren()
  if(!plots[id])return
+ if(id==='worn'){
+  const data=await (await fetch('worn/result.json')).json()
+  if(host.dataset.study===id)wornChart(host,data)
+  return
+ }
  if(id==='blind'){
   const {default:{rows}}=await import('./blind/samples.mjs')
   if(host.dataset.study!==id)return
@@ -176,7 +186,7 @@ export async function plot(id,host){
  }
  const data=await (await fetch(id+'/result.json')).json()
  if(host.dataset.study!==id)return
- if(['gpu09','poster','blocks','tempo','offscreen','response','size','timestamps','grounding','continuity','glow','ignition','mark','slew','spark','later','fullprime','start'].includes(id)){
+ if(['gpu09','poster','blocks','tempo','offscreen','response','size','timestamps','grounding','continuity','glow','ignition','mark','slew','spark','later','fullprime','start','bend','pose','skin09','exposed'].includes(id)){
   const controls=document.createElement('form')
   controls.className='timing'
   controls.onsubmit=e=>e.preventDefault()
@@ -191,6 +201,10 @@ export async function plot(id,host){
   }
   const primeMetrics=[['peakGapMS','Callback gap'],['restoreMS','Preparation'],['openingSamples','Contact samples'],['keyToFirstMS','First return']]
   const metrics={
+   bend:[['frame7Pct','Frame 7'],['peakP95Pct','Worst pose'],['handDriftMM','Hand drift']],
+   pose:[['addedSamples','New crossings'],['higherStrain','Worse strain'],['peakAfter','Peak strain']],
+   exposed:[['severeVisibleAnyPct','Any angle'],['severeVisibleMeanPct','Average view'],['severeLocalAnyPct','Elbow only']],
+   skin09:[['elbowMM','Elbow'],['handMM','Hand'],['bodyMM','Body'],['meanMM','Body mean']],
    start:[['peakGapMS','Longest gap'],['prepMS','Preparation'],['firstMotionMS','First change'],['lateCount','Late intervals']],
    fullprime:[['prepMS','Preparation'],['firstPlayMS','First return'],['peakGapMS','Full clip'],['openingPeakMS','Opening']],
    glow:id==='glow'?data.directed.map(r=>[r.frame,r.frame===2.265625?'Release · 2.266':'Frame '+r.frame]):null,
@@ -218,7 +232,7 @@ export async function plot(id,host){
    bars(host,...(metrics?plots[id](data,view.value,threshold?.value):plots[id](data,+view.value,effects.value)))
    const summary=document.createElement('small')
    summary.setAttribute('role','status')
-   summary.textContent=id==='start'?'Each pair compares frame 2 alone with frames 2, 66, 156 and 300. Both schedules wait for the GPU and a fresh clock.':id==='fullprime'?'Each run starts with frame 2 or 14, then prepares 66, 156 and 300 on the original viewer.':ring?'Wrist follows the original anchor. The other two start at contact and return to the wrist by frame 6.2 or 8.':id==='mark'?'Shot uses the directed camera. Low uses an oblique view near the feet.':id==='slew'?'Percentages limit correction relative to elapsed time. Resume allows a forward jump after the pause.':id==='spark'?'Hidden draws frame 2 without the ring. Ring draws it with the effect. Each run uses a fresh profile.':id==='later'?'F2 and F14 prepare one pose. Both prepares the two poses in order. Each number identifies the run.':id==='continuity'?'Time from Play, except for preparation. The two staggered runs used the same settings.':id==='grounding'?'The contact patch is an experimental addition to the stage.':id==='timestamps'?'Recorded in muted Chrome. Use the silent test below for your own device.':id==='size'?'Close views use fivefold zoom. Coverage excludes stage effects.':id==='response'?'Browser captures show film pixels. Display scanout timing remains unknown.':id==='tempo'?(view.value==='medianCut'?'These counts include all motion across the last half frame.':'Changes are measured relative to the same scene without the extra strips.'):id==='offscreen'?'Callbacks and submitted frames do not establish when the display changed.':id==='poster'?'The interrupted run started after one of four poses. A and B are separate runs.':id==='blocks'?'GPU storage includes every mip level. Download compares the packaged maps before embedding.':'The first two rows show the original viewer opening first. The last two reverse the order.'
+   summary.textContent=id==='pose'?'Fit uses the eight deepest whole frames. Lock protects vertices involved in crossings at eighth frames. ×32 samples every 1/32 frame.':id==='bend'?'DQ blends rotations and translations using dual quaternions. Local DQ fades out over the elbow patch.':id==='skin09'?'Differences from the original viewer at 11 poses. A larger change does not imply an improvement.':id==='exposed'?'Any angle counts a surface once if it appeared from at least one direction. Elbow only ignores blockers beyond 90 mm.':id==='start'?'Each pair compares frame 2 alone with frames 2, 66, 156 and 300. Both schedules wait for the GPU and a fresh clock.':id==='fullprime'?'Each run starts with frame 2 or 14, then prepares 66, 156 and 300 on the original viewer.':ring?'Wrist follows the original anchor. The other two start at contact and return to the wrist by frame 6.2 or 8.':id==='mark'?'Shot uses the directed camera. Low uses an oblique view near the feet.':id==='slew'?'Percentages limit correction relative to elapsed time. Resume allows a forward jump after the pause.':id==='spark'?'Hidden draws frame 2 without the ring. Ring draws it with the effect. Each run uses a fresh profile.':id==='later'?'F2 and F14 prepare one pose. Both prepares the two poses in order. Each number identifies the run.':id==='continuity'?'Time from Play, except for preparation. The two staggered runs used the same settings.':id==='grounding'?'The contact patch is an experimental addition to the stage.':id==='timestamps'?'Recorded in muted Chrome. Use the silent test below for your own device.':id==='size'?'Close views use fivefold zoom. Coverage excludes stage effects.':id==='response'?'Browser captures show film pixels. Display scanout timing remains unknown.':id==='tempo'?(view.value==='medianCut'?'These counts include all motion across the last half frame.':'Changes are measured relative to the same scene without the extra strips.'):id==='offscreen'?'Callbacks and submitted frames do not establish when the display changed.':id==='poster'?'The interrupted run started after one of four poses. A and B are separate runs.':id==='blocks'?'GPU storage includes every mip level. Download compares the packaged maps before embedding.':'The first two rows show the original viewer opening first. The last two reverse the order.'
    host.append(summary)
   }
   controls.onchange=refresh
@@ -271,4 +285,57 @@ function clearance(host,rows){
  reset.onclick=()=>{range.value=low;show()}
  reset.click()
  host.append(wrap)
+}
+
+function wornChart(host,{rows,looks}){
+ const panel=document.createElement('section')
+ panel.className='clearance worn'
+ panel.innerHTML=`<strong>Left elbow · edge strain</strong>
+ <p>Scrub the shot or jump to the highest body strain in each look.</p>
+ <div class="jumps" role="group" aria-label="Peak body strain"></div>
+ <svg role="img" aria-label="Body strain over the movie. Highest at frame 291. Scale from zero to seventy percent." viewBox="0 0 380 132">
+  <path d="M10 10H370M10 60H370M10 110H370" fill="none" stroke="#657084"/>
+  <g></g>
+  <line y1="7" y2="111" stroke="white" stroke-dasharray="3 3"/>
+  <circle r="4" fill="#fff" stroke="#653313"/>
+  <g fill="#ced7e5" font-size="14"><text x="10" y="129">0</text><text x="111" y="129">101</text><text x="308" y="129">298</text><text x="370" y="129" text-anchor="end">360</text></g>
+ </svg>
+ <input type="range" min="0" max="${rows.length-1}" aria-label="Movie sample">
+ <output></output><small></small>`
+ const $=s=>panel.querySelector(s),range=$('input')
+ const y=v=>110-v*100/70
+ for(const [name,look] of Object.entries(looks)){
+  const jump=document.createElement('input')
+  jump.type='button'
+  jump.value=name+' · '+look.bodyP95.frame
+  jump.onclick=()=>{range.value=rows.findIndex(r=>r[0]===look.bodyP95.frame);show()}
+  $('.jumps').append(jump)
+  const line=document.createElementNS('http://www.w3.org/2000/svg','polyline')
+  line.setAttribute('points',rows.filter(r=>r[1]===name).map(r=>[10+r[0],y(r[9])]).join(' '))
+  line.setAttribute('stroke','#ffae75')
+  line.setAttribute('fill','none')
+  line.setAttribute('stroke-width','2')
+  $('g').append(line)
+ }
+ host.append(panel)
+ const note=document.createElement('p')
+ note.style.cssText='color:#c5ceda;font-size:14px'
+ note.textContent='The line shows body strain on a 0–70% scale. At each sample, 95% of measured edges changed length by this percentage or less. The combined value includes the extra elbow piece in Start.'
+ function show(){
+  const [frame,look,wings,pooled,,,,,,body,,opposed]=rows[+range.value]
+  const x=10+frame
+  for(const attr of ['x1','x2'])$('line').setAttribute(attr,x)
+  $('circle').setAttribute('cx',x)
+  $('circle').setAttribute('cy',y(body))
+  const label=look+' · frame '+frame+(wings?' · wings':'')
+  $('output').textContent=label
+  range.setAttribute('aria-valuetext',label)
+  $('small').textContent=opposed+' body faces with opposing normals'
+  while(host.lastChild!==panel)host.lastChild.remove()
+  bars(host,'Absolute length change · p95 (%)',[['Body',body],['Combined',pooled]])
+  host.append(note)
+ }
+ range.oninput=show
+ range.value=rows.findIndex(r=>r[0]===291)
+ show()
 }

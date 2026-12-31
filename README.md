@@ -94,6 +94,8 @@ Use a private scratch checkout for extraction. The tests below read the same rev
 | [Startup](stalls/) and [deferred diagnostics](delayed/) | Run each check.mjs with Node to verify instrumentation before measuring the private viewer. |
 | [Opening frames](continuity/) | Use measure.py with the reference, delay and buffer modes, then stagger/measure.py. Give extract.py the run directories in the documented order. |
 | [Foot contact](grounding/) | Run extract.mjs with the sole study’s inputs. Recompute the sampled gaps and speed in the study worker. |
+| [Elbow motion](worn/) and [skinning](skin09/) | Compare body and combined mesh strain in the original r09 viewer. Separately measure displacement at 11 poses under a different skinning method. |
+| [Deep bend](bend/), [visibility](exposed/) and [between frames](pose/) | Stress-test the alternate Tripo armor with transferred motion. See pose/README.md to reproduce both corrective fits. These meshes differ from the viewer. |
 | [Joint loops](topology/) | Compare two original OBJ exports with rigged GLBs. Trace the loops and check edge strain at 361 poses per rig. L and R denote elbows. |
 | [Transformation cuts](blind/) | Project the actor across 32 views. Compare the switch with the following sixteenth of a frame. No effects or depth ordering. |
 | [Full movie after early input](start/) | Run three pairs of 1080p trials. Compare gaps through frame 360 after a short or full warmup. |

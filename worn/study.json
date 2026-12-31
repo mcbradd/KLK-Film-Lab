@@ -1,0 +1,12 @@
+{
+  "slug": "worn",
+  "title": "Left elbow deformation in the three worn looks",
+  "question": "Does the active revision 09 wardrobe show strain at the left elbow?",
+  "method": "Set FILM_ROOT to the private revision 09 workspace and THREE_VENDOR to the Three.js r188 studies folder. Run node extract.mjs to sample the embedded actor through the film pose function with texture placeholders. Check actor time at frame plus one and wing time at the displayed frame, both at 24 fps. Evaluate integers 0 through 360 and both sides of 101, 155 and 298 at offsets of one sixteenth of a frame. Include every visible actor skinned mesh. Select unique indexed GLB triangle edges with rest midpoints within 45 mm of the left forearm bind pivot, including triangulation diagonals. Report the 95th percentile and maximum absolute percentage length change for all nonzero edges, the subset at least 1 mm long and the body alone. For triangles with any rest vertex inside the radius, compare the deformed geometric normal with the normalized mean of the rest face normal rotated by each vertex's sign-aligned weighted bone quaternion. Count negative dot products. Run test.mjs run() on samples.mjs to reproduce result.json.",
+  "finding": "Body p95 peaks at 26.95% in Start at frame 7, 63.36% in Mid at 291 and 55.07% in Final at 298. The separate Start elbow piece adds 866 edges to 62 body edges, bringing the pooled peak p95 down to 1.76%. Excluding 32 submillimeter edges raises it to 2.29%. Mid and Final have no submillimeter edges. The largest individual length changes are 77.31%, 85.34% and 89.17% respectively. Peak negative normal counts are 13, 5 and 7. The pooled p95 changes from 0.27% to 27.76% at the first wardrobe switch and from 42.76% to 55.07% at the second, comparing the preceding sixteenth with the switch frame.",
+  "limitation": "The GLB edge set includes diagonals and is specific to each costume. A negative dot product marks a disagreement with the rotated reference and cannot establish visible clipping or a self-intersection. The test uses sampled CPU geometry without camera occlusion or material evaluation. The separate Start elbow piece can obscure the underlying body.",
+  "next": "Inspect the active body at frames 291, 298 and 299 and check whether a local correction reduces strain without introducing new crossings.",
+  "sources": [
+    {"title":"Three.js skinned vertex evaluation","url":"https://github.com/mrdoob/three.js/blob/r188/src/objects/SkinnedMesh.js","note":"The CPU geometry uses the viewer's skinned mesh vertex query."}
+  ]
+}

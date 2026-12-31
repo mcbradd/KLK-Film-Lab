@@ -15,7 +15,7 @@ const catalog=json(new URL('catalog.json',root))
 assert.deepEqual(Object.keys(catalog).sort(),Object.keys(plots).sort())
 const {lessons}=await import('./lessons.js')
 for(const lesson of lessons)assert.ok(lesson.studies.every(id=>catalog[id]),lesson.id)
-const same=['start','topology','early','blind','reopen','neck','fullprime','glow', 'ignition', 'handoff', 'spark', 'later', 'feedback', 'rigfit', 'mark', 'slew','grounding','continuity','pull','shared', 'size', 'response', 'timestamps', 'sole','tempo', 'offscreen', 'housing', 'perspective', 'waist', 'filaments','pivot','profile','falloff','sleeve','route09', 'nape', 'scenebc', 'stalls', 'delayed', 'seams09', 'wrap','half','midplay','resident','poster','guides','blocks','transfer09','arc','clocks','preload','neutral','gpu09','taper','sustain','prime','rates','framing','seat','sound09','threads','actor','decoded','prop','socket','morph','strength','filament','retry','spacing','layers','preference','hinge','subhair','mute','quathair','clearance','elbow','grip','studio','hair','hairfit','rig','blade','revision','mount','wings','gaze','ground','transport','clock','sync']
+const same=['worn','skin09','pose','exposed','bend','start','topology','early','blind','reopen','neck','fullprime','glow', 'ignition', 'handoff', 'spark', 'later', 'feedback', 'rigfit', 'mark', 'slew','grounding','continuity','pull','shared', 'size', 'response', 'timestamps', 'sole','tempo', 'offscreen', 'housing', 'perspective', 'waist', 'filaments','pivot','profile','falloff','sleeve','route09', 'nape', 'scenebc', 'stalls', 'delayed', 'seams09', 'wrap','half','midplay','resident','poster','guides','blocks','transfer09','arc','clocks','preload','neutral','gpu09','taper','sustain','prime','rates','framing','seat','sound09','threads','actor','decoded','prop','socket','morph','strength','filament','retry','spacing','layers','preference','hinge','subhair','mute','quathair','clearance','elbow','grip','studio','hair','hairfit','rig','blade','revision','mount','wings','gaze','ground','transport','clock','sync']
 const cases={}
 for(const [id,plot] of Object.entries(plots)){
  const directory=new URL(id+'/',root)
@@ -85,6 +85,18 @@ assert.deepEqual(cases.topology.armor.regions.Neck.windingLoops,[18,18])
 assert.equal(cases.start.pairs.length,3)
 assert.ok(cases.start.pairs.every(p=>p.fullLate===0&&p.shortLate>0))
 assert.ok(cases.start.trials.every(t=>t.endFrame===360&&t.firstFrame<1))
+assert.equal(cases.bend.poses,361)
+assert.equal(cases.bend.weight.normalReversalFrames,25)
+assert.ok(cases.bend.full.handDriftMM>3 && cases.bend.feather.handDriftMM===0)
+assert.equal(cases.exposed.directions,384)
+assert.ok(cases.exposed.frames.every(f=>f.severeVisibleAnyPct>=f.severeVisibleMeanPct))
+assert.deepEqual(cases.pose.filter(t=>t.name.startsWith('constrained')).map(t=>t.addedSamples),[0,47,199])
+assert.ok(cases.pose.filter(t=>t.name.startsWith('outer')).every(t=>!t.addedPairs))
+assert.equal(cases.skin09.rows.length,11)
+assert.equal(cases.skin09.peaks.bodyMM.frame,13.5)
+assert.equal(cases.worn.rows.length,367)
+assert.equal(cases.worn.looks.Mid.bodyP95.frame,291)
+assert.ok(cases.worn.looks.Start.p95.value<2&&cases.worn.looks.Start.bodyP95.value>26)
 const {rows:poses}=(await import('./sleeve/samples.mjs')).default
 assert.ok(poses.every(r=>Math.abs(r[3]-(19-r[2]))<1e-9))
 assert.equal(poses.filter(r=>r[2]>=18).length,109)

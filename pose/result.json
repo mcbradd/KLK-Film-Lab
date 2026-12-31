@@ -1,0 +1,80 @@
+[
+  {
+    "name": "constrained1",
+    "step": 1,
+    "samples": 8,
+    "addedSamples": 0,
+    "addedPairs": 0,
+    "removedPairs": 15,
+    "reversed": 0,
+    "higherStrain": 0,
+    "moreOpposed": 1,
+    "peakBefore": 56.484953747640574,
+    "peakAfter": 51.92665998202122
+  },
+  {
+    "name": "constrained8",
+    "step": 8,
+    "samples": 60,
+    "addedSamples": 47,
+    "addedPairs": 212,
+    "removedPairs": 254,
+    "reversed": 5,
+    "higherStrain": 1,
+    "moreOpposed": 18,
+    "peakBefore": 59.66196150421096,
+    "peakAfter": 52.94081992135361
+  },
+  {
+    "name": "constrained32",
+    "step": 32,
+    "samples": 237,
+    "addedSamples": 199,
+    "addedPairs": 983,
+    "removedPairs": 1066,
+    "reversed": 20,
+    "higherStrain": 1,
+    "moreOpposed": 73,
+    "peakBefore": 60.53817178500128,
+    "peakAfter": 53.02748893002257
+  },
+  {
+    "name": "outer8",
+    "step": 8,
+    "samples": 60,
+    "addedSamples": 0,
+    "addedPairs": 0,
+    "removedPairs": 0,
+    "reversed": 0,
+    "higherStrain": 2,
+    "moreOpposed": 17,
+    "peakBefore": 59.66196150421096,
+    "peakAfter": 58.849263508877634
+  },
+  {
+    "name": "outer32",
+    "step": 32,
+    "samples": 237,
+    "addedSamples": 0,
+    "addedPairs": 0,
+    "removedPairs": 0,
+    "reversed": 0,
+    "higherStrain": 4,
+    "moreOpposed": 64,
+    "peakBefore": 60.53817178500128,
+    "peakAfter": 58.91054986602696
+  },
+  {
+    "name": "outer1",
+    "step": 1,
+    "samples": 8,
+    "addedSamples": 0,
+    "addedPairs": 0,
+    "removedPairs": 0,
+    "reversed": 0,
+    "higherStrain": 1,
+    "moreOpposed": 2,
+    "peakBefore": 56.484953747640574,
+    "peakAfter": 56.710506815356744
+  }
+]

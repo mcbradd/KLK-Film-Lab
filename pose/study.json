@@ -1,0 +1,30 @@
+{
+  "title": "What whole frames miss at the elbow",
+  "question": "Can a correction that passes the eight deepest whole-frame poses still create new crossings during playback?",
+  "method": "Use the alternate armor rig as a stress test. Drive one local bind-space offset with a smooth ramp from 110° to 125° of relative rotation. Fit the first version at eight whole frames, adding separating planes for newly crossing triangles. For the second version, lock vertices involved in existing crossings at eighth frames and prioritize the largest strains. Compare active samples in frames 0–10 at three sampling rates. Both variants leave hand vertices fixed.",
+  "finding": "The first correction improved the 95th percentile of edge strain at all eight whole frames without adding crossings. At 1/32 frame intervals it added crossings at 199 of 237 active samples. The second added none but increased strain at four samples. Its worst strain fell from 60.54% to 58.91%. Keep both as tests.",
+  "limitation": "These are transferred poses on an alternate Tripo rig. The movie wears a different outfit at the opening. Existing crossings remain. Only proper intersections involving the elbow patch count. Shared vertices and coplanar contacts are excluded. The finer scan tests additional times within the same interval. It cannot establish continuous clearance or good shading.",
+  "next": "Check the original wardrobe and identify visible defects before editing the rig. Use held subframes to validate each new correction.",
+  "sources": [
+    {
+      "title": "Reproduction guide",
+      "url": "./pose/README.md",
+      "note": "Use a private scratch directory for the pinned inputs."
+    },
+    {
+      "title": "Elbow stress test",
+      "url": "./bend/result.json",
+      "note": "Baseline, revised weights and two rotation blends."
+    },
+    {
+      "title": "Blender Studio · Pose Shape Keys",
+      "url": "https://studio.blender.org/tools/addons/pose_shape_keys",
+      "note": "The documentation pairs a corrective shape with an action and frame. This experiment uses its own numerical fitting procedure. The add-on was not tested."
+    },
+    {
+      "title": "Sample table",
+      "url": "./pose/samples.mjs",
+      "note": "One entry per active sample. Pair counts can repeat across time."
+    }
+  ]
+}
