@@ -1,0 +1,14 @@
+{
+  "title": "Play before the viewer is ready",
+  "question": "Does an early Space press reach the player, and what opening action survives?",
+  "method": "Run the original viewer in four fresh headless Chrome profiles at 1920 × 1080. Send one trusted Space input per run using DevTools. The early and ready cases observe the original player. The queue case retains one early input until the ready event. The full case samples 14, 66, 156 and 300, restores zero, waits for a GPU fence and two callbacks, then plays. Read the film pose from snapshot info after each callback. Compare the center 700 × 350 pixels of 960 × 540 browser captures with a frame-zero reference. The first zero match has mean RGB error below 0.1. The first change exceeds one RGB level. Capture times are relative to keydown.",
+  "finding": "The early key reached the DOM but playback stayed paused. After readiness the first playing sample was 5.50, then 9.90. Queuing alone produced zero then 30.80. Waiting for full preparation added 881.2 ms after readiness and produced 0.39 then 0.79, with no missing opening frame bins. The first changed browser image arrived 430.42 ms after ready input, 2056.11 ms after queued input and 2559.44 ms after prepared input.",
+  "limitation": "These are individual startup trials. Skipped bins count whole frame numbers absent from playing samples through the first 32 frames or the last observed pose, whichever comes first. The poster is already frame zero. Callback and capture observations cannot establish monitor dwell. A stale animation timestamp can inflate a callback gap when the first callback predates readiness. Audio was muted and the queue handles only one test input.",
+  "next": "Repeat with early cancellation, repeated Play and unmuted audio. Test whether shorter warmup preserves the first action with less waiting.",
+  "sources": [
+    {"title":"Startup harness","url":"./early/measure.py","note":"Run with the original viewer path, Python Playwright and Chrome. The harness creates private profiles and browser captures."},
+    {"title":"Image distances","url":"./early/extract.py","note":"Pass the private run directory. Requires Pillow and NumPy."},
+    {"title":"Timing and pixel data","url":"./early/trace.json","note":"Only numeric measurements and playback states are included."},
+    {"title":"Full playback comparison","url":"./fullprime/result.json","note":"Four complete passes after warmup."}
+  ]
+}

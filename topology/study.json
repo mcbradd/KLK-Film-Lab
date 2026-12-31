@@ -1,0 +1,60 @@
+{
+  "title": "Quad flow at the elbows and neck",
+  "question": "Which remesh belongs to each rig, and where do closed quad loops survive around moving joints?",
+  "method": "Retrieve the two unrigged OBJ retopology exports and corresponding rigged GLBs via the custom Tripo Studio connection. Keep both existing high-detail GLB masters unchanged in High Poly Model. Run master.py in the parent directory to check headers, face counts and file hashes. Copy the Python scripts to scratch space with NumPy and SciPy. Set OBJ_DIRECTORY to the folder with 2.zip and 5.zip, STUDIO_DIRECTORY to the folder with 0.glb and 1.glb, LEAD_GLB to r09 Lead.glb and MESHOPT_LIBRARY to Blender 5.2 meshoptimizer.dll. Run python -B topology.py twice with RIG set to armor and uniform. Compare nearest positions both ways at unit scale and unchanged axes. Match unordered triangle multisets using each quad diagonal and preserving duplicates. Trace opposite edges across quads for rings and through regular four-quad vertices for loops on original OBJ indices. Require a path to enter a 45 mm joint neighborhood, stay within 80 mm, span at most 60 mm along the joint axis and have its vertex centroid within 40 mm. Count closed loops winding once around Z at elbows or Y at the neck. Transfer all 361 r09 poses through rest axes. Measure absolute percentage length change of GLB polygon sides within 45 mm of each joint, including split edges. Use nearest valid weights for eight neutral uniform vertices.",
+  "finding": "2.zip matches armor 0.glb with 24,293 triangles. 5.zip matches uniform 1.glb with 25,224. Every triangle matched. Armor has two 18-edge neck loops with maximum local edge changes of 29.1% and 33.7%. Uniform has no winding neck loop. Neither has a winding elbow loop in the tested region. Armor has one 17-edge quad ring per elbow. Peak per-frame 95th percentile edge changes at left elbow, right elbow and neck were 56.5%, 52.2% and 24.1% for armor and 52.6%, 40.3% and 28.6% for uniform.",
+  "limitation": "Two uniform OBJ points map within 0.489 mm of an existing GLB point. Matching uses positions and ignores face winding. A closed ring follows opposite sides of successive quads. A loop follows connected edges around a joint. The region includes adjacent costume and hair. Strain depends on the rest pose, weights and transfer, so these measurements cannot isolate the effect of topology or establish visual quality.",
+  "next": "Review the strongest elbow changes at frames 4 through 7 and compare the neck at frame 285.",
+  "sources": [
+    {
+      "title": "inputs.py",
+      "url": "./topology/inputs.py",
+      "note": "Pinned GLB inputs"
+    },
+    {
+      "title": "transfer.py",
+      "url": "./topology/transfer.py",
+      "note": "Rest-axis motion transfer"
+    },
+    {
+      "title": "topology.py",
+      "url": "./topology/topology.py",
+      "note": "OBJ correspondence and loop measurements"
+    },
+    {
+      "title": "armor.json",
+      "url": "./topology/armor.json",
+      "note": "Armor numeric evidence"
+    },
+    {
+      "title": "uniform.json",
+      "url": "./topology/uniform.json",
+      "note": "Uniform numeric evidence"
+    },
+    {
+      "title": "test.mjs",
+      "url": "./topology/test.mjs",
+      "note": "Summary replay"
+    },
+    {
+      "title": "High-poly inventory",
+      "url": "./topology/masters.json",
+      "note": "The preserved armor and uniform exports contain 1,296,954 and 344,840 triangles respectively. These files are separate from the remeshed OBJ tests."
+    },
+    {
+      "title": "Master checks",
+      "url": "./topology/master.py",
+      "note": "Reads the unmodified personal exports. Asset files stay outside the site."
+    },
+    {
+      "title": "QuadWild source",
+      "url": "https://github.com/nicopietroni/quadwild/blob/9d1f27ad3c6e8b2800df27e2c14f70c5baf0250e/components/quad_from_patches/main.cpp",
+      "note": "A possible comparison for feature-guided retopology. The code smooths patches before OBJ export. GPLv3 code with a separate Gurobi dependency. Source inspected only."
+    },
+    {
+      "title": "Creator workflow on X",
+      "url": "https://x.com/i/trending/2089331697368072286",
+      "note": "An X summary of a Tripo to Blender character workflow by @Dstudio_ai describes manual rigging. Secondary lead only. The creator’s assets and timings were not used."
+    }
+  ]
+}

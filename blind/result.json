@@ -1,0 +1,444 @@
+{
+  "actorSHA": "662b8fde07732f973ac4c61738236b0b315d3538bb939140f19531ae0f58b0d7",
+  "wingSHA": "a87c44bf13669a20513d525e5a77050a57a1d3110448f83a494c9f60fd5f89b8",
+  "sourceSHA": "1f77344cdb3205e4ee753cfb0f4432d9b614e74c7ce143d7d679cf5274773955",
+  "three": "188",
+  "width": 720,
+  "height": 720,
+  "scale": 300,
+  "angles": [
+    0,
+    22.5,
+    45,
+    67.5,
+    90,
+    112.5,
+    135,
+    157.5,
+    180,
+    202.5,
+    225,
+    247.5,
+    270,
+    292.5,
+    315,
+    337.5
+  ],
+  "settings": [
+    [
+      100.9375,
+      "Start",
+      false,
+      {
+        "actor": 95363,
+        "wings": 0,
+        "blade": 0
+      }
+    ],
+    [
+      101,
+      "Mid",
+      false,
+      {
+        "actor": 82200,
+        "wings": 0,
+        "blade": 0
+      }
+    ],
+    [
+      101.0625,
+      "Mid",
+      false,
+      {
+        "actor": 82200,
+        "wings": 0,
+        "blade": 0
+      }
+    ],
+    [
+      154.9375,
+      "Mid",
+      false,
+      {
+        "actor": 82200,
+        "wings": 0,
+        "blade": 0
+      }
+    ],
+    [
+      155,
+      "Mid",
+      true,
+      {
+        "actor": 82200,
+        "wings": 30656,
+        "blade": 0
+      }
+    ],
+    [
+      155.0625,
+      "Mid",
+      true,
+      {
+        "actor": 82200,
+        "wings": 30656,
+        "blade": 0
+      }
+    ],
+    [
+      297.9375,
+      "Mid",
+      true,
+      {
+        "actor": 82200,
+        "wings": 30656,
+        "blade": 0
+      }
+    ],
+    [
+      298,
+      "Final",
+      false,
+      {
+        "actor": 82839,
+        "wings": 0,
+        "blade": 0
+      }
+    ],
+    [
+      298.0625,
+      "Final",
+      false,
+      {
+        "actor": 82839,
+        "wings": 0,
+        "blade": 0
+      }
+    ]
+  ],
+  "cuts": [
+    {
+      "frame": 101,
+      "views": 32,
+      "medianChangePct": 16.6845,
+      "medianControlPct": 0.8029,
+      "peakChangePct": 17.7989,
+      "peakTilt": 20,
+      "peakYaw": 157.5,
+      "maxWingOutsidePx": 0
+    },
+    {
+      "frame": 155,
+      "views": 32,
+      "medianChangePct": 0.5892,
+      "medianControlPct": 1.0129,
+      "peakChangePct": 1.0931,
+      "peakTilt": 20,
+      "peakYaw": 157.5,
+      "maxWingOutsidePx": 0
+    },
+    {
+      "frame": 298,
+      "views": 32,
+      "medianChangePct": 12.6368,
+      "medianControlPct": 2.098,
+      "peakChangePct": 15.0869,
+      "peakTilt": 20,
+      "peakYaw": 135,
+      "maxWingOutsidePx": 0
+    }
+  ],
+  "wingSamples": [
+    {
+      "frame": 155,
+      "views": 16,
+      "minimumOutsidePx": 0,
+      "maximumOutsidePx": 0,
+      "maximumInsidePx": 33
+    },
+    {
+      "frame": 156.5,
+      "views": 16,
+      "minimumOutsidePx": 7,
+      "maximumOutsidePx": 109,
+      "maximumInsidePx": 1045
+    },
+    {
+      "frame": 169,
+      "views": 16,
+      "minimumOutsidePx": 3035,
+      "maximumOutsidePx": 15741,
+      "maximumInsidePx": 4655
+    },
+    {
+      "frame": 285,
+      "views": 16,
+      "minimumOutsidePx": 3629,
+      "maximumOutsidePx": 11058,
+      "maximumInsidePx": 6236
+    },
+    {
+      "frame": 297.5,
+      "views": 16,
+      "minimumOutsidePx": 0,
+      "maximumOutsidePx": 0,
+      "maximumInsidePx": 656
+    },
+    {
+      "frame": 297.9375,
+      "views": 16,
+      "minimumOutsidePx": 0,
+      "maximumOutsidePx": 0,
+      "maximumInsidePx": 212
+    }
+  ],
+  "resolutionCheck": [
+    {
+      "frame": 101,
+      "tilt": 20,
+      "yaw": 157.5,
+      "coarsePct": 17.7989,
+      "finePct": 17.8655,
+      "deltaPoints": 0.0666
+    },
+    {
+      "frame": 155,
+      "tilt": 20,
+      "yaw": 157.5,
+      "coarsePct": 1.0931,
+      "finePct": 1.0256,
+      "deltaPoints": 0.0675
+    },
+    {
+      "frame": 298,
+      "tilt": 20,
+      "yaw": 135,
+      "coarsePct": 15.0869,
+      "finePct": 15.0479,
+      "deltaPoints": 0.039
+    },
+    {
+      "frame": 298,
+      "tilt": 0,
+      "yaw": 180,
+      "coarsePct": 12.5027,
+      "finePct": 12.5232,
+      "deltaPoints": 0.0205
+    }
+  ],
+  "rendered": {
+    "rows": [
+      {
+        "cut": 101,
+        "view": "directed",
+        "switch": {
+          "mean": 6.66534,
+          "over12": 282192,
+          "over32": 158523,
+          "peak": 251
+        },
+        "motion": {
+          "mean": 2.39539,
+          "over12": 156622,
+          "over32": 45126,
+          "peak": 232
+        },
+        "repeat": {
+          "mean": 0.00001,
+          "over12": 0,
+          "over32": 0,
+          "peak": 7
+        },
+        "changeToControlRatio": 1.8017
+      },
+      {
+        "cut": 101,
+        "view": "rear157",
+        "switch": {
+          "mean": 7.18124,
+          "over12": 360747,
+          "over32": 154274,
+          "peak": 240
+        },
+        "motion": {
+          "mean": 3.28151,
+          "over12": 228767,
+          "over32": 52738,
+          "peak": 235
+        },
+        "repeat": {
+          "mean": 0.00001,
+          "over12": 0,
+          "over32": 0,
+          "peak": 6
+        },
+        "changeToControlRatio": 1.5769
+      },
+      {
+        "cut": 101,
+        "view": "rear135",
+        "switch": {
+          "mean": 5.77733,
+          "over12": 305577,
+          "over32": 131224,
+          "peak": 249
+        },
+        "motion": {
+          "mean": 2.75456,
+          "over12": 198112,
+          "over32": 47455,
+          "peak": 244
+        },
+        "repeat": {
+          "mean": 0.00001,
+          "over12": 0,
+          "over32": 0,
+          "peak": 12
+        },
+        "changeToControlRatio": 1.5424
+      },
+      {
+        "cut": 155,
+        "view": "directed",
+        "switch": {
+          "mean": 4.00556,
+          "over12": 200979,
+          "over32": 98304,
+          "peak": 241
+        },
+        "motion": {
+          "mean": 5.30982,
+          "over12": 264208,
+          "over32": 135780,
+          "peak": 253
+        },
+        "repeat": {
+          "mean": 0,
+          "over12": 0,
+          "over32": 0,
+          "peak": 0
+        },
+        "changeToControlRatio": 0.7607
+      },
+      {
+        "cut": 155,
+        "view": "rear157",
+        "switch": {
+          "mean": 3.37979,
+          "over12": 184290,
+          "over32": 86654,
+          "peak": 250
+        },
+        "motion": {
+          "mean": 4.31836,
+          "over12": 231421,
+          "over32": 116957,
+          "peak": 250
+        },
+        "repeat": {
+          "mean": 0,
+          "over12": 0,
+          "over32": 0,
+          "peak": 0
+        },
+        "changeToControlRatio": 0.7963
+      },
+      {
+        "cut": 155,
+        "view": "rear135",
+        "switch": {
+          "mean": 3.14336,
+          "over12": 185827,
+          "over32": 79123,
+          "peak": 250
+        },
+        "motion": {
+          "mean": 4.09543,
+          "over12": 234404,
+          "over32": 109651,
+          "peak": 246
+        },
+        "repeat": {
+          "mean": 0,
+          "over12": 0,
+          "over32": 0,
+          "peak": 0
+        },
+        "changeToControlRatio": 0.7928
+      },
+      {
+        "cut": 298,
+        "view": "directed",
+        "switch": {
+          "mean": 7.80627,
+          "over12": 351130,
+          "over32": 214502,
+          "peak": 253
+        },
+        "motion": {
+          "mean": 4.36576,
+          "over12": 257430,
+          "over32": 123172,
+          "peak": 253
+        },
+        "repeat": {
+          "mean": 0,
+          "over12": 0,
+          "over32": 0,
+          "peak": 0
+        },
+        "changeToControlRatio": 1.364
+      },
+      {
+        "cut": 298,
+        "view": "rear157",
+        "switch": {
+          "mean": 8.21257,
+          "over12": 414109,
+          "over32": 252196,
+          "peak": 248
+        },
+        "motion": {
+          "mean": 4.8868,
+          "over12": 323607,
+          "over32": 158811,
+          "peak": 233
+        },
+        "repeat": {
+          "mean": 0,
+          "over12": 0,
+          "over32": 0,
+          "peak": 0
+        },
+        "changeToControlRatio": 1.2797
+      },
+      {
+        "cut": 298,
+        "view": "rear135",
+        "switch": {
+          "mean": 8.09078,
+          "over12": 418054,
+          "over32": 248235,
+          "peak": 239
+        },
+        "motion": {
+          "mean": 5.05081,
+          "over12": 337463,
+          "over32": 162248,
+          "peak": 236
+        },
+        "repeat": {
+          "mean": 0,
+          "over12": 0,
+          "over32": 0,
+          "peak": 1
+        },
+        "changeToControlRatio": 1.2388
+      }
+    ],
+    "source": "53543e8cf5484e31cb74a33ddc7596b513657af7cf9cf9ce14107d0e5b38794a",
+    "captures": 36,
+    "width": 1920,
+    "height": 1080
+  }
+}

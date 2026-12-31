@@ -1,0 +1,2588 @@
+{
+  "source": "1f53b3adf7770693937d5fedac6dcd5ebf47b86f5d15be3f7ab657aced70595f",
+  "count": 257,
+  "minima": [
+    {
+      "frame": 54.0,
+      "clearanceMM": 0.18366429595904699,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "frame": 53.0,
+      "clearanceMM": 0.19091314593858585,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.0078125,
+      "clearanceMM": 0.1908052107962315,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.015625,
+      "clearanceMM": 0.19069801889096696,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.0234375,
+      "clearanceMM": 0.19059157199071866,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.03125,
+      "clearanceMM": 0.19048587185743343,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.0390625,
+      "clearanceMM": 0.19038092024836242,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.046875,
+      "clearanceMM": 0.19027671891516101,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.0546875,
+      "clearanceMM": 0.19017326960419176,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.0625,
+      "clearanceMM": 0.19007057405615785,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.0703125,
+      "clearanceMM": 0.18996863400598457,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.078125,
+      "clearanceMM": 0.18986745118336146,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.0859375,
+      "clearanceMM": 0.18976702731178433,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.09375,
+      "clearanceMM": 0.18966736410907387,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.1015625,
+      "clearanceMM": 0.18956846328686514,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.109375,
+      "clearanceMM": 0.1894703265510873,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.1171875,
+      "clearanceMM": 0.18937295560120526,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.125,
+      "clearanceMM": 0.18927635213073038,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.1328125,
+      "clearanceMM": 0.189180517826797,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.140625,
+      "clearanceMM": 0.1890854543700808,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.1484375,
+      "clearanceMM": 0.18899116343491035,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.15625,
+      "clearanceMM": 0.1888976466887401,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.1640625,
+      "clearanceMM": 0.18880490579287626,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.171875,
+      "clearanceMM": 0.1887129424015279,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.1796875,
+      "clearanceMM": 0.18862175816239463,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.1875,
+      "clearanceMM": 0.18853135471585378,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.1953125,
+      "clearanceMM": 0.18844173369570302,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.203125,
+      "clearanceMM": 0.18835289672853592,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.2109375,
+      "clearanceMM": 0.18826484543367655,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.21875,
+      "clearanceMM": 0.18817758142342506,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.2265625,
+      "clearanceMM": 0.1880911063024672,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.234375,
+      "clearanceMM": 0.1880054216683657,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.2421875,
+      "clearanceMM": 0.18792052911103507,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.25,
+      "clearanceMM": 0.1878364302129846,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.2578125,
+      "clearanceMM": 0.18775312654876705,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.265625,
+      "clearanceMM": 0.18767061968541027,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.2734375,
+      "clearanceMM": 0.1875889111820327,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.28125,
+      "clearanceMM": 0.1875080025898366,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.2890625,
+      "clearanceMM": 0.18742789545213898,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.296875,
+      "clearanceMM": 0.1873485913040345,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.3046875,
+      "clearanceMM": 0.18727009167236824,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.3125,
+      "clearanceMM": 0.18719239807595248,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.3203125,
+      "clearanceMM": 0.18711551202519633,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.328125,
+      "clearanceMM": 0.18703943502206657,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.3359375,
+      "clearanceMM": 0.18696416855990944,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.34375,
+      "clearanceMM": 0.18688971412363817,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.3515625,
+      "clearanceMM": 0.18681607318955576,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.359375,
+      "clearanceMM": 0.186743247225041,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.3671875,
+      "clearanceMM": 0.18667123768867416,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.375,
+      "clearanceMM": 0.18660004603020552,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.3828125,
+      "clearanceMM": 0.1865296736904526,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.390625,
+      "clearanceMM": 0.18646012210079232,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.3984375,
+      "clearanceMM": 0.18639139268396795,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.40625,
+      "clearanceMM": 0.18632348685313718,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.4140625,
+      "clearanceMM": 0.18625640601218937,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.421875,
+      "clearanceMM": 0.18619015155577576,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.4296875,
+      "clearanceMM": 0.18612472486883944,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.4375,
+      "clearanceMM": 0.18606012732680885,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.4453125,
+      "clearanceMM": 0.18599636029569605,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.453125,
+      "clearanceMM": 0.18593342513158007,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.4609375,
+      "clearanceMM": 0.1858713231808477,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.46875,
+      "clearanceMM": 0.18581005577992643,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.4765625,
+      "clearanceMM": 0.18574962425538602,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.484375,
+      "clearanceMM": 0.1856900299236695,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.4921875,
+      "clearanceMM": 0.1856312740913361,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.5,
+      "clearanceMM": 0.18557335805455685,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.5078125,
+      "clearanceMM": 0.18551628309923654,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.515625,
+      "clearanceMM": 0.18546005050118633,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.5234375,
+      "clearanceMM": 0.1854046615255598,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.53125,
+      "clearanceMM": 0.18535011742722635,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.5390625,
+      "clearanceMM": 0.18529641945024705,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.546875,
+      "clearanceMM": 0.18524356882842102,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.5546875,
+      "clearanceMM": 0.18519156678455492,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.5625,
+      "clearanceMM": 0.1851404145308447,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.5703125,
+      "clearanceMM": 0.18509011326863956,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.578125,
+      "clearanceMM": 0.18504066418814194,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.5859375,
+      "clearanceMM": 0.18499206846906444,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.59375,
+      "clearanceMM": 0.18494432727966453,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.6015625,
+      "clearanceMM": 0.18489744177703699,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.609375,
+      "clearanceMM": 0.18485141310745998,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.6171875,
+      "clearanceMM": 0.18480624240573387,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.625,
+      "clearanceMM": 0.1847619307952022,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.6328125,
+      "clearanceMM": 0.18471847938809247,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.640625,
+      "clearanceMM": 0.18467588928493095,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.6484375,
+      "clearanceMM": 0.1846341615749614,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.65625,
+      "clearanceMM": 0.1845932973355697,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.6640625,
+      "clearanceMM": 0.18455329763285855,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.671875,
+      "clearanceMM": 0.1845141635208118,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.6796875,
+      "clearanceMM": 0.1844758960418435,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.6875,
+      "clearanceMM": 0.1844384962266095,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.6953125,
+      "clearanceMM": 0.18440196509366075,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.703125,
+      "clearanceMM": 0.18436630364971576,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.7109375,
+      "clearanceMM": 0.1843315128894382,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.71875,
+      "clearanceMM": 0.1842975937954013,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.7265625,
+      "clearanceMM": 0.18426454733813247,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.734375,
+      "clearanceMM": 0.18423237447575608,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.7421875,
+      "clearanceMM": 0.1842010761543468,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.75,
+      "clearanceMM": 0.18417065330751364,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.7578125,
+      "clearanceMM": 0.1841411068566918,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.765625,
+      "clearanceMM": 0.18411243771069116,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.7734375,
+      "clearanceMM": 0.18408464676587738,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.78125,
+      "clearanceMM": 0.18405773490624955,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.7890625,
+      "clearanceMM": 0.1840317030029924,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.796875,
+      "clearanceMM": 0.184006551914945,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.8046875,
+      "clearanceMM": 0.18398228248797155,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.8125,
+      "clearanceMM": 0.18395889555534758,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.8203125,
+      "clearanceMM": 0.18393639193755834,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.828125,
+      "clearanceMM": 0.1839147724422453,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.8359375,
+      "clearanceMM": 0.18389403786414252,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.84375,
+      "clearanceMM": 0.1838741889850783,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.8515625,
+      "clearanceMM": 0.1838552265740011,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.859375,
+      "clearanceMM": 0.18383715138669302,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.8671875,
+      "clearanceMM": 0.1838199641659269,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.875,
+      "clearanceMM": 0.18380366564147033,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.8828125,
+      "clearanceMM": 0.18378825652974853,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.890625,
+      "clearanceMM": 0.1837737375342213,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.8984375,
+      "clearanceMM": 0.18376010934497952,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.90625,
+      "clearanceMM": 0.1837473726388554,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.9140625,
+      "clearanceMM": 0.18373552807945798,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.921875,
+      "clearanceMM": 0.1837245763169135,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.9296875,
+      "clearanceMM": 0.18371451798817054,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.9375,
+      "clearanceMM": 0.18370535371660113,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.9453125,
+      "clearanceMM": 0.18369708411211005,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.953125,
+      "clearanceMM": 0.18368970977130722,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.9609375,
+      "clearanceMM": 0.18368323127709507,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.96875,
+      "clearanceMM": 0.18367764919892907,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.9765625,
+      "clearanceMM": 0.1836729640926269,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.984375,
+      "clearanceMM": 0.18366917650040185,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 53.9921875,
+      "clearanceMM": 0.18366628695091827,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.0,
+      "clearanceMM": 0.18366429595904699,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.0078125,
+      "clearanceMM": 0.18368190654825373,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.015625,
+      "clearanceMM": 0.1837007406828696,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.0234375,
+      "clearanceMM": 0.1837207945478097,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.03125,
+      "clearanceMM": 0.18374206883086155,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.0390625,
+      "clearanceMM": 0.1837645641941702,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.046875,
+      "clearanceMM": 0.1837882812744401,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.0546875,
+      "clearanceMM": 0.183813220682768,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.0625,
+      "clearanceMM": 0.18383938300471783,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.0703125,
+      "clearanceMM": 0.1838667688002451,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.078125,
+      "clearanceMM": 0.18389537860366512,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.0859375,
+      "clearanceMM": 0.18392521292368585,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.09375,
+      "clearanceMM": 0.18395627224325903,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.1015625,
+      "clearanceMM": 0.18398855701981318,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.109375,
+      "clearanceMM": 0.18402206768489257,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.1171875,
+      "clearanceMM": 0.18405680464455373,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.125,
+      "clearanceMM": 0.18409276827904034,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.1328125,
+      "clearanceMM": 0.18412995894289783,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.140625,
+      "clearanceMM": 0.18416837696494817,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.1484375,
+      "clearanceMM": 0.18420802264841443,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.15625,
+      "clearanceMM": 0.18424889627065025,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.1640625,
+      "clearanceMM": 0.18429099808348046,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.171875,
+      "clearanceMM": 0.18433432831293237,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.1796875,
+      "clearanceMM": 0.1843788871593858,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.1875,
+      "clearanceMM": 0.18442467479765862,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.1953125,
+      "clearanceMM": 0.18447169137674616,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.203125,
+      "clearanceMM": 0.18451993702014985,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.2109375,
+      "clearanceMM": 0.18456941182574205,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.21875,
+      "clearanceMM": 0.18462011586582,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.2265625,
+      "clearanceMM": 0.1846720491871229,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.234375,
+      "clearanceMM": 0.1847252118108805,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.2421875,
+      "clearanceMM": 0.18477960373278574,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.25,
+      "clearanceMM": 0.1848352249231136,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.2578125,
+      "clearanceMM": 0.18489207532672974,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.265625,
+      "clearanceMM": 0.18495015486312308,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.2734375,
+      "clearanceMM": 0.1850094634264437,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.28125,
+      "clearanceMM": 0.18507000088551992,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.2890625,
+      "clearanceMM": 0.18513176708390935,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.296875,
+      "clearanceMM": 0.1851947618400947,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.3046875,
+      "clearanceMM": 0.18525898494727208,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.3125,
+      "clearanceMM": 0.18532443617362743,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.3203125,
+      "clearanceMM": 0.185391115262306,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.328125,
+      "clearanceMM": 0.18545902193140448,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.3359375,
+      "clearanceMM": 0.1855281558742167,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.34375,
+      "clearanceMM": 0.18559851675907238,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.3515625,
+      "clearanceMM": 0.1856701042295946,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.359375,
+      "clearanceMM": 0.1857429179046232,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.3671875,
+      "clearanceMM": 0.18581695737841974,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.375,
+      "clearanceMM": 0.1858922222205918,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.3828125,
+      "clearanceMM": 0.18596871197633613,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.390625,
+      "clearanceMM": 0.18604642616628922,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.3984375,
+      "clearanceMM": 0.18612536428682336,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.40625,
+      "clearanceMM": 0.18620552581013794,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.4140625,
+      "clearanceMM": 0.18628691018406338,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.421875,
+      "clearanceMM": 0.18636951683246264,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.4296875,
+      "clearanceMM": 0.18645334515512643,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.4375,
+      "clearanceMM": 0.18653839452795096,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.4453125,
+      "clearanceMM": 0.1866246643030246,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.453125,
+      "clearanceMM": 0.18671215380871634,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.4609375,
+      "clearanceMM": 0.18680086234963014,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.46875,
+      "clearanceMM": 0.18689078920699942,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.4765625,
+      "clearanceMM": 0.18698193363853252,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.484375,
+      "clearanceMM": 0.18707429487860058,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.4921875,
+      "clearanceMM": 0.18716787213837555,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.5,
+      "clearanceMM": 0.18726266460585853,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.5078125,
+      "clearanceMM": 0.187358671446092,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.515625,
+      "clearanceMM": 0.1874558918011463,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.5234375,
+      "clearanceMM": 0.18755432479029213,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.53125,
+      "clearanceMM": 0.18765396951022947,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.5390625,
+      "clearanceMM": 0.18775482503494775,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.546875,
+      "clearanceMM": 0.1878568904160368,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.5546875,
+      "clearanceMM": 0.18796016468273755,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.5625,
+      "clearanceMM": 0.18806464684220184,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.5703125,
+      "clearanceMM": 0.18817033587928708,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.578125,
+      "clearanceMM": 0.1882772307569817,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.5859375,
+      "clearanceMM": 0.18838533041651986,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.59375,
+      "clearanceMM": 0.18849463377724632,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.6015625,
+      "clearanceMM": 0.18860513973710544,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.609375,
+      "clearanceMM": 0.18871684717235773,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.6171875,
+      "clearanceMM": 0.18882975493818757,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.625,
+      "clearanceMM": 0.18894386186844744,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.6328125,
+      "clearanceMM": 0.1890591667759424,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.640625,
+      "clearanceMM": 0.18917566845255757,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.6484375,
+      "clearanceMM": 0.18929336566942687,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.65625,
+      "clearanceMM": 0.1894122571770123,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.6640625,
+      "clearanceMM": 0.18953234170536004,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.671875,
+      "clearanceMM": 0.18965361796401747,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.6796875,
+      "clearanceMM": 0.18977608464240103,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.6875,
+      "clearanceMM": 0.18989974040978727,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.6953125,
+      "clearanceMM": 0.19002458391566526,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.703125,
+      "clearanceMM": 0.1901506137895357,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.7109375,
+      "clearanceMM": 0.19027782864141538,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.71875,
+      "clearanceMM": 0.19040622706178337,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.7265625,
+      "clearanceMM": 0.19053580762186761,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.734375,
+      "clearanceMM": 0.1906665688735548,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.7421875,
+      "clearanceMM": 0.1907985093497415,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.75,
+      "clearanceMM": 0.1909316275646244,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.7578125,
+      "clearanceMM": 0.19106592201343273,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.765625,
+      "clearanceMM": 0.1912013911730189,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.7734375,
+      "clearanceMM": 0.1913380335016487,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.78125,
+      "clearanceMM": 0.19147584743950352,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.7890625,
+      "clearanceMM": 0.19161483140842797,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.796875,
+      "clearanceMM": 0.19175498381268,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.8046875,
+      "clearanceMM": 0.19189630303844574,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.8125,
+      "clearanceMM": 0.19203878745440192,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.8203125,
+      "clearanceMM": 0.1921824354117905,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.828125,
+      "clearanceMM": 0.19232724524443362,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.8359375,
+      "clearanceMM": 0.19247321526917277,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.84375,
+      "clearanceMM": 0.19262034378589982,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.8515625,
+      "clearanceMM": 0.19276862907740444,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.859375,
+      "clearanceMM": 0.1929180694102433,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.8671875,
+      "clearanceMM": 0.1930686630342797,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.875,
+      "clearanceMM": 0.1932204081829761,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.8828125,
+      "clearanceMM": 0.19337330307394987,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.890625,
+      "clearanceMM": 0.19352734590851906,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.8984375,
+      "clearanceMM": 0.19368253487235448,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.90625,
+      "clearanceMM": 0.19383886813542653,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.9140625,
+      "clearanceMM": 0.19399634385236952,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.921875,
+      "clearanceMM": 0.1941549601623734,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.9296875,
+      "clearanceMM": 0.19431471518949445,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.9375,
+      "clearanceMM": 0.19447560704295594,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.9453125,
+      "clearanceMM": 0.1946376338169222,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.953125,
+      "clearanceMM": 0.19480079359125882,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.9609375,
+      "clearanceMM": 0.19496508443114133,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.96875,
+      "clearanceMM": 0.1951305043874999,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.9765625,
+      "clearanceMM": 0.19529705149714854,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.984375,
+      "clearanceMM": 0.1954647237830884,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 54.9921875,
+      "clearanceMM": 0.195633519254253,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    },
+    {
+      "frame": 55.0,
+      "clearanceMM": 0.1958034490072265,
+      "proper": 0,
+      "crossings": 0,
+      "pair": [
+        19377,
+        2781
+      ]
+    }
+  ]
+}

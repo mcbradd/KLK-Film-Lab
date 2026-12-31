@@ -1,0 +1,41 @@
+{
+  "fine": {
+    "frames": 257,
+    "step": 0.0078125,
+    "minimumFrame": 54,
+    "minimumMM": 0.18366429595904699,
+    "previousMM": 0.18366628695091827,
+    "nextMM": 0.18368190654825373,
+    "crossings": 0,
+    "localMinima": 1
+  },
+  "sourceVertices": 17908,
+  "exportVertices": 17918,
+  "joints": 65,
+  "changed": 16,
+  "maxMoveMM": 0.5000010132789612,
+  "reopened": true,
+  "reimported": true,
+  "restMM": 0.000001685717197774661,
+  "textureDelta": 0,
+  "weightsMatch": true,
+  "bindMatch": true,
+  "topologyMatch": true,
+  "frames": 589,
+  "minimumMM": 0.18366429595904699,
+  "minimumFrame": 54,
+  "frame285": 0.6446893171803288,
+  "contacts": 0,
+  "blend": {
+    "poses": 9,
+    "peakMM": 0.00024515180848538876,
+    "contacts": 0,
+    "adjacentExcluded": 1
+  },
+  "glb": {
+    "poses": 9,
+    "peakMM": 0.00025211655884049833,
+    "contacts": 0,
+    "adjacentExcluded": 3
+  }
+}

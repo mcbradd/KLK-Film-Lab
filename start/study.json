@@ -1,0 +1,14 @@
+{
+  "title": "Early Play with one or four warmup poses",
+  "question": "Can one early warmup pose preserve the opening without moving delays further into the film?",
+  "method": "Use the original viewer in three pairs of fresh headless Chrome profiles at 1920 × 1080. Send one trusted Space during loading, before the viewer becomes ready. Retain the key until the viewer is ready. Sample frame 2 alone or 2, 66, 156 and 300, restore zero, wait for a GPU fence and two animation callbacks, then play. Reverse the order in pair two. Trace the actual sampled pose through frame 360. A late callback gap exceeds 1000/24 ms. Compare the center 700 × 350 pixels of 960 × 540 browser captures against a separate frame-zero sample. First motion is the first subsequent image with mean absolute RGB difference above one level.",
+  "finding": "The shorter schedule saved 351–538 ms after readiness. Its first changed image appeared 362 and 107 ms sooner in pairs one and three, but 176 ms later in pair two. Every run sampled the opening before frame one. The shorter schedule had 4, 3 and 4 late intervals near frames 66, 156 and 300. It missed three or four whole frame bins per run. The full schedule had no late intervals or missing bins in all three passes.",
+  "limitation": "The three pairs use separate profiles, with possible shared driver caches. Startup varied across runs. Image captures cover the opening only. Callback gaps measure browser scheduling and sampled poses, without proving monitor presentation. The queued input handles one Space event. Audio was muted.",
+  "next": "Keep all four warmup poses for full playback. Test whether earlier preparation during loading can reduce the wait without crossing input or cancellation boundaries.",
+  "sources": [
+    {"title":"Playback harness","url":"./start/measure.py","note":"Run with the private original viewer path and Python Playwright. The script creates six private profiles."},
+    {"title":"Pixel extraction","url":"./start/extract.py","note":"Pass the printed run directory. Requires NumPy and Pillow."},
+    {"title":"Timing records","url":"./start/trace.json","note":"Callback rows contain animation timestamp, start, end, raw frame and sampled pose. Capture rows contain key-relative time and RGB error."},
+    {"title":"Early input trial","url":"./early/result.json","note":"The initial observation of the lost input and skipped action."}
+  ]
+}

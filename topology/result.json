@@ -1,0 +1,101 @@
+{
+  "armor": {
+    "archive": "2.zip",
+    "triangles": 24293,
+    "matchedTriangles": 24293,
+    "quads": 10905,
+    "triFaces": 2483,
+    "maxForwardMM": 0.024022129472294033,
+    "maxReverseMM": 0.024022129472294033,
+    "correctedNeutral": 0,
+    "regions": {
+      "LeftForeArm": {
+        "windingLoops": [],
+        "rings": [
+          17
+        ],
+        "peakP95Pct": 56.48494448789247,
+        "peakFrame": 7,
+        "windingLoopPeakPct": []
+      },
+      "RightForeArm": {
+        "windingLoops": [],
+        "rings": [
+          17
+        ],
+        "peakP95Pct": 52.20707006658687,
+        "peakFrame": 4,
+        "windingLoopPeakPct": []
+      },
+      "Neck": {
+        "windingLoops": [
+          18,
+          18
+        ],
+        "rings": [
+          6,
+          18,
+          18,
+          8,
+          7,
+          18,
+          16,
+          7,
+          7,
+          7,
+          6,
+          18
+        ],
+        "peakP95Pct": 24.06913788952071,
+        "peakFrame": 285,
+        "windingLoopPeakPct": [
+          29.089063157941673,
+          33.6500217731593
+        ]
+      }
+    }
+  },
+  "uniform": {
+    "archive": "5.zip",
+    "triangles": 25224,
+    "matchedTriangles": 25224,
+    "quads": 11386,
+    "triFaces": 2452,
+    "maxForwardMM": 0.0008480791715453015,
+    "maxReverseMM": 0.4883125844946172,
+    "correctedNeutral": 8,
+    "regions": {
+      "LeftForeArm": {
+        "windingLoops": [],
+        "rings": [
+          13
+        ],
+        "peakP95Pct": 52.60163316846262,
+        "peakFrame": 6,
+        "windingLoopPeakPct": []
+      },
+      "RightForeArm": {
+        "windingLoops": [],
+        "rings": [],
+        "peakP95Pct": 40.33694834496781,
+        "peakFrame": 0,
+        "windingLoopPeakPct": []
+      },
+      "Neck": {
+        "windingLoops": [],
+        "rings": [
+          7,
+          7,
+          21,
+          22,
+          6,
+          6,
+          6
+        ],
+        "peakP95Pct": 28.554810578411253,
+        "peakFrame": 268,
+        "windingLoopPeakPct": []
+      }
+    }
+  }
+}

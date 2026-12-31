@@ -1,0 +1,16 @@
+{
+  "KLK_Armor_Master.glb": {
+    "sha256": "171ec4893f560e2256ebbcf61fb30c756b362d18b9fc3b9c81a38a07cdc730c5",
+    "bytes": 25097316,
+    "meshes": 1,
+    "faces": 1296954,
+    "skins": 0
+  },
+  "KLK_Uniform_Master.glb": {
+    "sha256": "43846aa086c41677c46cf953c4a2ee8682a18047c90a303c956dea2d1123c8fa",
+    "bytes": 16825312,
+    "meshes": 1,
+    "faces": 344840,
+    "skins": 0
+  }
+}

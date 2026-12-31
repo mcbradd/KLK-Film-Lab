@@ -1,0 +1,114 @@
+{
+  "blend": [
+    {
+      "frame": 0.0,
+      "maxMM": 0.00018551356333773583,
+      "pairs": 0,
+      "excludedAdjacent": 0
+    },
+    {
+      "frame": 20.0,
+      "maxMM": 0.0001557966461405158,
+      "pairs": 0,
+      "excludedAdjacent": 0
+    },
+    {
+      "frame": 43.0,
+      "maxMM": 0.0001228427281603217,
+      "pairs": 0,
+      "excludedAdjacent": 0
+    },
+    {
+      "frame": 49.0,
+      "maxMM": 0.00024515180848538876,
+      "pairs": 0,
+      "excludedAdjacent": 0
+    },
+    {
+      "frame": 54.0,
+      "maxMM": 0.00012456315744202584,
+      "pairs": 0,
+      "excludedAdjacent": 0
+    },
+    {
+      "frame": 222.0,
+      "maxMM": 0.000123786783660762,
+      "pairs": 0,
+      "excludedAdjacent": 0
+    },
+    {
+      "frame": 285.0,
+      "maxMM": 0.00015353859635069966,
+      "pairs": 0,
+      "excludedAdjacent": 0
+    },
+    {
+      "frame": 295.8125,
+      "maxMM": 0.0001952611783053726,
+      "pairs": 0,
+      "excludedAdjacent": 1
+    },
+    {
+      "frame": 360.0,
+      "maxMM": 0.00018374015053268522,
+      "pairs": 0,
+      "excludedAdjacent": 0
+    }
+  ],
+  "glb": [
+    {
+      "frame": 0.0,
+      "maxMM": 0.0001931985025294125,
+      "pairs": 0,
+      "excludedAdjacent": 0
+    },
+    {
+      "frame": 20.0,
+      "maxMM": 0.00025211655884049833,
+      "pairs": 0,
+      "excludedAdjacent": 0
+    },
+    {
+      "frame": 43.0,
+      "maxMM": 0.00018374015053268522,
+      "pairs": 0,
+      "excludedAdjacent": 1
+    },
+    {
+      "frame": 49.0,
+      "maxMM": 0.00018350240134168416,
+      "pairs": 0,
+      "excludedAdjacent": 1
+    },
+    {
+      "frame": 54.0,
+      "maxMM": 0.00024947652127593756,
+      "pairs": 0,
+      "excludedAdjacent": 1
+    },
+    {
+      "frame": 222.0,
+      "maxMM": 0.00020271804532967508,
+      "pairs": 0,
+      "excludedAdjacent": 0
+    },
+    {
+      "frame": 285.0,
+      "maxMM": 0.00021201619529165328,
+      "pairs": 0,
+      "excludedAdjacent": 0
+    },
+    {
+      "frame": 295.8125,
+      "maxMM": 0.00021428780746646225,
+      "pairs": 0,
+      "excludedAdjacent": 0
+    },
+    {
+      "frame": 360.0,
+      "maxMM": 0.0002460405812598765,
+      "pairs": 0,
+      "excludedAdjacent": 0
+    }
+  ]
+}

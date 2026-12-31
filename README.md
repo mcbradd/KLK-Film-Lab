@@ -94,6 +94,11 @@ Use a private scratch checkout for extraction. The tests below read the same rev
 | [Startup](stalls/) and [deferred diagnostics](delayed/) | Run each check.mjs with Node to verify instrumentation before measuring the private viewer. |
 | [Opening frames](continuity/) | Use measure.py with the reference, delay and buffer modes, then stagger/measure.py. Give extract.py the run directories in the documented order. |
 | [Foot contact](grounding/) | Run extract.mjs with the sole study’s inputs. Recompute the sampled gaps and speed in the study worker. |
+| [Joint loops](topology/) | Compare two original OBJ exports with rigged GLBs. Trace the loops and check edge strain at 361 poses per rig. L and R denote elbows. |
+| [Transformation cuts](blind/) | Project the actor across 32 views. Compare the switch with the following sixteenth of a frame. No effects or depth ordering. |
+| [Full movie after early input](start/) | Run three pairs of 1080p trials. Compare gaps through frame 360 after a short or full warmup. |
+| [Early Play](early/) | Measure a trusted Space press in fresh profiles. Input timing, callback coverage and the first changed image answer different questions. |
+| [Reopen and reimport](reopen/) | Compare the editable mesh with its exported GLB. Scrub 257 clearance measurements around the closest approach. See study.json for the pinned input workflow. |
 | [Neck correction](neck/) and [full playback](fullprime/) | Use the rigfit inputs for the neck trial. Run fullprime/measure.py against the original viewer. The ring variant is a separate fixture. |
 | [Ignition](ignition/) and [ring pixels](glow/) | Use the glove inputs plus MOTION_JSON, then run ignition/measure.py. Set IGNITION_TRACE to its trace.json, ORIGINAL_HTML to the original viewer, PRIVATE_WORK outside the checkout. Run glow/build.py and glow/measure.py --run. |
 | [Playback](handoff/), [opening](spark/) and [later pose](later/) | Pass PRIVATE_WORK/trial.html from the ring build to each measure.py in a private scratch checkout. Playback uses muted Chrome. |

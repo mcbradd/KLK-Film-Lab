@@ -1,0 +1,219 @@
+{
+  "build": "53543e8cf5484e31cb74a33ddc7596b513657af7cf9cf9ce14107d0e5b38794a",
+  "chrome": "159.0.8154.113",
+  "resolution": [
+    1920,
+    1080
+  ],
+  "trials": [
+    {
+      "pair": 1,
+      "mode": "prime",
+      "queueMS": 59.6,
+      "readyMS": 1878.8,
+      "prepMS": 248,
+      "fenceMS": 135.2,
+      "firstPlayMS": 1658.1,
+      "firstFrame": 0.26,
+      "endFrame": 360,
+      "zeroMS": 1539.98,
+      "firstMotionMS": 1673.26,
+      "openingPeakMS": 33.4,
+      "peakGapMS": 116.6,
+      "lateCount": 4,
+      "late": [
+        {
+          "from": 64.66,
+          "to": 66.66,
+          "duration": 83.4
+        },
+        {
+          "from": 155.07,
+          "to": 157.07,
+          "duration": 83.2
+        },
+        {
+          "from": 298.27,
+          "to": 301.07,
+          "duration": 116.6
+        },
+        {
+          "from": 301.47,
+          "to": 302.67,
+          "duration": 50.1
+        }
+      ],
+      "skipped": [
+        65,
+        156,
+        299,
+        300
+      ],
+      "callbacks": 886
+    },
+    {
+      "pair": 1,
+      "mode": "full",
+      "queueMS": 55.1,
+      "readyMS": 1789.4,
+      "prepMS": 695.1,
+      "fenceMS": 667.5,
+      "firstPlayMS": 2020.5,
+      "firstFrame": 0.39,
+      "endFrame": 360,
+      "zeroMS": 1869,
+      "firstMotionMS": 2035.71,
+      "openingPeakMS": 16.8,
+      "peakGapMS": 17.3,
+      "lateCount": 0,
+      "late": [],
+      "skipped": [],
+      "callbacks": 903
+    },
+    {
+      "pair": 2,
+      "mode": "full",
+      "queueMS": 44.9,
+      "readyMS": 1759.7,
+      "prepMS": 855.1,
+      "fenceMS": 824.4,
+      "firstPlayMS": 2178.6,
+      "firstFrame": 0.39,
+      "endFrame": 360,
+      "zeroMS": 1993.47,
+      "firstMotionMS": 2193.51,
+      "openingPeakMS": 16.8,
+      "peakGapMS": 17.1,
+      "lateCount": 0,
+      "late": [],
+      "skipped": [],
+      "callbacks": 903
+    },
+    {
+      "pair": 2,
+      "mode": "prime",
+      "queueMS": 85.2,
+      "readyMS": 2555.2,
+      "prepMS": 317.3,
+      "fenceMS": 191.7,
+      "firstPlayMS": 2355.2,
+      "firstFrame": 0.31,
+      "endFrame": 360,
+      "zeroMS": 2219.65,
+      "firstMotionMS": 2369.65,
+      "openingPeakMS": 33.4,
+      "peakGapMS": 116.7,
+      "lateCount": 3,
+      "late": [
+        {
+          "from": 64.71,
+          "to": 66.31,
+          "duration": 66.7
+        },
+        {
+          "from": 155.11,
+          "to": 157.12,
+          "duration": 83.6
+        },
+        {
+          "from": 298.32,
+          "to": 301.12,
+          "duration": 116.7
+        }
+      ],
+      "skipped": [
+        65,
+        156,
+        299,
+        300
+      ],
+      "callbacks": 888
+    },
+    {
+      "pair": 3,
+      "mode": "prime",
+      "queueMS": 57.8,
+      "readyMS": 1810.6,
+      "prepMS": 294.4,
+      "fenceMS": 262,
+      "firstPlayMS": 1671.9,
+      "firstFrame": 0.39,
+      "endFrame": 360,
+      "zeroMS": 1486.5,
+      "firstMotionMS": 1686.52,
+      "openingPeakMS": 33.3,
+      "peakGapMS": 100.2,
+      "lateCount": 4,
+      "late": [
+        {
+          "from": 64.8,
+          "to": 66.79,
+          "duration": 83.2
+        },
+        {
+          "from": 155.2,
+          "to": 156.8,
+          "duration": 66.7
+        },
+        {
+          "from": 298.01,
+          "to": 300.41,
+          "duration": 100.2
+        },
+        {
+          "from": 300.8,
+          "to": 302.41,
+          "duration": 66.9
+        }
+      ],
+      "skipped": [
+        65,
+        299,
+        301
+      ],
+      "callbacks": 887
+    },
+    {
+      "pair": 3,
+      "mode": "full",
+      "queueMS": 42.8,
+      "readyMS": 1546,
+      "prepMS": 645.5,
+      "fenceMS": 625.6,
+      "firstPlayMS": 1778.8,
+      "firstFrame": 0.39,
+      "endFrame": 360,
+      "zeroMS": 1627.03,
+      "firstMotionMS": 1793.71,
+      "openingPeakMS": 16.8,
+      "peakGapMS": 17.9,
+      "lateCount": 0,
+      "late": [],
+      "skipped": [],
+      "callbacks": 903
+    }
+  ],
+  "pairs": [
+    {
+      "pair": 1,
+      "prepSavedMS": 447.1,
+      "motionSavedMS": 362.45,
+      "shortLate": 4,
+      "fullLate": 0
+    },
+    {
+      "pair": 2,
+      "prepSavedMS": 537.8,
+      "motionSavedMS": -176.14,
+      "shortLate": 3,
+      "fullLate": 0
+    },
+    {
+      "pair": 3,
+      "prepSavedMS": 351.1,
+      "motionSavedMS": 107.19,
+      "shortLate": 4,
+      "fullLate": 0
+    }
+  ]
+}

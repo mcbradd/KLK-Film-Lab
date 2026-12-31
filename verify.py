@@ -56,6 +56,40 @@ with sync_playwright() as p:
    assert box.evaluate('e=>e.scrollWidth<=e.clientWidth')
    box.screenshot(path='private-clock.png')
    page.set_viewport_size({'width':1440,'height':900})
+  if name=='#start':
+   plot=page.locator('#plot')
+   plot.get_by_label('Compare').select_option('lateCount')
+   assert plot.locator('div>span:last-child').all_inner_texts()==['4','0','0','3','4','0']
+   plot.get_by_label('Compare').select_option('prepMS')
+   assert 'Preparation' in plot.inner_text()
+  if name=='#blind':
+   plot=page.locator('#plot')
+   seek=plot.get_by_label('View angle')
+   assert seek.input_value()=='7' and '17.8' in plot.inner_text()
+   plot.get_by_label('Switch').select_option('298')
+   assert seek.input_value()=='6' and '15.09' in plot.inner_text()
+   seek.press('Home')
+   assert 'Yaw 0°' in plot.inner_text()
+   plot.get_by_role('button',name='Largest change').click()
+   assert seek.input_value()=='6'
+   page.set_viewport_size({'width':320,'height':640})
+   assert plot.evaluate('e=>e.scrollWidth<=e.clientWidth')
+   plot.screenshot(path='private-cut.png')
+   page.set_viewport_size({'width':1440,'height':900})
+  if name=='#reopen':
+   plot=page.locator('#plot')
+   scrub=plot.get_by_label('Neck sample')
+   assert '0.183664' in plot.locator('output').inner_text()
+   scrub.press('Home')
+   assert '0.190913' in plot.locator('output').inner_text()
+   scrub.press('End')
+   assert '0.195803' in plot.locator('output').inner_text()
+   plot.get_by_role('button',name='Closest gap').click()
+   assert scrub.input_value()=='128'
+   page.set_viewport_size({'width':320,'height':640})
+   assert plot.evaluate('e=>e.scrollWidth<=e.clientWidth')
+   plot.screenshot(path='private-neck.png')
+   page.set_viewport_size({'width':1440,'height':900})
   if name=='#glow':
    plot=page.locator('#plot')
    values=plot.locator('div>span:last-child')

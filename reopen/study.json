@@ -1,0 +1,75 @@
+{
+  "title": "The corrected neck after export",
+  "question": "Does the local correction survive a Blender reopen and a GLB round trip under transferred motion?",
+  "method": "Copy the scripts into fresh scratch space. Use Python with NumPy, SciPy and Pillow. Set STUDIO_DIRECTORY to the directory containing 0.glb, 1.glb and revision2, LEAD_GLB to the r09 Lead.glb, MESHOPT_LIBRARY to the Blender 5.2 meshoptimizer.dll and OUTPUT_DIR to a fresh private folder. Run python -B prepare.py, then blender --factory-startup -b revision2/uniform-weight-trial.blend --python-exit-code 1 -P save.py with the full input path. Run python -B measure.py and repeat the Blender command with the new uniform-neck-trial.blend and verify.py. The 6 mm welded edge falloff moves the center 0.5 mm along glTF +X. Transfer rotations through rest axes and sample every frame from 0 to 360, every sixteenth frame from 41 to 56 and three extra subframes. Compare nine poses using actual Blender deformation after reopening and reimporting. Run python -B fine.py after measure.py to sample the same GLB from frames 53 through 55 at 1/128-frame spacing.",
+  "finding": "The export changed 16 positions. Triangle indices, joints, weights, inverse binds, samplers and decoded texture pixels matched revision 2. Across 589 samples the local patch had zero proper nonadjacent crossings. Minimum clearance was 0.184 mm at frame 54 and 0.645 mm at 285. The largest local deformation discrepancy in Blender was 0.000253 mm or less in both files. The 257-point scan had zero crossings and one sampled minimum, 0.183664 mm at frame 54. The immediate neighbors measured 0.183666 and 0.183682 mm.",
+  "limitation": "The Blender overlap check excluded one shared-edge hit in the reopened mesh and three in the imported mesh. Nearest rest positions can coincide at split seams. Sampling covers a local patch and cannot establish continuous or whole-body clearance. Motion was applied for evaluation only. The private source files are required to regenerate the measurements.",
+  "next": "Check the correction against the actual layered costume and hair before selecting the rig.",
+  "sources": [
+    {
+      "title": "inputs.py",
+      "url": "./reopen/inputs.py",
+      "note": "Pinned inputs and mesh decoding"
+    },
+    {
+      "title": "prepare.py",
+      "url": "./reopen/prepare.py",
+      "note": "Local displacement field"
+    },
+    {
+      "title": "model.py",
+      "url": "./reopen/model.py",
+      "note": "Patch and seam selection"
+    },
+    {
+      "title": "geometry.py",
+      "url": "./reopen/geometry.py",
+      "note": "Triangle distances and crossings"
+    },
+    {
+      "title": "transfer.py",
+      "url": "./reopen/transfer.py",
+      "note": "Pose conversion and sampling"
+    },
+    {
+      "title": "save.py",
+      "url": "./reopen/save.py",
+      "note": "Editable revision and GLB export"
+    },
+    {
+      "title": "measure.py",
+      "url": "./reopen/measure.py",
+      "note": "Export and motion checks"
+    },
+    {
+      "title": "verify.py",
+      "url": "./reopen/verify.py",
+      "note": "Blender evaluation"
+    },
+    {
+      "title": "trace.json",
+      "url": "./reopen/trace.json",
+      "note": "Sampled clearance"
+    },
+    {
+      "title": "verify.json",
+      "url": "./reopen/verify.json",
+      "note": "Pose errors and excluded overlaps"
+    },
+    {
+      "title": "fine.py",
+      "url": "./reopen/fine.py",
+      "note": "Finer scan using the same transfer and surface checks"
+    },
+    {
+      "title": "fine.json",
+      "url": "./reopen/fine.json",
+      "note": "Frame and clearance in millimeters around the minimum"
+    },
+    {
+      "title": "test.mjs",
+      "url": "./reopen/test.mjs",
+      "note": "Numeric summary"
+    }
+  ]
+}

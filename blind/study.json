@@ -1,0 +1,31 @@
+{
+  "slug": "blind",
+  "title": "Silhouette changes at the transformation cuts",
+  "question": "What changes in the outline between adjacent poses when the viewer holds an off-axis camera through a costume or wing transition?",
+  "method": "Load the original revision 09 embedded meshes and film pose function. Verify actor time at frame plus one and wing time at the displayed frame, both at 24 fps. Use the automatic costume selection. Sample each boundary at one sixteenth of a frame before, at and after the switch. Project all visible actor and wing triangles into a 720 by 720 orthographic grid with 300 pixels per metre at 16 evenly spaced azimuths and elevations of 0 and 20 degrees. Divide the changed foreground area by the area occupied in either pose. Use the same time step immediately after each boundary as the motion control. Repeat four views at twice the resolution. Count wing pixels outside the actor outline at six additional deployment and fold checks. Capture the unmodified viewer with effects enabled at 1920 by 1080. Use the same before, at and after times in the directed shot and both raised rear views at yaw 157.5 and 135 degrees. Repeat the boundary frame for each comparison. Compare each PNG pair using mean absolute RGB difference and counts above 12 and 32 levels in any channel.",
+  "finding": "At frame 101 the Start to Mid switch changed a median 16.68 percent of the outline across 32 views, against 0.80 percent in the following step. The largest change was 17.80 percent from yaw 157.5 degrees and elevation 20 degrees. At frame 298 the Mid to Final switch changed a median 12.64 percent against 2.10 percent, peaking at 15.09 percent from yaw 135 degrees and elevation 20 degrees. Deployment at 155 changed a median 0.59 percent against 1.01 percent. The wings contributed no pixels beyond the actor outline at the exact reveal or immediately before the final switch. At 169 they added between 3035 and 15741 pixels beyond it depending on yaw. The finer grid changed the measured percentages by at most 0.068 percentage points. The 36 rendered captures confirmed that the changes at 101 and 298 remain visible from all three cameras. At 101 the switch changed 1.54 to 1.80 times as many pixels above 12 levels as the following motion step. At 298 the ratio was 1.24 to 1.36. At 155 it was 0.76 to 0.80. No repeated boundary pose changed a pixel by more than 12 levels. The costume changes were clearest at the sleeves and legs at 101 and the collar, armor and skirt at 298.",
+  "limitation": "The masks measure visible geometry coverage without materials, effects, shadowing or depth order. A wing pixel inside the actor outline can still be visible in front of it. These are fixed orthographic diagnostic views rather than the directed perspective shot. The costume changes are intentional. An outline difference alone cannot establish whether the switch reads as a discontinuity. Rendered differences include effects, lighting and camera movement. These held samples do not measure perceived continuity during playback.",
+  "next": "Inspect the sleeve and leg change at 101 and the collar and skirt at 298 in motion from the raised rear cameras.",
+  "sources": [
+    {
+      "title": "Playback through a full turn",
+      "url": "./orbit/result.json",
+      "note": "The transport trace records coverage and timing over a moving camera."
+    },
+    {
+      "title": "Dragging through a held transformation",
+      "url": "./drag/result.json",
+      "note": "The previous held-pose comparison switched looks at frame 180."
+    },
+    {
+      "title": "Wing motion",
+      "url": "./wings/result.json",
+      "note": "The earlier wing study checked intersecting triangles during the fold."
+    },
+    {
+      "title": "Rendered comparisons",
+      "url": "./blind/rendered.mjs",
+      "note": "Nine sets of numeric differences from the 36 private captures. The capture and extraction scripts use a separate private working folder."
+    }
+  ]
+}

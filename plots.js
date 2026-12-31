@@ -2,6 +2,11 @@ const swapArea=d=>['Median reduction in held swap area · %',d.groups.filter(g=>
 const primeBars=(d,k='peakGapMS')=>[({peakGapMS:'Longest callback gap · ms',restoreMS:'Preparation through frame zero · ms',openingSamples:'Callbacks during contact',keyToFirstMS:'Play to first callback return · ms'})[k],d.trials.map(r=>[({'2':'F2','14':'F14',both:'Both',none:'None',off:'Hidden',peak:'Ring'})[r.prime]+' '+(r.profile+1),r[k]])]
 const ringLabels=['Wrist','By 6.2','By 8']
 export const plots={
+ start:(d,k='peakGapMS')=>[({peakGapMS:'Longest gap · ms',prepMS:'Preparation · ms',firstMotionMS:'Input to change · ms',lateCount:'Gaps over 41.67 ms'})[k],d.trials.map(r=>[(r.mode==='prime'?'Short':'Full')+' '+r.pair,r[k]])],
+ topology:d=>['Peak 95th percentile edge length change · %',Object.entries(d).flatMap(([k,m])=>Object.entries(m.regions).map(([joint,r])=>[(k==='armor'?'Armor':'Suit')+' '+({LeftForeArm:'L',RightForeArm:'R',Neck:'neck'})[joint],r.peakP95Pct]))],
+ early:d=>['Input to first changed capture · ms',d.trials.filter(t=>t.playing).map(t=>[({ready:'Ready',queue:'Queued',full:'Prepared'})[t.mode],t.firstMotionMS])],
+ blind:d=>['Median outline change · %',d.cuts.flatMap(r=>[['F'+r.frame+' cut',r.medianChangePct],['F'+r.frame+' next',r.medianControlPct]])],
+ reopen:d=>['Peak deformation error · micrometres',[['Blender',1000*d.blend.peakMM],['GLB',1000*d.glb.peakMM]]],
  neck:d=>['Crossing pairs before and after the adjustment',d.checks.filter(r=>r[1]>0).flatMap(r=>[['F'+r[0]+' before',r[1]],['F'+r[0]+' after',r[2]]])],
  fullprime:(d,k='prepMS')=>[({prepMS:'Total preparation · ms',firstPlayMS:'Play to first callback return · ms',peakGapMS:'Longest callback gap · ms',openingPeakMS:'Longest opening gap · ms'})[k],d.trials.map((r,i)=>['F'+r.first+' · '+(i+1),r[k]])],
  ignition:(d,k='2.265625')=>['Visible ring centerline · directed view · %',d.variants.map((r,i)=>[ringLabels[i],100*r.frames.find(f=>f.frame===+k).directed])],
@@ -128,9 +133,50 @@ export const plots={
 export async function plot(id,host){
  host.replaceChildren()
  if(!plots[id])return
+ if(id==='blind'){
+  const {default:{rows}}=await import('./blind/samples.mjs')
+  if(host.dataset.study!==id)return
+  const controls=document.createElement('section')
+  controls.className='clearance'
+  controls.innerHTML=`<form class="timing">
+   <label>Switch<select aria-label="Switch"><option value="101">101 · Mid</option><option value="155">155 · Wings</option><option value="298">298 · Final</option></select></label>
+   <label>Elevation<select aria-label="Elevation"><option value="20">20°</option><option value="0">0°</option></select></label>
+   </form><strong></strong><svg role="img" viewBox="0 0 320 100" aria-label="Outline change from 16 angles. Each full column represents 20 percent."></svg>
+   <input aria-label="View angle" type="range" min="0" max="15" step="1" value="7">
+   <aside><span>0°</span><span>337.5°</span></aside>
+   <input type="button" value="Largest change">
+   <p>Each column shows a 22.5° step around the actor. The scale runs from 0 to 20%. Compare the switch with the next 1/16 frame at the same angle.</p>`
+  const [frame,tilt]=controls.querySelectorAll('select')
+  const seek=controls.querySelector('input')
+  const reset=controls.querySelector('input[type=button]')
+  const change=v=>100*(v[2]+v[3])/(v[0]+v[1]-v[4])
+  function refresh(peak){
+   const group=rows.filter(r=>r[0]===+frame.value&&r[1]===+tilt.value).sort((a,b)=>a[2]-b[2])
+   const pct=group.map(r=>change(r[3]))
+   if(peak)seek.value=pct.indexOf(Math.max(...pct))
+   const i=+seek.value,angle=group[i][2]+'°'
+   seek.setAttribute('aria-valuetext',angle)
+   controls.querySelector('strong').textContent='Yaw '+angle+' · outline change'
+   controls.querySelector('svg').innerHTML=pct.map((v,j)=>'<rect x="'+(20*j+2)+'" y="'+(99-4.9*v)+'" width="16" height="'+(4.9*v)+'" fill="'+(j===i?'#ffb079':'#798ea7')+'"/>').join('')
+   if(!controls.isConnected)host.append(controls)
+   while(host.lastChild!==controls)host.lastChild.remove()
+   bars(host,'Changed area · %',[['Switch',pct[i]],['Next',change(group[i][4])]])
+  }
+  frame.onchange=tilt.onchange=reset.onclick=()=>refresh(true)
+  seek.oninput=()=>refresh(false)
+  refresh(true)
+  return
+ }
+ if(id==='reopen'){
+  const [summary,trace]=await Promise.all(['result','fine'].map(file=>fetch('reopen/'+file+'.json').then(r=>r.json())))
+  if(host.dataset.study!==id)return
+  clearance(host,trace.rows)
+  bars(host,...plots[id](summary))
+  return
+ }
  const data=await (await fetch(id+'/result.json')).json()
  if(host.dataset.study!==id)return
- if(['gpu09','poster','blocks','tempo','offscreen','response','size','timestamps','grounding','continuity','glow','ignition','mark','slew','spark','later','fullprime'].includes(id)){
+ if(['gpu09','poster','blocks','tempo','offscreen','response','size','timestamps','grounding','continuity','glow','ignition','mark','slew','spark','later','fullprime','start'].includes(id)){
   const controls=document.createElement('form')
   controls.className='timing'
   controls.onsubmit=e=>e.preventDefault()
@@ -145,6 +191,7 @@ export async function plot(id,host){
   }
   const primeMetrics=[['peakGapMS','Callback gap'],['restoreMS','Preparation'],['openingSamples','Contact samples'],['keyToFirstMS','First return']]
   const metrics={
+   start:[['peakGapMS','Longest gap'],['prepMS','Preparation'],['firstMotionMS','First change'],['lateCount','Late intervals']],
    fullprime:[['prepMS','Preparation'],['firstPlayMS','First return'],['peakGapMS','Full clip'],['openingPeakMS','Opening']],
    glow:id==='glow'?data.directed.map(r=>[r.frame,r.frame===2.265625?'Release · 2.266':'Frame '+r.frame]):null,
    ignition:id==='ignition'?data.variants[0].frames.map(r=>[r.frame,r.frame===2.265625?'Release · 2.266':'Frame '+r.frame]):null,
@@ -171,7 +218,7 @@ export async function plot(id,host){
    bars(host,...(metrics?plots[id](data,view.value,threshold?.value):plots[id](data,+view.value,effects.value)))
    const summary=document.createElement('small')
    summary.setAttribute('role','status')
-   summary.textContent=id==='fullprime'?'Each run starts with frame 2 or 14, then prepares 66, 156 and 300 on the original viewer.':ring?'Wrist follows the original anchor. The other two start at contact and return to the wrist by frame 6.2 or 8.':id==='mark'?'Shot uses the directed camera. Low uses an oblique view near the feet.':id==='slew'?'Percentages limit correction relative to elapsed time. Resume allows a forward jump after the pause.':id==='spark'?'Hidden draws frame 2 without the ring. Ring draws it with the effect. Each run uses a fresh profile.':id==='later'?'F2 and F14 prepare one pose. Both prepares the two poses in order. Each number identifies the run.':id==='continuity'?'Time from Play, except for preparation. The two staggered runs used the same settings.':id==='grounding'?'The contact patch is an experimental addition to the stage.':id==='timestamps'?'Recorded in muted Chrome. Use the silent test below for your own device.':id==='size'?'Close views use fivefold zoom. Coverage excludes stage effects.':id==='response'?'Browser captures show film pixels. Display scanout timing remains unknown.':id==='tempo'?(view.value==='medianCut'?'These counts include all motion across the last half frame.':'Changes are measured relative to the same scene without the extra strips.'):id==='offscreen'?'Callbacks and submitted frames do not establish when the display changed.':id==='poster'?'The interrupted run started after one of four poses. A and B are separate runs.':id==='blocks'?'GPU storage includes every mip level. Download compares the packaged maps before embedding.':'The first two rows show the original viewer opening first. The last two reverse the order.'
+   summary.textContent=id==='start'?'Each pair compares frame 2 alone with frames 2, 66, 156 and 300. Both schedules wait for the GPU and a fresh clock.':id==='fullprime'?'Each run starts with frame 2 or 14, then prepares 66, 156 and 300 on the original viewer.':ring?'Wrist follows the original anchor. The other two start at contact and return to the wrist by frame 6.2 or 8.':id==='mark'?'Shot uses the directed camera. Low uses an oblique view near the feet.':id==='slew'?'Percentages limit correction relative to elapsed time. Resume allows a forward jump after the pause.':id==='spark'?'Hidden draws frame 2 without the ring. Ring draws it with the effect. Each run uses a fresh profile.':id==='later'?'F2 and F14 prepare one pose. Both prepares the two poses in order. Each number identifies the run.':id==='continuity'?'Time from Play, except for preparation. The two staggered runs used the same settings.':id==='grounding'?'The contact patch is an experimental addition to the stage.':id==='timestamps'?'Recorded in muted Chrome. Use the silent test below for your own device.':id==='size'?'Close views use fivefold zoom. Coverage excludes stage effects.':id==='response'?'Browser captures show film pixels. Display scanout timing remains unknown.':id==='tempo'?(view.value==='medianCut'?'These counts include all motion across the last half frame.':'Changes are measured relative to the same scene without the extra strips.'):id==='offscreen'?'Callbacks and submitted frames do not establish when the display changed.':id==='poster'?'The interrupted run started after one of four poses. A and B are separate runs.':id==='blocks'?'GPU storage includes every mip level. Download compares the packaged maps before embedding.':'The first two rows show the original viewer opening first. The last two reverse the order.'
    host.append(summary)
   }
   controls.onchange=refresh
@@ -188,4 +235,40 @@ function bars(host,caption,values){
   bar.style.width=(n/max*100)+'%'
   track.append(bar);row.append(label,track,amount);host.append(row)
  }
+}
+
+function clearance(host,rows){
+ const wrap=document.createElement('section')
+ wrap.className='clearance'
+ wrap.innerHTML=`<strong>Neck clearance · mm</strong>
+ <svg viewBox="0 0 300 110" role="img" aria-label="The gap narrows from frame 53 to 54 and opens again by 55.">
+  <path fill="none" stroke="#657084" d="M6 8H294M6 96H294"/>
+  <polyline fill="none" stroke="#ffab79" stroke-width="2"/>
+  <line y1="6" y2="102" stroke="#e2edf8" stroke-dasharray="3 3"/>
+  <circle r="4" fill="white" stroke="#763c20"/>
+ </svg>
+ <input type="range" min="0" step="1" aria-label="Neck sample">
+ <aside><span>53</span><span>54</span><span>55</span></aside>
+ <output></output>
+ <input type="button" value="Closest gap">
+ <p>Each step moves 1/128 of a frame. The vertical scale spans 0.183 to 0.196 mm. Extra digits distinguish nearby samples.</p>`
+ const $=s=>wrap.querySelector(s),range=$('input')
+ const low=rows.reduce((a,b,i)=>b.clearanceMM<rows[a].clearanceMM?i:a,0)
+ range.max=rows.length-1
+ const points=rows.map(({frame,clearanceMM})=>[6+144*(frame-53),96-88*(clearanceMM-.183)/.013])
+ $('polyline').setAttribute('points',points.join(' '))
+ function show(){
+  const i=+range.value,[x,y]=points[i]
+  for(const a of ['x1','x2'])$('line').setAttribute(a,x)
+  $('circle').setAttribute('cx',x)
+  $('circle').setAttribute('cy',y)
+  const label='Frame '+rows[i].frame+' · '+rows[i].clearanceMM.toFixed(6)+' mm'
+  $('output').textContent=label
+  range.setAttribute('aria-valuetext',label)
+ }
+ range.oninput=show
+ const reset=$('input[type=button]')
+ reset.onclick=()=>{range.value=low;show()}
+ reset.click()
+ host.append(wrap)
 }
