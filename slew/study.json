@@ -1,0 +1,25 @@
+{
+  "title": "Keeping the visual clock moving after a pause",
+  "question": "How much of the output estimate should the playhead follow at each poll?",
+  "method": "Replay all four silent timestamp captures. Reject zero timestamps and estimates stamped before the resume boundary. Freeze the playhead for each pause. Compare the extrapolated sample clock, a nondecreasing clamp, corrections bounded to 2%, 5%, 10%, 25% or 50% of elapsed time and a 50% variant that allows a forward jump on the first resumed reading. Measure deviations from wall-clock increments separately from disagreement with the output estimate. Report the largest 95th percentile among the four runs.",
+  "finding": "Direct extrapolation stepped backward 14 times. Clamping prevented reversals but held the clock on 16 polls. All five bounded rates kept it moving. The 25% bound limited a single step error to 4.15 ms, with a worst per-run 95th percentile disagreement of 16.46 ms. At 50% those figures were 8.30 and 4.56 ms. Allowing a forward jump on resume raised the largest step error to 40.15 ms.",
+  "limitation": "These are counterfactual replays at unit speed. Timing is sampled by a timer, not by presentation feedback. The output estimate is a comparison signal rather than acoustic ground truth. A monotonically advancing clock can still repeat a pose when mapped to 24 fps.",
+  "next": "Test the 25% and 50% bounds at display cadence across all playback rates and deliberate seeks before changing the viewer.",
+  "sources": [
+    {
+      "title": "Silent timestamp study",
+      "url": "./timestamps/result.json",
+      "note": "Initial measurements and latency hints."
+    },
+    {
+      "title": "Replay inputs",
+      "url": "./slew/trace.json",
+      "note": "Byte copy of the timestamps study trace."
+    },
+    {
+      "title": "Clock comparison",
+      "url": "./slew/test.mjs",
+      "note": "The limited mode is the 50% correction. Resume adds the initial forward jump."
+    }
+  ]
+}

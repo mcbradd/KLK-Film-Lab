@@ -1,0 +1,14 @@
+{
+  "title": "When the ignition ring becomes visible",
+  "question": "Does moving the ignition ring to the initial contact point make it visible during the glove pull while leaving the authored light intact?",
+  "method": "Set PRIVATE_WORK to a scratch folder, ORIGINAL_HTML to the r09 viewer and IGNITION_TRACE to the ignition study trace. Run build.py and then measure.py --run. Compare 34 views at 1920 × 1080 in Chrome with ring-only suppression, original placement and two marker handoffs ending at frames 6.2 and 8. Check the camera and light state for every comparison. Count pixels differing by at least eight levels in any RGB channel from the ring-off view. Repeat ring-off as a control. Measure residual differences after each handoff reaches the wrist.",
+  "finding": "At frame 1.125 neither placement reached the threshold. By frame 1.5 the contact placement changed 139 directed pixels against zero for the original. At release the marker changed 226 directed pixels and appeared in four of five angles. The original still changed none. At frame 3.5 the early handoff changed 417 pixels against 66 for the original. The first test stopped when exact pixel equality failed at the peak. The full rerun confirmed the early handoff returned exactly to the wrist. Across 12 post-return comparisons the largest residual was 41 pixels with no channel difference above seven levels. Repeated ring-off captures differed by up to 226 pixels, with at most four pixels reaching eight levels.",
+  "limitation": "This is a held-frame comparison with one run per view. The threshold is a measurement convention. It does not establish perceived brightness or continuous motion quality. The light position and intensity matched across modes. Unrelated small pixel variations remain in repeated captures.",
+  "next": "Review the early handoff in full-speed playback before changing the master.",
+  "sources": [
+    {"title":"Private viewer builder","url":"./glow/build.py","note":"Preserves the original light logic and substitutes only ring placement and visibility."},
+    {"title":"Chrome comparison harness","url":"./glow/measure.py","note":"Captures matched poses and checks the return and repeated-off residuals."},
+    {"title":"Numeric observations","url":"./glow/trace.json","note":"Records input hashes, contact offsets, light checks and channel differences. No frames are included."},
+    {"title":"Result worker","url":"./glow/test.mjs","note":"Summarizes directed and release comparisons plus repeat-control errors."}
+  ]
+}

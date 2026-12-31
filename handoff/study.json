@@ -1,0 +1,25 @@
+{
+  "title": "The opening handoff during playback",
+  "question": "Does the ring follow the hand during real-time playback, and does placement affect the opening gap?",
+  "method": "In three fresh Chrome profiles at 1920 × 1080, rotate the order of original placement and the two contact trials. Each leads once. Explicitly seek to frame zero, press Space and play past frame 20. Record the ring position relative to the marker and wrist as the viewer submits frames. Count active samples through release at frame 2.265625.",
+  "finding": "Each first pass had just one sample during contact and an 83.3–83.4 ms gap. All six subsequent passes sampled contact three or four times with no gap over 17 ms. Both contact variants followed the marker through release and returned to the wrist at their respective endpoints. The later return reduced peak separation speed from about 29.4 to 20.4 mm per film frame.",
+  "limitation": "The original placement also ran the marker instrumentation. Callback gaps are distinct from monitor presentation. The initial pilot used a camera reset alone, which did not rewind playback. Only the corrected runs with an explicit seek are included.",
+  "next": "Prepare frame 2 with and without the ring to see which work can move ahead of Play.",
+  "sources": [
+    {
+      "title": "Instrumented browser playback",
+      "url": "./handoff/measure.py",
+      "note": "Pass the disposable trial.html built by the ignition comparison. The script checks its hash."
+    },
+    {
+      "title": "Observed frames",
+      "url": "./handoff/trace.json",
+      "note": "Rows record the animation timestamp, callback start and end, film frame, marker gap and wrist gap."
+    },
+    {
+      "title": "Ignition viewer builder",
+      "url": "./glow/build.py",
+      "note": "The same revision 09 viewer and contact marker are used for every pass."
+    }
+  ]
+}

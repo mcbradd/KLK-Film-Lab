@@ -1,0 +1,21 @@
+{
+  "slug": "mark",
+  "title": "Contact marks in the shot and low-angle inspection",
+  "question": "Can a floorless contact patch read under the shoes in the actual revision 09 viewer?",
+  "method": "Use the private revision 09 viewer with the original nine embedded resources. Capture the baseline, ankle mark, constrained mark and depth footprint at 17 frames in both the authored and low oblique cameras. Use a 1920 by 1080 viewport. The depth footprint uses precomputed low shoe vertices on a 32 by 16 grid, with a horizontal blur followed by a vertical blur. Compare each variant against its same-frame baseline. Count pixels with a maximum RGB channel change of at least three levels inside a projected region around each active mark. Use a conservative radius based on the 85 mm long axis and pad the region by three pixels. Separately count changes outside those regions.",
+  "finding": "The 136 captures completed without reported viewer errors. The constrained mark changed pixels at three of 17 authored frames and 14 of 17 low-angle frames. Its peak change covered 191 pixels in the authored shot and 847 in the low view. Across the 17 low views the ankle, constrained and depth marks changed 5684, 6894 and 2328 pixels respectively. The constrained version produced 1419 changes of at least 12 levels in the low view but only one in the authored shot. The depth version was less visible. The marks were subtle against the dark stage and easier to see in the bright opening.",
+  "limitation": "The projected region includes surrounding pixels and does not isolate the shader contribution exactly. Small changes also appeared outside the marked regions. The low camera is an inspection view. The depth version uses sampled shoe vertices, not a full scene depth render. The test covers selected stills without playback or performance measurements.",
+  "next": "Keep the unmodified shot as the default. Review the constrained mark in motion before deciding whether the low-angle inspection benefits from it.",
+  "sources": [
+    {
+      "title": "Grounding geometry",
+      "url": "./grounding/result.json",
+      "note": "The constrained position and lift gate provide the measured footprint."
+    },
+    {
+      "title": "Contact shadow reference",
+      "url": "https://github.com/pmndrs/drei/blob/cde4f6aedb2a8a2cc22ea6b6b5209ce4dca3d823/src/core/ContactShadows.tsx#L97-L144",
+      "note": "The reference separates the blur axes. The trial precomputes both passes from shoe samples without a scene depth target or dependency."
+    }
+  ]
+}

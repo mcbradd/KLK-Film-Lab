@@ -1,0 +1,128 @@
+{
+  "sha": "e46596abd848087f9ec090435baced54f2be477ff0c6ced5228ef803ef0c63a5",
+  "chrome": "159.0.8154.113",
+  "info": {
+    "width": 1920,
+    "height": 1080,
+    "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4090 (0x00002684) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+  },
+  "trials": [
+    {
+      "profile": 0,
+      "mode": "authored",
+      "first": true,
+      "samples": 46,
+      "peakGapMS": 83.3,
+      "late": 1,
+      "openingSamples": 1,
+      "maxMarkerGapMM": 77.1966,
+      "maxWristGapAfterMM": 0,
+      "peakSeparationRate": 0.3679,
+      "firstActive": 1.1088
+    },
+    {
+      "profile": 0,
+      "mode": "peak",
+      "first": false,
+      "samples": 51,
+      "peakGapMS": 16.8,
+      "late": 0,
+      "openingSamples": 3,
+      "maxMarkerGapMM": 0,
+      "maxWristGapAfterMM": 0,
+      "peakSeparationRate": 29.4363,
+      "firstActive": 1.392
+    },
+    {
+      "profile": 0,
+      "mode": "late",
+      "first": false,
+      "samples": 51,
+      "peakGapMS": 16.9,
+      "late": 0,
+      "openingSamples": 3,
+      "maxMarkerGapMM": 0,
+      "maxWristGapAfterMM": 0,
+      "peakSeparationRate": 20.3522,
+      "firstActive": 1.3968
+    },
+    {
+      "profile": 1,
+      "mode": "peak",
+      "first": true,
+      "samples": 45,
+      "peakGapMS": 83.4,
+      "late": 1,
+      "openingSamples": 1,
+      "maxMarkerGapMM": 0,
+      "maxWristGapAfterMM": 0,
+      "peakSeparationRate": 29.4307,
+      "firstActive": 1.3968
+    },
+    {
+      "profile": 1,
+      "mode": "late",
+      "first": false,
+      "samples": 51,
+      "peakGapMS": 16.8,
+      "late": 0,
+      "openingSamples": 3,
+      "maxMarkerGapMM": 0,
+      "maxWristGapAfterMM": 0,
+      "peakSeparationRate": 20.3711,
+      "firstActive": 1.32
+    },
+    {
+      "profile": 1,
+      "mode": "authored",
+      "first": false,
+      "samples": 51,
+      "peakGapMS": 17,
+      "late": 0,
+      "openingSamples": 4,
+      "maxMarkerGapMM": 77.2488,
+      "maxWristGapAfterMM": 0,
+      "peakSeparationRate": 0.4081,
+      "firstActive": 1.0008
+    },
+    {
+      "profile": 2,
+      "mode": "late",
+      "first": true,
+      "samples": 46,
+      "peakGapMS": 83.4,
+      "late": 1,
+      "openingSamples": 1,
+      "maxMarkerGapMM": 0,
+      "maxWristGapAfterMM": 0,
+      "peakSeparationRate": 20.2829,
+      "firstActive": 1.1304
+    },
+    {
+      "profile": 2,
+      "mode": "authored",
+      "first": false,
+      "samples": 51,
+      "peakGapMS": 16.8,
+      "late": 0,
+      "openingSamples": 3,
+      "maxMarkerGapMM": 77.241,
+      "maxWristGapAfterMM": 0,
+      "peakSeparationRate": 0.3872,
+      "firstActive": 1.2264
+    },
+    {
+      "profile": 2,
+      "mode": "peak",
+      "first": false,
+      "samples": 51,
+      "peakGapMS": 16.7,
+      "late": 0,
+      "openingSamples": 3,
+      "maxMarkerGapMM": 0,
+      "maxWristGapAfterMM": 0,
+      "peakSeparationRate": 29.4307,
+      "firstActive": 1.3968
+    }
+  ]
+}

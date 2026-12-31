@@ -15,7 +15,7 @@ const catalog=json(new URL('catalog.json',root))
 assert.deepEqual(Object.keys(catalog).sort(),Object.keys(plots).sort())
 const {lessons}=await import('./lessons.js')
 for(const lesson of lessons)assert.ok(lesson.studies.every(id=>catalog[id]),lesson.id)
-const same=['grounding','continuity','pull','shared', 'size', 'response', 'timestamps', 'sole','tempo', 'offscreen', 'housing', 'perspective', 'waist', 'filaments','pivot','profile','falloff','sleeve','route09', 'nape', 'scenebc', 'stalls', 'delayed', 'seams09', 'wrap','half','midplay','resident','poster','guides','blocks','transfer09','arc','clocks','preload','neutral','gpu09','taper','sustain','prime','rates','framing','seat','sound09','threads','actor','decoded','prop','socket','morph','strength','filament','retry','spacing','layers','preference','hinge','subhair','mute','quathair','clearance','elbow','grip','studio','hair','hairfit','rig','blade','revision','mount','wings','gaze','ground','transport','clock','sync']
+const same=['neck','fullprime','glow', 'ignition', 'handoff', 'spark', 'later', 'feedback', 'rigfit', 'mark', 'slew','grounding','continuity','pull','shared', 'size', 'response', 'timestamps', 'sole','tempo', 'offscreen', 'housing', 'perspective', 'waist', 'filaments','pivot','profile','falloff','sleeve','route09', 'nape', 'scenebc', 'stalls', 'delayed', 'seams09', 'wrap','half','midplay','resident','poster','guides','blocks','transfer09','arc','clocks','preload','neutral','gpu09','taper','sustain','prime','rates','framing','seat','sound09','threads','actor','decoded','prop','socket','morph','strength','filament','retry','spacing','layers','preference','hinge','subhair','mute','quathair','clearance','elbow','grip','studio','hair','hairfit','rig','blade','revision','mount','wings','gaze','ground','transport','clock','sync']
 const cases={}
 for(const [id,plot] of Object.entries(plots)){
  const directory=new URL(id+'/',root)
@@ -55,6 +55,20 @@ assert.ok(cases.grounding.variants.at(-1).lights.every(v=>v.missesBeyond10MM===0
 assert.ok(cases.continuity.trials.every(t=>t.confirmed))
 assert.equal(cases.pull.crossed+cases.pull.expandedCrossed,0)
 assert.equal(cases.pull.surface.lastBelow1,2.265625)
+assert.equal(cases.ignition.peak,6.2)
+assert.ok(cases.glow.lightStable&&cases.glow.samples===34&&cases.glow.peakReturnResidual.changed8===0)
+assert.ok(cases.feedback.trials.every(t=>t.presented===13&&t.captured===13))
+assert.ok(cases.handoff.trials.every(t=>t.maxWristGapAfterMM===0))
+for(const d of [cases.spark,cases.later]){
+ assert.equal(d.trials.length,9)
+ assert.ok(d.trials.every(t=>t.maxMarkerGapMM===0&&t.maxWristGapAfterMM===0))
+}
+assert.equal(cases.mark.captures,136)
+assert.equal(cases.rigfit.crossingSamples,200)
+assert.equal(cases.slew.trials[0].backward,14)
+assert.equal(cases.neck.contacts,0)
+assert.ok(cases.neck.minimumMM>0&&cases.neck.checks.every(row=>row[2]===0))
+assert.ok(cases.fullprime.trials.every(t=>t.endFrame===360&&t.lateCount===0))
 const {rows:poses}=(await import('./sleeve/samples.mjs')).default
 assert.ok(poses.every(r=>Math.abs(r[3]-(19-r[2]))<1e-9))
 assert.equal(poses.filter(r=>r[2]>=18).length,109)

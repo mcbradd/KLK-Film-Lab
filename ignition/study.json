@@ -1,0 +1,17 @@
+{
+  "title": "Where the ignition ring begins",
+  "question": "Does the effect start at the glove contact, and can it return smoothly to the authored wrist anchor?",
+  "method": "Set R06_ZIP, R09_GLB, FILM_JS and MOTION_JSON to the archived source, Lead.glb, film.js and camera track. Run python measure.py using NumPy and SciPy. Find the initial closest point on the left wrist triangle and retain its barycentric weights through the opening. Compare the authored LeftHand anchor with a marker that follows this point until the last sub-millimeter hand gap at frame 2.265625. Blend back to the wrist with smoothstep ending at frame 6.2 or 8. Project five ring centerlines against active skinned surfaces from the directed camera and four orbit angles. Weight visible samples by ring opacity.",
+  "finding": "The authored ring center began roughly 77 mm from the contact marker and 29 mm from the nearest glove surface. Through release, all five directions hid the authored centerlines at the tested times. Anchoring to the marker exposed 65 to 74 percent in the directed view and 47 to 49 percent on average. At frame 3.5 the early return exposed 64 percent in the directed view against 13 percent for the original. The early return matched the original by the first ring peak at 6.2, when 55 percent was visible. Between frames 2 and 4 its peak speed rose from 7.83 to 22.51 mm per frame. The later return limited that peak to 10.73 mm per frame.",
+  "limitation": "The contact point is an anatomical proxy, not a modeled switch. Visibility measures sampled centerlines with the character treated as opaque. It excludes ring thickness, additive blending, the blade and stage effects. The separately authored light was outside the comparison. The first ring peak refers to opacity, not brightness on screen.",
+  "next": "Compare the original, ring-off and contact-anchored versions in the actual viewer with the light unchanged.",
+  "sources": [
+    {"title":"Source and surface checks","url":"./ignition/inputs.py","note":"Pins the two character assets and checks the anatomical surface masks."},
+    {"title":"Skinning","url":"./ignition/pose.py","note":"Interpolates the r09 animation and transforms the skinned surfaces."},
+    {"title":"Contact geometry","url":"./ignition/geometry.py","note":"Finds the nearest pair of points on the right hand and left wrist."},
+    {"title":"Camera projection","url":"./ignition/project.py","note":"Projects the ring centerlines and tests occlusion against active character meshes."},
+    {"title":"Marker and handoff","url":"./ignition/measure.py","note":"Runs the two handoffs and records their timing and motion."},
+    {"title":"Numeric observations","url":"./ignition/trace.json","note":"Records per-frame distances, motion and weighted visibility at 45 views."},
+    {"title":"Summary worker","url":"./ignition/test.mjs","note":"Computes the visibility and speed comparison."}
+  ]
+}

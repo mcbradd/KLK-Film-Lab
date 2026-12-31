@@ -1,0 +1,25 @@
+{
+  "title": "One preparation frame covers both opening gaps",
+  "question": "Can frame 14 replace frame 2 in the preparation sequence?",
+  "method": "Rotate three conditions across nine fresh Chrome profiles at 1080p. Draw frame 2, frame 14 or both with the contact anchor active. Restore frame zero before returning control to the browser. After two callbacks press Space and play through frame 20. Compare the longest animation interval and time spent submitting preparation and restoration.",
+  "finding": "Frame 2 alone left a 33.3 ms gap in every run. Frame 14 alone held the longest interval to 16.7–18.2 ms. Both poses held it to 16.8 ms. Preparing frame 14 and restoring took 146.1–149.4 ms, compared with 150.9–161.6 ms for both. Every run sampled contact three times.",
+  "limitation": "This is a short opening on one RTX 4090 with muted Chrome. Preparation blocks the main thread before the test sends Play. Callback intervals do not establish screen dwell or audio alignment. The two-pose trial had a lower worst gap in this small set.",
+  "next": "Compare 14, 66, 156 and 300 against the earlier four-pose sequence through the entire film. Measure an interruption during preparation separately.",
+  "sources": [
+    {
+      "title": "Instrumented browser playback",
+      "url": "./later/measure.py",
+      "note": "Pass the disposable trial.html built by the ignition comparison. The script checks its hash."
+    },
+    {
+      "title": "Observed frames",
+      "url": "./later/trace.json",
+      "note": "Rows record the animation timestamp, callback start and end, film frame, marker gap and wrist gap."
+    },
+    {
+      "title": "Ignition viewer builder",
+      "url": "./glow/build.py",
+      "note": "The same revision 09 viewer and contact marker are used for every pass."
+    }
+  ]
+}

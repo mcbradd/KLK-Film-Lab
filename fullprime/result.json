@@ -1,0 +1,83 @@
+{
+  "build": "53543e8cf5484e31cb74a33ddc7596b513657af7cf9cf9ce14107d0e5b38794a",
+  "chrome": "159.0.8154.113",
+  "info": {
+    "width": 1920,
+    "height": 1080,
+    "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4090 (0x00002684) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+  },
+  "trials": [
+    {
+      "first": 2,
+      "prepMS": 730.2,
+      "readyMS": 1608.3,
+      "firstPrimeMS": 230.7,
+      "submitMS": 604.4,
+      "firstPlayMS": 15.1,
+      "firstFrame": 0.31,
+      "endFrame": 360,
+      "playbackMS": 15048.9,
+      "callbacks": 903,
+      "openingPeakMS": 16.8,
+      "laterPeakMS": 17.4,
+      "peakGapMS": 17.4,
+      "lateCount": 0,
+      "late": [],
+      "maxRawFrame": 360.72
+    },
+    {
+      "first": 14,
+      "prepMS": 984.4,
+      "readyMS": 2005.3,
+      "firstPrimeMS": 367.8,
+      "submitMS": 805.4,
+      "firstPlayMS": 18.5,
+      "firstFrame": 0.3,
+      "endFrame": 360,
+      "playbackMS": 15048.6,
+      "callbacks": 903,
+      "openingPeakMS": 16.8,
+      "laterPeakMS": 17.4,
+      "peakGapMS": 17.4,
+      "lateCount": 0,
+      "late": [],
+      "maxRawFrame": 360.72
+    },
+    {
+      "first": 14,
+      "prepMS": 881.1,
+      "readyMS": 2227,
+      "firstPrimeMS": 306.8,
+      "submitMS": 730.9,
+      "firstPlayMS": 15.9,
+      "firstFrame": 0.3,
+      "endFrame": 360,
+      "playbackMS": 15048.6,
+      "callbacks": 903,
+      "openingPeakMS": 16.8,
+      "laterPeakMS": 17.2,
+      "peakGapMS": 17.2,
+      "lateCount": 0,
+      "late": [],
+      "maxRawFrame": 360.72
+    },
+    {
+      "first": 2,
+      "prepMS": 931.6,
+      "readyMS": 2496.5,
+      "firstPrimeMS": 252.6,
+      "submitMS": 765.3,
+      "firstPlayMS": 20.2,
+      "firstFrame": 0.3,
+      "endFrame": 360,
+      "playbackMS": 15049.5,
+      "callbacks": 903,
+      "openingPeakMS": 16.8,
+      "laterPeakMS": 18,
+      "peakGapMS": 18,
+      "lateCount": 0,
+      "late": [],
+      "maxRawFrame": 360.72
+    }
+  ]
+}

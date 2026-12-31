@@ -1,0 +1,137 @@
+{
+  "width": 1920,
+  "height": 1080,
+  "captures": 136,
+  "errors": [],
+  "groups": [
+    {
+      "probe": "authored",
+      "mode": "ankle",
+      "frames": 17,
+      "changedFrames": [
+        12,
+        13.5,
+        15
+      ],
+      "totalPixels": 1547,
+      "peakPixels": 766,
+      "strongPixels": 9,
+      "peakChannelDelta": 26,
+      "outsidePixels": 16,
+      "activeFrames": 14
+    },
+    {
+      "probe": "authored",
+      "mode": "constrained",
+      "frames": 17,
+      "changedFrames": [
+        12,
+        13.5,
+        15
+      ],
+      "totalPixels": 281,
+      "peakPixels": 191,
+      "strongPixels": 1,
+      "peakChannelDelta": 13,
+      "outsidePixels": 8,
+      "activeFrames": 14
+    },
+    {
+      "probe": "authored",
+      "mode": "depth",
+      "frames": 17,
+      "changedFrames": [
+        12,
+        13.5,
+        15
+      ],
+      "totalPixels": 106,
+      "peakPixels": 79,
+      "strongPixels": 1,
+      "peakChannelDelta": 14,
+      "outsidePixels": 7,
+      "activeFrames": 14
+    },
+    {
+      "probe": "low",
+      "mode": "ankle",
+      "frames": 17,
+      "changedFrames": [
+        0,
+        12,
+        13.5,
+        15,
+        36,
+        70.5,
+        100.75,
+        101,
+        169,
+        265,
+        270.375,
+        277,
+        300,
+        360
+      ],
+      "totalPixels": 5684,
+      "peakPixels": 660,
+      "strongPixels": 1327,
+      "peakChannelDelta": 61,
+      "outsidePixels": 47,
+      "activeFrames": 14
+    },
+    {
+      "probe": "low",
+      "mode": "constrained",
+      "frames": 17,
+      "changedFrames": [
+        0,
+        12,
+        13.5,
+        15,
+        36,
+        70.5,
+        100.75,
+        101,
+        169,
+        265,
+        270.375,
+        277,
+        300,
+        360
+      ],
+      "totalPixels": 6894,
+      "peakPixels": 847,
+      "strongPixels": 1419,
+      "peakChannelDelta": 66,
+      "outsidePixels": 45,
+      "activeFrames": 14
+    },
+    {
+      "probe": "low",
+      "mode": "depth",
+      "frames": 17,
+      "changedFrames": [
+        0,
+        12,
+        13.5,
+        15,
+        36,
+        70.5,
+        100.75,
+        101,
+        169,
+        265,
+        270.375,
+        277,
+        300,
+        360
+      ],
+      "totalPixels": 2328,
+      "peakPixels": 368,
+      "strongPixels": 399,
+      "peakChannelDelta": 47,
+      "outsidePixels": 45,
+      "activeFrames": 14
+    }
+  ]
+}

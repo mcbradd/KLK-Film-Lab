@@ -1,0 +1,25 @@
+{
+  "title": "Preparing the first effect frame",
+  "question": "Does preparing frame 2 remove the gap during the glove pull? Does the ignition ring itself need preparation?",
+  "method": "Use nine fresh Chrome profiles at 1080p, three per condition. Compare starting from frame zero, first drawing frame 2 with only the ring hidden, and drawing frame 2 with the contact anchor active. Restore frame zero in the same task, wait for two animation callbacks and send Space. All runs play the same early handoff past frame 20. Measure preparation through the restore draw separately from callback gaps.",
+  "finding": "Without preparation the longest callback gap was 83.3–83.4 ms, leaving one sample during contact. Either preparation produced three samples. A 33.3–33.4 ms gap then appeared around frames 13.5–14.4. Preparing and restoring took 86.3–94.3 ms in the six prepared runs.",
+  "limitation": "Suppressing the ring did not suppress the other stage effects or light. The test cannot attribute the original stall to a single shader. These runs sent Play after preparation and measured browser callbacks only.",
+  "next": "Check whether drawing frame 14 first can also cover the work needed by frame 2.",
+  "sources": [
+    {
+      "title": "Instrumented browser playback",
+      "url": "./spark/measure.py",
+      "note": "Pass the disposable trial.html built by the ignition comparison. The script checks its hash."
+    },
+    {
+      "title": "Observed frames",
+      "url": "./spark/trace.json",
+      "note": "Rows record the animation timestamp, callback start and end, film frame, marker gap and wrist gap."
+    },
+    {
+      "title": "Ignition viewer builder",
+      "url": "./glow/build.py",
+      "note": "The same revision 09 viewer and contact marker are used for every pass."
+    }
+  ]
+}

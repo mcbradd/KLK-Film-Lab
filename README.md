@@ -94,6 +94,12 @@ Use a private scratch checkout for extraction. The tests below read the same rev
 | [Startup](stalls/) and [deferred diagnostics](delayed/) | Run each check.mjs with Node to verify instrumentation before measuring the private viewer. |
 | [Opening frames](continuity/) | Use measure.py with the reference, delay and buffer modes, then stagger/measure.py. Give extract.py the run directories in the documented order. |
 | [Foot contact](grounding/) | Run extract.mjs with the sole study’s inputs. Recompute the sampled gaps and speed in the study worker. |
+| [Neck correction](neck/) and [full playback](fullprime/) | Use the rigfit inputs for the neck trial. Run fullprime/measure.py against the original viewer. The ring variant is a separate fixture. |
+| [Ignition](ignition/) and [ring pixels](glow/) | Use the glove inputs plus MOTION_JSON, then run ignition/measure.py. Set IGNITION_TRACE to its trace.json, ORIGINAL_HTML to the original viewer, PRIVATE_WORK outside the checkout. Run glow/build.py and glow/measure.py --run. |
+| [Playback](handoff/), [opening](spark/) and [later pose](later/) | Pass PRIVATE_WORK/trial.html from the ring build to each measure.py in a private scratch checkout. Playback uses muted Chrome. |
+| [Presentation](feedback/) | Run measure.py with the private viewer, first using --mode reference --run --repeats 1, then --mode buffer --run --repeats 2. Pass the two output folders to extract.py. |
+| [Tripo neck fit](rigfit/) | Use the transfer09 inputs, then run measure.py and verify.py as described in the study. Keep Blender verification inputs outside the checkout. |
+| [Footprint](mark/README.md) and [clock correction](slew/) | The footprint guide covers the private build. Clock replay uses a copy of the silent timestamp trace. |
 | [Glove pull](pull/) | Set R06_ZIP, R09_GLB and FILM_JS to the pinned archive, Lead GLB and viewer source. Run measure.py using NumPy and SciPy. |
 | [Portrait](shared/) | In a private folder run edit.py on the original r09 Blender scene. Reopen Trial.blend and run cast.py with CAST_DIRECTORY pointing to the original three GLBs. |
 | [Visibility](size/) and [soles](sole/) | Use the sleeve setup for each extract.mjs. The sole study also loads the original stage and motion. |

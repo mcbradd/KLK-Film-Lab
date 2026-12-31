@@ -56,6 +56,18 @@ with sync_playwright() as p:
    assert box.evaluate('e=>e.scrollWidth<=e.clientWidth')
    box.screenshot(path='private-clock.png')
    page.set_viewport_size({'width':1440,'height':900})
+  if name=='#glow':
+   plot=page.locator('#plot')
+   values=plot.locator('div>span:last-child')
+   assert values.all_inner_texts()==['0','226','226']
+   plot.get_by_label('RGB threshold').select_option('32')
+   assert values.all_inner_texts()==['0','57','57']
+   plot.get_by_label('Sample').select_option('3.5')
+   assert values.all_inner_texts()==['57','202','220']
+   page.set_viewport_size({'width':320,'height':640})
+   assert plot.evaluate('e=>e.scrollWidth<=e.clientWidth')
+   plot.screenshot(path='private-ring.png')
+   page.set_viewport_size({'width':1440,'height':900})
   if name=='#sleeve':
    joint=page.locator('#joint')
    joint.locator('output').wait_for()

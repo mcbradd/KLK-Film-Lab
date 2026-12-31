@@ -1,0 +1,58 @@
+{
+  "frames": 589,
+  "patchTriangles": 6,
+  "sourceFaces": 25224,
+  "trialFaces": 25221,
+  "first": 42.5,
+  "last": 54.9375,
+  "crossingSamples": 200,
+  "peakPairs": 6,
+  "maxOpposingFaces": 3,
+  "headMinimumMM": 0.45331049848928334,
+  "headHits": 0,
+  "frame285": {
+    "headMM": 0.6446893171803288,
+    "neckMM": 0.7904289812074129,
+    "hits": 0
+  },
+  "checkCount": 9,
+  "checkErrorMM": 0.0003057950525544584,
+  "checkedPairs": [
+    [
+      0,
+      0
+    ],
+    [
+      20,
+      0
+    ],
+    [
+      43,
+      2
+    ],
+    [
+      49,
+      6
+    ],
+    [
+      54,
+      2
+    ],
+    [
+      222,
+      0
+    ],
+    [
+      285,
+      0
+    ],
+    [
+      295.8125,
+      0
+    ],
+    [
+      360,
+      0
+    ]
+  ]
+}

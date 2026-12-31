@@ -1,0 +1,18 @@
+{
+  "title": "Presentation feedback for the opening poses",
+  "question": "Did every buffered pose reach a reported presentation after Play interrupted warmup?",
+  "method": "Use headless Chrome at 1920 × 1080. Shift each temporary preview layer horizontally by its pose number in pixels. Calibrate all 13 poses in a slow reference run. In two fresh sessions send one trusted Space event during the worker draw of frame 66. Match the top full-size opaque texture quad to its offset. Require the layer snapshot to fall inside exactly one same-thread frame generation span. Join the surface ID to submission and a successful pipeline report. Verify the report display ID and surface ID against aggregation. Match the report end to its nested presentation stage and a display event. Independently compare the central 700 × 350 pixels of each 960 × 540 screencast image to the reference images. The threshold is mean absolute RGB error below 0.01.",
+  "finding": "Both sessions captured and reported all 13 poses. The first session had 12 distinct first feedback times. Poses 2 and 3 shared 213.044 ms after the input, and pose 3 also reported 229.843 ms. The second session had 13 distinct times with gaps of 16.698–50.05 ms. The first reported pose arrived after 146.396 and 74.747 ms. The first captured image arrived after 80.1 and 8.49 ms.",
+  "limitation": "Presentation means Chrome reported STATE_PRESENTED_ALL for a verified surface and display pair. Dwell means the time a pose remained independently visible on the monitor. A shared feedback timestamp cannot establish separate dwell. Distinct feedback times still measure browser reports. The screencast session ID does not identify a display frame. These tagged headless trials cannot explain earlier missing captures or prove continuous 24 fps scanout.",
+  "next": "Pair a headed run with high-speed external capture to measure independent dwell and check the shared feedback timestamp.",
+  "sources": [
+    {"title":"Tagged browser harness","url":"./feedback/measure.py","note":"Run with the private viewer path, --mode reference --run --repeats 1, then --mode buffer --run --repeats 2. Requires Node, Python Playwright and Chrome."},
+    {"title":"Identity checks","url":"./feedback/extract.py","note":"Run with the reference and buffer directories in order. Requires NumPy and Pillow. Only derived pose measurements are included."},
+    {"title":"Pilot measurements","url":"./feedback/metrics.json","note":"Presentation rows contain pose, feedback milliseconds from the Space mark and number of display events at that timestamp. Capture rows contain pose, milliseconds from keydown and RGB error."},
+    {"title":"Layer snapshots","url":"https://github.com/chromium/chromium/blob/main/cc/trees/layer_tree_host_impl.cc#L2957-L2968","note":"Layer tree ID and frame snapshot."},
+    {"title":"Quad geometry","url":"https://github.com/chromium/chromium/blob/main/components/viz/common/quads/shared_quad_state.cc#L80-L98","note":"Transform and opacity fields."},
+    {"title":"Presentation reports","url":"https://github.com/chromium/chromium/blob/main/cc/metrics/compositor_frame_reporting_controller.cc#L607-L629","note":"Chromium distinguishes successful feedback and dropped submissions."},
+    {"title":"Display events","url":"https://github.com/chromium/chromium/blob/main/components/viz/service/display/display.cc#L1286-L1295","note":"Presentation feedback and frame display timestamps."},
+    {"title":"Screencast limits","url":"https://github.com/chromium/chromium/blob/main/content/browser/devtools/protocol/page_handler.cc#L2224-L2233","note":"A capture can be omitted when too many frames are in flight."}
+  ]
+}

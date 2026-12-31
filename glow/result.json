@@ -1,0 +1,186 @@
+{
+  "samples": 34,
+  "lightStable": true,
+  "peakReturnResidual": {
+    "samples": 12,
+    "changed": 41,
+    "changed8": 0,
+    "changed32": 0,
+    "peak": 7
+  },
+  "lateReturnResidual": {
+    "samples": 7,
+    "changed": 40,
+    "changed8": 1,
+    "changed32": 0,
+    "peak": 9
+  },
+  "offRepeat": {
+    "samples": 34,
+    "changed": 226,
+    "changed8": 4,
+    "changed32": 0,
+    "peak": 11
+  },
+  "directed": [
+    {
+      "frame": 1.015625,
+      "original": 0,
+      "peak": 0,
+      "late": 0,
+      "original32": 0,
+      "peak32": 0,
+      "late32": 0
+    },
+    {
+      "frame": 1.125,
+      "original": 0,
+      "peak": 0,
+      "late": 0,
+      "original32": 0,
+      "peak32": 0,
+      "late32": 0
+    },
+    {
+      "frame": 1.5,
+      "original": 0,
+      "peak": 139,
+      "late": 139,
+      "original32": 0,
+      "peak32": 0,
+      "late32": 0
+    },
+    {
+      "frame": 2,
+      "original": 0,
+      "peak": 160,
+      "late": 160,
+      "original32": 0,
+      "peak32": 66,
+      "late32": 66
+    },
+    {
+      "frame": 2.265625,
+      "original": 0,
+      "peak": 226,
+      "late": 226,
+      "original32": 0,
+      "peak32": 57,
+      "late32": 57
+    },
+    {
+      "frame": 2.5,
+      "original": 0,
+      "peak": 308,
+      "late": 303,
+      "original32": 0,
+      "peak32": 79,
+      "late32": 78
+    },
+    {
+      "frame": 3,
+      "original": 4,
+      "peak": 365,
+      "late": 354,
+      "original32": 2,
+      "peak32": 155,
+      "late32": 145
+    },
+    {
+      "frame": 3.5,
+      "original": 66,
+      "peak": 417,
+      "late": 472,
+      "original32": 57,
+      "peak32": 202,
+      "late32": 220
+    },
+    {
+      "frame": 4,
+      "original": 91,
+      "peak": 385,
+      "late": 493,
+      "original32": 71,
+      "peak32": 235,
+      "late32": 280
+    },
+    {
+      "frame": 5,
+      "original": 407,
+      "peak": 481,
+      "late": 622,
+      "original32": 350,
+      "peak32": 380,
+      "late32": 419
+    },
+    {
+      "frame": 6.2,
+      "original": 929,
+      "peak": 929,
+      "late": 913,
+      "original32": 756,
+      "peak32": 756,
+      "late32": 798
+    },
+    {
+      "frame": 8,
+      "original": 2045,
+      "peak": 2045,
+      "late": 2045,
+      "original32": 2003,
+      "peak32": 2003,
+      "late32": 2003
+    },
+    {
+      "frame": 11,
+      "original": 5453,
+      "peak": 5453,
+      "late": 5453,
+      "original32": 4069,
+      "peak32": 4069,
+      "late32": 4069
+    },
+    {
+      "frame": 16,
+      "original": 0,
+      "peak": 0,
+      "late": 1,
+      "original32": 0,
+      "peak32": 0,
+      "late32": 0
+    }
+  ],
+  "release": [
+    {
+      "yaw": 0,
+      "original": 0,
+      "peak": 226,
+      "late": 226
+    },
+    {
+      "yaw": 45,
+      "original": 0,
+      "peak": 234,
+      "late": 234
+    },
+    {
+      "yaw": 90,
+      "original": 0,
+      "peak": 225,
+      "late": 225
+    },
+    {
+      "yaw": 150,
+      "original": 0,
+      "peak": 53,
+      "late": 53
+    },
+    {
+      "yaw": 270,
+      "original": 0,
+      "peak": 0,
+      "late": 0
+    }
+  ],
+  "maxWristReturnMM": 0
+}

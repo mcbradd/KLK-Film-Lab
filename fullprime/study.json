@@ -1,0 +1,13 @@
+{
+  "title": "Full playback after two priming schedules",
+  "question": "Does replacing the first warmup pose with frame 14 reduce late callbacks across the original film?",
+  "method": "Run the unmodified viewer in four fresh headless Chrome profiles at 1920 × 1080. Alternate first poses 2, 14, 14, 2. Follow each with 66, 156, 300 and a restore to zero. Wait for a WebGL fence and a browser callback at each step. Send trusted Space after preparation. Record every playback callback through frame 360. Preparation includes all prime draws, waits and the reset. First Play measures keydown to first callback completion. A late gap exceeds 1000/24 ms. Callback rows contain animation timestamp, start, finish, bounded frame and raw frame.",
+  "finding": "All four plays reached frame 360 with 903 callbacks each. The largest opening gap was 16.8 ms. The largest later gap was 18 ms. Neither schedule produced a gap above 41.67 ms. Preparation took 730.2 and 931.6 ms with frame 2, and 984.4 and 881.1 ms with frame 14. First Play took 15.1–20.2 ms across all runs.",
+  "limitation": "The earlier opening experiment used a different glow fixture. This study covers the original viewer only. Callbacks measure browser scheduling and CPU completion. They cannot establish display timing. The raw frame briefly exceeded 360 before returning to 360. The analysis retains the raw values and bounds the sampled pose at the last frame. There were two fresh profiles per schedule with potentially shared driver caches.",
+  "next": "Repeat both schedules on the glow fixture and compare the opening and late windows separately.",
+  "sources": [
+    {"title":"Full playback harness","url":"./fullprime/measure.py","note":"Run with the private original viewer path and Python Playwright. The script checks the build hash and creates separate browser profiles."},
+    {"title":"Callback records","url":"./fullprime/trace.json","note":"Timing data for four complete passes."},
+    {"title":"Earlier poster trial","url":"./poster/result.json","note":"The four-pose warmup schedule with a preserved poster."}
+  ]
+}

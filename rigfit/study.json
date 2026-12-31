@@ -1,0 +1,18 @@
+{
+  "title": "Neck clearance under the transferred r09 motion",
+  "question": "Do the eight repaired vertices stay clear of nearby surfaces when the head turns?",
+  "method": "Set STUDIO_DIRECTORY, LEAD_GLB and MESHOPT_LIBRARY as in the transfer study. Run python measure.py with NumPy and SciPy. Apply the r09 rotations through the parent rest axes to the corrected shared skeleton. Match the six affected triangles by rest coordinates. Test them against nonadjacent triangles within a conservative distance bound at every whole frame and at sixteenth-frame intervals from 41 to 56. Use segment intersections and vertex-to-face and edge-to-edge distances. Open the corrected blend with Blender 5.2 in background mode and run verify.py to check nine poses independently.",
+  "finding": "Frame 285 cleared the nearest head-weighted surface by 0.645 mm and the neck-weighted surface by 0.790 mm. The head region stayed clear across 589 samples, with a minimum of 0.453 mm. Neck-weighted triangles crossed the repair at 200 sampled poses from 42.5 through 54.9375. Frame 49 had six intersecting pairs. Two opposite-winding copies of the affected face met three opposing triangles. Blender reproduced the counts with a maximum position difference of 0.000306 mm.",
+  "limitation": "The uniform uses one material. Head and neck labels refer to dominant weights and cannot establish which surfaces are hair or collar. The test excludes faces sharing a coincident rest vertex. It measures sampled geometric clearance and does not establish visible clipping. The export also collapsed three unrelated opposite-winding duplicates at the legs.",
+  "next": "Compare a small correction around the neck crossing while preserving the repaired seam and frame 285 clearance.",
+  "sources": [
+    {"title":"Pinned inputs","url":"./rigfit/inputs.py","note":"Checks the original, trial and source clip hashes."},
+    {"title":"Transfer","url":"./rigfit/transfer.py","note":"Reconstructs the shared rig motion from the Lead tracks."},
+    {"title":"Triangle tests","url":"./rigfit/geometry.py","note":"Checks distance and proper crossings in both directions."},
+    {"title":"Clearance scan","url":"./rigfit/measure.py","note":"Reproduces the numeric evidence and creates a private verification input."},
+    {"title":"Blender check","url":"./rigfit/verify.py","note":"Evaluates the edited blend in memory at nine selected poses."},
+    {"title":"Evidence","url":"./rigfit/trace.json","note":"Records contact pairs and nearest surface distances."},
+    {"title":"Verification","url":"./rigfit/verify.json","note":"Contains sampled position errors and contact counts."},
+    {"title":"Summary","url":"./rigfit/test.mjs","note":"Counts proper crossings and distinct opposing faces."}
+  ]
+}

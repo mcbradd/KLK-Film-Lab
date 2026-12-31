@@ -1,5 +1,20 @@
 const swapArea=d=>['Median reduction in held swap area · %',d.groups.filter(g=>g.step<1).map(g=>[g.f+(g.guard?' protected':' plain'),g.held.medianReduction])]
+const primeBars=(d,k='peakGapMS')=>[({peakGapMS:'Longest callback gap · ms',restoreMS:'Preparation through frame zero · ms',openingSamples:'Callbacks during contact',keyToFirstMS:'Play to first callback return · ms'})[k],d.trials.map(r=>[({'2':'F2','14':'F14',both:'Both',none:'None',off:'Hidden',peak:'Ring'})[r.prime]+' '+(r.profile+1),r[k]])]
+const ringLabels=['Wrist','By 6.2','By 8']
 export const plots={
+ neck:d=>['Crossing pairs before and after the adjustment',d.checks.filter(r=>r[1]>0).flatMap(r=>[['F'+r[0]+' before',r[1]],['F'+r[0]+' after',r[2]]])],
+ fullprime:(d,k='prepMS')=>[({prepMS:'Total preparation · ms',firstPlayMS:'Play to first callback return · ms',peakGapMS:'Longest callback gap · ms',openingPeakMS:'Longest opening gap · ms'})[k],d.trials.map((r,i)=>['F'+r.first+' · '+(i+1),r[k]])],
+ ignition:(d,k='2.265625')=>['Visible ring centerline · directed view · %',d.variants.map((r,i)=>[ringLabels[i],100*r.frames.find(f=>f.frame===+k).directed])],
+ glow:(d,k='2.265625',threshold='8')=>{
+  const row=d.directed.find(r=>r.frame===+k)
+  return ['Changed pixels · directed view · '+threshold+' levels',['original','peak','late'].map((v,i)=>[ringLabels[i],row[v+(threshold==='32'?'32':'')]])]
+ },
+ handoff:d=>['Longest callback gap · ms',d.trials.map((r,i)=>[[{authored:'Wrist',peak:'By 6.2',late:'By 8'}[r.mode],i+1].join(' · '),r.peakGapMS])],
+ spark:primeBars,later:primeBars,
+ feedback:d=>['Distinct first presentation times out of 13',d.trials.map((r,i)=>['Run '+(i+1),r.uniqueFirstTimes])],
+ rigfit:d=>['Samples with crossings out of 589',[['Head',d.headHits],['Neck',d.crossingSamples]]],
+ mark:(d,k='totalPixels')=>[({totalPixels:'Changed pixels across 17 views · 3 levels',strongPixels:'Changed pixels across 17 views · 12 levels',peakPixels:'Largest single change · pixels'})[k],d.groups.map(r=>[(r.probe==='low'?'Low ':'Shot ')+({ankle:'ankle',constrained:'patch',depth:'depth'})[r.mode],r[k]])],
+ slew:(d,k='worstOffsetP95')=>[({worstOffsetP95:'Worst 95th percentile offset · ms',maxStepError:'Maximum step error · ms',held:'Polls without advance',backward:'Backward steps'})[k],d.trials.map(r=>[typeof r.mode==='number'?r.mode*100+'%':r.mode==='limited'?'50%':r.mode,r[k]])],
  grounding:(d,k='0')=>[k==='speed'?'Mean speed relative to ankle · m/s':'Misses beyond 10 mm · supported samples',d.variants.map((v,i)=>[['Ankle','Sole','Smoothed','Bounded','Constrained'][i],k==='speed'?v.meanSpeedMps:v.lights[+k].missesBeyond10MM])],
  continuity:(d,k='firstMotionMS')=>[({zeroMS:'First frame zero',firstMotionMS:'First changed image',holdMS:'Opening hold',readyMS:'Initial preparation'})[k]+' · ms',d.trials.map((r,i)=>[['Delay','Buffer','Stagger A','Stagger B'][i],r[k]])],
  pull:d=>['Last sample below 1 mm · frame',[['Thumb marker',d.marker.lastBelow1],['Surfaces',d.surface.lastBelow1],['Wider mask',d.expanded.lastBelow1]]],
@@ -115,7 +130,7 @@ export async function plot(id,host){
  if(!plots[id])return
  const data=await (await fetch(id+'/result.json')).json()
  if(host.dataset.study!==id)return
- if(['gpu09','poster','blocks','tempo','offscreen','response','size','timestamps','grounding','continuity'].includes(id)){
+ if(['gpu09','poster','blocks','tempo','offscreen','response','size','timestamps','grounding','continuity','glow','ignition','mark','slew','spark','later','fullprime'].includes(id)){
   const controls=document.createElement('form')
   controls.className='timing'
   controls.onsubmit=e=>e.preventDefault()
@@ -128,7 +143,14 @@ export async function plot(id,host){
    controls.append(field)
    return select
   }
+  const primeMetrics=[['peakGapMS','Callback gap'],['restoreMS','Preparation'],['openingSamples','Contact samples'],['keyToFirstMS','First return']]
   const metrics={
+   fullprime:[['prepMS','Preparation'],['firstPlayMS','First return'],['peakGapMS','Full clip'],['openingPeakMS','Opening']],
+   glow:id==='glow'?data.directed.map(r=>[r.frame,r.frame===2.265625?'Release · 2.266':'Frame '+r.frame]):null,
+   ignition:id==='ignition'?data.variants[0].frames.map(r=>[r.frame,r.frame===2.265625?'Release · 2.266':'Frame '+r.frame]):null,
+   spark:primeMetrics,later:primeMetrics,
+   mark:[['totalPixels','All frames'],['strongPixels','Stronger changes'],['peakPixels','Peak area']],
+   slew:[['worstOffsetP95','Clock offset'],['maxStepError','Step error'],['held','Holds'],['backward','Reversals']],
    grounding:[['0','Key light'],['1','Rim light'],['2','Grazing light'],['speed','Motion']],
    continuity:[['firstMotionMS','First motion'],['zeroMS','Frame zero'],['holdMS','Hold duration'],['readyMS','Preparation']],
    timestamps:[['initial','Before pause'],['resumed','After resume']],
@@ -139,15 +161,17 @@ export async function plot(id,host){
    poster:[['peakGapMS','Playback gap'],['overBudget','Late frames'],['readyMS','Poster ready'],['prepMS','Preparation time'],['peakPrimeMS','Longest draw']],
    blocks:[['memory','GPU storage'],['download','Download'],['error','Normal error']]
   }[id]
-  const view=metrics?menu('Compare',metrics,metrics[0][0]):menu('Camera and frame',data.forward[0].groups.map(({point:p},i)=>[i,(p.fit?'Full body':'Directed')+' · '+p.frame]),'3')
+  const ring=id==='glow'||id==='ignition'
+  const view=metrics?menu(ring?'Sample':'Compare',metrics,ring?'2.265625':metrics[0][0]):menu('Camera and frame',data.forward[0].groups.map(({point:p},i)=>[i,(p.fit?'Full body':'Directed')+' · '+p.frame]),'3')
+  const threshold=id==='glow'?menu('RGB threshold',[['8','8 levels'],['32','32 levels']],'8'):null
   const effects=metrics?null:menu('Effects',[['on','On'],['off','Off']],'on')
   host.append(controls)
   const refresh=()=>{
    while(host.lastChild!==controls)host.lastChild.remove()
-   bars(host,...(metrics?plots[id](data,view.value):plots[id](data,+view.value,effects.value)))
+   bars(host,...(metrics?plots[id](data,view.value,threshold?.value):plots[id](data,+view.value,effects.value)))
    const summary=document.createElement('small')
    summary.setAttribute('role','status')
-   summary.textContent=id==='continuity'?'Time from Play, except for preparation. The two staggered runs used the same settings.':id==='grounding'?'The contact patch is an experimental addition to the stage.':id==='timestamps'?'Recorded in muted Chrome. Use the silent test below for your own device.':id==='size'?'Close views use fivefold zoom. Coverage excludes stage effects.':id==='response'?'Browser captures show film pixels. Display scanout timing remains unknown.':id==='tempo'?(view.value==='medianCut'?'These counts include all motion across the last half frame.':'Changes are measured relative to the same scene without the extra strips.'):id==='offscreen'?'Callbacks and submitted frames do not establish when the display changed.':id==='poster'?'The interrupted run started after one of four poses. A and B are separate runs.':id==='blocks'?'GPU storage includes every mip level. Download compares the packaged maps before embedding.':'The first two rows show the original viewer opening first. The last two reverse the order.'
+   summary.textContent=id==='fullprime'?'Each run starts with frame 2 or 14, then prepares 66, 156 and 300 on the original viewer.':ring?'Wrist follows the original anchor. The other two start at contact and return to the wrist by frame 6.2 or 8.':id==='mark'?'Shot uses the directed camera. Low uses an oblique view near the feet.':id==='slew'?'Percentages limit correction relative to elapsed time. Resume allows a forward jump after the pause.':id==='spark'?'Hidden draws frame 2 without the ring. Ring draws it with the effect. Each run uses a fresh profile.':id==='later'?'F2 and F14 prepare one pose. Both prepares the two poses in order. Each number identifies the run.':id==='continuity'?'Time from Play, except for preparation. The two staggered runs used the same settings.':id==='grounding'?'The contact patch is an experimental addition to the stage.':id==='timestamps'?'Recorded in muted Chrome. Use the silent test below for your own device.':id==='size'?'Close views use fivefold zoom. Coverage excludes stage effects.':id==='response'?'Browser captures show film pixels. Display scanout timing remains unknown.':id==='tempo'?(view.value==='medianCut'?'These counts include all motion across the last half frame.':'Changes are measured relative to the same scene without the extra strips.'):id==='offscreen'?'Callbacks and submitted frames do not establish when the display changed.':id==='poster'?'The interrupted run started after one of four poses. A and B are separate runs.':id==='blocks'?'GPU storage includes every mip level. Download compares the packaged maps before embedding.':'The first two rows show the original viewer opening first. The last two reverse the order.'
    host.append(summary)
   }
   controls.onchange=refresh

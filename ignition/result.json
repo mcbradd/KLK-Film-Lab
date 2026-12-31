@@ -1,0 +1,266 @@
+{
+  "release": 2.265625,
+  "peak": 6.2,
+  "marker": {
+    "right": [
+      2634,
+      2635,
+      2641
+    ],
+    "left": [
+      2205,
+      5244,
+      5227
+    ],
+    "rightWeights": [
+      0,
+      -1.3011197642475692e-16,
+      1.0000000000000002
+    ],
+    "leftWeights": [
+      0.029725956327215197,
+      0.8409031733273207,
+      0.12937087034546407
+    ]
+  },
+  "views": 45,
+  "variants": [
+    {
+      "name": "authored",
+      "frames": [
+        {
+          "frame": 1.015625,
+          "contactMM": 77.19181145950353,
+          "gloveMM": 28.91145854984072,
+          "nearestRightMM": 77.0432235933385,
+          "directed": 0,
+          "average": 0
+        },
+        {
+          "frame": 1.125,
+          "contactMM": 77.19746118850017,
+          "gloveMM": 28.912011287377087,
+          "nearestRightMM": 78.27101266288605,
+          "directed": 0,
+          "average": 0
+        },
+        {
+          "frame": 1.5,
+          "contactMM": 77.2162318201492,
+          "gloveMM": 28.913530721735803,
+          "nearestRightMM": 82.59087676833659,
+          "directed": 0,
+          "average": 0
+        },
+        {
+          "frame": 2,
+          "contactMM": 77.23981282098974,
+          "gloveMM": 28.91465132132593,
+          "nearestRightMM": 87.96839964450699,
+          "directed": 0,
+          "average": 0
+        },
+        {
+          "frame": 2.265625,
+          "contactMM": 77.25150895576523,
+          "gloveMM": 28.914194280695636,
+          "nearestRightMM": 91.51864296137741,
+          "directed": 0,
+          "average": 0
+        },
+        {
+          "frame": 3.5,
+          "contactMM": 77.30263006383642,
+          "gloveMM": 28.908760195466698,
+          "nearestRightMM": 110.92796953495673,
+          "directed": 0.1321465451767361,
+          "average": 0.06819972396700653
+        },
+        {
+          "frame": 6.2,
+          "contactMM": 77.67570401396993,
+          "gloveMM": 29.378335003444754,
+          "nearestRightMM": 192.43962704545692,
+          "directed": 0.5474397883487384,
+          "average": 0.34110039223239974
+        },
+        {
+          "frame": 8,
+          "contactMM": 77.51481532146175,
+          "gloveMM": 29.33514857340901,
+          "nearestRightMM": 839.0794229012414,
+          "directed": 0.7814377773401251,
+          "average": 0.6699078106300693
+        },
+        {
+          "frame": 11,
+          "contactMM": 76.68684012229375,
+          "gloveMM": 28.047049589898503,
+          "nearestRightMM": 1187.639022265316,
+          "directed": 0.8832881249639554,
+          "average": 0.7021202040020564
+        }
+      ],
+      "maxRelativeSpeed": 0,
+      "earlySpeed": 7.8326754150404065
+    },
+    {
+      "name": "peak",
+      "frames": [
+        {
+          "frame": 1.015625,
+          "contactMM": 0,
+          "gloveMM": 0,
+          "nearestRightMM": 3.6409812994494497,
+          "directed": 0.6516853932584269,
+          "average": 0.4876404494382022
+        },
+        {
+          "frame": 1.125,
+          "contactMM": 0,
+          "gloveMM": 0,
+          "nearestRightMM": 5.154103274035055,
+          "directed": 0.6853932584269662,
+          "average": 0.48539325842696623
+        },
+        {
+          "frame": 1.5,
+          "contactMM": 0,
+          "gloveMM": 0,
+          "nearestRightMM": 10.148968662850953,
+          "directed": 0.7415730337078651,
+          "average": 0.4831460674157303
+        },
+        {
+          "frame": 2,
+          "contactMM": 0,
+          "gloveMM": 0,
+          "nearestRightMM": 16.357264044460116,
+          "directed": 0.6983791998491541,
+          "average": 0.46641411258387677
+        },
+        {
+          "frame": 2.265625,
+          "contactMM": 0,
+          "gloveMM": 2.2737367544323206e-13,
+          "nearestRightMM": 19.93644364284101,
+          "directed": 0.6985389866762935,
+          "average": 0.4852804628053147
+        },
+        {
+          "frame": 3.5,
+          "contactMM": 18.05287993092678,
+          "gloveMM": 4.224547327085799,
+          "nearestRightMM": 54.34061075441202,
+          "directed": 0.6429906002694141,
+          "average": 0.4684876709532963
+        },
+        {
+          "frame": 6.2,
+          "contactMM": 77.67570401396993,
+          "gloveMM": 29.378335003444754,
+          "nearestRightMM": 192.43962704545692,
+          "directed": 0.5474397883487384,
+          "average": 0.34110039223239974
+        },
+        {
+          "frame": 8,
+          "contactMM": 77.51481532146175,
+          "gloveMM": 29.33514857340901,
+          "nearestRightMM": 839.0794229012414,
+          "directed": 0.7814377773401251,
+          "average": 0.6699078106300693
+        },
+        {
+          "frame": 11,
+          "contactMM": 76.68684012229375,
+          "gloveMM": 28.047049589898503,
+          "nearestRightMM": 1187.639022265316,
+          "directed": 0.8832881249639554,
+          "average": 0.7021202040020564
+        }
+      ],
+      "maxRelativeSpeed": 30.26739875888847,
+      "earlySpeed": 22.512195253819765
+    },
+    {
+      "name": "later",
+      "frames": [
+        {
+          "frame": 1.015625,
+          "contactMM": 0,
+          "gloveMM": 0,
+          "nearestRightMM": 3.6409812994494497,
+          "directed": 0.6516853932584269,
+          "average": 0.4876404494382022
+        },
+        {
+          "frame": 1.125,
+          "contactMM": 0,
+          "gloveMM": 0,
+          "nearestRightMM": 5.154103274035055,
+          "directed": 0.6853932584269662,
+          "average": 0.48539325842696623
+        },
+        {
+          "frame": 1.5,
+          "contactMM": 0,
+          "gloveMM": 0,
+          "nearestRightMM": 10.148968662850953,
+          "directed": 0.7415730337078651,
+          "average": 0.4831460674157303
+        },
+        {
+          "frame": 2,
+          "contactMM": 0,
+          "gloveMM": 0,
+          "nearestRightMM": 16.357264044460116,
+          "directed": 0.6983791998491541,
+          "average": 0.46641411258387677
+        },
+        {
+          "frame": 2.265625,
+          "contactMM": 0,
+          "gloveMM": 2.2737367544323206e-13,
+          "nearestRightMM": 19.93644364284101,
+          "directed": 0.6985389866762935,
+          "average": 0.4852804628053147
+        },
+        {
+          "frame": 3.5,
+          "contactMM": 9.203689373527357,
+          "gloveMM": 2.3047276547497813,
+          "nearestRightMM": 46.10792692572978,
+          "directed": 0.7173529377201717,
+          "average": 0.5924014886007354
+        },
+        {
+          "frame": 6.2,
+          "contactMM": 59.52010315640709,
+          "gloveMM": 24.39623930834164,
+          "nearestRightMM": 188.90182732680685,
+          "directed": 0.5428439897683177,
+          "average": 0.3412397952224516
+        },
+        {
+          "frame": 8,
+          "contactMM": 77.51481532146175,
+          "gloveMM": 29.33514857340901,
+          "nearestRightMM": 839.0794229012414,
+          "directed": 0.7814377773401251,
+          "average": 0.6699078106300693
+        },
+        {
+          "frame": 11,
+          "contactMM": 76.68684012229375,
+          "gloveMM": 28.047049589898503,
+          "nearestRightMM": 1187.639022265316,
+          "directed": 0.8832881249639554,
+          "average": 0.7021202040020564
+        }
+      ],
+      "maxRelativeSpeed": 35.37859396106949,
+      "earlySpeed": 10.731898260761685
+    }
+  ]
+}

@@ -1,0 +1,701 @@
+{
+  "browser": "159.0.8154.113",
+  "trials": [
+    {
+      "mode": "raw",
+      "backward": 14,
+      "held": 0,
+      "maxStepError": 40.15,
+      "worstP95": 0.135,
+      "worstOffsetP95": 0,
+      "worstOffset": 0,
+      "passes": [
+        {
+          "samples": 197,
+          "backward": 4,
+          "held": 0,
+          "phases": [
+            {
+              "target": 7.029,
+              "start": 7.029
+            },
+            {
+              "target": 866.425,
+              "start": 866.425
+            }
+          ],
+          "stepP95": 0.124,
+          "stepMax": 29.9,
+          "offsetP95": 0,
+          "offsetMax": 0
+        },
+        {
+          "samples": 200,
+          "backward": 3,
+          "held": 0,
+          "phases": [
+            {
+              "target": 5.811,
+              "start": 5.811
+            },
+            {
+              "target": 906.745,
+              "start": 906.745
+            }
+          ],
+          "stepP95": 0.103,
+          "stepMax": 40.15,
+          "offsetP95": 0,
+          "offsetMax": 0
+        },
+        {
+          "samples": 199,
+          "backward": 4,
+          "held": 0,
+          "phases": [
+            {
+              "target": 9.131,
+              "start": 9.131
+            },
+            {
+              "target": 885.134,
+              "start": 885.134
+            }
+          ],
+          "stepP95": 0.135,
+          "stepMax": 21.213,
+          "offsetP95": 0,
+          "offsetMax": 0
+        },
+        {
+          "samples": 199,
+          "backward": 3,
+          "held": 0,
+          "phases": [
+            {
+              "target": 4.904,
+              "start": 4.904
+            },
+            {
+              "target": 887.152,
+              "start": 887.152
+            }
+          ],
+          "stepP95": 0.117,
+          "stepMax": 31.276,
+          "offsetP95": 0,
+          "offsetMax": 0
+        }
+      ]
+    },
+    {
+      "mode": "clamp",
+      "backward": 0,
+      "held": 16,
+      "maxStepError": 40.15,
+      "worstP95": 0.135,
+      "worstOffsetP95": 0,
+      "worstOffset": 11.609,
+      "passes": [
+        {
+          "samples": 197,
+          "backward": 0,
+          "held": 4,
+          "phases": [
+            {
+              "target": 7.029,
+              "start": 7.029
+            },
+            {
+              "target": 866.425,
+              "start": 866.425
+            }
+          ],
+          "stepP95": 0.124,
+          "stepMax": 29.9,
+          "offsetP95": 0,
+          "offsetMax": 2.496
+        },
+        {
+          "samples": 200,
+          "backward": 0,
+          "held": 4,
+          "phases": [
+            {
+              "target": 5.811,
+              "start": 5.811
+            },
+            {
+              "target": 906.745,
+              "start": 906.745
+            }
+          ],
+          "stepP95": 0.122,
+          "stepMax": 40.15,
+          "offsetP95": 0,
+          "offsetMax": 11.398
+        },
+        {
+          "samples": 199,
+          "backward": 0,
+          "held": 4,
+          "phases": [
+            {
+              "target": 9.131,
+              "start": 9.131
+            },
+            {
+              "target": 885.134,
+              "start": 885.134
+            }
+          ],
+          "stepP95": 0.135,
+          "stepMax": 21.213,
+          "offsetP95": 0,
+          "offsetMax": 3.549
+        },
+        {
+          "samples": 199,
+          "backward": 0,
+          "held": 4,
+          "phases": [
+            {
+              "target": 4.904,
+              "start": 4.904
+            },
+            {
+              "target": 887.152,
+              "start": 887.152
+            }
+          ],
+          "stepP95": 0.127,
+          "stepMax": 31.276,
+          "offsetP95": 0,
+          "offsetMax": 11.609
+        }
+      ]
+    },
+    {
+      "mode": 0.02,
+      "backward": 0,
+      "held": 0,
+      "maxStepError": 0.332,
+      "worstP95": 0.192,
+      "worstOffsetP95": 29.982,
+      "worstOffset": 31.507,
+      "passes": [
+        {
+          "samples": 197,
+          "backward": 0,
+          "held": 0,
+          "phases": [
+            {
+              "target": 7.029,
+              "start": 7.029
+            },
+            {
+              "target": 866.425,
+              "start": 851.589
+            }
+          ],
+          "stepP95": 0.192,
+          "stepMax": 0.292,
+          "offsetP95": 29.555,
+          "offsetMax": 30.873
+        },
+        {
+          "samples": 200,
+          "backward": 0,
+          "held": 0,
+          "phases": [
+            {
+              "target": 5.811,
+              "start": 5.811
+            },
+            {
+              "target": 906.745,
+              "start": 881.197
+            }
+          ],
+          "stepP95": 0.192,
+          "stepMax": 0.332,
+          "offsetP95": 29.289,
+          "offsetMax": 31.188
+        },
+        {
+          "samples": 199,
+          "backward": 0,
+          "held": 0,
+          "phases": [
+            {
+              "target": 9.131,
+              "start": 9.131
+            },
+            {
+              "target": 885.134,
+              "start": 878.819
+            }
+          ],
+          "stepP95": 0.192,
+          "stepMax": 0.312,
+          "offsetP95": 29.982,
+          "offsetMax": 31.315
+        },
+        {
+          "samples": 199,
+          "backward": 0,
+          "held": 0,
+          "phases": [
+            {
+              "target": 4.904,
+              "start": 4.904
+            },
+            {
+              "target": 887.152,
+              "start": 870.942
+            }
+          ],
+          "stepP95": 0.192,
+          "stepMax": 0.302,
+          "offsetP95": 29.84,
+          "offsetMax": 31.507
+        }
+      ]
+    },
+    {
+      "mode": 0.05,
+      "backward": 0,
+      "held": 0,
+      "maxStepError": 0.83,
+      "worstP95": 0.48,
+      "worstOffsetP95": 27.872,
+      "worstOffset": 39.32,
+      "passes": [
+        {
+          "samples": 197,
+          "backward": 0,
+          "held": 0,
+          "phases": [
+            {
+              "target": 7.029,
+              "start": 7.029
+            },
+            {
+              "target": 866.425,
+              "start": 837.255
+            }
+          ],
+          "stepP95": 0.48,
+          "stepMax": 0.73,
+          "offsetP95": 26.692,
+          "offsetMax": 29.769
+        },
+        {
+          "samples": 200,
+          "backward": 0,
+          "held": 0,
+          "phases": [
+            {
+              "target": 5.811,
+              "start": 5.811
+            },
+            {
+              "target": 906.745,
+              "start": 867.425
+            }
+          ],
+          "stepP95": 0.48,
+          "stepMax": 0.83,
+          "offsetP95": 27.872,
+          "offsetMax": 39.32
+        },
+        {
+          "samples": 199,
+          "backward": 0,
+          "held": 0,
+          "phases": [
+            {
+              "target": 9.131,
+              "start": 9.131
+            },
+            {
+              "target": 885.134,
+              "start": 864.701
+            }
+          ],
+          "stepP95": 0.475,
+          "stepMax": 0.78,
+          "offsetP95": 26.826,
+          "offsetMax": 30.247
+        },
+        {
+          "samples": 199,
+          "backward": 0,
+          "held": 0,
+          "phases": [
+            {
+              "target": 4.904,
+              "start": 4.904
+            },
+            {
+              "target": 887.152,
+              "start": 856.631
+            }
+          ],
+          "stepP95": 0.48,
+          "stepMax": 0.755,
+          "offsetP95": 27.537,
+          "offsetMax": 30.721
+        }
+      ]
+    },
+    {
+      "mode": 0.1,
+      "backward": 0,
+      "held": 0,
+      "maxStepError": 1.66,
+      "worstP95": 0.95,
+      "worstOffsetP95": 24.745,
+      "worstOffset": 38.49,
+      "passes": [
+        {
+          "samples": 197,
+          "backward": 0,
+          "held": 0,
+          "phases": [
+            {
+              "target": 7.029,
+              "start": 7.029
+            },
+            {
+              "target": 866.425,
+              "start": 837.985
+            }
+          ],
+          "stepP95": 0.91,
+          "stepMax": 1.46,
+          "offsetP95": 21.707,
+          "offsetMax": 28.44
+        },
+        {
+          "samples": 200,
+          "backward": 0,
+          "held": 0,
+          "phases": [
+            {
+              "target": 5.811,
+              "start": 5.811
+            },
+            {
+              "target": 906.745,
+              "start": 868.255
+            }
+          ],
+          "stepP95": 0.95,
+          "stepMax": 1.66,
+          "offsetP95": 24.745,
+          "offsetMax": 38.49
+        },
+        {
+          "samples": 199,
+          "backward": 0,
+          "held": 0,
+          "phases": [
+            {
+              "target": 9.131,
+              "start": 9.131
+            },
+            {
+              "target": 885.134,
+              "start": 865.481
+            }
+          ],
+          "stepP95": 0.92,
+          "stepMax": 1.56,
+          "offsetP95": 21.566,
+          "offsetMax": 28.467
+        },
+        {
+          "samples": 199,
+          "backward": 0,
+          "held": 0,
+          "phases": [
+            {
+              "target": 4.904,
+              "start": 4.904
+            },
+            {
+              "target": 887.152,
+              "start": 857.386
+            }
+          ],
+          "stepP95": 0.92,
+          "stepMax": 1.51,
+          "offsetP95": 23.112,
+          "offsetMax": 29.766
+        }
+      ]
+    },
+    {
+      "mode": 0.25,
+      "backward": 0,
+      "held": 0,
+      "maxStepError": 4.15,
+      "worstP95": 2.275,
+      "worstOffsetP95": 16.456,
+      "worstOffset": 36,
+      "passes": [
+        {
+          "samples": 197,
+          "backward": 0,
+          "held": 0,
+          "phases": [
+            {
+              "target": 7.029,
+              "start": 7.029
+            },
+            {
+              "target": 866.425,
+              "start": 840.175
+            }
+          ],
+          "stepP95": 2.275,
+          "stepMax": 3.65,
+          "offsetP95": 11.807,
+          "offsetMax": 26.25
+        },
+        {
+          "samples": 200,
+          "backward": 0,
+          "held": 0,
+          "phases": [
+            {
+              "target": 5.811,
+              "start": 5.811
+            },
+            {
+              "target": 906.745,
+              "start": 870.745
+            }
+          ],
+          "stepP95": 2.25,
+          "stepMax": 4.15,
+          "offsetP95": 16.456,
+          "offsetMax": 36
+        },
+        {
+          "samples": 199,
+          "backward": 0,
+          "held": 0,
+          "phases": [
+            {
+              "target": 9.131,
+              "start": 9.131
+            },
+            {
+              "target": 885.134,
+              "start": 867.821
+            }
+          ],
+          "stepP95": 2.15,
+          "stepMax": 3.9,
+          "offsetP95": 9.885,
+          "offsetMax": 23.949
+        },
+        {
+          "samples": 199,
+          "backward": 0,
+          "held": 0,
+          "phases": [
+            {
+              "target": 4.904,
+              "start": 4.904
+            },
+            {
+              "target": 887.152,
+              "start": 859.651
+            }
+          ],
+          "stepP95": 2.25,
+          "stepMax": 3.775,
+          "offsetP95": 14.462,
+          "offsetMax": 27.501
+        }
+      ]
+    },
+    {
+      "mode": "limited",
+      "backward": 0,
+      "held": 0,
+      "maxStepError": 8.3,
+      "worstP95": 4.25,
+      "worstOffsetP95": 4.562,
+      "worstOffset": 31.85,
+      "passes": [
+        {
+          "samples": 197,
+          "backward": 0,
+          "held": 0,
+          "phases": [
+            {
+              "target": 7.029,
+              "start": 7.029
+            },
+            {
+              "target": 866.425,
+              "start": 843.825
+            }
+          ],
+          "stepP95": 4.235,
+          "stepMax": 7.3,
+          "offsetP95": 0,
+          "offsetMax": 22.6
+        },
+        {
+          "samples": 200,
+          "backward": 0,
+          "held": 0,
+          "phases": [
+            {
+              "target": 5.811,
+              "start": 5.811
+            },
+            {
+              "target": 906.745,
+              "start": 874.895
+            }
+          ],
+          "stepP95": 4.25,
+          "stepMax": 8.3,
+          "offsetP95": 4.562,
+          "offsetMax": 31.85
+        },
+        {
+          "samples": 199,
+          "backward": 0,
+          "held": 0,
+          "phases": [
+            {
+              "target": 9.131,
+              "start": 9.131
+            },
+            {
+              "target": 885.134,
+              "start": 871.721
+            }
+          ],
+          "stepP95": 1.072,
+          "stepMax": 7.8,
+          "offsetP95": 0,
+          "offsetMax": 17.149
+        },
+        {
+          "samples": 199,
+          "backward": 0,
+          "held": 0,
+          "phases": [
+            {
+              "target": 4.904,
+              "start": 4.904
+            },
+            {
+              "target": 887.152,
+              "start": 863.426
+            }
+          ],
+          "stepP95": 4.05,
+          "stepMax": 7.55,
+          "offsetP95": 0.951,
+          "offsetMax": 23.726
+        }
+      ]
+    },
+    {
+      "mode": "resume",
+      "backward": 0,
+      "held": 0,
+      "maxStepError": 40.15,
+      "worstP95": 4.235,
+      "worstOffsetP95": 0,
+      "worstOffset": 18.931,
+      "passes": [
+        {
+          "samples": 197,
+          "backward": 0,
+          "held": 0,
+          "phases": [
+            {
+              "target": 7.029,
+              "start": 7.029
+            },
+            {
+              "target": 866.425,
+              "start": 866.425
+            }
+          ],
+          "stepP95": 4.235,
+          "stepMax": 29.9,
+          "offsetP95": 0,
+          "offsetMax": 16.346
+        },
+        {
+          "samples": 200,
+          "backward": 0,
+          "held": 0,
+          "phases": [
+            {
+              "target": 5.811,
+              "start": 5.811
+            },
+            {
+              "target": 906.745,
+              "start": 906.745
+            }
+          ],
+          "stepP95": 4.2,
+          "stepMax": 40.15,
+          "offsetP95": 0,
+          "offsetMax": 18.9
+        },
+        {
+          "samples": 199,
+          "backward": 0,
+          "held": 0,
+          "phases": [
+            {
+              "target": 9.131,
+              "start": 9.131
+            },
+            {
+              "target": 885.134,
+              "start": 885.134
+            }
+          ],
+          "stepP95": 4.1,
+          "stepMax": 21.213,
+          "offsetP95": 0,
+          "offsetMax": 17.149
+        },
+        {
+          "samples": 199,
+          "backward": 0,
+          "held": 0,
+          "phases": [
+            {
+              "target": 4.904,
+              "start": 4.904
+            },
+            {
+              "target": 887.152,
+              "start": 887.152
+            }
+          ],
+          "stepP95": 4,
+          "stepMax": 31.276,
+          "offsetP95": 0,
+          "offsetMax": 18.931
+        }
+      ]
+    }
+  ]
+}
