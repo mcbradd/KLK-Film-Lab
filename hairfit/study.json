@@ -1,0 +1,13 @@
+{
+  "title": "Hair motion across the shot",
+  "question": "Can one smooth gain curve preserve the longest swing and avoid new crossings?",
+  "method": "Sample the verified 06 portrait at 361 frames in head space. For each frame, Blender 5.2 checks 21 gains against the same fixed triangles as the hair study. Exclude welded neighbors and intersections present with hair weights reassigned to Head. The browser finds a minimum-cost path from 50% to 100% gain with at most five percentage points of change per frame. Keep full gain at the longest swing. Charge one unit per contact, three extra per new pair and four times the lost fraction of motion. The strict variant rejects any new pair.",
+  "finding": "Uniform 75% gain gave 1,496 pair contacts across frames, including 337 new ones. The fitted curve gave 1,343 with 18 new ones and cut the worst frame from 31 to 20. The strict curve gave 1,477 with zero new ones, leaving the worst frame at 31. Both kept the 21.21 mm peak. They retained 94.61% and 97.50% of the sum of each frame’s maximum displacement from neutral.",
+  "limitation": "The original had 1,659 contacts. Local damping reached 988 but introduced 597. This test excludes mixed boundary triangles and hair against hair. Counts omit depth and visibility. The gain limit controls changes in amplitude only. The fitted curves interpolate vertex displacement. Revision 07 interpolates joint rotations. Recheck contact before transferring these values. Visual playback review remains open.",
+  "next": "Inspect frame 40 and compare a correction for the affected lock against the strict curve in motion.",
+  "sources": [
+    {"title":"Gain curves for testing","url":"./hairfit/curves.json","note":"One gain per frame, indexed from zero. These scalar trials apply to vertex displacements only."},
+    {"title":"Three.js skinning","url":"https://github.com/mrdoob/three.js/blob/dev/src/objects/SkinnedMesh.js","note":"Reference for weighted transforms with inverse bind matrices."},
+    {"title":"Three.js license","url":"https://github.com/mrdoob/three.js/blob/dev/LICENSE","note":"MIT license for the reference implementation."}
+  ]
+}

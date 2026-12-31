@@ -1,0 +1,13 @@
+{
+  "title": "Palm tracking through the r07 blade catch",
+  "question": "Does rotating the blade with the wrist improve the catch while preserving the directed aim?",
+  "method": "Match the r07 performer, blade and mount to the embedded viewer. Evaluate the four right middle and ring finger joints at (frame + 1)/24 seconds. Sample frames 15 to 68, excluding 68, at 1/32 frame. Compare the baked eighth-frame track, the viewer’s live grip translation, a fixed wrist-relative rotation from the catch and wrist-relative rotations interpolated between authored keys. Measure the lowest local Y vertex as the tip. Estimate acceleration from centered second differences and compare poses 0.00001 frame on either side of 15, 15.5 and 16.",
+  "finding": "The baked grip missed the palm marker by up to 0.47 mm at 15.9375. The viewer’s live translation removed that drift. The tip moved 0.0132 mm across the catch and 0.0115 mm across 15.5 in the narrow seam checks. Keyed wrist rotation stayed within 0.043° of the directed aim. It lowered the acceleration estimate at 15.5 from 811 to 506 m/s² but raised it at the catch from 5999 to 6095 m/s². A fixed wrist offset changed the aim by up to 179.77°.",
+  "limitation": "The marker is a joint average. Zero drift follows from placing the handle there and cannot establish glove contact. The seam checks include ordinary motion. Acceleration near interpolation keys depends on sampling interval. The browser summarizes derived measurements from the viewer assets.",
+  "next": "Keep the r07 live grip and directed aim. Inspect the catch from the side at normal speed and in slow motion before adjusting the release velocity.",
+  "sources": [
+    {"title": "Blade clearance and grip in r06", "url": "https://mcbradd.github.io/KLK-Film-Lab/#blade", "note": "The earlier quarter-frame study identified 15.5 for closer inspection."},
+    {"title": "glTF animation interpolation", "url": "https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html#interpolation", "note": "The extraction follows the exported animation sampler modes."},
+    {"title": "Three.js quaternion interpolation", "url": "https://threejs.org/docs/pages/Quaternion.html", "note": "The viewer interpolates the directed aim with spherical interpolation. The numerical replay uses SciPy."}
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "title": "Stage contrast around the 07 silhouette",
+  "question": "Does the stage help the figure stand out when the camera turns through the transformation?",
+  "method": "Capture six held frames at four yaw offsets in headless Chrome at 960 × 540. Use the effects-off background to locate the figure, blade and wings. At each horizontal or vertical boundary with three pixels of clear space on both sides, compare the RGB luma three pixels in and out. Reuse the same samples with effects on. Count differences below 20 on a 255-level scale.",
+  "finding": "Effects reduced the share of weak edge samples in 23 of 24 views. At frame 170 and 180° yaw the share fell from 55.8% to 42.1%, still the highest with effects on. In that rear view the wings blend into the dark red sky while the hand sparks stand out. At frame 10 and 180° the share rose slightly from 31.0% to 31.3%.",
+  "limitation": "The cutoff is exploratory. A bright trail can raise contrast while covering a detail. The background match may include holes or miss dark surfaces. The four directions omit thin edges and can count a corner twice. These held views do not measure motion or recognition.",
+  "next": "Compare a subtle rear wing rim light at frame 170 against the current render. Check the front view and the hand sparks for lost detail before adjusting the stage.",
+  "sources": [
+    {"title":"Chrome capture harness","url":"./contrast/capture.py","note":"Supply the local standalone 07 viewer. The result records its SHA-256 and Chrome version."},
+    {"title":"Paired edge counts","url":"./contrast/result.json","note":"Each view records the sample count, weak count and median absolute luma difference for both states."}
+  ]
+}

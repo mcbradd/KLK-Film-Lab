@@ -1,0 +1,29 @@
+{
+  "samples": 272,
+  "plantedSamples": 21,
+  "plantedHeightMm": 0.00005,
+  "minimumWholeReleaseMm": 0.20017,
+  "lowestFrame": 13.5,
+  "original": {
+    "minimumMm": -5.74623,
+    "belowPlane": 3,
+    "peakLiftMm": 0,
+    "peakVerticalStepChangeMm": 40.5343
+  },
+  "clamp": {
+    "minimumMm": 0,
+    "belowPlane": 0,
+    "peakLiftMm": 5.74623,
+    "peakVerticalStepChangeMm": 44.75094
+  },
+  "lifted": {
+    "minimumMm": 0.00005,
+    "belowPlane": 0,
+    "peakLiftMm": 6,
+    "peakVerticalStepChangeMm": 39.0343
+  },
+  "heldWholePeakGripMm": 0.00065,
+  "heldPeakGripMm": 37.96235,
+  "heldPeakFrame": 15.5,
+  "peakTipStepMm": 174.20832
+}

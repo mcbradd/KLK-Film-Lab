@@ -1,0 +1,79 @@
+{
+  "samples": 1696,
+  "stepFrames": 0.03125,
+  "seamFrames": [
+    15,
+    15.5,
+    16
+  ],
+  "palmSeamMm": [
+    0.008626,
+    0.007911,
+    0.006223
+  ],
+  "liveGripSeamMm": [
+    0.005874,
+    0.007911,
+    0.006223
+  ],
+  "baked": {
+    "peakDriftMm": 0.470169,
+    "driftFrame": 15.9375,
+    "peakTipStepMm": 21.957269,
+    "catchAccelerationMps2": 5823.519285,
+    "peakAfterCatchMps2": 4618.752691,
+    "peakAfterCatchFrame": 66,
+    "halfFrameAccelerationMps2": 849.049369,
+    "maxAimChangeDeg": 0,
+    "tipSeamMm": [
+      0.013353,
+      0.0115,
+      0.009212
+    ]
+  },
+  "live": {
+    "peakDriftMm": 0,
+    "driftFrame": 15,
+    "peakTipStepMm": 21.957203,
+    "catchAccelerationMps2": 5998.938661,
+    "peakAfterCatchMps2": 4695.354289,
+    "peakAfterCatchFrame": 66,
+    "halfFrameAccelerationMps2": 811.129488,
+    "maxAimChangeDeg": 0,
+    "tipSeamMm": [
+      0.013182,
+      0.011514,
+      0.009204
+    ]
+  },
+  "fixedWrist": {
+    "peakDriftMm": 0,
+    "driftFrame": 15,
+    "peakTipStepMm": 21.957203,
+    "catchAccelerationMps2": 7150.06009,
+    "peakAfterCatchMps2": 7909.318997,
+    "peakAfterCatchFrame": 66,
+    "halfFrameAccelerationMps2": 165.603608,
+    "maxAimChangeDeg": 179.769813,
+    "tipSeamMm": [
+      0.010895,
+      0.00969,
+      0.008631
+    ]
+  },
+  "keyedWrist": {
+    "peakDriftMm": 0,
+    "driftFrame": 15,
+    "peakTipStepMm": 21.957203,
+    "catchAccelerationMps2": 6095.404547,
+    "peakAfterCatchMps2": 4693.859921,
+    "peakAfterCatchFrame": 66,
+    "halfFrameAccelerationMps2": 506.271894,
+    "maxAimChangeDeg": 0.042888,
+    "tipSeamMm": [
+      0.013151,
+      0.01153,
+      0.0092
+    ]
+  }
+}

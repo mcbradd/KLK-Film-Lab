@@ -1,0 +1,13 @@
+{
+  "title": "Dragging through a held transformation",
+  "question": "Can a mouse or one finger turn the paused shot through 360°, compare all three looks and resume from the selected angle?",
+  "method": "Run python FilmLab/drag/measure.py Senketsu-07.html with Python Playwright and Pillow in a separate copy. Use muted headless Chrome at 1280 × 720 on the RTX 4090. Seek with the keyboard to frame 180. Send two leftward 640 px drags in 32 steps each using Playwright mouse input or Chrome DevTools touch emulation. Compare each trusted pointermove handler timestamp with the first matching yaw sampled in an animation callback. At 0°, 180° and back at 0°, click Start, Mid, Final and Auto. Count pixels in a 640 × 480 central crop with any RGB channel differing by more than 12 between two looks. Use a third drag to select 180°, seek forward one page and click Play.",
+  "finding": "Both inputs traversed 360° in two 180° drags. All 128 moves had pointer capture and matched the expected yaw. The largest sampled step was 5.625°. Frame 180 stayed paused throughout. Each look selection held the same yaw and pitch. All three pairs differed by 74,354 to 109,467 pixels, with identical counts on returning to 0°. Both runs sought to 216 and resumed past 225 at 180° yaw.",
+  "limitation": "One run per input at desktop size. Chrome emulated touch. The timing starts inside the pointer handler and ends at a camera state sample. It excludes physical input, rendering and display latency. Pixel differences include effects and cannot establish visual fidelity or isolate costume changes. The test covers horizontal motion, with a release between half turns.",
+  "next": "Try diagonal drags, touch cancellation and pinch zoom on a physical device. Inspect the wing hinge as the camera crosses the rear view.",
+  "sources": [
+    {"title":"Chrome capture harness","url":"./drag/measure.py","note":"Uses the local r07 film and keeps screenshots in memory."},
+    {"title":"Pointer and camera traces","url":"./drag/result.json","note":"Includes film SHA-256, browser version, renderer, input events, camera samples and crop counts."},
+    {"title":"Browser analysis","url":"./drag/test.mjs","note":"Checks yaw wrap, pose stability, look selection and transport. Timing uses nearest-rank percentiles."}
+  ]
+}

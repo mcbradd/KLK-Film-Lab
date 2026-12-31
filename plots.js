@@ -1,4 +1,13 @@
 export const plots={
+ drag:d=>['Captured pointer moves',d.runs.map(r=>[r.input,r.passes.flatMap(p=>p.moves).filter(m=>m[5]).length])],
+ contrast:d=>['Weakest views · low-contrast edges with effects (%)',d.rows.map(r=>['F'+r.frame+' / '+r.yaw+'°',100*r.on.weak/r.on.samples]).sort((a,b)=>b[1]-a[1]).slice(0,5)],
+ revision:d=>['Opening gap at frame 1 · mm',['r06','r07'].map(k=>[k,d[k].gapMm[1]])],
+ mount:d=>['Tip acceleration near 15.5 · m/s²',['baked','live','fixedWrist','keyedWrist'].map(k=>[k,d[k].halfFrameAccelerationMps2])],
+ hairfit:d=>['New triangle-pair contacts',[['75% gain',d.uniform75.introduced],['Fitted',d.fitted.introduced],['No new pairs',d.noNewPairs.introduced]]],
+ studio:d=>['Median distance difference · % torso span',d.slice(1).map(r=>[r.name,r.medianPct])],
+ hair:d=>['Additional triangle-pair contacts',[['Original',d.original.pairFrames],['75% gain',d.reduced75Percent.pairFrames],['Local',d.local15mm.pairFrames]]],
+ blade:d=>['Samples below reference plane',['original','clamp','lifted'].map(k=>[k,d[k].belowPlane])],
+ wind:d=>['Peak pixels changed',['hair','scarf','pleats','restored'].map(k=>[k,Math.max(...d.rows.map(r=>r[k][0]))])],
  elbow:d=>['Peak elbow step · mm',[['Original',Math.max(...d.authored.stepMm)],...d.trials.map(r=>[r.limitMm+' mm cap',Math.max(...r.stepMm)])]],
  clock:d=>['Seeks in 20 runs',d.summary.map(r=>[r.variant,r.assignments])],
  tubes:d=>['Bright pixels blocked by the core',d.passes.map((r,i)=>[r.sides+' sides / '+(i+1),r.hidden])],

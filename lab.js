@@ -1,6 +1,6 @@
 import {plot} from './plots.js'
 const $=s=>document.querySelector(s)
-const studies={playback:'Film capture',rig:'Film data',contact:'Simulation',cloth:'Simulation',trails:'Geometry',sync:'Simulation',transport:'Browser trace',orbit:'Film capture',gaze:'Film data',wings:'Film data',strip:'Simulation',texture:'Film data',webp:'Browser trace',cache:'Simulation',ground:'Simulation',grip:'Film data',elbow:'Film data',clock:'Browser trace',tubes:'GPU capture'}
+const studies={playback:'Film capture',rig:'Film data',contact:'Simulation',cloth:'Simulation',trails:'Geometry',sync:'Simulation',transport:'Browser trace',orbit:'Film capture',gaze:'Film data',wings:'Film data',strip:'Simulation',texture:'Film data',webp:'Browser trace',cache:'Simulation',ground:'Simulation',grip:'Film data',elbow:'Film data',clock:'Browser trace',tubes:'GPU capture',hair:'Film data',blade:'Film data',wind:'Browser trace · 07',revision:'Film data · 06 vs 07',mount:'Film data · 07',hairfit:'Film data',studio:'MCP retrieval',drag:'Browser trace · 07',contrast:'Browser trace · 07'}
 const load=async url=>{const r=await fetch(url);if(!r.ok)throw Error(url);return r.json()}
 const entries=await Promise.allSettled(Object.keys(studies).map(async id=>({id,...await load(id+'/study.json')})))
 const all=entries.filter(e=>e.status==='fulfilled').map(e=>e.value)
@@ -31,13 +31,14 @@ function nav(){
  if(s.id===active)a.setAttribute('aria-current','page')
  a.onclick=()=>{if(innerWidth<741||$('#study').getBoundingClientRect().top<0)setTimeout(()=>$('#study').scrollIntoView(),50)}
  })
+ $('#status').textContent=box.children.length+' of '+all.length+' studies'
  if(!box.children.length)add(box,'p','No match. Try “orbit” or “contact”.')
 }
 let active,task
 function show(){
  task?.terminate()
  const s=all.find(s=>s.id===location.hash.slice(1))||all[0];active=s.id;nav()
- $('.label').textContent=studies[s.id]+' / '+s.id
+ $('.label').textContent=studies[s.id]+' / study '+String(all.indexOf(s)+1).padStart(2,'0')
  $('h2').textContent=s.title;$('#question').textContent=s.question;$('.answer').textContent=s.finding
  $('#data').href=s.id+'/result.json';$('#code').href='https://github.com/mcbradd/KLK-Film-Lab/tree/main/'+s.id
  $('#demo').hidden=s.id!=='tubes'
@@ -55,4 +56,3 @@ function show(){
 }
 $('#q').oninput=nav;window.onhashchange=show;show()
 $('#road').onclick=e=>{if(e.target.closest('a'))requestAnimationFrame(()=>{$('#road').open=false;$('#study').scrollIntoView()})}
-

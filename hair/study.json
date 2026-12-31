@@ -1,0 +1,12 @@
+{
+  "title": "Hair clearance on the shared portrait",
+  "question": "Can local damping reduce hair crossings while preserving the longest swing?",
+  "method": "Decode the verified r06 film GLB and skin the portrait at 361 samples in head space. Compare 6,022 fully hair-weighted triangles against 8,028 triangles with no hair weights using Blender 5.2 BVH overlap. Exclude shared vertices across welded seams and subtract pairs that also intersect in the same pose with hair weights reassigned to Head. Compare 75% travel with a smooth falloff from zero to full travel over 15 mm from the nearest fixed triangle.",
+  "finding": "The original produced 1,659 additional triangle-pair contacts summed over frames. Uniform reduction yielded 1,496 and cut peak travel from 21.21 to 15.90 mm. Local damping yielded 988 and kept 21.21 mm peak travel. It introduced 597 pair contacts absent in the original across 227 frames.",
+  "limitation": "Mixed boundary triangles and hair against hair are excluded. The fixed surface includes stationary hair. Counts measure intersections without depth or visibility. The candidate is a per-vertex experiment with no playback or visual validation.",
+  "next": "Inspect the original peak at frame 40 and new contacts at frame 10. Test a spatially coherent correction for each lock with temporal smoothing.",
+  "sources": [
+    {"title":"Three.js SkinnedMesh","url":"https://github.com/mrdoob/three.js/blob/dev/src/objects/SkinnedMesh.js","note":"applyBoneTransform provides a reference for weighted joint transforms with inverse bind matrices."},
+    {"title":"Three.js license","url":"https://github.com/mrdoob/three.js/blob/dev/LICENSE","note":"MIT license for the reference implementation."}
+  ]
+}

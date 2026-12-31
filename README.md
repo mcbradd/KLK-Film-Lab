@@ -18,3 +18,7 @@ To repeat a film capture, use the matching standalone 06 viewer with SHA-256 `a6
 - Check [image compression](https://mcbradd.github.io/KLK-Film-Lab/#texture) against [the repacked viewer](https://mcbradd.github.io/KLK-Film-Lab/#webp). Keep the original editable source.
 
 X search leads include creator demonstrations, which have separate source and license notes. Performance claims from other projects require a local comparison. No endorsement or integration is implied.
+
+Revision 07 captures use standalone SHA-256 `c7d813567700e48f5ba502e6399a9487f6c8ec4b27846a06ed1a2ed8f0954aef`. Check the [manual orbit](https://mcbradd.github.io/KLK-Film-Lab/#drag) and [moving blade](https://mcbradd.github.io/KLK-Film-Lab/#mount) before carrying over earlier findings.
+
+Run `python verify.py https://mcbradd.github.io/KLK-Film-Lab/` in this checkout with Python Playwright and Chrome to compare the deployed catalog with the local studies, run each worker and exercise the trail demo and phone layout.

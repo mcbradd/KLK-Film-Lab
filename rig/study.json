@@ -3,7 +3,7 @@
   "question": "Can the film reuse joint indices from the three Tripo rigs?",
   "method": "Read the skin joint tables directly from the three source GLBs retained with revision 05 and the assembled lead in revision 06. Compare name coverage and ordinal position. The custom Tripo Studio MCP separately returned eight model records and five GLB export records, including two rigged exports.",
   "finding": "The lead contains all 65 source names within a 126-joint skin. In each look, 64 of 65 joint indices change. Resolve by name and rebuild the index map before transferring motion.",
-  "limitation": "The Studio inventory is a separate observation. The local files have hashes, but no verified pairing with the remote exports. Matching names alone says nothing about bind matrices or actual contact.",
+  "limitation": "The recovered Studio export in the follow-up study has different bytes from all three source rigs. Matching names alone says nothing about bind matrices or actual contact.",
   "next": "Compare inverse bind transforms and hand trajectories before and after a compressed export. Reject any ambiguous name match.",
   "sources": [
     {

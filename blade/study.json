@@ -1,0 +1,12 @@
+{
+  "title": "Blade clearance between release and catch",
+  "question": "Does the planted blade clear the stage origin during release, and how closely does the grip follow the palm after the catch?",
+  "method": "Match the archived blade, mount and performer to the embedded viewer bytes. Sample every quarter frame at 24 fps through 67.75. Apply the mount's linear translation and scale with quaternion slerp. Measure the lowest blade vertex against Y = 0 and the distance from the handle marker to the mean of four right middle and ring finger joints at the viewer's one-frame pose offset. Compare a vertical clamp with a 6 mm lift at frames 13 and 14, blended linearly from zero at 12 and back to zero at 15.",
+  "finding": "The blade held still through frame 5. Whole frames after release cleared zero by at least 0.20 mm. Three intermediate samples fell below it, reaching −5.75 mm at 13.5. Both corrections cleared all samples. The lift reduced the largest change in vertical travel per quarter frame from 40.53 to 39.03 mm. Clamping raised it to 44.75 mm. After the catch, the grip stayed within 0.001 mm of the palm marker on whole frames but separated by 37.96 mm at 15.5.",
+  "limitation": "Y = 0 is a reference plane. The film has no solid floor there. The lift is a numerical trial on sampled heights. The palm marker measures alignment rather than contact with the glove. Quarter frames can miss shorter excursions.",
+  "next": "Inspect the catch from the side at frames 15 through 16. Compare the baked mount with a grip located from the live joint positions at each sample before changing the release arc.",
+  "sources": [
+    {"title": "glTF 2.0 animation interpolation", "url": "https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html#interpolation", "note": "The performer uses linear and step samplers. The extraction evaluates both."},
+    {"title": "Three.js quaternion interpolation", "url": "https://threejs.org/docs/pages/Quaternion.html", "note": "The viewer mount uses slerp. The extraction uses SciPy to evaluate the same interpolation."}
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "sha256": "7cbf9fa56b160e9d2d6db5af0505e09fa8d61e2a46d00fd2e80e51877bc398cc",
+  "hairTriangles": 6022,
+  "headTriangles": 8028,
+  "frames": 361,
+  "fps": 24,
+  "movingVertices": 5039,
+  "neutral": {
+    "frames": 361,
+    "pairFrames": 367,
+    "peak": 7,
+    "peakFrame": 285
+  },
+  "original": {
+    "frames": 313,
+    "pairFrames": 1659,
+    "peak": 31,
+    "peakFrame": 40
+  },
+  "reduced75Percent": {
+    "frames": 324,
+    "pairFrames": 1496,
+    "peak": 23,
+    "peakFrame": 297
+  },
+  "introducedByReduction": {
+    "frames": 174,
+    "pairFrames": 337,
+    "peak": 11,
+    "peakFrame": 297
+  },
+  "local15mm": {
+    "frames": 299,
+    "pairFrames": 988,
+    "peak": 5,
+    "peakFrame": 1
+  },
+  "introducedByLocal": {
+    "frames": 227,
+    "pairFrames": 597,
+    "peak": 5,
+    "peakFrame": 10
+  },
+  "peakTravelMM": {
+    "local": 21.2057,
+    "original": 21.2057,
+    "reduced": 15.9043
+  }
+}

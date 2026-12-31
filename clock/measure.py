@@ -150,4 +150,3 @@ with TemporaryDirectory(dir=here) as folder, sync_playwright() as playwright:
     assert not errors, errors
     (here/'trace.json').write_text(json.dumps(trace, separators=(",", ":")), encoding='utf8')
     browser.close()
-

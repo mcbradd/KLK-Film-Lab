@@ -1,0 +1,343 @@
+{
+  "build": "c7d813567700e48f5ba502e6399a9487f6c8ec4b27846a06ed1a2ed8f0954aef",
+  "rows": [
+    {
+      "frame": 10,
+      "yaw": 0,
+      "off": {
+        "samples": 2193,
+        "weak": 1019,
+        "median": 21.98
+      },
+      "on": {
+        "samples": 2193,
+        "weak": 780,
+        "median": 35.2
+      }
+    },
+    {
+      "frame": 10,
+      "yaw": 90,
+      "off": {
+        "samples": 1326,
+        "weak": 563,
+        "median": 27.74
+      },
+      "on": {
+        "samples": 1326,
+        "weak": 368,
+        "median": 40.28
+      }
+    },
+    {
+      "frame": 10,
+      "yaw": 180,
+      "off": {
+        "samples": 2084,
+        "weak": 647,
+        "median": 48.17
+      },
+      "on": {
+        "samples": 2084,
+        "weak": 653,
+        "median": 36.66
+      }
+    },
+    {
+      "frame": 10,
+      "yaw": 270,
+      "off": {
+        "samples": 1384,
+        "weak": 433,
+        "median": 41.45
+      },
+      "on": {
+        "samples": 1384,
+        "weak": 207,
+        "median": 55.66
+      }
+    },
+    {
+      "frame": 101,
+      "yaw": 0,
+      "off": {
+        "samples": 2440,
+        "weak": 933,
+        "median": 29.27
+      },
+      "on": {
+        "samples": 2440,
+        "weak": 655,
+        "median": 40.07
+      }
+    },
+    {
+      "frame": 101,
+      "yaw": 90,
+      "off": {
+        "samples": 1320,
+        "weak": 408,
+        "median": 35.91
+      },
+      "on": {
+        "samples": 1320,
+        "weak": 193,
+        "median": 55.37
+      }
+    },
+    {
+      "frame": 101,
+      "yaw": 180,
+      "off": {
+        "samples": 2422,
+        "weak": 1102,
+        "median": 24.86
+      },
+      "on": {
+        "samples": 2422,
+        "weak": 949,
+        "median": 29.77
+      }
+    },
+    {
+      "frame": 101,
+      "yaw": 270,
+      "off": {
+        "samples": 1324,
+        "weak": 469,
+        "median": 32.98
+      },
+      "on": {
+        "samples": 1324,
+        "weak": 204,
+        "median": 51.39
+      }
+    },
+    {
+      "frame": 170,
+      "yaw": 0,
+      "off": {
+        "samples": 3031,
+        "weak": 1241,
+        "median": 25.19
+      },
+      "on": {
+        "samples": 3031,
+        "weak": 861,
+        "median": 39.0
+      }
+    },
+    {
+      "frame": 170,
+      "yaw": 90,
+      "off": {
+        "samples": 1417,
+        "weak": 443,
+        "median": 33.75
+      },
+      "on": {
+        "samples": 1417,
+        "weak": 162,
+        "median": 52.57
+      }
+    },
+    {
+      "frame": 170,
+      "yaw": 180,
+      "off": {
+        "samples": 3177,
+        "weak": 1772,
+        "median": 17.0
+      },
+      "on": {
+        "samples": 3177,
+        "weak": 1338,
+        "median": 28.13
+      }
+    },
+    {
+      "frame": 170,
+      "yaw": 270,
+      "off": {
+        "samples": 1449,
+        "weak": 472,
+        "median": 34.16
+      },
+      "on": {
+        "samples": 1449,
+        "weak": 191,
+        "median": 51.79
+      }
+    },
+    {
+      "frame": 297,
+      "yaw": 0,
+      "off": {
+        "samples": 2171,
+        "weak": 923,
+        "median": 25.05
+      },
+      "on": {
+        "samples": 2171,
+        "weak": 669,
+        "median": 35.04
+      }
+    },
+    {
+      "frame": 297,
+      "yaw": 90,
+      "off": {
+        "samples": 1476,
+        "weak": 540,
+        "median": 30.22
+      },
+      "on": {
+        "samples": 1476,
+        "weak": 331,
+        "median": 51.19
+      }
+    },
+    {
+      "frame": 297,
+      "yaw": 180,
+      "off": {
+        "samples": 2111,
+        "weak": 943,
+        "median": 25.07
+      },
+      "on": {
+        "samples": 2111,
+        "weak": 635,
+        "median": 36.16
+      }
+    },
+    {
+      "frame": 297,
+      "yaw": 270,
+      "off": {
+        "samples": 1486,
+        "weak": 658,
+        "median": 24.6
+      },
+      "on": {
+        "samples": 1486,
+        "weak": 448,
+        "median": 39.1
+      }
+    },
+    {
+      "frame": 298,
+      "yaw": 0,
+      "off": {
+        "samples": 2266,
+        "weak": 1045,
+        "median": 21.79
+      },
+      "on": {
+        "samples": 2266,
+        "weak": 618,
+        "median": 42.4
+      }
+    },
+    {
+      "frame": 298,
+      "yaw": 90,
+      "off": {
+        "samples": 1377,
+        "weak": 478,
+        "median": 29.93
+      },
+      "on": {
+        "samples": 1377,
+        "weak": 293,
+        "median": 46.37
+      }
+    },
+    {
+      "frame": 298,
+      "yaw": 180,
+      "off": {
+        "samples": 2183,
+        "weak": 1196,
+        "median": 16.62
+      },
+      "on": {
+        "samples": 2183,
+        "weak": 857,
+        "median": 26.09
+      }
+    },
+    {
+      "frame": 298,
+      "yaw": 270,
+      "off": {
+        "samples": 1402,
+        "weak": 650,
+        "median": 21.88
+      },
+      "on": {
+        "samples": 1402,
+        "weak": 411,
+        "median": 37.02
+      }
+    },
+    {
+      "frame": 354,
+      "yaw": 0,
+      "off": {
+        "samples": 2304,
+        "weak": 1012,
+        "median": 22.88
+      },
+      "on": {
+        "samples": 2304,
+        "weak": 566,
+        "median": 40.61
+      }
+    },
+    {
+      "frame": 354,
+      "yaw": 90,
+      "off": {
+        "samples": 1358,
+        "weak": 448,
+        "median": 32.05
+      },
+      "on": {
+        "samples": 1358,
+        "weak": 163,
+        "median": 53.01
+      }
+    },
+    {
+      "frame": 354,
+      "yaw": 180,
+      "off": {
+        "samples": 2247,
+        "weak": 1152,
+        "median": 18.61
+      },
+      "on": {
+        "samples": 2247,
+        "weak": 552,
+        "median": 36.83
+      }
+    },
+    {
+      "frame": 354,
+      "yaw": 270,
+      "off": {
+        "samples": 1377,
+        "weak": 566,
+        "median": 25.9
+      },
+      "on": {
+        "samples": 1377,
+        "weak": 255,
+        "median": 46.73
+      }
+    }
+  ],
+  "errors": [],
+  "chrome": "159.0.8154.113"
+}

@@ -1,0 +1,13 @@
+{
+  "title": "Opening wrist motion across r06 and r07",
+  "question": "Did the new build change the thumb’s release from the cuff or the fast wrist move at frame 7?",
+  "method": "Run python -B FilmLab/revision/extract.py with NumPy and SciPy and both standalone HTML files in the parent project. Compare the embedded film GLBs and inspect the viewer pose code. Both mixers sample (frame + 1)/24 seconds. The r07 pose controls target Cloth, Hair and Face bones. Use the default settings and sample frames 0–7 every quarter frame. Verify the original grip vertex 2864, triangle 5249, 2213, 2210 and skin weights. Keep the same barycentric point on the triangle. Compare world positions in millimeters and measure travel between samples.",
+  "finding": "Wrist, elbow, thumb and cuff positions matched exactly at all 29 samples. The gap grew from 1.48 to 5.82 mm on frames 0–1 and from 146.40 to 458.77 mm on frames 6–7. The wrist traveled 252.01 mm over that last frame. Its four successive steps measured 61.80, 63.45, 64.69 and 65.50 mm. The motion spans all four intervals. The GLB scene metadata changed and all 11 changed buffer views belong to four Cloth.Tie bones.",
+  "limitation": "The browser replays positions extracted from the embedded animation. The measurements cover a single marker pair and a sampled path. They cannot establish penetration, visible smoothness or the effect of a skipped display frame.",
+  "next": "Compare the pull at normal speed and in slow motion from the side. Check whether the sudden acceleration around frame 6 reads clearly with the new scarf motion.",
+  "sources": [
+    {"title": "Opening grip study", "url": "./#grip", "note": "The r06 archive supplies the frozen thumb marker and cuff point."},
+    {"title": "Extraction", "url": "./revision/extract.py", "note": "Reads both local builds and checks the changed animation buffers."},
+    {"title": "Browser test", "url": "./revision/test.mjs", "note": "Recomputes travel and marker gaps from both sets of samples."}
+  ]
+}

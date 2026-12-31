@@ -1,0 +1,40 @@
+{
+  "sha256": "7cbf9fa56b160e9d2d6db5af0505e09fa8d61e2a46d00fd2e80e51877bc398cc",
+  "hairTriangles": 6022,
+  "headTriangles": 8028,
+  "movingVertices": 5039,
+  "fps": 24,
+  "frames": 361,
+  "original": {
+    "pairFrames": 1659,
+    "introduced": 0,
+    "peak": 31,
+    "peakTravelMM": 21.2057,
+    "retainedPercent": 100,
+    "maxGainChangePercent": 0
+  },
+  "uniform75": {
+    "pairFrames": 1496,
+    "introduced": 337,
+    "peak": 23,
+    "peakTravelMM": 15.9043,
+    "retainedPercent": 75,
+    "maxGainChangePercent": 0
+  },
+  "fitted": {
+    "pairFrames": 1343,
+    "introduced": 18,
+    "peak": 20,
+    "peakTravelMM": 21.2057,
+    "retainedPercent": 94.61,
+    "maxGainChangePercent": 5
+  },
+  "noNewPairs": {
+    "pairFrames": 1477,
+    "introduced": 0,
+    "peak": 31,
+    "peakTravelMM": 21.2057,
+    "retainedPercent": 97.5,
+    "maxGainChangePercent": 5
+  }
+}

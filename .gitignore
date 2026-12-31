@@ -2,3 +2,5 @@ __pycache__/
 *.pyc
 desktop-lab.png
 phone-lab.png
+*.npz
+private-*.png

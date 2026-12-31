@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Studio",
+    "triangles": 24293,
+    "sameBytes": true,
+    "pairs": 2080,
+    "medianPct": 0,
+    "p95Pct": 0,
+    "peakPct": 0
+  },
+  {
+    "name": "Start",
+    "triangles": 24494,
+    "sameBytes": false,
+    "pairs": 2080,
+    "medianPct": 20.78118064299134,
+    "p95Pct": 43.11591240909538,
+    "peakPct": 58.52252636234321
+  },
+  {
+    "name": "Mid",
+    "triangles": 24236,
+    "sameBytes": false,
+    "pairs": 2080,
+    "medianPct": 7.692443079570441,
+    "p95Pct": 27.057316025232957,
+    "peakPct": 33.20362531257932
+  },
+  {
+    "name": "Final",
+    "triangles": 24815,
+    "sameBytes": false,
+    "pairs": 2080,
+    "medianPct": 5.90106200352426,
+    "p95Pct": 22.98770351147128,
+    "peakPct": 26.184157273613717
+  }
+]
