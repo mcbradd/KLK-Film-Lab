@@ -1,0 +1,15 @@
+{
+  "title": "Touch precision on a 300-pixel rail",
+  "question": "Can a touch gesture select every frame and return to the rail without a jump?",
+  "method": "Compare direct touch with two incremental curves over frames 0–360. The stepped gain falls from 1 to 0.5, 0.25 and 0.125 at 24, 48 and 96 pixels from the starting line. Smooth gain is one divided by one plus the square of vertical offset divided by 30 pixels. Begin at frame 180, move 60 pixels vertically, then move horizontally by 24, minus 12 and plus 12 pixels. Return vertically and release. Test both fractional and integer touch coordinates using trusted Chromium input with GPU disabled. For missed integer positions, touch the preceding whole pixel and make a two-pixel adjustment at the 60-pixel offset.",
+  "finding": "The direct, stepped and smooth gestures ended at 209, 187 and 186. All three retained the last frame on return and release. A fractional sweep reached all 361 frames in all three modes. An integer sweep alone reached 301 frames. With the fine adjustment both precision modes reached all 361, compared with 301 for the direct sweep. The page fit a 320-pixel viewport without horizontal overflow.",
+  "limitation": "The test uses Chromium touch emulation, a fixed 300 CSS pixel rail and a known input path. It does not measure how accurately people can hit these targets. The model retains fractional position between movements and omits automatic catch-up when returning toward the rail. The X posts are design leads only. The direct mode is a control. Only the stepped and smooth modes received the additional fine adjustment.",
+  "next": "Compare target selection time and unintended activation on a physical touch device with the complete player controls.",
+  "sources": [
+    {"title":"Interactive rail","url":"./precision/index.html","note":"Drag one of the three rails or use the arrow keys."},
+    {"title":"Trusted touch harness","url":"./precision/browser.py","note":"Run with Python Playwright and Chrome. Pass the site root URL to compare with the recorded touch traces, or run offline to capture a new browser.json."},
+    {"title":"Variable speed slider","url":"https://github.com/ole/OBSlider/blob/master/OBSlider/OBSlider.m#L79-L109","note":"MIT-licensed native UIKit precedent for scaling horizontal displacement by vertical distance."},
+    {"title":"Telegram iOS scrubbing","url":"https://x.com/telegram/status/1219275826933522432","note":"Design lead only. The project post lookup returned known=false. No implementation details."},
+    {"title":"Finger-drag turntable","url":"https://x.com/Ballonbok/status/2137751370023555265","note":"Design lead only. The project post lookup returned known=false. A demonstration rather than code."}
+  ]
+}

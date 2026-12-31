@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Frame precision</title>
+<style>
+body{font:16px system-ui;color:#eee;background:#171720;margin:0;padding:10px}
+main{max-width:300px;margin:auto}
+h1{font-size:22px;font-weight:600}
+p{font-size:14px;line-height:1.6;color:#c2c2d0}
+section{margin:44px 0 88px}
+label{display:flex;justify-content:space-between;font-weight:500}
+output{font-variant-numeric:tabular-nums;color:#ffb080}
+.rail{width:300px;height:44px;position:relative;touch-action:none;user-select:none;cursor:ew-resize}
+.rail:focus-visible{outline:2px solid #ffb080}
+.rail::before{content:'';position:absolute;width:100%;height:4px;top:20px;background:#616175;border-radius:2px}
+.rail::after{content:'';position:absolute;top:14px;width:16px;height:16px;border-radius:50%;background:#ff9053;left:var(--x);transform:translateX(-50%)}
+</style>
+<main>
+<a href="../appendix.html#precision" style="color:#ffb080">Back to the study</a>
+<h1>Frame precision</h1>
+<p>Drag along a rail to seek. Move away from the rail to slow the stepped or smooth control. Arrow keys move one frame.</p>
+<section><label id="direct-label">Direct <output>180</output></label><div class="rail" role="slider" tabindex="0" aria-labelledby="direct-label" id="direct"></div></section>
+<section><label id="stepped-label">Stepped <output>180</output></label><div class="rail" role="slider" tabindex="0" aria-labelledby="stepped-label" id="stepped"></div></section>
+<section><label id="smooth-label">Smooth <output>180</output></label><div class="rail" role="slider" tabindex="0" aria-labelledby="smooth-label" id="smooth"></div></section>
+</main>
+<script src="scrub.js"></script>
+<script>
+for(const rail of document.querySelectorAll('.rail')){
+ const out=rail.previousElementSibling.querySelector('output')
+ let state,active,frame=180
+ function render(value){
+   frame=Math.max(0,Math.min(360,Math.round(value)))
+   rail.setAttribute('aria-valuenow',frame)
+   out.value=frame
+   rail.style.setProperty('--x',frame/360*100+'%')
+ }
+ rail.setAttribute('aria-valuemin',0)
+ rail.setAttribute('aria-valuemax',360)
+ render(frame)
+ rail.onpointerdown=e=>{
+   if(!e.isPrimary||e.button!==0||active!==undefined)return
+   e.preventDefault()
+   active=e.pointerId
+   const rect=rail.getBoundingClientRect()
+   state=Precision.begin(rail.id,e.clientX-rect.left,e.clientY,rect.width)
+   rail.setPointerCapture(active)
+   render(state.position)
+ }
+ rail.onpointermove=e=>{
+   if(e.pointerId!==active)return
+   state=Precision.move(state,e.clientX-rail.getBoundingClientRect().left,e.clientY)
+   render(state.position)
+ }
+ function finish(e){
+   if(e.pointerId!==active)return
+   render(Precision.release(state))
+   active=undefined
+ }
+ rail.onpointerup=rail.onpointercancel=rail.onlostpointercapture=finish
+ rail.onkeydown=e=>{
+   const next={ArrowLeft:frame-1,ArrowRight:frame+1,ArrowUp:frame+1,ArrowDown:frame-1,Home:0,End:360}[e.key]
+   if(next===undefined)return
+   e.preventDefault()
+   render(next)
+ }
+}
+</script>
+</html>

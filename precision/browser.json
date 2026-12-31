@@ -1,0 +1,216 @@
+{
+  "chrome": "159.0.8154.113",
+  "runs": [
+    {
+      "mode": "direct",
+      "events": [
+        [
+          "pointerdown",
+          true,
+          180
+        ],
+        [
+          "pointermove",
+          true,
+          180
+        ],
+        [
+          "pointermove",
+          true,
+          209
+        ],
+        [
+          "pointermove",
+          true,
+          194
+        ],
+        [
+          "pointermove",
+          true,
+          209
+        ],
+        [
+          "pointermove",
+          true,
+          209
+        ],
+        [
+          "pointerup",
+          true,
+          209
+        ],
+        [
+          "lostpointercapture",
+          true,
+          209
+        ]
+      ],
+      "visited": 361,
+      "missing": [],
+      "integerSweep": 301,
+      "integerFine": 301,
+      "integerMissing": [
+        3,
+        9,
+        15,
+        21,
+        27,
+        33,
+        39,
+        45,
+        51,
+        57,
+        63,
+        69,
+        75,
+        81,
+        87,
+        93,
+        99,
+        105,
+        111,
+        117,
+        123,
+        129,
+        135,
+        141,
+        147,
+        153,
+        159,
+        165,
+        171,
+        177,
+        183,
+        189,
+        195,
+        201,
+        207,
+        213,
+        219,
+        225,
+        231,
+        237,
+        243,
+        249,
+        255,
+        261,
+        267,
+        273,
+        279,
+        285,
+        291,
+        297,
+        303,
+        309,
+        315,
+        321,
+        327,
+        333,
+        339,
+        345,
+        351,
+        357
+      ]
+    },
+    {
+      "mode": "stepped",
+      "events": [
+        [
+          "pointerdown",
+          true,
+          180
+        ],
+        [
+          "pointermove",
+          true,
+          180
+        ],
+        [
+          "pointermove",
+          true,
+          187
+        ],
+        [
+          "pointermove",
+          true,
+          184
+        ],
+        [
+          "pointermove",
+          true,
+          187
+        ],
+        [
+          "pointermove",
+          true,
+          187
+        ],
+        [
+          "pointerup",
+          true,
+          187
+        ],
+        [
+          "lostpointercapture",
+          true,
+          187
+        ]
+      ],
+      "visited": 361,
+      "missing": [],
+      "integerSweep": 301,
+      "integerFine": 361,
+      "integerMissing": []
+    },
+    {
+      "mode": "smooth",
+      "events": [
+        [
+          "pointerdown",
+          true,
+          180
+        ],
+        [
+          "pointermove",
+          true,
+          180
+        ],
+        [
+          "pointermove",
+          true,
+          186
+        ],
+        [
+          "pointermove",
+          true,
+          183
+        ],
+        [
+          "pointermove",
+          true,
+          186
+        ],
+        [
+          "pointermove",
+          true,
+          186
+        ],
+        [
+          "pointerup",
+          true,
+          186
+        ],
+        [
+          "lostpointercapture",
+          true,
+          186
+        ]
+      ],
+      "visited": 361,
+      "missing": [],
+      "integerSweep": 301,
+      "integerFine": 361,
+      "integerMissing": []
+    }
+  ]
+}

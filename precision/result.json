@@ -1,0 +1,104 @@
+{
+  "chrome": "159.0.8154.113",
+  "railPX": 300,
+  "frameCount": 361,
+  "offsetPX": 60,
+  "trials": [
+    {
+      "mode": "direct",
+      "touchFrames": [
+        180,
+        180,
+        209,
+        194,
+        209,
+        209,
+        209,
+        209
+      ],
+      "fractionalTouch": 361,
+      "integerSweep": 301,
+      "integerWithFine": 301,
+      "integerMissing": 60,
+      "gain60": 1,
+      "framesPerPixel": 1.2,
+      "values": [
+        180,
+        208.8,
+        194.4,
+        208.8,
+        208.8
+      ],
+      "returnJump": 0,
+      "releaseFrame": 209,
+      "reachable": 361,
+      "fineSweepCount": 301,
+      "fineSweepEnd": 360,
+      "reversedFrame": 180
+    },
+    {
+      "mode": "stepped",
+      "touchFrames": [
+        180,
+        180,
+        187,
+        184,
+        187,
+        187,
+        187,
+        187
+      ],
+      "fractionalTouch": 361,
+      "integerSweep": 301,
+      "integerWithFine": 361,
+      "integerMissing": 0,
+      "gain60": 0.25,
+      "framesPerPixel": 0.3,
+      "values": [
+        180,
+        187.2,
+        183.6,
+        187.2,
+        187.2
+      ],
+      "returnJump": 0,
+      "releaseFrame": 187,
+      "reachable": 361,
+      "fineSweepCount": 91,
+      "fineSweepEnd": 90,
+      "reversedFrame": 180
+    },
+    {
+      "mode": "smooth",
+      "touchFrames": [
+        180,
+        180,
+        186,
+        183,
+        186,
+        186,
+        186,
+        186
+      ],
+      "fractionalTouch": 361,
+      "integerSweep": 301,
+      "integerWithFine": 361,
+      "integerMissing": 0,
+      "gain60": 0.2,
+      "framesPerPixel": 0.24,
+      "values": [
+        180,
+        185.76,
+        182.88,
+        185.76,
+        185.76
+      ],
+      "returnJump": 0,
+      "releaseFrame": 186,
+      "reachable": 361,
+      "fineSweepCount": 73,
+      "fineSweepEnd": 72,
+      "reversedFrame": 180
+    }
+  ]
+}
