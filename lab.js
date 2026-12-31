@@ -1,3 +1,4 @@
+import {mount as mountClock} from './timestamps/device.js'
 import {lessons} from './lessons.js'
 import {paths} from './paths.js'
 import {plot} from './plots.js'
@@ -111,7 +112,7 @@ function show(){
  stopClock?.()
  const probe=$('#device')
  probe.hidden=s.id!=='timestamps'
- if(!probe.hidden)import('./timestamps/device.js').then(({mount})=>{if(active==='timestamps')stopClock=mount(probe)})
+ if(!probe.hidden)stopClock=mountClock(probe)
  const joint=$('#joint')
  joint.hidden=s.id!=='sleeve'
  joint.replaceChildren()

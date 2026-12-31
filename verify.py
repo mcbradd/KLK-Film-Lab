@@ -18,6 +18,11 @@ with sync_playwright() as p:
  page.wait_for_selector('nav a[aria-current][href="#framing"]')
  page.evaluate('window.scrollTo(0,0)')
  page.screenshot(path='desktop-lab.png')
+ cold=b.new_page(viewport={'width':320,'height':800})
+ cold.goto(sys.argv[1].rstrip('/')+'/appendix.html#timestamps',wait_until='commit')
+ cold.get_by_role('button',name='Test this device').click()
+ cold.wait_for_function("document.querySelector('#device output').textContent.includes('Hz')",timeout=12000)
+ cold.close()
  expected={p.parent.name for p in Path(__file__).resolve().parent.glob('*/study.json')}
  assert {a.get_attribute('href')[1:] for a in page.locator('nav a').all()}==expected
  resources=page.evaluate("performance.getEntriesByType('resource').map(e=>e.name)")
