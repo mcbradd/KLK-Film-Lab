@@ -1,0 +1,35 @@
+{
+  "title": "Swept collar clearance after a fractional seek",
+  "question": "Can a strand clear both held poses yet cross an articulated collar or shoulder during the next frame?",
+  "method": "At 24 fps turn a two-link strand through 2.4 radians over four frames. Bend its lower link and a separate collar hinge over frames 3 to 7. Test 64 overlapping one-frame windows starting at frame 1/32 and spaced 1/8 frame apart. Compare endpoint gaps with a recursive midpoint sweep against each layer. A midpoint gap greater than the speed bound times the half-window guarantees clearance for that interval. The strand root moves at most 66 mm per frame, its tip adds up to 17.5 and the collar edge adds up to 8.75. This gives a conservative relative speed bound of 92.25 mm per frame. Otherwise subdivide up to depth 12 and retain unresolved intervals. Compare with 1,025 samples per window. Repeat in reverse and shuffled seek order. Shift both obstacles by 9.95, 10, 12 and 40 mm for clearance controls.",
+  "finding": "At zero offset each layer crossed in 10 windows. Endpoint checks missed six per layer. Starting at frame 3.28125 the collar gap fell from 44.63 mm to minus 7.81 mm and recovered to 4.69 mm. The sweep caught all sampled crossings. All seek orders matched. The 10, 12 and 40 mm controls cleared both layers. At 9.95 mm the shoulder reached 0.00248 mm sampled clearance and eight windows remained uncertain. The peak cost rose from nine midpoint evaluations at zero offset to 235 near grazing. An independent NumPy calculation using 4,097 samples per window reproduced all crossing and missed-window counts.",
+  "limitation": "The windows overlap and count repeated views of the same event. The reference grid can miss narrow contacts. The speed bound depends on these specific joint curves. The fixture uses rigid capsules and a sphere with no skinning, inertia, correction or rendering. Evaluation counts exclude endpoint checks and do not measure playback time. The result field falseAlerts counts alerts without a sampled crossing. An unresolved interval still needs review.",
+  "next": "Measure joint speed bounds from the exported turn and compare flagged intervals with the actual skinned collar and strand surfaces.",
+  "sources": [
+    {
+      "title": "Seek and sweep harness",
+      "url": "./layerseek/test.mjs",
+      "note": "Import run in Node or a browser. The adjacent result.json records each layer and offset."
+    },
+    {
+      "title": "Independent distance check",
+      "url": "./layerseek/crosscheck.py",
+      "note": "Run with Python and NumPy. Enumerate closest-point candidates on the four segment boundaries and at an interior stationary point. Compare both sampling densities."
+    },
+    {
+      "title": "Shoulder clearance study",
+      "url": "./hairfollow/test.mjs",
+      "note": "The earlier planar chain test compares root corrections at different bake rates."
+    },
+    {
+      "title": "Parry nonlinear shape casting",
+      "url": "https://docs.rs/parry3d/0.31.1/parry3d/query/fn.cast_shapes_nonlinear.html",
+      "note": "The Rust API handles translation and rotation for two rigid shapes. This independent fixture instead bounds articulated endpoints."
+    },
+    {
+      "title": "Bone generation lead on X",
+      "url": "https://x.com/enupi_mmd/status/2062494533057974464",
+      "note": "Unverified design lead only. It provides no evidence for this contact test."
+    }
+  ]
+}

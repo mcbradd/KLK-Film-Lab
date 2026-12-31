@@ -102,6 +102,7 @@ Use a private scratch checkout for extraction. The tests below read the same rev
 | [Try the controls](touchfix/) · [Gesture recovery](gesture/) · [Isolated taps](tapstudy/) | Compare short scrubs and immediate Play taps on a phone. |
 | [Fine scrub study](precision/) · [Touch traces](precision/browser.json) | Compare direct, stepped and smooth controls on a 300-pixel rail. Run `python precision/browser.py <site-root>` to check the recorded gestures. |
 | [Reset failure](touchqa/) · [Revised viewer](recovery/) | Compare the camera at frame 302 and check the audio clock after a canceled pinch. |
+| [Swept clearance](layerseek/test.mjs) · [Independent check](layerseek/crosscheck.py) | Compare crossings, endpoint misses and unresolved windows after fractional seeks. Run `python layerseek/crosscheck.py` with NumPy. |
 | [Shoulder clearance](hairfollow/) · [Baked motion](hairfollow/result.json) | Compare whole-lock clearance with a tip check. Use the fast lift to test motion between keys. |
 | [Neck shading](neck-sanity/test.mjs) · [Control results](neck-sanity/result.json) | Compare endpoint and mapped normal differences on a synthetic seam. |
 | [Hair opening](hairmark/) · [Visibility](hairpose/) · [Repair](haircap/) · [Integrated check](hairfinal/) | Follow a dark spot from first-hit geometry to a two-triangle repair under real lighting. |

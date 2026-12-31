@@ -2,6 +2,13 @@ const swapArea=d=>['Median reduction in held swap area · %',d.groups.filter(g=>
 const primeBars=(d,k='peakGapMS')=>[({peakGapMS:'Longest callback gap · ms',restoreMS:'Preparation through frame zero · ms',openingSamples:'Callbacks during contact',keyToFirstMS:'Play to first callback return · ms'})[k],d.trials.map(r=>[({'2':'F2','14':'F14',both:'Both',none:'None',off:'Hidden',peak:'Ring'})[r.prime]+' '+(r.profile+1),r[k]])]
 const ringLabels=['Wrist','By 6.2','By 8']
 export const plots={
+ layerseek:(d,offset=0)=>{
+  const trial=d.cases.find(v=>v.offset===offset)
+  return ['One-frame windows per layer',[
+   ['Collar crossings',trial.collar.hits],['Collar misses',trial.collar.discreteMisses],['Collar unresolved',trial.collar.uncertain],
+   ['Shoulder crossings',trial.shoulder.hits],['Shoulder misses',trial.shoulder.discreteMisses],['Shoulder unresolved',trial.shoulder.uncertain]
+  ]]
+ },
  hairfollow:d=>['Crossings during the fast lift · 769 samples',[['24 Hz bake',d.sharpLift.baked24.crossings],['96 Hz bake',d.sharpLift.baked96.crossings],['Direct solve',d.sharpLift.live.crossings]]],
  'neck-sanity':d=>['Peak mapped normal split · degrees',[['Matching UVs',d.baseline.peakMappedDeg],['Mirrored UVs',d.mirrored.peakMappedDeg],['Reversed sample',d.corrected.peakMappedDeg],['Flat sample',d.flat.peakMappedDeg],['Weight change',d.weightDelta.peakMappedDeg]]],
  precision:d=>['Frames reached · whole pixels with fine adjustment',d.trials.map(v=>[v.mode,v.integerWithFine])],
@@ -197,6 +204,26 @@ export const plots={
 export async function plot(id,host){
  host.replaceChildren()
  if(!plots[id])return
+ if(id==='layerseek'){
+  const data=await (await fetch('layerseek/result.json')).json()
+  if(host.dataset.study!==id)return
+  const panel=document.createElement('section')
+  panel.className='clearance'
+  panel.innerHTML=`<label>Obstacle offset <select aria-label="Obstacle offset"></select> mm</label>
+   <output role="status"></output><p>Misses are sampled crossings that both endpoints missed. Unresolved windows need another check.</p>`
+  const select=panel.querySelector('select')
+  for(const trial of data.cases)select.add(new Option(trial.offset,trial.offset))
+  host.append(panel)
+  function draw(){
+   const trial=data.cases.find(v=>v.offset===+select.value)
+   panel.querySelector('output').textContent='Peak midpoint checks per window · collar '+trial.collar.peakCalls+' / shoulder '+trial.shoulder.peakCalls
+   while(host.lastChild!==panel)host.lastChild.remove()
+   bars(host,...plots[id](data,trial.offset))
+  }
+  select.onchange=draw
+  draw()
+  return
+ }
  if(id==='tapstudy'){
   const data=await (await fetch('tapstudy/result.json')).json()
   if(host.dataset.study!==id)return

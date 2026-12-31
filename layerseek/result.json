@@ -1,0 +1,137 @@
+{
+  "fps": 24,
+  "windows": 64,
+  "referenceSteps": 1024,
+  "speed": 92.25,
+  "cases": [
+    {
+      "offset": 0,
+      "collar": {
+        "hits": 10,
+        "discreteMisses": 6,
+        "uncertain": 0,
+        "falseAlerts": 0,
+        "peakCalls": 9,
+        "calls": 100,
+        "minGap": -7.807322,
+        "firstMiss": {
+          "start": 3.28125,
+          "ends": [
+            44.630951,
+            4.688949
+          ],
+          "minimum": -7.807322
+        }
+      },
+      "shoulder": {
+        "hits": 10,
+        "discreteMisses": 6,
+        "uncertain": 0,
+        "falseAlerts": 0,
+        "peakCalls": 7,
+        "calls": 93,
+        "minGap": -9.827846,
+        "firstMiss": {
+          "start": 3.53125,
+          "ends": [
+            51.954673,
+            4.717461
+          ],
+          "minimum": -9.827846
+        }
+      }
+    },
+    {
+      "offset": 9.95,
+      "collar": {
+        "hits": 0,
+        "discreteMisses": 0,
+        "uncertain": 0,
+        "falseAlerts": 0,
+        "peakCalls": 21,
+        "calls": 224,
+        "minGap": 2.12727,
+        "firstMiss": null
+      },
+      "shoulder": {
+        "hits": 0,
+        "discreteMisses": 0,
+        "uncertain": 8,
+        "falseAlerts": 8,
+        "peakCalls": 235,
+        "calls": 1934,
+        "minGap": 0.00248,
+        "firstMiss": null
+      }
+    },
+    {
+      "offset": 10,
+      "collar": {
+        "hits": 0,
+        "discreteMisses": 0,
+        "uncertain": 0,
+        "falseAlerts": 0,
+        "peakCalls": 21,
+        "calls": 224,
+        "minGap": 2.177201,
+        "firstMiss": null
+      },
+      "shoulder": {
+        "hits": 0,
+        "discreteMisses": 0,
+        "uncertain": 0,
+        "falseAlerts": 0,
+        "peakCalls": 101,
+        "calls": 862,
+        "minGap": 0.051914,
+        "firstMiss": null
+      }
+    },
+    {
+      "offset": 12,
+      "collar": {
+        "hits": 0,
+        "discreteMisses": 0,
+        "uncertain": 0,
+        "falseAlerts": 0,
+        "peakCalls": 13,
+        "calls": 160,
+        "minGap": 4.174556,
+        "firstMiss": null
+      },
+      "shoulder": {
+        "hits": 0,
+        "discreteMisses": 0,
+        "uncertain": 0,
+        "falseAlerts": 0,
+        "peakCalls": 19,
+        "calls": 198,
+        "minGap": 2.029534,
+        "firstMiss": null
+      }
+    },
+    {
+      "offset": 40,
+      "collar": {
+        "hits": 0,
+        "discreteMisses": 0,
+        "uncertain": 0,
+        "falseAlerts": 0,
+        "peakCalls": 3,
+        "calls": 78,
+        "minGap": 32.14408,
+        "firstMiss": null
+      },
+      "shoulder": {
+        "hits": 0,
+        "discreteMisses": 0,
+        "uncertain": 0,
+        "falseAlerts": 0,
+        "peakCalls": 3,
+        "calls": 78,
+        "minGap": 29.75965,
+        "firstMiss": null
+      }
+    }
+  ]
+}

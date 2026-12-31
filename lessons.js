@@ -55,7 +55,7 @@ export const lessons = [
     why:['Part of the strand sinks through the shoulder. Turn sideways to see where it disappears.','The gold lock lifts away from the shoulder. Scrub to check for a pink contact marker.'],
     tip:'Correct the smallest area that fixes the contact. Raising all the hair can introduce new collisions elsewhere. Check the full width of a strand between poses.',
     test:'The rounded shoulder stands in for the collision surface. This authored bend illustrates a local correction. The earlier film test needed a local lift. The newer hair passed its shoulder checks without one.',
-    studies:['filament','hair','hairfit','quathair','subhair','strength','morph','decoded','nape','falloff','profile','perspective','hairfollow']
+    studies:['filament','hair','hairfit','quathair','subhair','strength','morph','decoded','nape','falloff','profile','perspective','hairfollow','layerseek']
   },{
     id:'lens',title:'Lens choice',accent:'#ff9772',
     ask:'Zoom in on the gate. Watch where the mountain sits behind it as the edges of the shot fall away.',

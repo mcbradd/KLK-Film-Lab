@@ -143,6 +143,16 @@ with sync_playwright() as p:
    assert '300.37' in plot.inner_text()
    plot.get_by_label('Jaw frame').press('ArrowRight')
    assert '49.25' in plot.locator('output').inner_text()
+  if name=='#layerseek':
+   plot=page.locator('#plot')
+   selector=plot.get_by_label('Obstacle offset')
+   page.set_viewport_size({'width':320,'height':640})
+   for offset,values in [('0',['10','6','0','10','6','0']),('9.95',['0','0','0','0','0','8']),('10',['0']*6),('12',['0']*6),('40',['0']*6)]:
+    selector.select_option(offset)
+    assert plot.locator('div>span:last-child').all_inner_texts()==values
+    assert plot.evaluate('e=>e.scrollWidth<=e.clientWidth')
+    if offset=='9.95':assert '235' in plot.locator('output').inner_text()
+   page.set_viewport_size({'width':1440,'height':900})
   if name in ('#hairfollow','#neck-sanity'):
    plot=page.locator('#plot')
    values=plot.locator('div>span:last-child').all_inner_texts()
