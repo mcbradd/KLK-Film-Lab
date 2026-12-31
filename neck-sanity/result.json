@@ -1,0 +1,32 @@
+{
+  "baseline": {
+    "poses": 209,
+    "peakGapMm": 0,
+    "peakNormalDeg": 0.000002,
+    "peakMappedDeg": 0.000002
+  },
+  "mirrored": {
+    "poses": 209,
+    "peakGapMm": 0,
+    "peakNormalDeg": 0.000002,
+    "peakMappedDeg": 25.454156
+  },
+  "corrected": {
+    "poses": 209,
+    "peakGapMm": 0,
+    "peakNormalDeg": 0.000002,
+    "peakMappedDeg": 0.000002
+  },
+  "flat": {
+    "poses": 209,
+    "peakGapMm": 0,
+    "peakNormalDeg": 0.000002,
+    "peakMappedDeg": 0.000001
+  },
+  "weightDelta": {
+    "poses": 209,
+    "peakGapMm": 1.922438,
+    "peakNormalDeg": 1.967809,
+    "peakMappedDeg": 2.090157
+  }
+}

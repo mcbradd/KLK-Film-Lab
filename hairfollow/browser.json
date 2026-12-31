@@ -1,0 +1,22 @@
+{
+  "chrome": "159.0.8154.113",
+  "matchesNode": true,
+  "controls": [
+    "pause",
+    "resume",
+    "reverse",
+    "fast lift",
+    "deepest contact"
+  ],
+  "viewports": [
+    1024,
+    320
+  ],
+  "timing": {
+    "medianUsPerPose": 0.6176853059146329,
+    "p95UsPerPose": 0.7043779800606849,
+    "batches": 21,
+    "posesPerBatch": 9228,
+    "checksum": 7622924.56166889
+  }
+}

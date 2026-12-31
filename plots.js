@@ -2,6 +2,8 @@ const swapArea=d=>['Median reduction in held swap area · %',d.groups.filter(g=>
 const primeBars=(d,k='peakGapMS')=>[({peakGapMS:'Longest callback gap · ms',restoreMS:'Preparation through frame zero · ms',openingSamples:'Callbacks during contact',keyToFirstMS:'Play to first callback return · ms'})[k],d.trials.map(r=>[({'2':'F2','14':'F14',both:'Both',none:'None',off:'Hidden',peak:'Ring'})[r.prime]+' '+(r.profile+1),r[k]])]
 const ringLabels=['Wrist','By 6.2','By 8']
 export const plots={
+ hairfollow:d=>['Crossings during the fast lift · 769 samples',[['24 Hz bake',d.sharpLift.baked24.crossings],['96 Hz bake',d.sharpLift.baked96.crossings],['Direct solve',d.sharpLift.live.crossings]]],
+ 'neck-sanity':d=>['Peak mapped normal split · degrees',[['Matching UVs',d.baseline.peakMappedDeg],['Mirrored UVs',d.mirrored.peakMappedDeg],['Reversed sample',d.corrected.peakMappedDeg],['Flat sample',d.flat.peakMappedDeg],['Weight change',d.weightDelta.peakMappedDeg]]],
  precision:d=>['Frames reached · whole pixels with fine adjustment',d.trials.map(v=>[v.mode,v.integerWithFine])],
  hairfinal:d=>['Changed pixels in the opening box',d.samples.map(r=>[r.frame+' '+r.view,r.B.changed])],
  recovery:d=>['Audio clock advance · ms',d.summary.map(v=>[v.size.join('×'),v.audioAdvance*1000])],

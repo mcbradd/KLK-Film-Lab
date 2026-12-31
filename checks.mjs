@@ -15,7 +15,7 @@ const catalog=json(new URL('catalog.json',root))
 assert.deepEqual(Object.keys(catalog).sort(),Object.keys(plots).sort())
 const {lessons}=await import('./lessons.js')
 for(const lesson of lessons)assert.ok(lesson.studies.every(id=>catalog[id]),lesson.id)
-const same=['precision','hairfinal','recovery','haircap','hairpose','hairmark','touchqa','touchfix','tapstudy','gesture','joinview','joinplay','assembly','neckview','neckjoin','texseam','throat','chinlight','headcheck','chinproof','chinshape','chinview','chinfit','jaw','midface','skyfix','stability','travel','wavemotion','waveguard','wavefade','wavefilm','waveseat','wave','heartturn','heart','surround','island','fringe','eyetime','eyeview','blinkfit','iris','seamblink','sight','lids','glance','eyetrack','offarm','guardarm','bakeview','bakearm','affview','arcfix','deptharm','finalarm','wearvis','worn','skin09','pose','exposed','bend','start','topology','early','blind','reopen','neck','fullprime','glow', 'ignition', 'handoff', 'spark', 'later', 'feedback', 'rigfit', 'mark', 'slew','grounding','continuity','pull','shared', 'size', 'response', 'timestamps', 'sole','tempo', 'offscreen', 'housing', 'perspective', 'waist', 'filaments','pivot','profile','falloff','sleeve','route09', 'nape', 'scenebc', 'stalls', 'delayed', 'seams09', 'wrap','half','midplay','resident','poster','guides','blocks','transfer09','arc','clocks','preload','neutral','gpu09','taper','sustain','prime','rates','framing','seat','sound09','threads','actor','decoded','prop','socket','morph','strength','filament','retry','spacing','layers','preference','hinge','subhair','mute','quathair','clearance','elbow','grip','studio','hair','hairfit','rig','blade','revision','mount','wings','gaze','ground','transport','clock','sync']
+const same=['hairfollow','neck-sanity','precision','hairfinal','recovery','haircap','hairpose','hairmark','touchqa','touchfix','tapstudy','gesture','joinview','joinplay','assembly','neckview','neckjoin','texseam','throat','chinlight','headcheck','chinproof','chinshape','chinview','chinfit','jaw','midface','skyfix','stability','travel','wavemotion','waveguard','wavefade','wavefilm','waveseat','wave','heartturn','heart','surround','island','fringe','eyetime','eyeview','blinkfit','iris','seamblink','sight','lids','glance','eyetrack','offarm','guardarm','bakeview','bakearm','affview','arcfix','deptharm','finalarm','wearvis','worn','skin09','pose','exposed','bend','start','topology','early','blind','reopen','neck','fullprime','glow', 'ignition', 'handoff', 'spark', 'later', 'feedback', 'rigfit', 'mark', 'slew','grounding','continuity','pull','shared', 'size', 'response', 'timestamps', 'sole','tempo', 'offscreen', 'housing', 'perspective', 'waist', 'filaments','pivot','profile','falloff','sleeve','route09', 'nape', 'scenebc', 'stalls', 'delayed', 'seams09', 'wrap','half','midplay','resident','poster','guides','blocks','transfer09','arc','clocks','preload','neutral','gpu09','taper','sustain','prime','rates','framing','seat','sound09','threads','actor','decoded','prop','socket','morph','strength','filament','retry','spacing','layers','preference','hinge','subhair','mute','quathair','clearance','elbow','grip','studio','hair','hairfit','rig','blade','revision','mount','wings','gaze','ground','transport','clock','sync']
 const cases={}
 for(const [id,plot] of Object.entries(plots)){
  const directory=new URL(id+'/',root)
@@ -179,6 +179,14 @@ assert.equal(cases.joinplay.drift+cases.joinplay.error,0)
 assert.equal(cases.joinview.seam[5].mean,2.294)
 assert.equal(cases.gesture.checks.length,2)
 assert.equal(cases.tapstudy.summary.missing,40)
+assert.equal(cases.hairfollow.samples,769)
+assert.equal(cases.hairfollow.trials.raw.missedByTip,21)
+assert.equal(cases.hairfollow.trials.chain.crossings,0)
+assert.ok(cases.hairfollow.blockedRootRejected)
+assert.deepEqual(['baked24','baked96','live'].map(k=>cases.hairfollow.sharpLift[k].crossings),[13,4,0])
+const seam=cases['neck-sanity']
+assert.equal(seam.mirrored.peakGapMm,0)
+assert.ok(seam.mirrored.peakMappedDeg>25&&seam.corrected.peakMappedDeg<.00001&&seam.weightDelta.peakGapMm>1.9)
 assert.deepEqual(cases.precision.trials.map(r=>r.integerWithFine),[301,361,361])
 assert.deepEqual(cases.precision.trials.map(r=>r.releaseFrame),[209,187,186])
 assert.ok(cases.precision.trials.every(r=>r.returnJump===0&&r.fractionalTouch===361&&r.integerSweep===301))

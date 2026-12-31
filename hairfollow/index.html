@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Shoulder clearance · Hair motion study</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f3f2ef;color:#1b2532;font:16px/1.45 system-ui,sans-serif}
+main{width:min(1050px,96%);margin:0 auto;padding:24px 12px}
+a{color:#1d6256}h1{font-size:clamp(24px,4vw,36px);line-height:1.2;margin:16px 0 8px;letter-spacing:-.03em}
+p{max-width:74ch;margin:0 0 18px;color:#4e5864}
+section{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+article{padding:12px;border-radius:12px;background:white;box-shadow:0 1px 6px #23273210}
+h2{font-size:16px;margin:0;font-weight:650}
+canvas{display:block;width:100%;aspect-ratio:1/1}
+output{display:block;font:600 14px/1.5 ui-monospace,monospace;font-variant-numeric:tabular-nums;color:#1d6256}
+output[data-hit=true]{color:#b83d30}
+nav{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:18px 0}
+button{background:white;color:inherit;border:1px solid #b6bbc0;border-radius:6px;padding:9px 12px;cursor:pointer;font:inherit}
+button[aria-pressed=true]{background:#22374a;color:white}
+input{min-width:70px;flex:1;accent-color:#246e65}
+footer{margin-top:15px;font-size:14px;color:#4e5864}
+@media (max-width:650px){section{grid-template-columns:1fr}article{display:grid;grid-template-columns:1fr 1fr;align-items:center}canvas{grid-column:2;grid-row:1 / span 2}nav{gap:6px}input{flex-basis:100%}}
+</style>
+<main>
+<a href="../appendix.html#hairfollow">Back to the study</a>
+<h1>A moving shoulder and a three-bone lock</h1>
+<p>Drag across the lift. Each panel shows the same timed bend. A red segment enters the shoulder. The gap measures the closest surface distance, including the width of the lock. Negative values indicate overlap.</p>
+<nav aria-label="Motion controls">
+<button id="play">Play</button><button id="contact">Deepest contact</button>
+<button id="sharp" aria-pressed="false">Fast lift</button>
+<input id="time" type="range" min="0" max="48" step=".0625" value="12.5" aria-label="Frame">
+<output id="frame"></output>
+</nav>
+<section>
+<article><h2>Uncorrected</h2><canvas aria-label="Uncorrected guide" id="raw"></canvas><output id="rawGap"></output></article>
+<article><h2>Tip check</h2><canvas aria-label="Tip-only correction" id="tip"></canvas><output id="tipGap"></output></article>
+<article><h2>Full lock</h2><canvas aria-label="Full chain correction" id="chain"></canvas><output id="chainGap"></output></article>
+</section>
+<footer><p>Circle radius 55 mm. The lock swings from a fixed root. The correction rotates the root until the checked part has 1 mm of clearance. Fast lift adds a one-frame shoulder pulse. The display evaluates each pose directly.</p></footer>
+</main>
+<script type="module" src="display.mjs"></script>
+</html>

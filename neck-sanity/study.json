@@ -1,0 +1,18 @@
+{
+  "slug": "neck-sanity",
+  "title": "When the neck seam stays closed but catches the light",
+  "question": "Can a split in tangent-space shading survive a successful neck weight repair?",
+  "method": "Run test.mjs with Node 24 or import run() from a browser module. A pair of synthetic triangles shares a vertical edge 18 mm long. Duplicate its endpoints and blend two rotations about a common pivot. The head takes the full yaw and pitch and the neck takes 35 percent. Test yaw from −45 to 45 degrees and pitch from −25 to 25 degrees in five-degree steps. Measure the largest endpoint gap and the largest angular difference between normals at the lower endpoint. Compare matching UV directions, a mirrored horizontal UV axis, a matching reversal of the horizontal normal component, a flat map and a six percentage point change in head weight on one side. Use the two deformed edge vectors to reconstruct a tangent frame with uniform UV scale. The test uses an ideal normal sample with horizontal and vertical components 0.22 and 0.08.",
+  "finding": "Across 209 poses per case, the mirrored chart kept the two endpoints coincident and the vertex normals within 0.000002 degrees. The mapped normals differed by up to 25.454 degrees. Reversing the horizontal component on the mirrored side reduced this to 0.000002 degrees. The flat sample also removed the split. Changing head weight on one side instead opened a 1.922 mm gap. A positional test alone would miss the shading control.",
+  "limitation": "The two triangles are a local numerical fixture. The test samples one normal per side and uses an idealized chart with uniform scale. It omits texture filtering, compression, lights, shadows and actual GPU derivatives. The mirrored chart is a deliberate diagnostic case. A real seam may have different causes.",
+  "next": "Hold the same posed mesh and camera while isolating the normal map, the base color and the lights. Inspect neighboring UV triangles and both grazing profiles before editing the skin.",
+  "sources": [
+    {"title":"Three.js r188 skinning","url":"https://github.com/mrdoob/three.js/blob/r188/src/renderers/shaders/ShaderChunk/skinnormal_vertex.glsl.js","note":"The vertex shader blends joint transforms for normals."},
+    {"title":"Three.js r188 tangent frame","url":"https://github.com/mrdoob/three.js/blob/r188/src/renderers/shaders/ShaderChunk/normalmap_pars_fragment.glsl.js","note":"Screen derivatives supply tangent directions when tangents are absent."},
+    {"title":"Three.js r188 normal mapping","url":"https://github.com/mrdoob/three.js/blob/r188/src/renderers/shaders/ShaderChunk/normal_fragment_maps.glsl.js","note":"The shader scales and transforms the sampled normal."},
+    {"title":"glTF 2.0","url":"https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html#skins","note":"Joint indices and weights describe the skinned surface."},
+    {"title":"Caldera texture checker","url":"https://github.com/gokayfem/caldera/blob/main/scripts/check.py","note":"A related boundary diagnostic for texture tiles. Its tests do not measure deformation."},
+    {"title":"Procedural experiment","url":"./neck-sanity/test.mjs","note":"The complete fixture and controls."},
+    {"title":"Measured peaks","url":"./neck-sanity/result.json","note":"Peak endpoint and normal deviations per case."}
+  ]
+}

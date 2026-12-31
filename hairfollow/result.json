@@ -1,0 +1,153 @@
+{
+  "fps": 24,
+  "samples": 769,
+  "steps": 16,
+  "geometry": {
+    "lengths": [
+      94,
+      86,
+      76
+    ],
+    "radii": [
+      17,
+      13,
+      8
+    ],
+    "shoulderRadius": 55,
+    "margin": 1,
+    "maxTurn": 0.85
+  },
+  "trials": {
+    "raw": {
+      "crossings": 103,
+      "missedByTip": 21,
+      "keyCrossings": 6,
+      "minGapMm": -25.886087,
+      "minTipMm": -14.773548,
+      "maxTurnDeg": 0,
+      "peakFrame": 22.3125,
+      "peakTravelMm": 143.926909,
+      "maxTipCorrectionMm": 0,
+      "maxTipStepMm": 1.058813,
+      "maxTurnStepDeg": 0,
+      "rootDriftMm": 0,
+      "maxLengthErrorMm": 0,
+      "reverseMatches": 769
+    },
+    "tip": {
+      "crossings": 103,
+      "missedByTip": 103,
+      "keyCrossings": 6,
+      "minGapMm": -11.414396,
+      "minTipMm": 1.000028,
+      "maxTurnDeg": 4.135488,
+      "peakFrame": 22.3125,
+      "peakTravelMm": 143.926909,
+      "maxTipCorrectionMm": 18.44056,
+      "maxTipStepMm": 1.058813,
+      "maxTurnStepDeg": 0.203616,
+      "rootDriftMm": 0,
+      "maxLengthErrorMm": 0,
+      "reverseMatches": 769
+    },
+    "chain": {
+      "crossings": 0,
+      "missedByTip": 0,
+      "keyCrossings": 0,
+      "minGapMm": 1.000003,
+      "minTipMm": 5.054987,
+      "maxTurnDeg": 7.028472,
+      "peakFrame": 22.3125,
+      "peakTravelMm": 143.926909,
+      "maxTipCorrectionMm": 31.327821,
+      "maxTipStepMm": 1.058813,
+      "maxTurnStepDeg": 0.24969,
+      "rootDriftMm": 0,
+      "maxLengthErrorMm": 0,
+      "reverseMatches": 769
+    },
+    "baked24": {
+      "crossings": 0,
+      "missedByTip": 0,
+      "keyCrossings": 0,
+      "minGapMm": 0.141289,
+      "minTipMm": 5.082895,
+      "maxTurnDeg": 6.877618,
+      "peakFrame": 22.3125,
+      "peakTravelMm": 143.926909,
+      "maxTipCorrectionMm": 30.656239,
+      "maxTipStepMm": 1.058813,
+      "maxTurnStepDeg": 0.190704,
+      "rootDriftMm": 0,
+      "maxLengthErrorMm": 0,
+      "reverseMatches": 769
+    },
+    "baked96": {
+      "crossings": 0,
+      "missedByTip": 0,
+      "keyCrossings": 0,
+      "minGapMm": 0.945844,
+      "minTipMm": 5.082895,
+      "maxTurnDeg": 7.028472,
+      "peakFrame": 22.3125,
+      "peakTravelMm": 143.926909,
+      "maxTipCorrectionMm": 31.327821,
+      "maxTipStepMm": 1.058813,
+      "maxTurnStepDeg": 0.242259,
+      "rootDriftMm": 0,
+      "maxLengthErrorMm": 0,
+      "reverseMatches": 769
+    }
+  },
+  "sharpLift": {
+    "live": {
+      "crossings": 0,
+      "missedByTip": 0,
+      "keyCrossings": 0,
+      "minGapMm": 1.000003,
+      "minTipMm": 5.082895,
+      "maxTurnDeg": 7.028472,
+      "peakFrame": 22.3125,
+      "peakTravelMm": 143.926909,
+      "maxTipCorrectionMm": 31.327821,
+      "maxTipStepMm": 3.775052,
+      "maxTurnStepDeg": 0.846419,
+      "rootDriftMm": 0,
+      "maxLengthErrorMm": 0,
+      "reverseMatches": 769
+    },
+    "baked24": {
+      "crossings": 13,
+      "missedByTip": 4,
+      "keyCrossings": 0,
+      "minGapMm": -12.669827,
+      "minTipMm": -7.510449,
+      "maxTurnDeg": 6.877618,
+      "peakFrame": 22.3125,
+      "peakTravelMm": 143.926909,
+      "maxTipCorrectionMm": 30.656239,
+      "maxTipStepMm": 1.058813,
+      "maxTurnStepDeg": 0.190704,
+      "rootDriftMm": 0,
+      "maxLengthErrorMm": 0,
+      "reverseMatches": 769
+    },
+    "baked96": {
+      "crossings": 4,
+      "missedByTip": 4,
+      "keyCrossings": 0,
+      "minGapMm": -0.41583,
+      "minTipMm": 4.988063,
+      "maxTurnDeg": 7.028472,
+      "peakFrame": 22.3125,
+      "peakTravelMm": 143.926909,
+      "maxTipCorrectionMm": 31.327821,
+      "maxTipStepMm": 2.7675,
+      "maxTurnStepDeg": 0.620509,
+      "rootDriftMm": 0,
+      "maxLengthErrorMm": 0,
+      "reverseMatches": 769
+    }
+  },
+  "blockedRootRejected": true
+}

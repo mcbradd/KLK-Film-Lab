@@ -55,7 +55,7 @@ export const lessons = [
     why:['Part of the strand sinks through the shoulder. Turn sideways to see where it disappears.','The gold lock lifts away from the shoulder. Scrub to check for a pink contact marker.'],
     tip:'Correct the smallest area that fixes the contact. Raising all the hair can introduce new collisions elsewhere. Check the full width of a strand between poses.',
     test:'The rounded shoulder stands in for the collision surface. This authored bend illustrates a local correction. The earlier film test needed a local lift. The newer hair passed its shoulder checks without one.',
-    studies:['filament','hair','hairfit','quathair','subhair','strength','morph','decoded','nape','falloff','profile','perspective']
+    studies:['filament','hair','hairfit','quathair','subhair','strength','morph','decoded','nape','falloff','profile','perspective','hairfollow']
   },{
     id:'lens',title:'Lens choice',accent:'#ff9772',
     ask:'Zoom in on the gate. Watch where the mountain sits behind it as the edges of the shot fall away.',
@@ -63,7 +63,7 @@ export const lessons = [
     why:['The wide shot includes the edges of the island. The lens takes in a larger angle.','The gate fills more of the shot. The mountain stays lined up because the camera has not moved.'],
     tip:'A longer lens narrows the view from a fixed position. Move the camera instead and nearby objects shift against the background. Drag to try that second change.',
     test:'The miniature uses a 24 mm sensor height and an exaggerated zoom. The film experiment transfers a much smaller lens edit to specific frames.',
-    studies:['lens','edit','drag','orbit','blind','playback','framing','portrait','eyetrack','glance','eyetime','lids','eyeview','island','sight','fringe','seamblink','iris','blinkfit','midface','headcheck','hairmark','hairpose','haircap','hairfinal','jaw','chinfit','chinview','chinshape','chinproof','chinlight','throat','texseam','neckjoin','neckview','turn','travel','stability','skyfix','sustain','prime','preload','poster','midplay','stalls','delayed','offscreen','response','continuity','feedback','spark','later','fullprime','assembly','joinplay','joinview','gesture','tapstudy','touchfix','precision','touchqa','recovery','early','start']
+    studies:['lens','edit','drag','orbit','blind','playback','framing','portrait','eyetrack','glance','eyetime','lids','eyeview','island','sight','fringe','seamblink','iris','blinkfit','midface','headcheck','hairmark','hairpose','haircap','hairfinal','jaw','chinfit','chinview','chinshape','chinproof','chinlight','throat','texseam','neckjoin','neckview','neck-sanity','turn','travel','stability','skyfix','sustain','prime','preload','poster','midplay','stalls','delayed','offscreen','response','continuity','feedback','spark','later','fullprime','assembly','joinplay','joinview','gesture','tapstudy','touchfix','precision','touchqa','recovery','early','start']
   },{
     id:'ground',title:'Landing marks',accent:'#8fcbff',initial:1,
     ask:'The player jumped past a step. At frame 240, switch to visited steps only. Which footprint disappears?',
