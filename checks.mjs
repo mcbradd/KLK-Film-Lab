@@ -10,7 +10,7 @@ globalThis.fetch=async url=>{
 }
 assert.deepEqual(paths.flatMap(p=>p.ids).sort(),Object.keys(plots).sort())
 for(const group of paths)assert.ok(group.ids.includes(group.lead))
-const same=['framing','seat','sound09','threads','actor','decoded','prop','socket','morph','strength','filament','retry','spacing','layers','preference','hinge','subhair','mute','quathair','clearance','elbow','grip','studio','hair','hairfit','rig','blade','revision','mount','wings','gaze','ground','transport','clock','sync']
+const same=['rates','framing','seat','sound09','threads','actor','decoded','prop','socket','morph','strength','filament','retry','spacing','layers','preference','hinge','subhair','mute','quathair','clearance','elbow','grip','studio','hair','hairfit','rig','blade','revision','mount','wings','gaze','ground','transport','clock','sync']
 const cases={}
 for(const [id,plot] of Object.entries(plots)){
  const directory=new URL(id+'/',root)
@@ -105,8 +105,16 @@ assert.equal(cases.portrait.blade.blocked,6)
 assert.ok(cases.seat.maxTransform<1e-5)
 assert.equal(cases.seat.seat.missing.length+cases.seat.seat.unintended.length,0)
 assert.equal(cases.sound09.runs.filter(r=>r.blocked&&r.denied===1).length,2)
-assert.ok(!/[ÂÃâ�]/.test(fs.readFileSync(new URL('index.html',root),'utf8')))
+for(const name of ['index.html','appendix.html'])assert.ok(!/[ÂÃâ�]/.test(fs.readFileSync(new URL(name,root),'utf8')))
 assert.ok(cases.framing.mixed.marginMM>70&&cases.framing.held.marginMM>55)
 assert.equal(cases.portrait.offset.center.blocked,15)
 assert.equal(cases.portrait.offset.yaw30.blocked,0)
 assert.equal(cases.portrait.offset.counterexample.eyePixels,10)
+const recovery=cases.rates.runs.find(r=>r.variant==='review')
+assert.ok(recovery.resumed&&recovery.denied===1&&recovery.trackMatch)
+assert.deepEqual(recovery.rates.map(r=>r.rate),[.25,.5,1,1.5,2])
+assert.ok(recovery.rates.every(r=>r.matched&&r.rollback&&r.stopped&&r.replay&&r.endPlays===1&&r.pace95<2.5))
+const fitRows=json(new URL('framing/compare.json',root)).rows
+const coverage=g=>fitRows.filter(r=>r[1]===g).map(r=>[r[0],r[4],r[5]])
+for(const g of [0,.5])assert.deepEqual(coverage(1),coverage(g))
+assert.equal(coverage(1).filter(r=>r[2]<r[1]).length,29)

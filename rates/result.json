@@ -1,0 +1,382 @@
+{
+  "runs": [
+    {
+      "variant": "original",
+      "trackMatch": true,
+      "denied": 34,
+      "resumed": false,
+      "rates": [
+        {
+          "rate": 0.25,
+          "matched": true,
+          "medianMS": -40.42899999999995,
+          "peakMS": 62.655666668156584,
+          "pace95": 1.2048192771128674,
+          "rollback": true,
+          "stopped": true,
+          "endPlays": 1,
+          "replay": true
+        },
+        {
+          "rate": 0.5,
+          "matched": true,
+          "medianMS": -53.383666669644555,
+          "peakMS": 57.13200000149027,
+          "pace95": 1.2048192771184407,
+          "rollback": true,
+          "stopped": true,
+          "endPlays": 1,
+          "replay": true
+        },
+        {
+          "rate": 1,
+          "matched": true,
+          "medianMS": -56.56100000148939,
+          "peakMS": 63.71766666666634,
+          "pace95": 1.2048192771129118,
+          "rollback": true,
+          "stopped": true,
+          "endPlays": 1,
+          "replay": true
+        },
+        {
+          "rate": 1.5,
+          "matched": true,
+          "medianMS": -42.74066667113652,
+          "peakMS": 110.33066667113457,
+          "pace95": 1.1904761904914407,
+          "rollback": true,
+          "stopped": true,
+          "endPlays": 1,
+          "replay": true
+        },
+        {
+          "rate": 2,
+          "matched": true,
+          "medianMS": -43.83066667560964,
+          "peakMS": 121.18000000893926,
+          "pace95": 1.7857142857098385,
+          "rollback": true,
+          "stopped": true,
+          "endPlays": 1,
+          "replay": true
+        }
+      ]
+    },
+    {
+      "variant": "smooth",
+      "trackMatch": true,
+      "denied": 1,
+      "resumed": true,
+      "rates": [
+        {
+          "rate": 0.25,
+          "matched": true,
+          "medianMS": -3.340533333332729,
+          "peakMS": 37.21841666778181,
+          "pace95": 45.32934131737232,
+          "rollback": true,
+          "stopped": true,
+          "endPlays": 8,
+          "replay": true
+        },
+        {
+          "rate": 0.5,
+          "matched": true,
+          "medianMS": 6.448116382163693,
+          "peakMS": 29.236426666188642,
+          "pace95": 45.654761904761344,
+          "rollback": true,
+          "stopped": true,
+          "endPlays": 4,
+          "replay": true
+        },
+        {
+          "rate": 1,
+          "matched": true,
+          "medianMS": 15.320410552598918,
+          "peakMS": 92.38843850275025,
+          "pace95": 44.66867469880086,
+          "rollback": true,
+          "stopped": true,
+          "endPlays": 1,
+          "replay": true
+        },
+        {
+          "rate": 1.5,
+          "matched": true,
+          "medianMS": 21.875908528597996,
+          "peakMS": 60.09334186575099,
+          "pace95": 45.000000000005656,
+          "rollback": true,
+          "stopped": true,
+          "endPlays": 1,
+          "replay": true
+        },
+        {
+          "rate": 2,
+          "matched": true,
+          "medianMS": 27.480958672458478,
+          "peakMS": 80.3443013318068,
+          "pace95": 45.000000000006004,
+          "rollback": true,
+          "stopped": true,
+          "endPlays": 1,
+          "replay": true
+        }
+      ]
+    },
+    {
+      "variant": "timed",
+      "trackMatch": true,
+      "denied": 1,
+      "resumed": true,
+      "rates": [
+        {
+          "rate": 0.25,
+          "matched": true,
+          "medianMS": -6.793999999806229,
+          "peakMS": 46.36728333318363,
+          "pace95": 45.65868263472718,
+          "rollback": true,
+          "stopped": true,
+          "endPlays": 1,
+          "replay": true
+        },
+        {
+          "rate": 0.5,
+          "matched": true,
+          "medianMS": 6.28208489575055,
+          "peakMS": 28.177426668155814,
+          "pace95": 45.32934131737083,
+          "rollback": true,
+          "stopped": true,
+          "endPlays": 1,
+          "replay": true
+        },
+        {
+          "rate": 1,
+          "matched": true,
+          "medianMS": 14.574847667946145,
+          "peakMS": 111.77332323916644,
+          "pace95": 44.999999999999964,
+          "rollback": true,
+          "stopped": true,
+          "endPlays": 1,
+          "replay": true
+        },
+        {
+          "rate": 1.5,
+          "matched": true,
+          "medianMS": 21.240469642222983,
+          "peakMS": 60.831989065622594,
+          "pace95": 45.000000000002636,
+          "rollback": true,
+          "stopped": true,
+          "endPlays": 1,
+          "replay": true
+        },
+        {
+          "rate": 2,
+          "matched": true,
+          "medianMS": 28.731520749948558,
+          "peakMS": 72.96412799704419,
+          "pace95": 45.000000000012086,
+          "rollback": true,
+          "stopped": true,
+          "endPlays": 1,
+          "replay": true
+        }
+      ]
+    },
+    {
+      "variant": "damped",
+      "trackMatch": true,
+      "denied": 1,
+      "resumed": true,
+      "rates": [
+        {
+          "rate": 0.25,
+          "matched": true,
+          "medianMS": -31.208853332610772,
+          "peakMS": 55.304666665921154,
+          "pace95": 9.101796407179496,
+          "rollback": true,
+          "stopped": true,
+          "endPlays": 1,
+          "replay": true
+        },
+        {
+          "rate": 0.5,
+          "matched": true,
+          "medianMS": -31.477999997332805,
+          "peakMS": 48.164999997332785,
+          "pace95": 9.095238095249059,
+          "rollback": true,
+          "stopped": true,
+          "endPlays": 1,
+          "replay": true
+        },
+        {
+          "rate": 1,
+          "matched": true,
+          "medianMS": -21.194557840527928,
+          "peakMS": 56.58724745978372,
+          "pace95": 9.095238095232027,
+          "rollback": true,
+          "stopped": true,
+          "endPlays": 1,
+          "replay": true
+        },
+        {
+          "rate": 1.5,
+          "matched": true,
+          "medianMS": -37.86940892798168,
+          "peakMS": 81.43053346322083,
+          "pace95": 8.550898203606838,
+          "rollback": true,
+          "stopped": true,
+          "endPlays": 1,
+          "replay": true
+        },
+        {
+          "rate": 2,
+          "matched": true,
+          "medianMS": -51.44011999882328,
+          "peakMS": 115.00759824370465,
+          "pace95": 9.09523809523356,
+          "rollback": true,
+          "stopped": true,
+          "endPlays": 1,
+          "replay": true
+        }
+      ]
+    },
+    {
+      "variant": "settled",
+      "trackMatch": true,
+      "denied": 1,
+      "resumed": true,
+      "rates": [
+        {
+          "rate": 0.25,
+          "matched": true,
+          "medianMS": -28.619486400000184,
+          "peakMS": 50.19224000058031,
+          "pace95": 55.5357142857114,
+          "rollback": true,
+          "stopped": true,
+          "endPlays": 1,
+          "replay": true
+        },
+        {
+          "rate": 0.5,
+          "matched": true,
+          "medianMS": -31.93555034293491,
+          "peakMS": 33.44319093372139,
+          "pace95": 50.29940119760662,
+          "rollback": true,
+          "stopped": true,
+          "endPlays": 1,
+          "replay": true
+        },
+        {
+          "rate": 1,
+          "matched": true,
+          "medianMS": -30.161420554839058,
+          "peakMS": 55.91367994863994,
+          "pace95": 46.0285869275463,
+          "rollback": true,
+          "stopped": true,
+          "endPlays": 1,
+          "replay": true
+        },
+        {
+          "rate": 1.5,
+          "matched": true,
+          "medianMS": -59.36779803643732,
+          "peakMS": 75.78252993255407,
+          "pace95": 41.84461583323756,
+          "rollback": true,
+          "stopped": true,
+          "endPlays": 1,
+          "replay": true
+        },
+        {
+          "rate": 2,
+          "matched": true,
+          "medianMS": -69.4105483410198,
+          "peakMS": 94.03711557127758,
+          "pace95": 46.4155916133811,
+          "rollback": true,
+          "stopped": true,
+          "endPlays": 1,
+          "replay": true
+        }
+      ]
+    },
+    {
+      "variant": "review",
+      "trackMatch": true,
+      "denied": 1,
+      "resumed": true,
+      "rates": [
+        {
+          "rate": 0.25,
+          "matched": true,
+          "medianMS": -37.12166666667027,
+          "peakMS": 64.79866666554824,
+          "pace95": 1.8181818181741916,
+          "rollback": true,
+          "stopped": true,
+          "endPlays": 1,
+          "replay": true
+        },
+        {
+          "rate": 0.5,
+          "matched": true,
+          "medianMS": -50.77166666442956,
+          "peakMS": 53.12066666368498,
+          "pace95": 2.4242424242405747,
+          "rollback": true,
+          "stopped": true,
+          "endPlays": 1,
+          "replay": true
+        },
+        {
+          "rate": 1,
+          "matched": true,
+          "medianMS": -57.63549999552969,
+          "peakMS": 62.37366666666855,
+          "pace95": 1.7857142857098385,
+          "rollback": true,
+          "stopped": true,
+          "endPlays": 1,
+          "replay": true
+        },
+        {
+          "rate": 1.5,
+          "matched": true,
+          "medianMS": -58.295166665549125,
+          "peakMS": 113.27066666442943,
+          "pace95": 1.7857142857099717,
+          "rollback": true,
+          "stopped": true,
+          "endPlays": 1,
+          "replay": true
+        },
+        {
+          "rate": 2,
+          "matched": true,
+          "medianMS": -45.448833325882845,
+          "peakMS": 121.41599999105784,
+          "pace95": 1.2121212121150027,
+          "rollback": true,
+          "stopped": true,
+          "endPlays": 1,
+          "replay": true
+        }
+      ]
+    }
+  ]
+}

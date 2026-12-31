@@ -1,0 +1,14 @@
+{
+  "title": "Effects recovery at five playback speeds",
+  "question": "Can the viewer recover from autoplay denial and finish playback without repeated requests or uneven movement?",
+  "method": "Use build_review.py from DCC to make the stamped r09 copy, then run rates.py original smooth timed damped settled review. Chrome 159 on an RTX 4090 ran with muted output and a fresh profile per condition. Select each speed from 0.25× through 2×. Start near frame 145, seek back to 95, finish near 356 and replay. In a separate blocked run, pause with Space, press M and resume with Space. Estimate clock offset from media.currentTime minus player frame divided by 24. Measure absolute pace error against animation callback intervals under 50 ms within each uninterrupted phase, excluding end seeks.",
+  "finding": "The review copy recovered after one denial. The original rejected 34 requests and stayed muted after the same input. Every speed passed rollback, end and replay. The first gradual correction made eight play requests near the end at 0.25× and four at 0.5×. The end guard reduced both to one. Damping improved peak offset at all five rates but raised the 95th percentile pace error to about 9 percent. The review retains the original frame clock and records 1.2 to 2.4 percent pace error. Median track lag remains 37 to 58 ms.",
+  "limitation": "One local run per condition. Playback state estimates alignment without measuring speaker output. The original test used a temporary copy with Windows line endings. The review ran from the stamped file. The short end seeks do not exercise a complete film at each speed.",
+  "next": "Keep the retry and end guards. Check the remaining offset with a physical audio and display capture before changing the timeline.",
+  "sources": [
+    {"title":"Recovery copy builder","url":"./rates/build_review.py","note":"Pins the original file and adds a review stamp plus audio guards."},
+    {"title":"Speed and retry harness","url":"./rates/rates.py","note":"Tests the original, four clock adjustments and the stamped recovery copy."},
+    {"title":"Playback observations","url":"./rates/trace.json","note":"Rows contain phase, callback time, frame, player rate, media rate, media seconds, playing, paused, seeking and muted states."},
+    {"title":"Comparison","url":"./rates/test.mjs","note":"Checks rollback, end, replay and blocked recovery and measures clock and pace errors."}
+  ]
+}

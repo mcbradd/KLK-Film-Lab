@@ -2,18 +2,18 @@ import {lessons} from './lessons.js'
 import {paths} from './paths.js'
 import {plot} from './plots.js'
 const $=s=>document.querySelector(s)
-const studies={playback:'Film capture',rig:'Film data',contact:'Simulation',cloth:'Simulation',trails:'Geometry',sync:'Simulation',transport:'Browser trace',orbit:'Film capture',gaze:'Film data',wings:'Film data',strip:'Simulation',texture:'Film data',webp:'Browser trace',cache:'Simulation',ground:'Simulation',grip:'Film data',elbow:'Film data',clock:'Browser trace',tubes:'GPU capture',hair:'Film data',blade:'Film data',wind:'Browser trace · 07',revision:'Film data · 06 vs 07',mount:'Film data · 07',hairfit:'Film data',studio:'MCP retrieval',drag:'Browser trace · 07',contrast:'Browser trace · 07',rim:'Browser trace · 07',edit:'Blender · 07',lens:'Browser trace · 07',clearance:'Film data · 07',delivery:'Browser trace · 07',quathair:'Film data · 07',turnlight:'Browser trace · 07',subhair:'Film data · 07',mute:'Browser trace · 07',combined:'Browser trace · 07',hinge:'Film data · 07',edge:'Browser trace · 07',layers:'Film data · 07',preference:'Browser trace · 07',sweep:'Browser trace · 07',spacing:'Film data · 08',take:'Browser + Blender · 08',retry:'Browser trace · 08',filament:'Blender · 08',fraction:'Browser + Blender · 08',strength:'Blender · 08',refit:'Tripo + Blender · 08',morph:'Three.js · 08',socket:'Film data · 08',modules:'Chrome + Blender · 09',carrier:'Browser trace · 09',prop:'Three.js + Blender · 09',actor:'Film data · 09',decoded:'Blender + glTF · 09',threads:'GPU capture · 09',framing:'Camera + Chrome · 09',seat:'Film data · 09',portrait:'Browser trace · 09',sound09:'Browser trace · 09'}
+const studies={rates:'Browser trace · 09',playback:'Film capture',rig:'Film data',contact:'Simulation',cloth:'Simulation',trails:'Geometry',sync:'Simulation',transport:'Browser trace',orbit:'Film capture',gaze:'Film data',wings:'Film data',strip:'Simulation',texture:'Film data',webp:'Browser trace',cache:'Simulation',ground:'Simulation',grip:'Film data',elbow:'Film data',clock:'Browser trace',tubes:'GPU capture',hair:'Film data',blade:'Film data',wind:'Browser trace · 07',revision:'Film data · 06 vs 07',mount:'Film data · 07',hairfit:'Film data',studio:'MCP retrieval',drag:'Browser trace · 07',contrast:'Browser trace · 07',rim:'Browser trace · 07',edit:'Blender · 07',lens:'Browser trace · 07',clearance:'Film data · 07',delivery:'Browser trace · 07',quathair:'Film data · 07',turnlight:'Browser trace · 07',subhair:'Film data · 07',mute:'Browser trace · 07',combined:'Browser trace · 07',hinge:'Film data · 07',edge:'Browser trace · 07',layers:'Film data · 07',preference:'Browser trace · 07',sweep:'Browser trace · 07',spacing:'Film data · 08',take:'Browser + Blender · 08',retry:'Browser trace · 08',filament:'Blender · 08',fraction:'Browser + Blender · 08',strength:'Blender · 08',refit:'Tripo + Blender · 08',morph:'Three.js · 08',socket:'Film data · 08',modules:'Chrome + Blender · 09',carrier:'Browser trace · 09',prop:'Three.js + Blender · 09',actor:'Film data · 09',decoded:'Blender + glTF · 09',threads:'GPU capture · 09',framing:'Camera + Chrome · 09',seat:'Film data · 09',portrait:'Browser trace · 09',sound09:'Browser trace · 09'}
 const load=async url=>{const r=await fetch(url);if(!r.ok)throw Error(url);return r.json()}
 const entries=await Promise.allSettled(Object.keys(studies).map(async id=>({id,...await load(id+'/study.json')})))
 const all=entries.filter(e=>e.status==='fulfilled').map(e=>e.value)
 if(all.length!==entries.length)add($('aside'),'p','Some studies could not load. Reload to try again.')
-const seek=$('#seek'),c=$('canvas'),ctx=c.getContext('2d'),wind=$('#wind')
+const seek=$('#seek'),c=$('canvas'),ctx=c.getContext('2d')
 const {rows}=await load('framing/compare.json')
-const series=new Map([0,.5,1].map(g=>[g,rows.filter(r=>r[1]===g)]))
+const data=rows.filter(r=>r[1]===1)
 function draw(){
  const w=c.clientWidth,h=c.clientHeight,f=+seek.value
  c.width=w*2;c.height=h*2;ctx.scale(2,2)
- const data=series.get(+wind.value),at=data[Math.round(f*4)]
+ const at=data[Math.round(f*4)]
  const x=i=>28+i*(w-32)/1440,y=v=>h-6-(v-30)*(h-14)/60
  ctx.font='10px monospace'
  for(const v of [40,60,80]){
@@ -30,7 +30,7 @@ function draw(){
  $('#count').innerHTML='Original '+at[4].toFixed(1)+'% &nbsp; <em>Closer '+at[5].toFixed(1)+'%</em>'
 }
 function point(e){seek.value=(e.clientX-c.getBoundingClientRect().left-28)*360/(c.clientWidth-32);draw()}
-seek.oninput=wind.onchange=window.onresize=draw
+seek.oninput=window.onresize=draw
 c.onpointerdown=e=>{c.setPointerCapture(e.pointerId);point(e)}
 c.onpointermove=e=>{if(e.pointerType==='mouse'||c.hasPointerCapture(e.pointerId))point(e)}
 draw()

@@ -17,6 +17,11 @@
       "note": "The observer changes materials only on a disposable copy and restores the original render state."
     },
     {
+      "url": "./portrait/offset.json",
+      "title": "Portrait visibility measurements",
+      "note": "Both views sampled across frames 26–38 and a separate check at frame 12.25."
+    },
+    {
       "url": "./portrait/offset.py",
       "title": "Fixed-angle comparison",
       "note": "The independent depth pass preserves the viewer pose, blade and camera. The trace stores counts only."

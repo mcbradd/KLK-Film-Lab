@@ -27,7 +27,7 @@ The bundled Three.js 0.188.0 renderer uses the [MIT license](vendor/LICENSE). It
 ## Research archive
 
 
-The opening plot compares two full-body cameras over the revision 09 shot. Scrub to inspect the height of the combined looks and active props at a chosen wind strength.
+The opening plot in the appendix compares two full-body cameras over the revision 09 shot. Scrub to inspect the height of the combined looks and active props across three wind strengths.
 
 Choose a department in the search panel to move through related studies in test order. Open Recommendations by department for the current advice and the experiment behind it.
 
@@ -35,7 +35,7 @@ Choose a department in the search panel to move through related studies in test 
 
 Serve the checkout with `python -m http.server 8105 --bind 127.0.0.1` and open [the local lab](http://127.0.0.1:8105/). The browser runs each module in a worker. Run test computes a simulation on this device. Analyze data reuses captured traces or derived samples. Recorded data opens the baseline. CPU microbenchmarks, browser callback intervals and GPU timer queries measure different things.
 
-To repeat a film capture, use the matching standalone 06 viewer with SHA-256 `a64607ad457fe4eada6966e177760885f6cc85e5c562a52e72448b29168154e6`. The capture scripts use Python Playwright and Chrome. The lab distributes measurements and original experiments. Re-extracting the film inputs requires the corresponding local source package. Run capture scripts in a separate working copy to preserve the baselines.
+Revision 09 captures use `Senketsu-09.html` with SHA-256 `53543e8cf5484e31cb74a33ddc7596b513657af7cf9cf9ce14107d0e5b38794a`. For revision 06, use the standalone 06 viewer with SHA-256 `a64607ad457fe4eada6966e177760885f6cc85e5c562a52e72448b29168154e6`. The capture scripts use Python Playwright and Chrome. The lab distributes measurements and original experiments. Re-extracting the film inputs requires the corresponding local source package. Run capture scripts in a separate working copy to preserve the baselines.
 
 ## Research paths
 
