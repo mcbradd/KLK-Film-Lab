@@ -1,4 +1,8 @@
 export const plots={
+ rim:d=>['Weak wing samples · frame 170 · 180°',[['Original',d.rows[0].wing.original],['Rim',d.rows[0].wing.rim]]],
+ edit:d=>['Changed frames before transfer',[['Blender',d.changedFrames],['Browser',d.webChangedFrames]]],
+ lens:d=>['Changed camera frames',d.samples.map(r=>[(r.edited?'Trial ':'Base ')+r.yaw+'°',r.fov.filter(v=>Math.abs(v-28)>1e-5).length])],
+ clearance:d=>['Samples with touching cuff pairs',['authored','hold','release'].map(k=>[k,d[k].cuffPairs.filter(n=>n>0).length])],
  drag:d=>['Captured pointer moves',d.runs.map(r=>[r.input,r.passes.flatMap(p=>p.moves).filter(m=>m[5]).length])],
  contrast:d=>['Weakest views · low-contrast edges with effects (%)',d.rows.map(r=>['F'+r.frame+' / '+r.yaw+'°',100*r.on.weak/r.on.samples]).sort((a,b)=>b[1]-a[1]).slice(0,5)],
  revision:d=>['Opening gap at frame 1 · mm',['r06','r07'].map(k=>[k,d[k].gapMm[1]])],

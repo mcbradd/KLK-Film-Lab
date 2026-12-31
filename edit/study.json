@@ -1,0 +1,25 @@
+{
+  "title": "A one-millimeter lens edit in shot 07",
+  "question": "Does a brief focal length change survive reopening the Blender scene, and where does the web player get its camera angle?",
+  "method": "In Blender 5.2.0 LTS, key the temporary copy at frames 169, 181 and 193. Add 1 mm at the middle key and return to the original lens at both ends. Save, reopen and compare all 361 evaluated frames with the untouched master. Match the full encoded motion file inside the HTML and trace the camera assignment in film.js.",
+  "finding": "The edit survived reopening. Only Blender frames 170 through 192 changed, corresponding to player frames 169 through 191. At Blender frame 181 the lens went from 48.129 to 49.129 mm and vertical field of view narrowed from 28° to 27.452°. The embedded motion file supplies 28° on every frame. A Blender lens edit alone leaves the web camera unchanged.",
+  "limitation": "The browser recomputes the comparison from saved measurements. The study checks whole frames and the existing player inputs. It does not rebuild the player or render the shot.",
+  "next": "For a matching web revision, put the sampled vertical angles into the motion track, rebuild the player and compare the directed camera at player frames 168, 180 and 192.",
+  "sources": [
+    {
+      "title": "Blender measurement script",
+      "url": "./edit/measure.py",
+      "note": "The master matches the archived blend by SHA-256. The camera path uses performance/motion.json and film.js."
+    },
+    {
+      "title": "Shot 07 camera samples",
+      "url": "./edit/result.json",
+      "note": "Includes SHA-256 hashes for the source and standalone player, plus the lens and field of view samples."
+    },
+    {
+      "title": "Browser comparison",
+      "url": "./edit/test.mjs",
+      "note": "Recomputes the frame counts and peak angle from the saved data."
+    }
+  ]
+}

@@ -22,3 +22,5 @@ X search leads include creator demonstrations, which have separate source and li
 Revision 07 captures use standalone SHA-256 `c7d813567700e48f5ba502e6399a9487f6c8ec4b27846a06ed1a2ed8f0954aef`. Check the [manual orbit](https://mcbradd.github.io/KLK-Film-Lab/#drag) and [moving blade](https://mcbradd.github.io/KLK-Film-Lab/#mount) before carrying over earlier findings.
 
 Run `python verify.py https://mcbradd.github.io/KLK-Film-Lab/` in this checkout with Python Playwright and Chrome to compare the deployed catalog with the local studies, run each worker and exercise the trail demo and phone layout.
+
+Run `node checks.mjs` with Node 24 to execute the study modules, check local source links and chart inputs, and compare deterministic results. Captured timing data stays tied to its recorded build. For a camera revision follow [the edit experiment](https://mcbradd.github.io/KLK-Film-Lab/#edit) and [the tested transfer](https://mcbradd.github.io/KLK-Film-Lab/#lens).

@@ -1,0 +1,15 @@
+{
+  "title": "Thumb contact and cuff clearance in the r07 opening",
+  "question": "Does closing the thumb gap produce a surface crossing during the first four frames?",
+  "method": "Skin the Start mesh from the verified r07 Lead.glb at 17 quarter-frame samples from 0 to 4. Use the grip study's thumb vertex 2864 and barycentric point on cuff triangle 5249, 2213, 2210. Compare the authored pose, rigid translation of the right hand to close the gap, and a release with linearly interpolated weights of 100%, 100%, 75%, 25% and zero. Test 690 right-hand triangles against 147 left forearm and 951 left-hand triangles selected by dominant weights at all three vertices. Reject disjoint bounding boxes, then project candidate triangles onto separating axes. Count boundary contacts and interior crossings separately with a tolerance of 0.00000001 mm.",
+  "finding": "The authored hand had no intersecting pairs. Its marker gap grew from 1.48 to 50.78 mm. The rigid hold produced four touching cuff pairs at every sample and zero interior crossings. The release produced those four contacts through frame 1 and none from 1.25 onward. No trial touched the left hand. Keep the authored clearance for the immediate pull. A brief hold remains possible if the timing calls for it.",
+  "limitation": "The test translates the skinned hand with its authored orientation. A rig solve could change the wrist seam and forearm. Mixed-region faces, accessories and moments between samples are outside the test. The browser uses derived triangle candidates from the archive.",
+  "next": "If a hold is desired, test the solved arm and wrist seam from the side before changing the opening.",
+  "sources": [
+    {
+      "title": "Khronos glTF 2.0 skinning",
+      "url": "https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html#skins",
+      "note": "Joint transforms and inverse bind matrices for the r07 archive."
+    }
+  ]
+}

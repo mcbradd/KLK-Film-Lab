@@ -1,0 +1,13 @@
+{
+  "title": "Rear wing light at the turn",
+  "question": "Can a wing-only highlight separate the feathers from the red sky without competing with the hand sparks?",
+  "method": "Patch a temporary 07 viewer with a warm highlight that increases at grazing angles and fades toward the front. Capture frames 169–171 at six yaw offsets in Chrome at 960 × 540. Reuse the contrast study’s three-pixel samples and cutoff of 20 luma levels. Identify wing samples by hiding individual wing meshes with effects off. Compare both renders with effects on and repeat the original setting.",
+  "finding": "At frame 170 and 180° yaw, weak wing samples fell from 654 to 219 of 905 (72.3% to 24.2%). Across the whole silhouette the share fell from 42.1% to 28.4%. All nine rear and diagonal views improved. Front and side counts held steady. The rear feathers read more clearly and the hand sparks stayed distinct. At 135° the broader light made the feathers look noticeably pinker.",
+  "limitation": "The unpatched rear control matched exactly. Repeat captures differed by up to 186 pixels and up to 102 pixels changed outside the estimated wing mask. Hiding meshes can also change shadows. The three held poses cannot establish how the light reads during a continuous turn.",
+  "next": "Reduce the highlight at diagonal angles and inspect the moving camera for a visible shift in feather color.",
+  "sources": [
+    {"title":"Temporary viewer and controls","url":"./rim/capture.py","note":"Supply the local standalone 07 HTML. The optional review flag prints paired images for local inspection."},
+    {"title":"Contour counts","url":"./rim/result.json","note":"Each row includes full and wing counts plus changed pixels outside the mask and differences on repeat."},
+    {"title":"Previous stage comparison","url":"./contrast/result.json","note":"Baseline contrast with stage effects on and off."}
+  ]
+}

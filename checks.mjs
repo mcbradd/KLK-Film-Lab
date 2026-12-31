@@ -1,0 +1,39 @@
+import fs from 'node:fs'
+import assert from 'node:assert/strict'
+import {plots} from './plots.js'
+const root=new URL('./',import.meta.url)
+const json=url=>JSON.parse(fs.readFileSync(url,'utf8'))
+globalThis.fetch=async url=>{
+ assert.ok(url.href.startsWith(root.href))
+ return {ok:true,json:async()=>json(url)}
+}
+const same=['clearance','elbow','grip','studio','hair','hairfit','rig','blade','revision','mount','wings','gaze','ground','transport','clock','sync']
+const cases={}
+for(const [id,plot] of Object.entries(plots)){
+ const directory=new URL(id+'/',root)
+ const study=json(new URL('study.json',directory))
+ for(const key of ['title','question','method','finding','limitation','next'])assert.ok(study[key]?.trim(),id+' '+key)
+ for(const ref of study.sources){
+  assert.ok(ref.title&&ref.note&&ref.url)
+  if(ref.url.startsWith('./'))assert.ok(fs.existsSync(new URL(ref.url,root)),ref.url)
+  else assert.ok(ref.url.startsWith('https://'),ref.url)
+ }
+ const raw=json(new URL('result.json',directory))
+ const [title,values]=plot(raw)
+ assert.ok(title&&values.length&&values.every(([label,v])=>label&&Number.isFinite(v)&&v>=0),id)
+ const {run}=await import(new URL('test.mjs',directory))
+ const actual=JSON.parse(JSON.stringify(await run()))
+ if(same.includes(id))assert.deepEqual(actual,raw,id+' baseline')
+ cases[id]=actual
+}
+assert.ok(cases.orbit.transport.retainedYaw&&cases.orbit.transport.resumed)
+assert.equal(cases.wind.channels.restored.peakChannelDelta,0)
+assert.equal(cases.contrast.improved,23)
+assert.equal(cases.webp.savedBytes,6129644)
+assert.equal(cases.tubes.passes.length,4)
+assert.equal(cases.lens.filter(row=>row.changed===23).length,2)
+assert.equal(cases.cloth.results.swept.thin.missed,0)
+assert.equal(cases.strip.results[1].framesOver,0)
+assert.equal(cases.cache.resumeErrorMm,0)
+assert.equal(cases.trails.tube8.maxOrbitDriftMm,0)
+console.log(Object.keys(cases).length,'studies executed,',same.length,'complete JSON comparisons')
