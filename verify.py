@@ -7,7 +7,7 @@ with sync_playwright() as p:
  issues=[]
  page.on('pageerror',lambda e:issues.append(str(e)))
  page.on('response',lambda r:issues.append(str(r.status)+r.url) if r.status>=400 else None)
- r=page.goto(sys.argv[1],wait_until='networkidle')
+ r=page.goto(sys.argv[1].rstrip('/')+'/appendix.html',wait_until='networkidle')
  print(r.status,page.title(),flush=True)
  page.wait_for_selector('nav a',timeout=8000)
  page.screenshot(path='desktop-lab.png')

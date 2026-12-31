@@ -1,0 +1,57 @@
+body{--red:#ffb47b;--rule:1px solid #ffffff20;background:#0c101c;color:#f8f7f4;font:16px/1.55 Figtree,system-ui,sans-serif;color-scheme:dark}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+a:hover{color:var(--red)}
+main{width:min(1250px,91%)}
+small,header,button,input,footer,.label,#recent b{font:570 15px/1.4 Figtree,system-ui,sans-serif;letter-spacing:0;text-transform:none}
+header{min-height:76px;flex-wrap:wrap}
+header a{color:var(--red);font-size:16px}
+.brand{display:flex;gap:10px;align-items:center;color:#f8f7f4;font-size:22px;letter-spacing:-.03em;font-weight:730}
+h1{font-size:clamp(42px,4.9vw,70px);font-weight:670;letter-spacing:-.04em;line-height:1.03}
+h2{font-size:clamp(31px,3vw,45px);letter-spacing:-.031em;font-weight:650;line-height:1.09}
+p,#refs p,.intro p{color:#c1cbe0}
+.label,#status{color:#b3bdd2}
+figure,#plot:not(:empty),pre,input,#area{background:#151d2f;border-radius:12px;color:#e2e7f0}
+figure canvas{height:125px}
+#area,input[type=search]{height:48px}
+input[type=search]::placeholder{color:#b3bdd2}
+figure small,#plot small,footer,nav small{color:#b3bdd2}
+#recent a,#routes a{color:#ffcc9e}
+#library{grid-template-columns:minmax(265px,30%) minmax(0,1fr);gap:5%}
+nav{scrollbar-width:thin;scrollbar-color:#586781 #131927}
+nav a{line-height:1.3;font-weight:550;padding:13px 10px}
+nav a[aria-current]{background:#302632;color:var(--red)}
+summary{font-size:18px;font-weight:610;min-height:38px}
+article{scroll-margin-top:28px}
+article .answer{font-size:18px;line-height:1.55;padding:0;border:0;color:#f2f4fb}
+article .line{gap:22px}
+button{border-radius:10px;color:#15182a;font-size:16px;font-weight:680}
+button:disabled{opacity:.68}
+#plot>div{font:15px/1.3 Figtree,system-ui,sans-serif;grid-template-columns:31% 1fr auto;overflow-wrap:anywhere}
+#plot>div>div{background:#31405d}
+#plot i{border-radius:3px}
+#related a{color:#ffd2b0}
+#refs p{font-size:15px}
+.example:not([hidden]){display:inline-flex;align-items:center;gap:12px;margin:2px 0 14px;color:var(--red);font-weight:630}
+.example img{width:80px;height:48px;object-fit:contain;background:#23304a;border-radius:7px}
+pre{padding:18px;font-size:14px}
+@media(max-width:740px){
+ header{gap:8px;padding:14px 0}
+ .brand{font-size:18px;gap:6px}
+ .brand img{width:30px}
+ header a{font-size:14px}
+ #library{grid-template-columns:minmax(0,1fr);gap:32px}
+ section{padding:26px 0}
+ .intro{grid-template-columns:minmax(0,1fr)}
+ .intro p{font-size:17px;margin-top:13px}
+ #recent{gap:12px 17px}
+ #recent b{width:100%}
+ .line small,.line b{font-size:13px}
+ .line{gap:8px}
+ figure canvas{height:80px}
+ #plot>div{font-size:14px;gap:9px;grid-template-columns:38% minmax(0,1fr) auto}
+ #plot:not(:empty){padding:12px}
+ #road summary{font-size:16px}
+ article .answer{font-size:17px}
+ article .line{gap:12px}
+}
+@media(max-width:365px){.brand{font-size:16px}header a{font-size:13px}.brand img{width:23px}}

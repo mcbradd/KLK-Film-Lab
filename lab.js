@@ -1,3 +1,4 @@
+import {lessons} from './lessons.js'
 import {paths} from './paths.js'
 import {plot} from './plots.js'
 const $=s=>document.querySelector(s)
@@ -16,7 +17,7 @@ function draw(){
  const max=Math.max(...rows.map(r=>r[3]))
  for(let i=0;i<=360;i+=2){
   const x=i*(w-2)/360,y=h-at(i)[3]/max*(h-8)
-  ctx.fillStyle=i<=f?'#ff583f':'#605453';ctx.fillRect(x,y,Math.max(1,w/180-0.65),h-y)
+  ctx.fillStyle=i<=f?'#ffb47b':'#46536c';ctx.fillRect(x,y,Math.max(1,w/180-0.65),h-y)
  }
  ctx.fillStyle='#fff';ctx.fillRect(f*(w-2)/360,0,2,h)
  $('#count').textContent=at(f)[3].toLocaleString('en-US')
@@ -74,6 +75,16 @@ function show(){
  if(position+1<siblings.length)linkTo(related,siblings[position+1],'→ ')
  $('.label').textContent=studies[s.id]+' / study '+String(all.indexOf(s)+1).padStart(2,'0')
  $('h2').textContent=s.title;$('#question').textContent=s.question;$('.answer').textContent=s.finding
+ const lesson=lessons.find(item=>item.studies.includes(s.id))
+ const example=$('.example')
+ example.hidden=!lesson
+ if(lesson){
+  example.href='./#play/'+lesson.id
+  example.replaceChildren()
+  const image=add(example,'img','')
+  image.src='stills/'+lesson.id+'.webp';image.alt=''
+  add(example,'span','Try '+lesson.title.toLowerCase()+' in 3D')
+ }
  $('#data').href=s.id+'/result.json';$('#code').href='https://github.com/mcbradd/KLK-Film-Lab/tree/main/'+s.id
  $('#demo').hidden=!['tubes','socket'].includes(s.id)
  $('#demo').href=s.id==='socket'?'./mechanism/':'./tubes/'
@@ -81,7 +92,7 @@ function show(){
  const body=$('#body'),refs=$('#refs');body.replaceChildren();refs.replaceChildren()
  for(const [key,title] of Object.entries({method:'Experiment',limitation:'Limits',next:'Next test'})){add(body,'h3',title);add(body,'p',s[key])}
  for(const x of s.sources){const p=add(refs,'p','');add(p,'a',x.title+' ↗').href=x.url;p.append(' '+x.note)}
- const btn=$('button'),out=$('pre');out.hidden=true;btn.disabled=false;btn.textContent=['Simulation','Geometry'].includes(studies[s.id])?'Run test':'Analyze data'
+ const btn=$('article button'),out=$('pre');out.hidden=true;btn.disabled=false;btn.textContent=['Simulation','Geometry'].includes(studies[s.id])?'Run test':'Analyze data'
  btn.onclick=async()=>{
  btn.disabled=true;out.hidden=false;out.textContent='Running…'
  const worker=task=new Worker('runner.js',{type:'module'})
@@ -95,4 +106,12 @@ $('#recent').onclick=e=>{
  setTimeout(()=>$('#study').scrollIntoView(),50)
 }
 $('#q').oninput=nav;window.onhashchange=show;show()
+if(byId.has(location.hash.slice(1)))requestAnimationFrame(()=>{
+ $('#study').scrollIntoView()
+ const entry=$('nav a[aria-current]')
+ if(entry)$('nav').scrollTop=entry.offsetTop-$('nav').offsetTop
+})
+const from=new URLSearchParams(location.search).get('from')
+if(lessons.some(l=>l.id===from))$('#return').href='./#play/'+from
+
 $('#road').onclick=e=>{if(e.target.closest('a'))requestAnimationFrame(()=>{$('#road').open=false;$('#study').scrollIntoView()})}

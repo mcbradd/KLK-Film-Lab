@@ -1,8 +1,31 @@
 # KLK Film Lab
 
-[Open the live lab](https://mcbradd.github.io/KLK-Film-Lab/) · [Inspect the wing mount](https://mcbradd.github.io/KLK-Film-Lab/mechanism/) · [Orbit the trail prototype](https://mcbradd.github.io/KLK-Film-Lab/tubes/)
+[Play with the 3D scenes](https://mcbradd.github.io/KLK-Film-Lab/) · [Search the research appendix](https://mcbradd.github.io/KLK-Film-Lab/appendix.html) · [Inspect the measured mount](https://mcbradd.github.io/KLK-Film-Lab/mechanism/) · [Orbit the original trail prototype](https://mcbradd.github.io/KLK-Film-Lab/tubes/)
 
-Investigate a 361-frame, 24 fps WebGL transformation shot with three looks and a freely moving camera. Each study includes a decision, its limitations, a next test and links to evidence. The film master is unchanged. Production approval remains open.
+Turn the mechanical wings and switch off the copper light. Restore the edges with the slider, then try a different angle. Nine interactive examples cover light, motion, contact, cameras and effects. Drag horizontally or focus the model and use the arrow keys. Space plays or pauses. Home restores the view. Each example starts paused and includes a pair of still comparisons if WebGL 2 is unavailable.
+
+The playground uses original illustrations built in real-time 3D. The film measurements, worker tools, sources and caveats live in the appendix. Earlier study links still open the relevant record. The film master is unchanged. Production approval remains open.
+
+### Design and development
+
+Read the [master plan](plan/03.md), [blind review record](plan/reviews.md), [delivery plan](plan/delivery.md) and [selection record](plan/catalog.md). Editable geometry lives in `scenes/`. Each lesson defines its own camera and updates from normalized time. `studio.js` provides shared lighting and rendering. The scene starts from `lessons.js` and `play.js`.
+
+Serve from the repository root with `python -m http.server 8237 --bind 127.0.0.1`. Run the following against the local URL, then repeat the three browser checks against Pages. Use Node 24, Python with Playwright and Pillow, and installed Chrome.
+
+```sh
+node checks.mjs
+node tests/geometry.mjs
+python tests/browser.py http://127.0.0.1:8237/
+python verify.py http://127.0.0.1:8237/
+python tests/playground.py http://127.0.0.1:8237/ --out proof/local
+```
+
+After a visual edit, run `python capture.py http://127.0.0.1:8237/` to regenerate the fallback images from the actual renderer. Inspect both comparisons and the opening pose before publishing. GitHub Pages serves the root of main. Compare the public files with the committed sources and retest the deployed URL.
+
+The bundled Three.js 0.188.0 renderer uses the [MIT license](vendor/LICENSE). It was built from the npm package's `build/three.module.js` with esbuild 0.25.12 using `--bundle --format=esm --minify --legal-comments=none`. [Figtree](vendor/OFL.txt) is embedded in `vendor/font.css`. No film assets or remote model services are required to run the demonstrations.
+
+## Research archive
+
 
 Choose a department in the search panel to move through related studies in test order. Open Recommendations by department for the current advice and the experiment behind it.
 

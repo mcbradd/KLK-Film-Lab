@@ -1,18 +1,91 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>KLK / Film Lab</title>
-<style>
-*{box-sizing:border-box}body{margin:0;background:#111112;color:#f2eee5;font:16px/1.54 system-ui,sans-serif;--red:#ff583f;--rule:1px solid #393938}main{width:min(1180px,92%);margin:auto}header,.line,footer{display:flex;align-items:center;justify-content:space-between;gap:16px}header,footer{padding:22px 0;border-bottom:var(--rule)}a{color:inherit;text-underline-offset:4px}header a,footer a{text-decoration:none}a:hover{color:var(--red)}small,header,button,input,footer,.label{font:12px/1.4 ui-monospace,Consolas,monospace;letter-spacing:.06em;text-transform:uppercase}b,.label{color:var(--red)}header strong{font-size:17px;letter-spacing:-.04em}h1,h2,h3,p{margin:0}h1{font-size:clamp(56px,8vw,106px);line-height:.95;letter-spacing:-.08em}h2{font-size:clamp(30px,4vw,51px);letter-spacing:-.05em;line-height:1.05;margin:12px 0 18px}h3{font-size:18px;letter-spacing:-.025em;margin-top:24px}p{color:#c0bfbd;margin-top:6px;max-width:72ch}section{padding:42px 0;border-bottom:var(--rule)}.intro{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center}.intro p{max-width:40ch;font-size:18px;margin-top:22px}figure{margin:0;background:#1b1b1d;padding:20px}figure small{color:#ccc}canvas{width:100%;height:165px;display:block;margin:12px 0;cursor:crosshair}input{color:inherit;background:transparent;border:var(--rule);padding:12px;width:100%;text-transform:none;font-size:15px}input[type=range]{padding:0;accent-color:var(--red);cursor:pointer}#library{display:grid;grid-template-columns:33% 1fr;gap:6%}nav a{padding:13px 8px;border-bottom:var(--rule);display:flex;gap:14px;text-decoration:none;line-height:1.3;font-weight:600}nav small{color:#979793;padding-top:2px}nav a[aria-current]{color:var(--red);background:#211919}article,aside{min-width:0}article{scroll-margin-top:18px}@media(min-width:741px){aside{align-self:start;position:sticky;top:16px}nav{max-height:calc(100vh - 140px);overflow:auto}}button{border:0;background:var(--red);color:#111;padding:14px 20px;font-weight:bold;cursor:pointer}button:hover{background:#fff}button:disabled{opacity:.6}article .line{justify-content:start;flex-wrap:wrap;margin:24px 0}pre{overflow:auto;max-height:360px;background:#242426;padding:18px;font-size:13px}article p{overflow-wrap:anywhere}article .answer{font-size:19px;color:#f2eee5;border-left:3px solid var(--red);padding-left:20px;margin:24px 0}#refs p{font-size:14px;margin-bottom:14px}footer{color:#aaa;flex-wrap:wrap;margin-bottom:30px}#refs a{font-weight:bold;color:#eee}summary{cursor:pointer}details{margin:15px 0}::selection{background:#903126}
-@media(max-width:740px){.intro,#library{grid-template-columns:1fr;gap:24px}section{padding:26px 0}nav{max-height:184px;overflow:auto}nav a{padding:10px 6px}figure{padding:14px}canvas{height:130px}.intro p{font-size:16px}header{padding:15px 0}.line{gap:10px}}
-#plot:not(:empty){margin-top:15px;background:#1b1b1d;padding:17px}#plot>div{display:grid;grid-template-columns:29% 1fr auto;align-items:center;gap:12px;margin-top:10px;font:14px/1.2 Consolas,monospace;text-transform:capitalize}#plot>div>div{background:#353538}#plot i{height:7px;display:block;background:var(--red)}#plot small{color:#bbb}
-@media(max-width:740px){#plot>div{font-size:12px;grid-template-columns:36% 1fr auto}}
-.launch{display:inline-block;color:var(--red);margin-top:16px;font-weight:650}.launch:hover{color:#fff}#status{display:block;color:#bbb;margin:10px 0}#area{width:100%;padding:10px;color:#eee;background:#1b1b1d;border:var(--rule);font:inherit;margin-bottom:8px}#routes{display:grid;grid-template-columns:1fr 1fr;gap:20px 42px;padding:20px 0}#routes a,#related a{color:#efc6b6}#routes p{font-size:15px}#related{border-block:var(--rule);padding:16px 0}#related a{display:block;margin-top:7px}#routes strong{display:block;margin-bottom:4px}
-@media(min-width:741px){nav{max-height:calc(100vh - 190px)}}@media(max-width:740px){#routes{grid-template-columns:1fr}}
-#recent{display:flex;align-items:center;flex-wrap:wrap;gap:10px 26px;padding:20px 0;border-bottom:var(--rule);font-size:15px}#recent b{font:13px monospace;text-transform:uppercase;letter-spacing:.08em}
-</style></head>
-<body><main><header><strong><b>///</b> KLK HOMAGE</strong><a href="https://github.com/mcbradd/KLK-Film-Lab">GitHub â†—</a></header>
-<section class="intro"><div><h1>Film Lab<span style="color:var(--red)">.</span></h1><p>Can a transformation hold up from every angle? Explore the evidence behind a real-time 3D film and rerun the experiments in your browser.</p><a class="launch" href="./tubes/">Orbit the WebGL trail study â†—</a></div>
-<figure><div class="line"><small>06 / Rendered triangles</small><b id="count"></b></div><canvas aria-label="Triangle counts during the first measured playback pass"></canvas><input id="seek" type="range" min="0" max="360" value="180" aria-label="Source frame"><div class="line"><small id="frame"></small><small>24 fps Â· 720p</small></div></figure></section>
-<div id="recent"><b>Revision 09</b><a href="#modules">Asset downloads</a><a href="#carrier">Wing timing</a><a href="#prop">Blade motion</a><a href="#actor">Actor clearance</a><a href="#decoded">Hair</a><a href="#threads">Thread cost</a></div>
-<details id="road"><summary>Recommendations by department</summary><div id="routes"></div></details><section id="library"><aside><select aria-label="Filter by department" id="area"><option value="">All departments</option></select><input id="q" type="search" placeholder="Search studies and sources" aria-label="Search studies"><small id="status"></small><nav></nav></aside>
-<article id="study" tabindex="-1"><small class="label"></small><h2></h2><p id="question"></p><p class="answer"></p><a hidden id="demo" href="./tubes/index.html">Open interactive WebGL study â†—</a><div id="plot"></div><div class="line"><button>Run test â†—</button><a id="data">Recorded data</a><a id="code">Source files â†—</a></div><pre hidden aria-live="polite"></pre><div id="related"></div><div id="body"></div><h3>Source notes</h3><div id="refs"></div></article></section>
-<footer>30 Dec 2026 Â· Research in progress<a href="#top">Back to top â†‘</a></footer></main><script type="module" src="lab.js"></script></body></html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0c111e">
+<title>KLK Film Lab · 3D playground</title>
+<meta name="description" content="Turn mechanical wings, bend light and play with motion in nine real-time 3D experiments. Follow each idea into the original film research.">
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="vendor/font.css">
+<link rel="stylesheet" href="play.css">
+<script>
+  // Preserve incoming research links before starting a renderer.
+  function restoreLink(){
+    const route=location.hash.slice(1)
+    if(route && !route.startsWith('play/') && !['explore','main','notes'].includes(route))
+      location.replace('appendix.html'+location.hash)
+  }
+  restoreLink()
+  addEventListener('hashchange',restoreLink)
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the experiment</a>
+<header class="mast page">
+  <a class="brand" href="./" aria-label="KLK Film Lab home"><img src="mark.svg" width="43" height="34" alt="">KLK Film Lab</a>
+  <nav aria-label="Main"><a aria-current="page" href="./"><i data-icon="cube"></i>Playground</a>
+  <a href="#explore" class="jump">Scenes</a><a class="archive" href="appendix.html"><i data-icon="book"></i><span>Research <span class="lower">appendix</span></span></a></nav>
+</header>
+<main id="main" tabindex="-1">
+  <section id="work" aria-labelledby="heading">
+    <div class="page work">
+      <div class="intro"><h1 id="heading" tabindex="-1">Rim lighting</h1>
+        <p id="ask">Turn the wings, then switch off the light. Can you still tell where one feather ends and the next begins?</p>
+      </div>
+      <div id="viewer">
+        <div id="frame">
+          <div id="dial" aria-hidden="true"></div>
+          <img id="poster" alt="">
+          <canvas id="model" aria-label="Rotate the model with the arrow keys or drag" tabindex="0"></canvas>
+          <div id="hint"><i data-icon="orbit"></i> Drag to orbit</div>
+          <div id="scale"><button id="smaller" class="tool" aria-label="Zoom out" title="Zoom out"><i data-icon="minus"></i></button><button id="larger" class="tool" aria-label="Zoom in" title="Zoom in"><i data-icon="plus"></i></button></div>
+          <button id="expand" class="tool" aria-label="Expand view" title="Expand view"><i data-icon="expand"></i></button>
+        </div>
+        <div id="transport">
+          <button id="play" class="tool" title="Play motion" aria-label="Play motion"><i data-icon="play"></i></button>
+          <input type="range" min="0" max="1000" id="time" aria-label="Animation position">
+          <output id="position" for="time" aria-live="off"></output>
+          <div class="camera">
+            <button id="turnL" class="tool" aria-label="Turn left" title="Turn left"><i data-icon="left"></i></button>
+            <button id="turnR" class="tool" aria-label="Turn right" title="Turn right"><i data-icon="right"></i></button>
+            <button id="home" class="tool" aria-label="Reset view" title="Reset view"><i data-icon="home"></i></button>
+          </div>
+        </div>
+        <div id="offline" hidden><p>3D is unavailable. This is a still from the scene. Compare the two settings or <a href="">try again</a>.</p></div>
+      </div>
+      <div id="tools">
+        <div class="choice" role="group" aria-label="Compare settings">
+          <button id="off" aria-pressed="false">Light off</button>
+          <button id="on" aria-pressed="true">Light on</button>
+        </div>
+        <div id="tuning">
+          <div class="level"><label for="value">Light strength</label><output id="amount" for="value" aria-live="off"></output></div>
+          <input type="range" id="value" min="0" max="100">
+        </div>
+        <button id="jumpStep" hidden>Jump to frame 240</button>
+        <div id="result"><i data-icon="bulb"></i><p id="why" role="status"></p></div>
+        <div class="actions">
+          <a id="deep" href="#notes">How it works <i data-icon="down"></i></a>
+          <button id="reset"><i data-icon="reset"></i>Reset lesson</button>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="page browse" id="explore" aria-labelledby="exploreTitle">
+    <div class="row"><h2 id="exploreTitle">Explore scenes</h2>
+      <div class="pagers"><button id="prev" class="tool" aria-label="Scroll scenes back"><i data-icon="left"></i></button><button id="next" class="tool" aria-label="Scroll scenes forward"><i data-icon="right"></i></button></div>
+    </div>
+    <nav id="rail" aria-label="3D scenes"></nav>
+  </section>
+  <section id="notes" class="page" tabindex="-1" aria-labelledby="detail">
+    <div><h2 id="detail">How it works</h2><p id="tip"></p></div>
+    <div><h3>In the film lab</h3><p id="test"></p>
+      <a id="evidence" href="appendix.html">Read the experiment <i data-icon="arrow"></i></a>
+    </div>
+  </section>
+  <noscript>Enable JavaScript for the interactive scenes. <a href="appendix.html">Visit the appendix</a></noscript>
+</main>
+<footer class="page"><span>KLK Film Lab · Original 3D demonstrations</span><a href="https://github.com/mcbradd/KLK-Film-Lab">Source on GitHub <i data-icon="out"></i></a></footer>
+<script type="module" src="play.js"></script>
+</body></html>
