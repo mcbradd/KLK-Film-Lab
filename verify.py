@@ -24,9 +24,19 @@ with sync_playwright() as p:
   page.wait_for_selector('#plot>div',timeout=5000)
   assert json.loads(value)
   if not value.startswith(('{','[')):issues.append(name+value[:100])
+ page.locator('#area').select_option(label='Editing & delivery')
+ page.wait_for_selector('nav a[aria-current][href="#edit"]')
+ assert page.locator('nav a').count()>=5
+ page.locator('#area').select_option(value='')
+ page.locator('#road summary').click()
+ page.locator('#routes a[href="#turnlight"]').click()
+ page.wait_for_selector('nav a[aria-current][href="#turnlight"]')
  page.set_viewport_size({'width':390,'height':844})
  page.evaluate('window.scrollTo(0,0)')
  page.screenshot(path='phone-lab.png')
+ page.locator('#area').select_option(label='Hair & fabric')
+ page.wait_for_selector('nav a[aria-current][href="#cloth"]')
+ page.locator('#area').select_option(value='')
  assert page.evaluate('document.documentElement.scrollWidth')<=390
  page.locator('#q').fill('cuff')
  assert page.locator('nav a').count()>0

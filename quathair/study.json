@@ -1,0 +1,13 @@
+{
+  "title": "Hair gains on the revision 07 rig",
+  "question": "Do the earlier hair curves still avoid new crossings when the player blends local joint rotations?",
+  "method": "Read the film GLB embedded in Senketsu-07.html. Sample the animation at (frame + 1) / 24. Blend each Hair joint from bind to animated rotation by shortest-arc slerp, compose its parents and skin in head space. Blender 5.2 checks 21 gains at each of 361 frames. Count intersecting hair and head triangle pairs per frame, excluding welded neighbors and pairs present at zero gain. A browser search selects gains from 50% to 100% with at most five percentage points of change per frame. It preserves full gain at peak travel and penalizes contacts, new pairs and lost gain. The strict search disallows new pairs.",
+  "finding": "Full gain yielded 1,659 pair-frames. The earlier fitted and strict curves introduced 37 and 31 new pair-frames respectively. The revised strict curve yielded 1,480 with zero new pairs and retained 97.53% of summed per-frame maximum travel. The revised fitted curve yielded 1,347 with 17 new pairs and retained 94.75%. Both preserved the 21.21 mm peak. The worst frame held 31 pairs for strict and 20 for fitted.",
+  "limitation": "Counts cover integer frames, excluding mixed boundary triangles, hair against hair and contacts already present at zero gain. The test measures neither penetration depth nor visibility. Fractional playback and visual review remain open.",
+  "next": "Use strict[frame] for integer-frame tests. Check interpolated gains at subframes before applying them to continuous playback.",
+  "sources": [
+    {"title":"Revision 07 gain tables","url":"./quathair/curves.json","note":"One scalar per displayed frame, indexed from zero."},
+    {"title":"Earlier displacement curves","url":"./hairfit/curves.json","note":"Both curves were replayed with the revision 07 joint blend."},
+    {"title":"Three.js quaternion interpolation","url":"https://github.com/mrdoob/three.js/blob/dev/src/math/Quaternion.js","note":"Reference for the shortest-arc blend in film.js."}
+  ]
+}

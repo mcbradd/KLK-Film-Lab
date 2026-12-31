@@ -1,6 +1,7 @@
+import {paths} from './paths.js'
 import {plot} from './plots.js'
 const $=s=>document.querySelector(s)
-const studies={playback:'Film capture',rig:'Film data',contact:'Simulation',cloth:'Simulation',trails:'Geometry',sync:'Simulation',transport:'Browser trace',orbit:'Film capture',gaze:'Film data',wings:'Film data',strip:'Simulation',texture:'Film data',webp:'Browser trace',cache:'Simulation',ground:'Simulation',grip:'Film data',elbow:'Film data',clock:'Browser trace',tubes:'GPU capture',hair:'Film data',blade:'Film data',wind:'Browser trace · 07',revision:'Film data · 06 vs 07',mount:'Film data · 07',hairfit:'Film data',studio:'MCP retrieval',drag:'Browser trace · 07',contrast:'Browser trace · 07',rim:'Browser trace · 07',edit:'Blender · 07',lens:'Browser trace · 07',clearance:'Film data · 07'}
+const studies={playback:'Film capture',rig:'Film data',contact:'Simulation',cloth:'Simulation',trails:'Geometry',sync:'Simulation',transport:'Browser trace',orbit:'Film capture',gaze:'Film data',wings:'Film data',strip:'Simulation',texture:'Film data',webp:'Browser trace',cache:'Simulation',ground:'Simulation',grip:'Film data',elbow:'Film data',clock:'Browser trace',tubes:'GPU capture',hair:'Film data',blade:'Film data',wind:'Browser trace · 07',revision:'Film data · 06 vs 07',mount:'Film data · 07',hairfit:'Film data',studio:'MCP retrieval',drag:'Browser trace · 07',contrast:'Browser trace · 07',rim:'Browser trace · 07',edit:'Blender · 07',lens:'Browser trace · 07',clearance:'Film data · 07',delivery:'Browser trace · 07',quathair:'Film data · 07',turnlight:'Browser trace · 07'}
 const load=async url=>{const r=await fetch(url);if(!r.ok)throw Error(url);return r.json()}
 const entries=await Promise.allSettled(Object.keys(studies).map(async id=>({id,...await load(id+'/study.json')})))
 const all=entries.filter(e=>e.status==='fulfilled').map(e=>e.value)
@@ -23,9 +24,31 @@ function draw(){
 }
 seek.oninput=draw;window.onresize=draw;c.onpointermove=e=>{if(e.pointerType==='mouse'||e.buttons){seek.value=Math.round(e.offsetX/c.clientWidth*360);draw()}};draw()
 function add(parent,tag,text){const a=document.createElement(tag);a.textContent=text;parent.append(a);return a}
+const byId=new Map(all.map(s=>[s.id,s]))
+const linkTo=(box,id,prefix='')=>{
+ const item=byId.get(id)
+ if(!item)return
+ const a=add(box,'a',prefix+item.title)
+ a.href='#'+id
+ a.onclick=()=>{
+  $('#q').value=''
+  if($('#area').value&&!paths.find(p=>p.area===$('#area').value).ids.includes(id))$('#area').value=''
+  nav()
+  setTimeout(()=>$('#study').scrollIntoView(),50)
+ }
+}
+for(const group of paths){
+ const block=add($('#routes'),'div','')
+ add(block,'strong',group.area)
+ add(block,'p',group.decision)
+ linkTo(block,group.lead,'Evidence · ')
+ add($('#area'),'option',group.area).value=group.area
+}
+$('#area').onchange=()=>{nav();const first=$('nav a');if(first)location.hash=first.hash}
 function nav(){
  const box=$('nav');box.replaceChildren()
  all.forEach((s,i)=>{
+ if($('#area').value&&!paths.find(p=>p.area===$('#area').value).ids.includes(s.id))return
  if(!JSON.stringify(s).toLowerCase().includes($('#q').value.trim().toLowerCase()))return
  const a=add(box,'a','');a.href='#'+s.id;add(a,'small',String(i+1).padStart(2,'0'));add(a,'span',s.title)
  if(s.id===active)a.setAttribute('aria-current','page')
@@ -37,7 +60,16 @@ function nav(){
 let active,task
 function show(){
  task?.terminate()
- const s=all.find(s=>s.id===location.hash.slice(1))||all[0];active=s.id;nav()
+ const s=all.find(s=>s.id===location.hash.slice(1))||all[0];active=s.id
+ const group=paths.find(p=>p.ids.includes(active))
+ if($('#area').value&&$('#area').value!==group.area)$('#area').value=''
+ nav()
+ const siblings=group.ids.filter(id=>byId.has(id))
+ const position=siblings.indexOf(active)
+ const related=$('#related');related.replaceChildren()
+ add(related,'small',group.area+' · '+(position+1)+' of '+siblings.length)
+ if(position)linkTo(related,siblings[position-1],'← ')
+ if(position+1<siblings.length)linkTo(related,siblings[position+1],'→ ')
  $('.label').textContent=studies[s.id]+' / study '+String(all.indexOf(s)+1).padStart(2,'0')
  $('h2').textContent=s.title;$('#question').textContent=s.question;$('.answer').textContent=s.finding
  $('#data').href=s.id+'/result.json';$('#code').href='https://github.com/mcbradd/KLK-Film-Lab/tree/main/'+s.id

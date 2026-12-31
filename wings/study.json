@@ -1,9 +1,9 @@
 {
   "title": "Wing clearance during deployment and fold",
   "question": "Do the moving feather banks cross each other or the collar beyond the hinge, and does sampling between frames change the finding?",
-  "method": "Verify the r06 wing GLB against the embedded viewer bytes. Evaluate its 11 tracks at 24 fps and at half-frame offsets from 155 through 297.5. Compare triangle edges against opposing faces in both directions after bounding-box pruning. Repeat with only bank triangles whose three vertices lie at least 40 mm from the local pivot.",
-  "finding": "On both sides adjacent banks crossed on all 143 whole frames and all 143 half steps. Banks 1 and 2 crossed the same-side gorget on 141 whole frames and 142 half steps. No crossings were detected on the retained outer triangles at any of 286 samples. The extra samples caught a gorget crossing at 156.5 before the first whole-frame hit.",
-  "limitation": "The 40 mm cutoff is a diagnostic in unscaled mesh space. It excludes triangles spanning the cutoff and does not establish a physical gap. This test misses coplanar overlap and does not check actor contact, occlusion or continuous time. Three.js r185 was used locally. The viewer specifies r188.",
+  "method": "Verify the r06 wing GLB against the embedded viewer bytes. Evaluate its 11 tracks at 24 fps and at half-frame offsets from 155 through 297.5. Compare triangle edges against opposing faces in both directions after bounding-box pruning. Repeat with only triangles on the first bank in each ordered comparison whose three vertices lie at least 40 mm from the local pivot.",
+  "finding": "Correction · The earlier extractor compared metres to 40 and discarded the entire outer sample. At 0.040 m it retains 21,012 of 24,128 bank triangles. Both adjacent pairs on each side still intersected at all 286 times. The outer bank 1 triangles crossed the collar at 195 samples on the left and 190 on the right. The first half-step hit occurred at 156.5.",
+  "limitation": "The filter checks vertices on one bank. It excludes faces that span the cutoff and cannot locate the intersection segment precisely. A crossing can be hidden. The test omits coplanar overlap and the body. The extractor uses Three.js r185 on the revision 06 asset.",
   "next": "Inspect both hinge covers from behind at 156.5, 169 and 297.5. Check the socket against the posed shoulders before adjusting the banks.",
   "sources": [
     {

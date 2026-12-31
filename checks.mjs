@@ -1,5 +1,6 @@
 import fs from 'node:fs'
 import assert from 'node:assert/strict'
+import {paths} from './paths.js'
 import {plots} from './plots.js'
 const root=new URL('./',import.meta.url)
 const json=url=>JSON.parse(fs.readFileSync(url,'utf8'))
@@ -7,7 +8,9 @@ globalThis.fetch=async url=>{
  assert.ok(url.href.startsWith(root.href))
  return {ok:true,json:async()=>json(url)}
 }
-const same=['clearance','elbow','grip','studio','hair','hairfit','rig','blade','revision','mount','wings','gaze','ground','transport','clock','sync']
+assert.deepEqual(paths.flatMap(p=>p.ids).sort(),Object.keys(plots).sort())
+for(const group of paths)assert.ok(group.ids.includes(group.lead))
+const same=['quathair','clearance','elbow','grip','studio','hair','hairfit','rig','blade','revision','mount','wings','gaze','ground','transport','clock','sync']
 const cases={}
 for(const [id,plot] of Object.entries(plots)){
  const directory=new URL(id+'/',root)
@@ -26,6 +29,12 @@ for(const [id,plot] of Object.entries(plots)){
  if(same.includes(id))assert.deepEqual(actual,raw,id+' baseline')
  cases[id]=actual
 }
+assert.equal(cases.wings.filter.cutoffMetres,.04)
+assert.equal(cases.wings.filter.retained,21012)
+assert.equal(cases.wings.outside40mm.anyCrossing,286)
+assert.equal(cases.delivery.savedBytes,16965376)
+assert.equal(cases.quathair.strict.introduced,0)
+assert.equal(cases.turnlight.worse,0)
 assert.ok(cases.orbit.transport.retainedYaw&&cases.orbit.transport.resumed)
 assert.equal(cases.wind.channels.restored.peakChannelDelta,0)
 assert.equal(cases.contrast.improved,23)

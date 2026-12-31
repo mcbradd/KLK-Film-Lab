@@ -8,6 +8,7 @@ const T = require(process.env.MODULES ? join(process.env.MODULES, 'three') : 'th
 const source = new URL('../../.dcc/movie/r06/wings/wings.glb', import.meta.url)
 const hash = data => createHash('sha256').update(data).digest('hex')
 
+const cutoffMetres = 40 / 1000
 function load(bytes) {
   const end = 20 + bytes.readUInt32LE(12)
   const doc = JSON.parse(bytes.subarray(20, end))
@@ -42,7 +43,9 @@ function load(bytes) {
         triangles.push(new T.Triangle(...[0,1,2].map(k => vertices[ids[j+k]])))
       }
     }
-    meshes.push({node, tree: build(triangles)})
+    const outer = triangles.filter(t=>[t.a,t.b,t.c].every(v=>v.length()>=cutoffMetres))
+    meshes.push({node, tree:build(triangles), outer:outer.length?build(outer):null,
+      triangles:triangles.length, retained:outer.length})
   })
   const animation = doc.animations[0]
   const tracks = animation.channels.map(({sampler,target}) => {
@@ -85,7 +88,7 @@ function pierces(a,b) {
   }
   return false
 }
-function crossing(a,b,relative,outerOnly) {
+function crossing(a,b,relative) {
   const box = new T.Box3()
   const triangle = new T.Triangle()
   function visit(left,right) {
@@ -94,7 +97,6 @@ function crossing(a,b,relative,outerOnly) {
       return left.children.some(child => visit(child,right))
     if (right.children) return right.children.some(child => visit(left,child))
     for (const t of left.triangles) {
-      if (outerOnly && [t.a,t.b,t.c].some(v=>v.length()<40)) continue
       triangle.copy(t)
       for (const p of [triangle.a,triangle.b,triangle.c]) p.applyMatrix4(relative)
       for (const u of right.triangles) if (pierces(triangle,u) || pierces(u,triangle)) return true
@@ -119,6 +121,10 @@ function extract() {
     const target = other.includes('Bank') ? other : b.node.name.split('.')[0]
     pairs.push({a,b,key:bank+' / '+target})
   }
+  const banks=meshes.filter(m=>m.node.parent.name.includes('Bank'))
+  const count=field=>banks.reduce((sum,m)=>sum+m[field],0)
+  const filter={cutoffMetres,bankTriangles:count('triangles'),retained:count('retained')}
+  if(!filter.retained||filter.retained>=filter.bankTriangles)throw Error('Empty or ineffective cutoff')
   const samples = []
 
   for (let frame=155; frame<298; frame+=0.5) {
@@ -128,13 +134,13 @@ function extract() {
     for (const {a,b,key} of pairs) {
       if (distal.has(key)) continue
       const relative = b.node.matrixWorld.clone().invert().multiply(a.node.matrixWorld)
-      if (!contacts.has(key) && !crossing(a.tree,b.tree,relative,false)) continue
+      if (!contacts.has(key) && !crossing(a.tree,b.tree,relative)) continue
       contacts.add(key)
-      if (crossing(a.tree,b.tree,relative,true)) distal.add(key)
+      if (a.outer && crossing(a.outer,b.tree,relative)) distal.add(key)
     }
     samples.push({frame, contacts:[...contacts], outer:[...distal]})
   }
-  return {sha256:hash(bytes),embeddedMatch:true,three:T.REVISION,samples}
+  return {sha256:hash(bytes),embeddedMatch:true,three:T.REVISION,filter,samples}
 }
 
 writeFileSync(new URL('samples.mjs',import.meta.url),'export default '+JSON.stringify(extract())+'\n')

@@ -24,3 +24,7 @@ Revision 07 captures use standalone SHA-256 `c7d813567700e48f5ba502e6399a9487f6c
 Run `python verify.py https://mcbradd.github.io/KLK-Film-Lab/` in this checkout with Python Playwright and Chrome to compare the deployed catalog with the local studies, run each worker and exercise the trail demo and phone layout.
 
 Run `node checks.mjs` with Node 24 to execute the study modules, check local source links and chart inputs, and compare deterministic results. Captured timing data stays tied to its recorded build. For a camera revision follow [the edit experiment](https://mcbradd.github.io/KLK-Film-Lab/#edit) and [the tested transfer](https://mcbradd.github.io/KLK-Film-Lab/#lens).
+
+For a smaller revision 07 review copy, run `python delivery/pack07.py ORIGINAL.html NEW.html` in the repository with NumPy and Pillow. The method 4 build is 68,529,115 bytes. See [cross-engine captures](https://mcbradd.github.io/KLK-Film-Lab/#delivery) for the exact comparison and limits.
+
+The [wing study](https://mcbradd.github.io/KLK-Film-Lab/#wings) now uses 0.040 metres. The previous 40-metre cutoff excluded the whole sample. Discard the earlier outer-clearance finding.

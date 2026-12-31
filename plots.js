@@ -1,4 +1,7 @@
 export const plots={
+ delivery:d=>['Standalone build · MB',[['Original',d.packs[0].sourceBytes/1e6],...d.packs.map(p=>['Method '+p.method,p.candidateBytes/1e6])]],
+ quathair:d=>['New hair contacts · pair-frames',[['Old strict',d.oldStrict.introduced],['Fitted',d.fitted.introduced],['Strict',d.strict.introduced]]],
+ turnlight:d=>['Weak wing samples · 135°',['Original','Broad rim','Revised'].map((n,i)=>[n,d.rows.find(r=>r.yaw===135).weak[i]])],
  rim:d=>['Weak wing samples · frame 170 · 180°',[['Original',d.rows[0].wing.original],['Rim',d.rows[0].wing.rim]]],
  edit:d=>['Changed frames before transfer',[['Blender',d.changedFrames],['Browser',d.webChangedFrames]]],
  lens:d=>['Changed camera frames',d.samples.map(r=>[(r.edited?'Trial ':'Base ')+r.yaw+'°',r.fov.filter(v=>Math.abs(v-28)>1e-5).length])],
