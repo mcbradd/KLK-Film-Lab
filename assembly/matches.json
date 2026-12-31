@@ -1,0 +1,281 @@
+{
+  "size": [
+    1920,
+    1080
+  ],
+  "hashes": {
+    "baseline": "53543e8cf5484e31cb74a33ddc7596b513657af7cf9cf9ce14107d0e5b38794a",
+    "sky": "7064706ba6bb6762375a10202253f2645614155602816855ab92eac8fa64c644",
+    "arm": "890f43b67bb3c53cfe837e8c56e1644a0502f57938ff39c314799727c777bbad",
+    "gaze": "355ce2d1c824e9526dfc6d8e0f03936fe65a1d5d2728c50479a66afedd43f412",
+    "chin": "eaa34636c7eac057f22522677c0de8c65ec2a610b4e706aefd7767a37e3e15da",
+    "review": "f70b427e400cacadfae3cdbfd029f5195bf6dc9b1d3f5ea856fe74955273955e"
+  },
+  "cases": [
+    {
+      "frame": 0,
+      "yaw": 0,
+      "portrait": false,
+      "individual": [
+        81207,
+        0,
+        0,
+        883
+      ],
+      "combined": 82090,
+      "outside": 0,
+      "peakOutside": 0,
+      "sumError": 0,
+      "maxError": 0
+    },
+    {
+      "frame": 28.625,
+      "yaw": 0,
+      "portrait": true,
+      "individual": [
+        0,
+        0,
+        3810,
+        0
+      ],
+      "combined": 3810,
+      "outside": 0,
+      "peakOutside": 0,
+      "sumError": 0,
+      "maxError": 0
+    },
+    {
+      "frame": 36,
+      "yaw": 0,
+      "portrait": false,
+      "individual": [
+        0,
+        0,
+        0,
+        118
+      ],
+      "combined": 118,
+      "outside": 0,
+      "peakOutside": 0,
+      "sumError": 0,
+      "maxError": 1
+    },
+    {
+      "frame": 54,
+      "yaw": 0,
+      "portrait": false,
+      "individual": [
+        96915,
+        0,
+        0,
+        732
+      ],
+      "combined": 97647,
+      "outside": 0,
+      "peakOutside": 0,
+      "sumError": 0,
+      "maxError": 0
+    },
+    {
+      "frame": 145,
+      "yaw": 0,
+      "portrait": true,
+      "individual": [
+        37812,
+        0,
+        0,
+        0
+      ],
+      "combined": 37812,
+      "outside": 0,
+      "peakOutside": 0,
+      "sumError": 0,
+      "maxError": 0
+    },
+    {
+      "frame": 180,
+      "yaw": 75,
+      "portrait": false,
+      "individual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "combined": 0,
+      "outside": 0,
+      "peakOutside": 0,
+      "sumError": 0,
+      "maxError": 0
+    },
+    {
+      "frame": 285,
+      "yaw": 0,
+      "portrait": true,
+      "individual": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "combined": 1,
+      "outside": 0,
+      "peakOutside": 0,
+      "sumError": 0,
+      "maxError": 1
+    },
+    {
+      "frame": 285,
+      "yaw": 180,
+      "portrait": false,
+      "individual": [
+        0,
+        0,
+        0,
+        315
+      ],
+      "combined": 315,
+      "outside": 0,
+      "peakOutside": 0,
+      "sumError": 0,
+      "maxError": 0
+    },
+    {
+      "frame": 298,
+      "yaw": 0,
+      "portrait": false,
+      "individual": [
+        113553,
+        206,
+        0,
+        105
+      ],
+      "combined": 113864,
+      "outside": 0,
+      "peakOutside": 0,
+      "sumError": 0,
+      "maxError": 0
+    },
+    {
+      "frame": 298,
+      "yaw": 30,
+      "portrait": false,
+      "individual": [
+        108780,
+        184,
+        0,
+        70
+      ],
+      "combined": 109034,
+      "outside": 0,
+      "peakOutside": 0,
+      "sumError": 0,
+      "maxError": 0
+    },
+    {
+      "frame": 298.5,
+      "yaw": 30,
+      "portrait": false,
+      "individual": [
+        110409,
+        122,
+        0,
+        76
+      ],
+      "combined": 110607,
+      "outside": 0,
+      "peakOutside": 0,
+      "sumError": 0,
+      "maxError": 0
+    },
+    {
+      "frame": 299,
+      "yaw": 0,
+      "portrait": false,
+      "individual": [
+        118683,
+        57,
+        0,
+        91
+      ],
+      "combined": 118831,
+      "outside": 0,
+      "peakOutside": 0,
+      "sumError": 0,
+      "maxError": 0
+    },
+    {
+      "frame": 300,
+      "yaw": 0,
+      "portrait": false,
+      "individual": [
+        122185,
+        0,
+        0,
+        79
+      ],
+      "combined": 122264,
+      "outside": 0,
+      "peakOutside": 0,
+      "sumError": 0,
+      "maxError": 8
+    },
+    {
+      "frame": 354,
+      "yaw": 0,
+      "portrait": false,
+      "individual": [
+        110566,
+        0,
+        0,
+        589
+      ],
+      "combined": 111155,
+      "outside": 0,
+      "peakOutside": 0,
+      "sumError": 0,
+      "maxError": 1
+    },
+    {
+      "frame": 360,
+      "yaw": 0,
+      "portrait": false,
+      "individual": [
+        114954,
+        0,
+        0,
+        629
+      ],
+      "combined": 115583,
+      "outside": 0,
+      "peakOutside": 0,
+      "sumError": 0,
+      "maxError": 0
+    },
+    {
+      "frame": 0,
+      "yaw": 0,
+      "portrait": false,
+      "individual": [
+        81207,
+        0,
+        0,
+        883
+      ],
+      "combined": 82090,
+      "outside": 0,
+      "peakOutside": 0,
+      "sumError": 0,
+      "maxError": 0
+    }
+  ],
+  "chrome": "159.0.8154.113",
+  "restored": {
+    "baseline": 0,
+    "sky": 0,
+    "arm": 0,
+    "gaze": 0,
+    "chin": 0,
+    "review": 0
+  }
+}

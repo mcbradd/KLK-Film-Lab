@@ -1,0 +1,363 @@
+{
+  "chrome": "159.0.8154.113",
+  "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4090 (0x00002684) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "runs": [
+    {
+      "name": "baseline",
+      "view": "directed",
+      "callbacks": 871,
+      "preparation": 1074.5,
+      "startMS": 14.7,
+      "p95": 16.8,
+      "peak": 366.7,
+      "late": 5,
+      "peakFrame": 154.32,
+      "arc": 0
+    },
+    {
+      "name": "review",
+      "view": "directed",
+      "callbacks": 903,
+      "preparation": 1520.3,
+      "startMS": 16,
+      "p95": 16.8,
+      "peak": 16.9,
+      "late": 0,
+      "peakFrame": 213.924,
+      "arc": 0
+    },
+    {
+      "name": "review",
+      "view": "directed",
+      "callbacks": 903,
+      "preparation": 1278.7,
+      "startMS": 16.5,
+      "p95": 16.8,
+      "peak": 17,
+      "late": 0,
+      "peakFrame": 263.131,
+      "arc": 0
+    },
+    {
+      "name": "baseline",
+      "view": "directed",
+      "callbacks": 903,
+      "preparation": 1071,
+      "startMS": 16.1,
+      "p95": 16.8,
+      "peak": 16.9,
+      "late": 0,
+      "peakFrame": 343.956,
+      "arc": 0
+    },
+    {
+      "name": "baseline",
+      "view": "orbit",
+      "callbacks": 902,
+      "preparation": 1116.7,
+      "startMS": 14.2,
+      "p95": 16.8,
+      "peak": 16.9,
+      "late": 0,
+      "peakFrame": 223.09,
+      "arc": 360.413
+    },
+    {
+      "name": "review",
+      "view": "orbit",
+      "callbacks": 902,
+      "preparation": 1166.3,
+      "startMS": 14.1,
+      "p95": 16.8,
+      "peak": 17,
+      "late": 0,
+      "peakFrame": 304.303,
+      "arc": 360.413
+    },
+    {
+      "name": "review",
+      "view": "orbit",
+      "callbacks": 902,
+      "preparation": 974.4,
+      "startMS": 14.8,
+      "p95": 16.8,
+      "peak": 17.1,
+      "late": 0,
+      "peakFrame": 293.11,
+      "arc": 360.415
+    },
+    {
+      "name": "baseline",
+      "view": "orbit",
+      "callbacks": 902,
+      "preparation": 906.2,
+      "startMS": 15.1,
+      "p95": 16.8,
+      "peak": 17.2,
+      "late": 0,
+      "peakFrame": 114.713,
+      "arc": 360.415
+    }
+  ],
+  "cases": [
+    {
+      "frame": 0,
+      "yaw": 0,
+      "portrait": false,
+      "individual": [
+        81207,
+        0,
+        0,
+        883
+      ],
+      "combined": 82090,
+      "outside": 0,
+      "peakOutside": 0,
+      "sumError": 0,
+      "maxError": 0
+    },
+    {
+      "frame": 28.625,
+      "yaw": 0,
+      "portrait": true,
+      "individual": [
+        0,
+        0,
+        3810,
+        0
+      ],
+      "combined": 3810,
+      "outside": 0,
+      "peakOutside": 0,
+      "sumError": 0,
+      "maxError": 0
+    },
+    {
+      "frame": 36,
+      "yaw": 0,
+      "portrait": false,
+      "individual": [
+        0,
+        0,
+        0,
+        118
+      ],
+      "combined": 118,
+      "outside": 0,
+      "peakOutside": 0,
+      "sumError": 0,
+      "maxError": 1
+    },
+    {
+      "frame": 54,
+      "yaw": 0,
+      "portrait": false,
+      "individual": [
+        96915,
+        0,
+        0,
+        732
+      ],
+      "combined": 97647,
+      "outside": 0,
+      "peakOutside": 0,
+      "sumError": 0,
+      "maxError": 0
+    },
+    {
+      "frame": 145,
+      "yaw": 0,
+      "portrait": true,
+      "individual": [
+        37812,
+        0,
+        0,
+        0
+      ],
+      "combined": 37812,
+      "outside": 0,
+      "peakOutside": 0,
+      "sumError": 0,
+      "maxError": 0
+    },
+    {
+      "frame": 180,
+      "yaw": 75,
+      "portrait": false,
+      "individual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "combined": 0,
+      "outside": 0,
+      "peakOutside": 0,
+      "sumError": 0,
+      "maxError": 0
+    },
+    {
+      "frame": 285,
+      "yaw": 0,
+      "portrait": true,
+      "individual": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "combined": 1,
+      "outside": 0,
+      "peakOutside": 0,
+      "sumError": 0,
+      "maxError": 1
+    },
+    {
+      "frame": 285,
+      "yaw": 180,
+      "portrait": false,
+      "individual": [
+        0,
+        0,
+        0,
+        315
+      ],
+      "combined": 315,
+      "outside": 0,
+      "peakOutside": 0,
+      "sumError": 0,
+      "maxError": 0
+    },
+    {
+      "frame": 298,
+      "yaw": 0,
+      "portrait": false,
+      "individual": [
+        113553,
+        206,
+        0,
+        105
+      ],
+      "combined": 113864,
+      "outside": 0,
+      "peakOutside": 0,
+      "sumError": 0,
+      "maxError": 0
+    },
+    {
+      "frame": 298,
+      "yaw": 30,
+      "portrait": false,
+      "individual": [
+        108780,
+        184,
+        0,
+        70
+      ],
+      "combined": 109034,
+      "outside": 0,
+      "peakOutside": 0,
+      "sumError": 0,
+      "maxError": 0
+    },
+    {
+      "frame": 298.5,
+      "yaw": 30,
+      "portrait": false,
+      "individual": [
+        110409,
+        122,
+        0,
+        76
+      ],
+      "combined": 110607,
+      "outside": 0,
+      "peakOutside": 0,
+      "sumError": 0,
+      "maxError": 0
+    },
+    {
+      "frame": 299,
+      "yaw": 0,
+      "portrait": false,
+      "individual": [
+        118683,
+        57,
+        0,
+        91
+      ],
+      "combined": 118831,
+      "outside": 0,
+      "peakOutside": 0,
+      "sumError": 0,
+      "maxError": 0
+    },
+    {
+      "frame": 300,
+      "yaw": 0,
+      "portrait": false,
+      "individual": [
+        122185,
+        0,
+        0,
+        79
+      ],
+      "combined": 122264,
+      "outside": 0,
+      "peakOutside": 0,
+      "sumError": 0,
+      "maxError": 8
+    },
+    {
+      "frame": 354,
+      "yaw": 0,
+      "portrait": false,
+      "individual": [
+        110566,
+        0,
+        0,
+        589
+      ],
+      "combined": 111155,
+      "outside": 0,
+      "peakOutside": 0,
+      "sumError": 0,
+      "maxError": 1
+    },
+    {
+      "frame": 360,
+      "yaw": 0,
+      "portrait": false,
+      "individual": [
+        114954,
+        0,
+        0,
+        629
+      ],
+      "combined": 115583,
+      "outside": 0,
+      "peakOutside": 0,
+      "sumError": 0,
+      "maxError": 0
+    },
+    {
+      "frame": 0,
+      "yaw": 0,
+      "portrait": false,
+      "individual": [
+        81207,
+        0,
+        0,
+        883
+      ],
+      "combined": 82090,
+      "outside": 0,
+      "peakOutside": 0,
+      "sumError": 0,
+      "maxError": 0
+    }
+  ],
+  "outside": 0,
+  "peakResidual": 8,
+  "returned": 6
+}

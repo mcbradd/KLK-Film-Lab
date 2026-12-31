@@ -1,0 +1,13 @@
+{
+  "title": "What causes the under-chin shading step?",
+  "question": "Does the abrupt change under the chin come from shadows, texture maps or vertex normals?",
+  "method": "Render frame 285 at 1920 × 1080 from a head-local camera at minus 25 degrees elevation, 0.73 m distance and 27 degree field of view. Compare the extended chin fit, a fitted-normal version and a seam-only normal correction. For each, test all eight combinations of portrait color map, normal map and shadows. Control digits follow that order, with one meaning enabled. Along the projected seam, measure the absolute difference in weighted RGB brightness two pixels to either side. The upper segment covers rows 518–556 and the lower segment rows 558–582. Peak values measure the largest adjacent-pixel difference within the same band.",
+  "finding": "With all controls on, the lower step fell from 22.50 levels to 3.76 for either normal correction. With both maps and shadows off it fell from 22.30 to 2.30. Turning shadows off alone did not change either measured step. The upper step fell from 1.32 to 1.04 with the fitted normals and 0.61 with the seam-only variant. A darker vertical division remains farther down the neck.",
+  "limitation": "The measurement covers two short segments at one held pose. It uses encoded brightness and does not isolate every factor affecting the lower neck. The color-map switch leaves vertex colors active.",
+  "next": "Evaluate the remaining neck region separately before changing a larger portion of the head.",
+  "sources": [
+    {"title":"Private portrait harness","url":"./throat/measure.py","note":"Pass the original viewer, extended fit, fitted-normal and seam-only actor paths. Requires Chrome and Python Playwright."},
+    {"title":"Seam analysis","url":"./throat/extract.py","note":"Pass the private capture directory. Requires Pillow and NumPy."},
+    {"title":"Chin fit comparison","url":"./chinproof/result.json","note":"The earlier extended fit at the same low angle."}
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "chrome": "159.0.8154.113",
+  "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4090 (0x00002684) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "views": [
+    {
+      "size": "1920×1080",
+      "touch": false,
+      "target": 7,
+      "drift": 0,
+      "error": 0,
+      "sweep": 0,
+      "advance": 2.345
+    },
+    {
+      "size": "1920×1080",
+      "touch": false,
+      "target": 100,
+      "drift": 0,
+      "error": 0,
+      "sweep": 0,
+      "advance": 2.328
+    },
+    {
+      "size": "1920×1080",
+      "touch": false,
+      "target": 155,
+      "drift": 0,
+      "error": 0,
+      "sweep": 0,
+      "advance": 2.352
+    },
+    {
+      "size": "1920×1080",
+      "touch": false,
+      "target": 180,
+      "drift": 0,
+      "error": 0,
+      "sweep": 0,
+      "advance": 2.347
+    },
+    {
+      "size": "1920×1080",
+      "touch": false,
+      "target": 285,
+      "drift": 0,
+      "error": 0,
+      "sweep": 0,
+      "advance": 2.35
+    },
+    {
+      "size": "1920×1080",
+      "touch": false,
+      "target": 297.75,
+      "drift": 0,
+      "error": 0,
+      "sweep": 0,
+      "advance": 5.554
+    },
+    {
+      "size": "1920×1080",
+      "touch": false,
+      "target": 298,
+      "drift": 0,
+      "error": 0,
+      "sweep": 0,
+      "advance": 2.357
+    },
+    {
+      "size": "1920×1080",
+      "touch": false,
+      "target": 354,
+      "drift": 0,
+      "error": 0,
+      "sweep": 0,
+      "advance": 2.362
+    },
+    {
+      "size": "844×390",
+      "touch": true,
+      "target": 7,
+      "drift": 0,
+      "error": 0,
+      "sweep": 0.519,
+      "advance": 2.352
+    },
+    {
+      "size": "844×390",
+      "touch": true,
+      "target": 180,
+      "drift": 0,
+      "error": 0,
+      "sweep": 0.519,
+      "advance": 2.323
+    },
+    {
+      "size": "844×390",
+      "touch": true,
+      "target": 297.75,
+      "drift": 0,
+      "error": 0,
+      "sweep": 0.519,
+      "advance": 5.119
+    },
+    {
+      "size": "390×844",
+      "touch": true,
+      "target": 7,
+      "drift": 0,
+      "error": 0,
+      "sweep": 1.846,
+      "advance": 2.33
+    },
+    {
+      "size": "390×844",
+      "touch": true,
+      "target": 180,
+      "drift": 0,
+      "error": 0,
+      "sweep": 1.846,
+      "advance": 2.335
+    },
+    {
+      "size": "390×844",
+      "touch": true,
+      "target": 297.75,
+      "drift": 0,
+      "error": 0,
+      "sweep": 1.846,
+      "advance": 3.142
+    }
+  ],
+  "runs": [
+    {
+      "view": "directed",
+      "callbacks": 902,
+      "p95": 16.8,
+      "peak": 16.9,
+      "late": 0
+    },
+    {
+      "view": "orbit",
+      "callbacks": 902,
+      "p95": 16.8,
+      "peak": 17,
+      "late": 0
+    }
+  ],
+  "drift": 0,
+  "error": 0,
+  "sweep": 1.846
+}

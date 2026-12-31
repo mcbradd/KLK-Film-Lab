@@ -1,0 +1,59 @@
+{
+  "frames": 72,
+  "rows": [
+    {
+      "name": "MPFB",
+      "facePoints": 686,
+      "matched": 0,
+      "medianMM": 6.822672922631396,
+      "p95MM": 13.182208288316309,
+      "maximumProfileMM": 33.671949313947906,
+      "captures": 0
+    },
+    {
+      "name": "Start",
+      "facePoints": 686,
+      "matched": 0,
+      "medianMM": 4.03672219175032,
+      "p95MM": 9.392668284257741,
+      "maximumProfileMM": 10.957656811900563,
+      "captures": 18
+    },
+    {
+      "name": "Mid",
+      "facePoints": 686,
+      "matched": 686,
+      "medianMM": 0.00011920928955078125,
+      "p95MM": 0.00012013700229374394,
+      "maximumProfileMM": 0.0006077999336326911,
+      "captures": 18
+    },
+    {
+      "name": "Final",
+      "facePoints": 686,
+      "matched": 0,
+      "medianMM": 4.781232834408529,
+      "p95MM": 9.042624462676082,
+      "maximumProfileMM": 14.478237821628227,
+      "captures": 18
+    },
+    {
+      "name": "shared",
+      "facePoints": 686,
+      "matched": 686,
+      "medianMM": 0,
+      "p95MM": 0,
+      "maximumProfileMM": 0,
+      "captures": 18
+    },
+    {
+      "name": "early",
+      "facePoints": 686,
+      "matched": 686,
+      "medianMM": 0,
+      "p95MM": 0,
+      "maximumProfileMM": 0,
+      "captures": 0
+    }
+  ]
+}

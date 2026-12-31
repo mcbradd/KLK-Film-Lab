@@ -1,0 +1,14 @@
+{
+  "title": "A ten-record neck normal correction",
+  "question": "Does joining the neck normals soften the remaining throat transition after the chin correction?",
+  "method": "Compare the seam-corrected actor and the ten-record neck patch in a private copy of the original viewer. Hold frames 49, 285 and 289 at 1920 × 1080 in the directed view, low frontal view and both profiles. The portrait camera sits 0.73 m from the target, with a 27 degree field of view. The low angle uses minus 25 degrees elevation. Profiles use yaw minus or plus 75 degrees and minus ten degrees elevation. At frame 285 measure the absolute difference in weighted RGB brightness two pixels to either side of the projected neck path through (964,619), (969,655) and (974,725). Compare adjacent-pixel peak changes within that strip. Repeat all four views at 285.",
+  "finding": "The mean brightness step fell from 9.92 to 2.29 levels along the sampled strip. The lower segment improved from 10.29 to 1.07 and the upper from 9.21 to 4.67. The maximum adjacent change dropped from 21.79 to 11.12. The broader throat transition looks smoother at frames 285 and 289. The directed shot changed in six pixels above ten levels at 285 and none at 289. At frame 49, 225 directed pixels changed above this threshold.",
+  "limitation": "The seam path is specific to the low view at frame 285. The measurements cover held poses and cannot establish visibility during the entire performance. The upper transition remains visible. Repeated captures varied by at most one level.",
+  "next": "Inspect the remaining upper section at intermediate head angles before expanding the correction.",
+  "sources": [
+    {"title":"Private comparison harness","url":"./neckview/measure.py","note":"Pass the original viewer, baseline seams GLB and joined GLB. Requires Python Playwright and Chrome."},
+    {"title":"Image analysis","url":"./neckview/analyze.py","note":"Pass the printed private directory. Requires Pillow and NumPy."},
+    {"title":"Neck step measurement","url":"./neckview/seam.py","note":"Run after the image analysis using the same private directory."},
+    {"title":"Earlier chin seam test","url":"./throat/result.json","note":"Material and normal controls above the neck patch."}
+  ]
+}

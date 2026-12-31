@@ -1,0 +1,25 @@
+{
+  "title": "Pause, turn and resume",
+  "question": "Can you hold a frame, look all the way around and keep that angle when playback resumes?",
+  "method": "In build B, seek to eight desktop poses and three poses in each touch layout. Drag four quarter turns and choose an angled view. Resume with Space, pause after at least two frames and check again after 80 ms. Separately play the full directed and orbit passes at 1920 × 1080.",
+  "finding": "All 14 holds stayed on frame. Playback preserved the chosen yaw, pitch and zoom in every case. The largest difference from the requested quarter turns was 1.846° in portrait. Across two prepared plays the longest callback interval was 17 ms.",
+  "limitation": "Touch uses Chrome emulation at 390 × 844 and 844 × 390. The camera can still follow the actor. Space controls playback in this trial. The two desktop runs used one RTX 4090.",
+  "next": "Test pinch cancellation, timeline input and returning to the directed camera on a phone.",
+  "sources": [
+    {
+      "title": "Build B",
+      "url": "./joinplay/build.py",
+      "note": "Use the ten additional neck records."
+    },
+    {
+      "title": "Gesture sequence",
+      "url": "./joinplay/inspect_view.py",
+      "note": "Record camera and frame state."
+    },
+    {
+      "title": "Playback capture",
+      "url": "./joinplay/motion.py",
+      "note": "Compare both modes after preparation."
+    }
+  ]
+}

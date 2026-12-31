@@ -1,0 +1,15 @@
+{
+  "slug":"texseam",
+  "title":"A narrow normal-map correction across two chin seams",
+  "question":"Can the two sides of the chin seam carry matching shading normals with a small texture change?",
+  "method":"Starting from the fitted portrait normals, sample two matched edge pairs at seven poses. Construct tangent frames from the posed triangles and UV derivatives. Transform the sampled normal map into head space, average the two directions, then convert back to each side's tangent frame. Average the corrections over poses and taper them to zero at 2.5 texels from each edge. Check 32 intermediate samples per edge at eight poses with bilinear sampling. Repeat at frame 285 using box-filtered copies at four resolutions. Test a compact set of three RGBA rectangles by reconstructing the entire decoded texture in memory.",
+  "finding":"The correction changed 208 texels by at most 18 channel levels. At frame 285 the upper and lower 95th-percentile angular differences fell from 6.47 and 2.78 degrees to 0.25 and 1.52 degrees. At half resolution they reached 1.22 and 1.71 degrees. The three local rectangles reproduced the corrected texture exactly using 1,056 bytes of RGBA data. The separate full-map PNG trial added about 20 MB. The observed low-view image showed mixed results. The lower mean luma step fell from 3.76 to 2.77 while the upper rose from 1.04 to 1.41.",
+  "limitation":"The normal estimate approximates fragment derivatives and does not model browser texture filtering or compression. The source texture is unchanged outside the edited strips, but the correction changes local detail inside them. The rectangular upload has been checked with CPU reconstruction and a mock renderer only. The image comparison used the full-map version. A smaller normal difference does not guarantee a smaller luma step.",
+  "next":"Test the compact uploads on a disposable copy, verify the regenerated mip levels and compare the lower seam against both the original and normal-only variants.",
+  "sources":[
+    {"title":"Chin normals","url":"./chinlight/result.json","note":"The geometry-aware fit provides the starting surface normals."},
+    {"title":"Three.js tangent frame","url":"https://github.com/mrdoob/three.js/blob/r188/src/renderers/shaders/ShaderChunk/normalmap_pars_fragment.glsl.js#L18-L35","note":"The derivative-based frame motivated the local head-space estimate."},
+    {"title":"Three.js partial upload","url":"https://github.com/mrdoob/three.js/blob/r188/src/renderers/WebGLRenderer.js#L3357-L3382","note":"The renderer supports partial data texture uploads and optional mip regeneration."},
+    {"title":"Reproduction guide","url":"./texseam/README.md","note":"Private texture reconstruction and numeric replay."}
+  ]
+}

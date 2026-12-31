@@ -1,0 +1,14 @@
+{
+  "slug":"chinlight",
+  "title":"Normals across the under-chin seam",
+  "question":"Can a local normal correction reduce the lighting discontinuity on the extended chin?",
+  "method":"Group coincident vertices at the 51 locations where the extended correction changed skin weights. Use the area-weighted face normals of their posed one-rings as targets. Fit a normalized bind-space direction by least squares across 361 integer frames. Compare the full 80-record fit and a version restricted to 42 duplicate records. Evaluate 1,441 quarter-frame poses and measure the angle between skinned normals and the surface target. Sample the original normal texture at four seam pairs at frame 285 and estimate tangent-space perturbation using the two incident faces.",
+  "finding":"The original 95th-percentile angular error was 28.79 degrees. The full fit reduced it to 9.48 degrees and the duplicate-only fit to 10.88 degrees. The largest duplicate split fell from 36.98 degrees to zero in both trials. At 285 the upper pair 8123 and 8122 had matching vertex normals but an estimated 12.18-degree difference after applying the normal map. The lower pair 8061 and 8057 already differed by 33.21 degrees before texture sampling. The duplicate vertex tint was identical.",
+  "limitation":"The reference is an area-weighted geometric normal, which can differ from a preferred artistic normal. The texture estimate uses nearest texels and independent tangent directions. It cannot reproduce the renderer's exact screen derivatives or filtering. The opposing-normal count covers fully affected triangles only. The normal-only copies preserve position and skinning but do not prove a visual improvement.",
+  "next":"Compare the low camera with the original normal texture and with texture strength set to zero. Check the upper and lower seam independently.",
+  "sources":[
+    {"title":"Local chin fit","url":"./chinfit/result.json","note":"The extended variant was tested separately from the earlier weight fit."},
+    {"title":"Three.js tangent frame","url":"https://github.com/mrdoob/three.js/blob/r188/src/renderers/shaders/ShaderChunk/normalmap_pars_fragment.glsl.js#L18-L35","note":"The renderer uses screen derivatives to construct the tangent frame."},
+    {"title":"Reproduction guide","url":"./chinlight/README.md","note":"Private geometry input and numeric replay."}
+  ]
+}

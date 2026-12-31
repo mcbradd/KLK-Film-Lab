@@ -1,0 +1,14 @@
+{
+  "title": "The neck correction in the combined viewer",
+  "question": "Does the neck improvement survive the combined build and preserve the directed camera?",
+  "method": "Load private copies of the two complete viewer builds. Hold frames 285 and 289 at 1920 × 1080 in the directed camera and a head-local low portrait at minus 25 degrees elevation, 0.73 m distance and 27 degree field of view. Repeat both views at 285. Compare all channels and count pixels changing by more than ten levels. Measure weighted brightness two pixels either side of the projected neck path through (964,619), (969,655) and (974,725) at 285.",
+  "finding": "The mean step across the sampled strip fell from 9.921 to 2.294 levels. The lower segment fell from 10.289 to 1.071 and the upper segment from 9.205 to 4.673. These reproduce the isolated actor comparison. In the directed view, six pixels exceeded ten levels at 285 and none at 289. The low portrait changed in 3467 and 3517 pixels respectively. Repeat captures varied by at most one channel level.",
+  "limitation": "The measurement covers two held poses and two cameras. It verifies the integrated effect at the tested views. The upper portion remains visible.",
+  "next": "Review the neck during continuous orbit and compare the complete viewer on a second display.",
+  "sources": [
+    {"title":"Combined viewer harness","url":"./joinview/measure.py","note":"Run with the two original private viewer paths in A, B order. Requires Chrome and Python Playwright."},
+    {"title":"Frame comparison","url":"./joinview/analyze.py","note":"Pass the printed capture directory. Requires Pillow and NumPy."},
+    {"title":"Seam measurement","url":"./joinview/seam.py","note":"Run after the frame comparison with the same directory."},
+    {"title":"Isolated neck trial","url":"./neckview/result.json","note":"The prior actor-level comparison."}
+  ]
+}

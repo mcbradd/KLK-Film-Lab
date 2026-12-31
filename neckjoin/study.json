@@ -1,0 +1,36 @@
+{
+  "slug": "neckjoin",
+  "title": "The vertical seam below the chin",
+  "question": "Does the low-view seam follow a normal split in the skin or the lining inside the neckline?",
+  "method": "Use the private mesh.json and matrices.json from chinfit and the seams.glb result from chinlight. Run python -B correct.py with NumPy in that working directory. Project the center edge at frame 285 with the head-local camera at −25 degrees and the effective 27 degree vertical field. Group coincident vertices and compare the normals on both sides of the seam. Fit one bind-space direction per group to the area-weighted geometric normal of the posed one-ring across 1,441 quarter-frame poses. Save the ten changed normal records in a private GLB. Check the separate shell at four known height levels.",
+  "finding": "The edge runs from approximately (963,594) through (964,619) and (969,655) to (974,725). It passes between triangle pairs 10709/10726, 10707/10710 and 10662/10676. The two middle split locations had a maximum difference of 30.76 degrees. The correction reduced this to under 0.000002 degrees. Mean angular error dropped from 16.83 to 4.00 degrees with no opposed samples. The 240 shell triangles had no split normal discrepancy across their 480 records.",
+  "limitation": "The fit measures geometric normals. Texture sampling, specular response, shadows and visibility may still reveal the seam. The projected edge is a geometric diagnostic. The source contains a previous normal correction on the upper seam. This test changes only the two remaining split groups.",
+  "next": "Compare the original and patched low-angle views at frames 49, 285 and 289 and both grazing profiles before accepting a change.",
+  "sources": [
+    {
+      "title": "Pose extraction",
+      "url": "./chinfit/extract.mjs",
+      "note": "Private mesh and pose data."
+    },
+    {
+      "title": "Upper seam fit",
+      "url": "./chinlight/measure.py",
+      "note": "Produces the source seams.glb."
+    },
+    {
+      "title": "Lower seam fit",
+      "url": "./neckjoin/correct.py",
+      "note": "Fits the two lower locations and checks the shell."
+    },
+    {
+      "title": "Measurements",
+      "url": "./neckjoin/trace.json",
+      "note": "Normal errors and projected triangle pairs."
+    },
+    {
+      "title": "Summary replay",
+      "url": "./neckjoin/test.mjs",
+      "note": "Numeric comparison."
+    }
+  ]
+}

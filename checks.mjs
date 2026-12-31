@@ -15,7 +15,7 @@ const catalog=json(new URL('catalog.json',root))
 assert.deepEqual(Object.keys(catalog).sort(),Object.keys(plots).sort())
 const {lessons}=await import('./lessons.js')
 for(const lesson of lessons)assert.ok(lesson.studies.every(id=>catalog[id]),lesson.id)
-const same=['chinproof','chinshape','chinview','chinfit','jaw','midface','skyfix','stability','travel','wavemotion','waveguard','wavefade','wavefilm','waveseat','wave','heartturn','heart','surround','island','fringe','eyetime','eyeview','blinkfit','iris','seamblink','sight','lids','glance','eyetrack','offarm','guardarm','bakeview','bakearm','affview','arcfix','deptharm','finalarm','wearvis','worn','skin09','pose','exposed','bend','start','topology','early','blind','reopen','neck','fullprime','glow', 'ignition', 'handoff', 'spark', 'later', 'feedback', 'rigfit', 'mark', 'slew','grounding','continuity','pull','shared', 'size', 'response', 'timestamps', 'sole','tempo', 'offscreen', 'housing', 'perspective', 'waist', 'filaments','pivot','profile','falloff','sleeve','route09', 'nape', 'scenebc', 'stalls', 'delayed', 'seams09', 'wrap','half','midplay','resident','poster','guides','blocks','transfer09','arc','clocks','preload','neutral','gpu09','taper','sustain','prime','rates','framing','seat','sound09','threads','actor','decoded','prop','socket','morph','strength','filament','retry','spacing','layers','preference','hinge','subhair','mute','quathair','clearance','elbow','grip','studio','hair','hairfit','rig','blade','revision','mount','wings','gaze','ground','transport','clock','sync']
+const same=['joinview','joinplay','assembly','neckview','neckjoin','texseam','throat','chinlight','headcheck','chinproof','chinshape','chinview','chinfit','jaw','midface','skyfix','stability','travel','wavemotion','waveguard','wavefade','wavefilm','waveseat','wave','heartturn','heart','surround','island','fringe','eyetime','eyeview','blinkfit','iris','seamblink','sight','lids','glance','eyetrack','offarm','guardarm','bakeview','bakearm','affview','arcfix','deptharm','finalarm','wearvis','worn','skin09','pose','exposed','bend','start','topology','early','blind','reopen','neck','fullprime','glow', 'ignition', 'handoff', 'spark', 'later', 'feedback', 'rigfit', 'mark', 'slew','grounding','continuity','pull','shared', 'size', 'response', 'timestamps', 'sole','tempo', 'offscreen', 'housing', 'perspective', 'waist', 'filaments','pivot','profile','falloff','sleeve','route09', 'nape', 'scenebc', 'stalls', 'delayed', 'seams09', 'wrap','half','midplay','resident','poster','guides','blocks','transfer09','arc','clocks','preload','neutral','gpu09','taper','sustain','prime','rates','framing','seat','sound09','threads','actor','decoded','prop','socket','morph','strength','filament','retry','spacing','layers','preference','hinge','subhair','mute','quathair','clearance','elbow','grip','studio','hair','hairfit','rig','blade','revision','mount','wings','gaze','ground','transport','clock','sync']
 const cases={}
 for(const [id,plot] of Object.entries(plots)){
  const directory=new URL(id+'/',root)
@@ -168,6 +168,15 @@ assert.equal(cases.chinshape.variants.trial30.opposed,0)
 assert.equal(cases.chinshape.variants.trial30.crossings,3)
 assert.ok(cases.chinshape.variants.trial30.peakPct<88)
 assert.equal(cases.chinproof.frames.length,20)
+assert.equal(cases.headcheck.frames,72)
+assert.equal(cases.chinlight.poses,1441)
+assert.equal(cases.throat.trials.length,24)
+assert.equal(cases.texseam.changed,208)
+assert.ok(cases.neckjoin.after.maxSplit<.001)
+assert.equal(cases.neckview.seam[5].mean,2.294)
+assert.equal(cases.assembly.outside,0)
+assert.equal(cases.joinplay.drift+cases.joinplay.error,0)
+assert.equal(cases.joinview.seam[5].mean,2.294)
 const {rows:poses}=(await import('./sleeve/samples.mjs')).default
 assert.ok(poses.every(r=>Math.abs(r[3]-(19-r[2]))<1e-9))
 assert.equal(poses.filter(r=>r[2]>=18).length,109)

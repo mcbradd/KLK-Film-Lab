@@ -1,0 +1,46 @@
+{
+  "slug": "headcheck",
+  "title": "Where the shared portrait came from",
+  "question": "How closely do the three original fittings match the shared portrait under identical cameras and lights?",
+  "method": "Use a private scratch directory. With Blender 5.2 run extract.py in background factory mode and pass FittedRig.blend, Senketsu.blend and Senketsu-09.blend after the double dash. Set ANATOMY_EXTRACTOR to the original MPFB extraction script and run profile.py with NumPy and SciPy. Compare the 686 shared-face vertices in the central face window against nearest vertices on each fitting. Measure profile envelopes every 2 mm in height and shoulder sections at four heights. Run render.py with FittedRig.blend and Senketsu-09.blend in that order. Render all three unsplit fits and the shared portrait on Mid shoulders in rest pose. Use a fixed matte override and two area light arrangements. Compare five 0.30 m face views and four 0.54 m shoulder views per arrangement. Run sheets.py with NumPy and Pillow for the private review sheets and numeric capture data.",
+  "finding": "All 686 sampled face vertices matched Mid within 0.001 mm. Start and Final had median nearest-vertex distances of 4.04 and 4.78 mm. The Mid and shared front profile envelopes differed by at most 0.00061 mm. An independent MPFB anatomy cut aligned from its eye joints measured 6.82 mm median distance. The 72 matched views show differences in the original cheeks, nose, fringe and shoulder silhouettes. A small dark mark in the hair at +90 degrees appears on Mid and the shared portrait.",
+  "limitation": "The shared head was cut from Mid. The Mid still can check alignment without being an independent sculpt reference. The MPFB control is a neutral base with provisional eye registration. The original hardware fitting was rejected and provides no accepted portrait. The clay override excludes separate gaze and fine strand additions. Nearest vertices depend on tessellation, shoulder sections include clothing, and lighting statistics depend on sampling. These are neutral poses and do not establish likeness or production approval.",
+  "next": "Inspect the shared portrait with its gaze and strand layers in the actual poses, then compare the throat seam under a second light.",
+  "sources": [
+    {
+      "title": "extract.py",
+      "url": "./headcheck/extract.py",
+      "note": "Editable rest geometry extraction"
+    },
+    {
+      "title": "profile.py",
+      "url": "./headcheck/profile.py",
+      "note": "Profile and shoulder sections"
+    },
+    {
+      "title": "render.py",
+      "url": "./headcheck/render.py",
+      "note": "Matched Blender CPU captures"
+    },
+    {
+      "title": "sheets.py",
+      "url": "./headcheck/sheets.py",
+      "note": "Private review sheets and capture metrics"
+    },
+    {
+      "title": "profiles.json",
+      "url": "./headcheck/profiles.json",
+      "note": "Geometry evidence"
+    },
+    {
+      "title": "render.json",
+      "url": "./headcheck/render.json",
+      "note": "Numeric capture measurements"
+    },
+    {
+      "title": "test.mjs",
+      "url": "./headcheck/test.mjs",
+      "note": "Summary replay"
+    }
+  ]
+}

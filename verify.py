@@ -143,6 +143,15 @@ with sync_playwright() as p:
    assert '300.37' in plot.inner_text()
    plot.get_by_label('Jaw frame').press('ArrowRight')
    assert '49.25' in plot.locator('output').inner_text()
+  if name=='#assembly':
+   plot=page.locator('#plot')
+   assert '113,864' in plot.inner_text()
+   plot.get_by_label('Captured view').select_option('1')
+   assert '28.625' in plot.locator('output').inner_text() and '3,810' in plot.inner_text()
+   page.set_viewport_size({'width':320,'height':740})
+   assert plot.evaluate('e=>e.scrollWidth<=e.clientWidth')
+   plot.screenshot(path='private-assembly.png')
+   page.set_viewport_size({'width':1440,'height':900})
   if name=='#worn':
    plot=page.locator('#plot')
    values=plot.locator('div>span:last-child')

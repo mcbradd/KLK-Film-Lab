@@ -99,6 +99,9 @@ Use a private scratch checkout for extraction. The tests below read the same rev
 | [Forced Final](guardarm/) | A guarded key narrows the interval before frame 298. A viewer check clears the weights at earlier poses, including after a backward seek. |
 | [Camera push](travel/), [star tracks](stability/) and [sky anchor](skyfix/) | Separate the actor pose and camera, check patch stability against the source, then compare projected star counts and browser captures. |
 | [Held-out face](midface/), [chin drivers](jaw/) and [weights](chinfit/) | Check Mid after fitting the endpoint cameras. Compare the local chin with the full surrounding edge set and reopen the weight trial. |
+| [Combined cut](assembly/) · [Orbit and resume](joinplay/) · [Integrated neck](joinview/) | Compare four edits in one viewer, then measure camera continuity and the remaining seam in build B. |
+| [Head profiles](headcheck/) · [Jaw normals](chinlight/) · [Throat](throat/) | Compare matched profiles and isolate the effect of lighting on the jaw. |
+| [Texture trial](texseam/) · [Neck correction](neckjoin/) · [Render check](neckview/) | Compare color and normal repairs from below. |
 | [Wider jaw fit](chinshape/) and [render check](chinproof/) | Reuse the original weight inputs and compare two wider trials. Inspect the extended trial at low elevation and from both sides. |
 | [Chin render](chinview/) | Use the constrained actor export in the viewer. Repeat the frame 268 comparison with shadows disabled. |
 | [Moving wave](wavemotion/) | Match the held edge masks to the stencil setting, then measure callback gaps with and without a stencil buffer. |

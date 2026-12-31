@@ -2,6 +2,15 @@ const swapArea=d=>['Median reduction in held swap area · %',d.groups.filter(g=>
 const primeBars=(d,k='peakGapMS')=>[({peakGapMS:'Longest callback gap · ms',restoreMS:'Preparation through frame zero · ms',openingSamples:'Callbacks during contact',keyToFirstMS:'Play to first callback return · ms'})[k],d.trials.map(r=>[({'2':'F2','14':'F14',both:'Both',none:'None',off:'Hidden',peak:'Ring'})[r.prime]+' '+(r.profile+1),r[k]])]
 const ringLabels=['Wrist','By 6.2','By 8']
 export const plots={
+ joinview:d=>['Mean brightness step',d.seam.map((r,i)=>[r.name+' '+['upper','lower','full'][i%3],r.mean])],
+ joinplay:d=>['Longest callback interval · ms',d.runs.map(r=>[r.view,r.peak])],
+ assembly:d=>['Peak callback interval · ms',d.runs.map((r,i)=>[r.name+' '+(i+1),r.peak])],
+ neckview:d=>['Mean brightness step',d.seam.map((r,i)=>[r.name+' '+['upper','lower','full'][i%3],r.mean])],
+ neckjoin:d=>['Maximum split · degrees',[['Original',d.before.maxSplit],['Joined',d.after.maxSplit]]],
+ texseam:d=>['Median color difference at 285',['Original','Patched'].flatMap((v,i)=>['upper','lower'].map((k,j)=>[v+' '+k,d.frame285[i+1][0][j]]))],
+ throat:d=>['Lower brightness step',d.trials.filter(r=>r.control==='111').map(r=>[r.model,r.lower])],
+ chinlight:d=>['95th percentile normal error · degrees',d.rows.map(r=>[r.name,r.errors[1]])],
+ headcheck:d=>['Median distance to shared head · mm',d.rows.filter(r=>r.captures).map(r=>[r.name,r.medianMM])],
  chinproof:d=>['Directed pixels changing above ten levels',d.frames.filter(t=>t.view==='directed').map(r=>['Frame '+r.frame,r.gt10])],
  chinshape:d=>['Peak strain across the extended patch · %',Object.entries(d.variants).map(([name,r])=>[name,r.peakPct])],
  chinview:d=>['Directed pixels changing above ten levels',d.frames.filter(t=>t.view==='directed').map(r=>['Frame '+r.frame,r.gt10])],
@@ -176,6 +185,28 @@ export const plots={
 export async function plot(id,host){
  host.replaceChildren()
  if(!plots[id])return
+ if(id==='assembly'){
+  const data=await (await fetch('assembly/result.json')).json()
+  if(host.dataset.study!==id)return
+  const panel=document.createElement('section')
+  panel.className='clearance'
+  panel.innerHTML=`<strong>Which edits change this view?</strong>
+   <label>Captured view <select aria-label="Captured view"></select></label>
+   <output></output><p>Count a pixel when any RGB channel changes by more than ten levels. Edits can overlap. The last bar counts changes outside all four regions.</p>`
+  const select=panel.querySelector('select')
+  data.cases.forEach(({frame,yaw,portrait},i)=>select.add(new Option(frame+' · '+(portrait?'Portrait':yaw?yaw+'°':i===15?'Return':'Directed'),i)))
+  host.append(panel)
+  function draw(){
+   const c=data.cases[select.selectedIndex]
+   panel.querySelector('output').textContent='Frame '+c.frame+' · '+c.outside+' outside'
+   while(host.lastChild!==panel)host.lastChild.remove()
+   bars(host,'Changed pixels',['Sky','Elbow','Gaze','Jaw','Combined','Outside'].map((label,i)=>[label,[...c.individual,c.combined,c.outside][i]]))
+  }
+  select.onchange=draw
+  select.value='8'
+  draw()
+  return
+ }
  if(id==='chinshape'){
   const rows=await (await fetch('chinshape/trace.json')).json()
   if(host.dataset.study!==id)return

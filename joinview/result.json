@@ -1,0 +1,150 @@
+{
+  "build": "f70b427e400cacadfae3cdbfd029f5195bf6dc9b1d3f5ea856fe74955273955e",
+  "candidate": "21614ce92d12fd81ad60258d9a6abae2632fe9782b000b40de7455d3afe9328a",
+  "chrome": "159.0.8154.113",
+  "resolution": [
+    1920,
+    1080
+  ],
+  "frames": [
+    {
+      "frame": 285,
+      "view": "directed",
+      "changed": 19,
+      "gt10": 6,
+      "below800": 0,
+      "peak": 19,
+      "bbox": [
+        1197,
+        457,
+        1201,
+        458
+      ],
+      "chin": [
+        1269.7,
+        483.2
+      ],
+      "repeat": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "frame": 285,
+      "view": "low",
+      "changed": 9234,
+      "gt10": 3467,
+      "below800": 0,
+      "peak": 80,
+      "bbox": [
+        947,
+        585,
+        1003,
+        708
+      ],
+      "chin": [
+        960,
+        480.9
+      ],
+      "repeat": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "frame": 289,
+      "view": "directed",
+      "changed": 13,
+      "gt10": 0,
+      "below800": 0,
+      "peak": 5,
+      "bbox": null,
+      "chin": [
+        1299.3,
+        458.9
+      ],
+      "repeat": null
+    },
+    {
+      "frame": 289,
+      "view": "low",
+      "changed": 9114,
+      "gt10": 3517,
+      "below800": 0,
+      "peak": 84,
+      "bbox": [
+        945,
+        584,
+        1002,
+        708
+      ],
+      "chin": [
+        960,
+        480.9
+      ],
+      "repeat": null
+    }
+  ],
+  "seam": [
+    {
+      "name": "original",
+      "first": 619,
+      "last": 654,
+      "mean": 9.205,
+      "p95": 25.963,
+      "peak": 15.937
+    },
+    {
+      "name": "original",
+      "first": 655,
+      "last": 724,
+      "mean": 10.289,
+      "p95": 23.401,
+      "peak": 21.793
+    },
+    {
+      "name": "original",
+      "first": 619,
+      "last": 724,
+      "mean": 9.921,
+      "p95": 24.04,
+      "peak": 21.793
+    },
+    {
+      "name": "candidate",
+      "first": 619,
+      "last": 654,
+      "mean": 4.673,
+      "p95": 11.488,
+      "peak": 11.121
+    },
+    {
+      "name": "candidate",
+      "first": 655,
+      "last": 724,
+      "mean": 1.071,
+      "p95": 2.541,
+      "peak": 1.488
+    },
+    {
+      "name": "candidate",
+      "first": 619,
+      "last": 724,
+      "mean": 2.294,
+      "p95": 8.986,
+      "peak": 11.121
+    }
+  ]
+}
