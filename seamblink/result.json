@@ -1,0 +1,90 @@
+{
+  "samples": 543,
+  "columns": 89,
+  "right": {
+    "closed": 60,
+    "windows": [
+      [
+        62.75,
+        63.5
+      ],
+      [
+        99.875,
+        102.375
+      ],
+      [
+        298.75,
+        302.625
+      ]
+    ],
+    "peakCrossings": 359,
+    "peakFrame": 62.75,
+    "open": {
+      "centerMM": 7.40007517231561,
+      "depthMM": -0.6565178378685133,
+      "edgeGapMM": 7.429140477037765,
+      "openColumns": 87,
+      "maxOpeningMM": 7.40007517231561,
+      "crossings": 24,
+      "centralCrossings": 0,
+      "crossSpanMM": 27.192424338604884,
+      "lashLower": 0,
+      "lashUpper": 143
+    },
+    "blink": {
+      "centerMM": -0.9700002689842222,
+      "depthMM": -0.39612642614926585,
+      "edgeGapMM": 1.047767468157572,
+      "openColumns": 0,
+      "maxOpeningMM": -0.27191638946533203,
+      "crossings": 353,
+      "centralCrossings": 128,
+      "crossSpanMM": 27.19242433948484,
+      "lashLower": 21,
+      "lashUpper": 153
+    }
+  },
+  "left": {
+    "closed": 60,
+    "windows": [
+      [
+        62.75,
+        63.5
+      ],
+      [
+        99.875,
+        102.375
+      ],
+      [
+        298.75,
+        302.625
+      ]
+    ],
+    "peakCrossings": 359,
+    "peakFrame": 62.75,
+    "open": {
+      "centerMM": 7.399955963025604,
+      "depthMM": -0.6565178378703322,
+      "edgeGapMM": 7.429021734142362,
+      "openColumns": 87,
+      "maxOpeningMM": 7.399955963025604,
+      "crossings": 24,
+      "centralCrossings": 0,
+      "crossSpanMM": 31.757575536138887,
+      "lashLower": 0,
+      "lashUpper": 134
+    },
+    "blink": {
+      "centerMM": -0.9701194782801394,
+      "depthMM": -0.39612642614559945,
+      "edgeGapMM": 1.0478778304914607,
+      "openColumns": 0,
+      "maxOpeningMM": -0.2688169479370117,
+      "crossings": 353,
+      "centralCrossings": 114,
+      "crossSpanMM": 31.75757554452955,
+      "lashLower": 21,
+      "lashUpper": 136
+    }
+  }
+}

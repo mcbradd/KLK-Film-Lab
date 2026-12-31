@@ -63,7 +63,7 @@ export const lessons = [
     why:['The wide shot includes the edges of the island. The lens takes in a larger angle.','The gate fills more of the shot. The mountain stays lined up because the camera has not moved.'],
     tip:'A longer lens narrows the view from a fixed position. Move the camera instead and nearby objects shift against the background. Drag to try that second change.',
     test:'The miniature uses a 24 mm sensor height and an exaggerated zoom. The film experiment transfers a much smaller lens edit to specific frames.',
-    studies:['lens','edit','drag','orbit','blind','playback','framing','portrait','turn','sustain','prime','preload','poster','midplay','stalls','delayed','offscreen','response','continuity','feedback','spark','later','fullprime','early','start']
+    studies:['lens','edit','drag','orbit','blind','playback','framing','portrait','eyetrack','glance','lids','sight','seamblink','iris','blinkfit','turn','sustain','prime','preload','poster','midplay','stalls','delayed','offscreen','response','continuity','feedback','spark','later','fullprime','early','start']
   },{
     id:'ground',title:'Landing marks',accent:'#8fcbff',initial:1,
     ask:'The player jumped past a step. At frame 240, switch to visited steps only. Which footprint disappears?',

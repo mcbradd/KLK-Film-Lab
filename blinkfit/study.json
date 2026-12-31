@@ -1,0 +1,41 @@
+{
+  "slug": "blinkfit",
+  "title": "What remains visible under the closed eyelid?",
+  "question": "Does the lower edge at frame 102 expose iris pigment, and could moving only the eye insert hide it?",
+  "method": "Use a private working directory with Node, Python, NumPy and SciPy. Set FILM_ROOT to the directory containing Senketsu-09.html, FILM_SOURCE to the directory containing film.js and THREE_VENDOR to the local studies directory containing Three.js r188. Run node extract.mjs and python -B trial.py. Sample both inserts inside the 6.57 mm iris radius. Reconstruct the authored section coordinate from eye geometry. Pigment begins above 0.047 and below 0.953 where the eye contour factor exceeds 0.42. Test points against the gaze, portrait and hair triangles. Convert perspective inverse depth to millimeters before comparing surfaces. Compare frontal, directed and two 40° views at frame 102. Move only the inserts toward the head by 0.4 and 0.6 mm in the sampled pose.",
+  "finding": "The driver specifies 94% closure at frame 100 and full closure at 102. Frames 100 through 102 show no sampled iris pigment or pupil. At 102, 776 points remained visible from the front and directed views, with 385 and 436 at the two side angles. All projected onto a lid and fell below the pigment threshold, on the dark skirt. The largest frontal protrusion was 0.363 mm. Both depth adjustments hid every sampled point. Pigment was visible at 99 and 103 as the lids moved.",
+  "limitation": "Vertex samples do not establish interpolated pixel color or visibility across an entire triangle. The depth measurement is along the projection axis. The trial changes one pose only. It leaves the lids and lashes fixed and does not test animated transitions.",
+  "next": "Retain the intentional dark skirt unless a rendered view shows a visible issue.",
+  "sources": [
+    {
+      "title": "extract.mjs",
+      "url": "./blinkfit/extract.mjs",
+      "note": "Original animation and full face geometry"
+    },
+    {
+      "title": "probe.py",
+      "url": "./blinkfit/probe.py",
+      "note": "Projected coverage and depth"
+    },
+    {
+      "title": "pigments.py",
+      "url": "./blinkfit/pigments.py",
+      "note": "Authored pigment bounds"
+    },
+    {
+      "title": "trial.py",
+      "url": "./blinkfit/trial.py",
+      "note": "Insert depth comparison"
+    },
+    {
+      "title": "trace.json",
+      "url": "./blinkfit/trace.json",
+      "note": "Measurements by frame, angle and depth"
+    },
+    {
+      "title": "test.mjs",
+      "url": "./blinkfit/test.mjs",
+      "note": "Numeric summary"
+    }
+  ]
+}

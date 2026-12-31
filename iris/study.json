@@ -1,0 +1,13 @@
+{
+  "title": "Eye-insert visibility under closed lids",
+  "question": "Does the rendered image show the pupil or inner iris through closed eyelids?",
+  "method": "Find both connected eye inserts by their gaze bone weights and all triangle edges. Each component has 8901 vertices. Add a temporary shader mask to the private viewer. Discard fragments only within the selected rest-space radius of either insert, preserving the portrait, lids, lashes and shadows. Compare held 1920 × 1080 images in the directed view and 2.1× portraits at yaw zero and plus or minus 30 degrees. The pupil, inner iris and outer tests use cumulative radii of 2.34, 5.45 and 6.57 mm. Count pixels above ten RGB levels in any channel when the repeated original stays within ten. Use frames 0, 10 and 354 as open controls.",
+  "finding": "No closed-eye sample showed pupil pixels above the threshold. At frame 102 masking the inner 5.45 mm of the insert changed five directed pixels and 310, 137 and 260 pixels in the front, negative and positive yaw views. The front samples averaged RGB 32, 4, 8 before masking, with a narrow dark line along the lower lids. Frames 63, 100, 299 and 302 had no inner mask differences above the threshold in the close portraits. The outer radius still changed pixels. The open front controls showed 1715 to 2060 pupil pixels.",
+  "limitation": "The mask identifies the geometry contributing to the image through a controlled removal. It does not diagnose a literal opening in the skin mesh. Radii approximate the colored regions in rest space. Only the selected held poses and directions were sampled. A single changed pixel in the directed view at frames 100 and 302 is too small to establish a visible defect.",
+  "next": "Compare the visible dark rim with the pigment boundary in the insert depth study and preserve the pupil coverage in the other closures.",
+  "sources": [
+    {"title":"Private browser harness","url":"./iris/measure.py","note":"Pass the original viewer path. Requires Chrome and Python Playwright."},
+    {"title":"RGB measurements","url":"./iris/extract.py","note":"Pass the private run directory. Requires Pillow and NumPy."},
+    {"title":"Capture measurements","url":"./iris/trace.json","note":"Separate mask counts, bounding ranges and affected pixel colors."}
+  ]
+}

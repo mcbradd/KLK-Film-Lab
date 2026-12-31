@@ -1,0 +1,112 @@
+{
+  "frame": 102,
+  "offsetsMM": [
+    0,
+    0.4,
+    0.6
+  ],
+  "views": [
+    {
+      "angle": 0,
+      "visible": [
+        776,
+        0,
+        0
+      ],
+      "maxAheadMM": 0.36318405628980344,
+      "maxSection": 0.01923765977542452
+    },
+    {
+      "angle": "direct",
+      "visible": [
+        776,
+        0,
+        0
+      ],
+      "maxAheadMM": 0.271476093383626,
+      "maxSection": 0.01923765977542452
+    },
+    {
+      "angle": -40,
+      "visible": [
+        385,
+        0,
+        0
+      ],
+      "maxAheadMM": 0.955175969620714,
+      "maxSection": 0.01923765977542452
+    },
+    {
+      "angle": 40,
+      "visible": [
+        436,
+        0,
+        0
+      ],
+      "maxAheadMM": 0.3484399201718442,
+      "maxSection": 0.019237094063081956
+    }
+  ],
+  "adjacent": [
+    {
+      "frame": 0,
+      "visible": 5389,
+      "pigmented": 4939,
+      "pupil": 1095
+    },
+    {
+      "frame": 63,
+      "visible": 177,
+      "pigmented": 0,
+      "pupil": 0
+    },
+    {
+      "frame": 99,
+      "visible": 1512,
+      "pigmented": 1512,
+      "pupil": 425
+    },
+    {
+      "frame": 100,
+      "visible": 192,
+      "pigmented": 0,
+      "pupil": 0
+    },
+    {
+      "frame": 101,
+      "visible": 552,
+      "pigmented": 0,
+      "pupil": 0
+    },
+    {
+      "frame": 102,
+      "visible": 776,
+      "pigmented": 0,
+      "pupil": 0
+    },
+    {
+      "frame": 103,
+      "visible": 1056,
+      "pigmented": 1056,
+      "pupil": 293
+    },
+    {
+      "frame": 104,
+      "visible": 2793,
+      "pigmented": 2793,
+      "pupil": 796
+    },
+    {
+      "frame": 299,
+      "visible": 154,
+      "pigmented": 0,
+      "pupil": 0
+    },
+    {
+      "frame": 302,
+      "visible": 129,
+      "pigmented": 0,
+      "pupil": 0
+    }
+  ]
+}

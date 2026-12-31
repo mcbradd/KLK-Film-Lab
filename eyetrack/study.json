@@ -1,0 +1,45 @@
+{
+  "title": "A glance between frames",
+  "question": "Does the viewer preserve the smooth gaze cues during the quick change of direction near frame 29?",
+  "method": "Track 635 right and 546 left pupil-region vertices in the neutral head frame. Compare the original linear interpolation with zero-tangent cubic interpolation through 71 authored cues. Evaluate both GLBs with Three.js at 2,881 eighth-frame samples and the exact times from four captured playback runs. Measure displacement from the smooth cue function and separately check the original whole-frame keys.",
+  "finding": "The original followed its linear keys within 0.00037 mm. Between keys it departed from the smooth cue by up to 0.234 mm. The cubic version reduced that error to 0.00041 mm and stayed within 0.00043 mm of the original at whole frames. The fastest eighth-frame step grew from 0.160 to 0.229 mm. Each replay had 14 or 15 samples above 0.1 mm of cue error with linear playback and none with cubic playback.",
+  "limitation": "The original deliberately samples the smooth function at whole frames. Treating the continuous cue as the target is a trial choice. The 0.1 mm threshold is a comparison aid. Neither the sampled motion nor the playback timestamps establish visibility, artistic preference or screen dwell. The candidate retains unused space in two buffers and adds 468 bytes.",
+  "next": "Compare the glance at the shot camera and in a portrait close-up. Check the eyelid edge where it passes over the pupil.",
+  "sources": [
+    {
+      "title": "Reproduction guide",
+      "url": "./eyetrack/README.md",
+      "note": "Pinned inputs, commands and measurements"
+    },
+    {
+      "title": "Gaze channel trial",
+      "url": "./eyetrack/channels.py",
+      "note": "Only the two eye translation samplers are replaced in a scratch copy."
+    },
+    {
+      "title": "Viewer sampling",
+      "url": "./eyetrack/extract.mjs",
+      "note": "Evaluate both GLBs against the same camera-independent head transform."
+    },
+    {
+      "title": "Error calculation",
+      "url": "./eyetrack/analyze.py",
+      "note": "Compare the interpolated centers to the private reference function."
+    },
+    {
+      "title": "Playback schedules",
+      "url": "./fullprime/trace.json",
+      "note": "Use recorded pose times, including the last-frame clamp."
+    },
+    {
+      "title": "glTF animation interpolation",
+      "url": "https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html#interpolation",
+      "note": "The cubic layout stores incoming tangent, key value and outgoing tangent."
+    },
+    {
+      "title": "Three.js r188 GLTFLoader",
+      "url": "https://github.com/mrdoob/three.js/blob/r188/examples/jsm/loaders/GLTFLoader.js#L2181-L2243",
+      "note": "With zero tangents, the cubic interpolant uses the smooth step curve between values. MIT source inspection."
+    }
+  ]
+}

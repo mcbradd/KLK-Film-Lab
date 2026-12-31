@@ -97,6 +97,9 @@ Use a private scratch checkout for extraction. The tests below read the same rev
 | [Camera exposure](wearvis/), [static transfer](finalarm/) and [crossing length](deptharm/) | Separate visible edges from hidden surfaces. Compare the six-vertex weight edit with the original across 497 poses. |
 | [Offline rendering](offarm/) | Reproduce a one-frame surface and shadow position comparison, then check a pair of 720p OpenGL renders. Patches apply to a scratch copy. |
 | [Forced Final](guardarm/) | A guarded key narrows the interval before frame 298. A viewer check clears the weights at earlier poses, including after a backward seek. |
+| [Gaze cues](eyetrack/) and [browser comparison](glance/) | Compare linear and cubic exports at eighth frames and four captured schedules, then repeat the camera and portrait captures. |
+| [Lid coverage](lids/), [fringe](sight/) and [contact](seamblink/) | Trace both pupils against the lids and full portrait. Check first-hit colors and measure lid intersections separately. |
+| [Insert masks](iris/) and [pigment boundary](blinkfit/) | Compare the rendered mask with the authored color boundary at full closure. |
 | [Baked playback](bakeview/) | Use the 33-key GLB in a private copy of the original viewer. Compare the camera, close-up and orbit views, then measure warm playback around the switch. |
 | [Browser close-up](affview/) and [morph export](bakearm/) | Compare held views, then inspect sparse morph targets and the Three.js CPU round trip. |
 | [Fold correction](arcfix/) | Reproduce two local fits in the Final look and scrub 513 samples. The two-frame trial has no effect beyond the tested interval. |

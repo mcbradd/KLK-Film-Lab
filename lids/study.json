@@ -1,0 +1,14 @@
+{
+  "slug":"lids",
+  "title":"Pupil and iris exposure through the r09 blinks",
+  "question":"Do the shared eyelids cover both pupils, and how much of the apparent closure comes from the portrait and hair?",
+  "method":"Sample the actual film actor at 36 poses. Transform posed vertices into the neutral head frame and trace orthographic rays at yaw −30, 0 and +30 degrees. Positive yaw looks from the positive X side. Identify the two corneal sheets from full triangle connectivity. Each has 8,901 vertices, with separate 1,068-vertex upper lids and 890-vertex lower lids. Measure exposure at nested radii of 2.34, 5.45 and 6.57 mm around the authored pupil centers in rest space. Count exposed vertices first against the gaze mesh including lids and lashes, then with the shared portrait and strands added. Treat any triangle more than 0.00001 mm in front of a sample as a blocker. Use the same posed geometry and sample locations for both tests.",
+  "finding":"The lids cover both pupils at all three angles in frames 63, 64, 100 through 102 and 299 through 303. The inner iris also disappears completely at 63, 100 and 299 through 302. At 102 the frontal view retains 86 of 3,359 right and 167 of 2,893 left inner samples at full closure. These radii include part of the dark unpigmented edge. At 302 the remaining outer iris samples number 67 right and 62 left. The full head changes the interpretation of some open poses. At frame 10 and +30 degrees all 635 right pupil samples clear the gaze mesh but none clear the full head. At the same angle in frame 48 the full head removes 71.87 percentage points of right inner iris exposure.",
+  "limitation":"The counts reflect vertex sampling density and do not estimate pixel area. These are head-local orthographic views without the blade, stage or lighting. The test checks exposure and not lid contact, geometric intersection or perceived gaze. The gaze controls are separate for each eye but both lids share the same upper and lower drivers across eyes.",
+  "next":"Compare the isolated pupil and iris masks in the real portrait camera, especially at full closure at 102 and the oblique view at 10.",
+  "sources":[
+    {"title":"Portrait visibility","url":"./gaze/result.json","note":"The earlier mask combines iris and eyelid geometry."},
+    {"title":"Earlier lid contact test","url":"./portrait/result.json","note":"The revision 06 study measured vertical gap instead of exposure."},
+    {"title":"Reproduction guide","url":"./lids/README.md","note":"Numeric replay and private geometry procedure."}
+  ]
+}

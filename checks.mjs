@@ -15,7 +15,7 @@ const catalog=json(new URL('catalog.json',root))
 assert.deepEqual(Object.keys(catalog).sort(),Object.keys(plots).sort())
 const {lessons}=await import('./lessons.js')
 for(const lesson of lessons)assert.ok(lesson.studies.every(id=>catalog[id]),lesson.id)
-const same=['offarm','guardarm','bakeview','bakearm','affview','arcfix','deptharm','finalarm','wearvis','worn','skin09','pose','exposed','bend','start','topology','early','blind','reopen','neck','fullprime','glow', 'ignition', 'handoff', 'spark', 'later', 'feedback', 'rigfit', 'mark', 'slew','grounding','continuity','pull','shared', 'size', 'response', 'timestamps', 'sole','tempo', 'offscreen', 'housing', 'perspective', 'waist', 'filaments','pivot','profile','falloff','sleeve','route09', 'nape', 'scenebc', 'stalls', 'delayed', 'seams09', 'wrap','half','midplay','resident','poster','guides','blocks','transfer09','arc','clocks','preload','neutral','gpu09','taper','sustain','prime','rates','framing','seat','sound09','threads','actor','decoded','prop','socket','morph','strength','filament','retry','spacing','layers','preference','hinge','subhair','mute','quathair','clearance','elbow','grip','studio','hair','hairfit','rig','blade','revision','mount','wings','gaze','ground','transport','clock','sync']
+const same=['blinkfit','iris','seamblink','sight','lids','glance','eyetrack','offarm','guardarm','bakeview','bakearm','affview','arcfix','deptharm','finalarm','wearvis','worn','skin09','pose','exposed','bend','start','topology','early','blind','reopen','neck','fullprime','glow', 'ignition', 'handoff', 'spark', 'later', 'feedback', 'rigfit', 'mark', 'slew','grounding','continuity','pull','shared', 'size', 'response', 'timestamps', 'sole','tempo', 'offscreen', 'housing', 'perspective', 'waist', 'filaments','pivot','profile','falloff','sleeve','route09', 'nape', 'scenebc', 'stalls', 'delayed', 'seams09', 'wrap','half','midplay','resident','poster','guides','blocks','transfer09','arc','clocks','preload','neutral','gpu09','taper','sustain','prime','rates','framing','seat','sound09','threads','actor','decoded','prop','socket','morph','strength','filament','retry','spacing','layers','preference','hinge','subhair','mute','quathair','clearance','elbow','grip','studio','hair','hairfit','rig','blade','revision','mount','wings','gaze','ground','transport','clock','sync']
 const cases={}
 for(const [id,plot] of Object.entries(plots)){
  const directory=new URL(id+'/',root)
@@ -124,6 +124,14 @@ assert.ok(cases.guardarm.worst.plainMM>2&&cases.guardarm.roundtrip.endMM===0)
 assert.equal(cases.offarm.changed,7)
 assert.ok(cases.offarm.samples[1].worldMM<.00016)
 assert.equal(cases.offarm.pixels.pixels,199)
+assert.equal(cases.eyetrack.samples,2881)
+assert.ok(cases.eyetrack.cubic.mm<.00041 && cases.eyetrack.wholeDifference.mm<.00043)
+assert.ok(cases.glance.frames.filter(r=>[27,28,29].includes(r.frame)).every(r=>!r.gt10))
+assert.equal(cases.lids.closed.length,10)
+assert.ok(cases.sight.transitions.every(t=>t.onset[0]>21&&t.full[1]<29))
+assert.equal(cases.seamblink.right.blink.crossings,353)
+assert.ok(cases.iris.frames.filter(r=>[63,100,102,299,302].includes(r.frame)).every(r=>!r.pupil))
+assert.ok(cases.blinkfit.views.every(r=>!r.visible[2]&&r.maxSection<.047))
 const {rows:poses}=(await import('./sleeve/samples.mjs')).default
 assert.ok(poses.every(r=>Math.abs(r[3]-(19-r[2]))<1e-9))
 assert.equal(poses.filter(r=>r[2]>=18).length,109)

@@ -1,0 +1,13 @@
+{
+  "slug":"sight",
+  "title":"What hides the right pupil in the oblique portrait?",
+  "question":"Does the +30 degree view lose the right pupil to an eyelid, the portrait surface or the separate strands?",
+  "method":"Sample frames 10 and 48 in the original r09 film module. Trace orthographic rays from each of 635 right pupil vertices toward the camera in neutral head space. Compare depths for the gaze, portrait and strands separately and keep the nearest positive hit. Sample yaw from −30 to +30 degrees and bisect the first and complete portrait blockage thresholds eleven times. At +30 degrees interpolate the UV coordinates at each portrait hit and sample the embedded base color texture. Compare RGB distances to median samples from 30 nearby vertices at each of three reference locations on the nose, cheek and forehead fringe.",
+  "finding":"At −30 degrees all 635 rays clear the head. At zero yaw the strands hide 72. At +30 degrees the portrait blocks all 635 rays at both frames, with the closest hits 25.37 to 32.67 mm ahead of the pupil. The median hit color is RGB 34, 34, 36. Every hit is closer to the dark forehead fringe reference than to either skin reference. The four common triangles are 12006 through 12009. The portrait starts to cover the pupil near +22.27 degrees at frame 10 and +21.66 degrees at frame 48. Full coverage begins near +28.28 and +27.86 degrees respectively. Both pupils of interest were clear at the tested +10, +15 and +20 degree views.",
+  "limitation":"The dark surface appears to be part of the integrated fringe. Color similarity alone cannot establish author intent. These are orthographic head-local rays at two poses, with no lighting or blade. The portrait and strands overlap in projection so their separate counts can exceed the number of samples. The angle intervals apply only to these poses.",
+  "next":"Check a +15 degree portrait view during the opening before changing the eye insert or shifting the fringe.",
+  "sources":[
+    {"title":"Pupil exposure","url":"./lids/result.json","note":"The earlier comparison identified the fully hidden right pupil."},
+    {"title":"Reproduction guide","url":"./sight/README.md","note":"Private texture sampling and numeric replay."}
+  ]
+}

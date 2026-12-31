@@ -1,0 +1,36 @@
+{
+  "slug": "seamblink",
+  "title": "Where the eyelids meet during a blink",
+  "question": "Do the upper and lower lids meet across the eye, and where do the lashes cross the lower lid?",
+  "method": "Use a private scratch folder with Node, Python, NumPy and SciPy. Set FILM_ROOT to the folder containing Senketsu-09.html, FILM_SOURCE to the directory containing film.js and THREE_VENDOR to the local studies directory with Three.js r188. Run node extract.mjs and python -B seam.py from that folder. Sample the original animation at all 361 integer frames and eighth-frame intervals across the three blinks. Transform the gaze mesh into head space. Pair the lowest upper and highest lower rim points at each of 89 horizontal positions. Count proper triangle crossings between separate lid components and between the lash islands and each lid. Count central crossings using the upper triangle centroid within 5 mm of the center. The earlier portrait study sampled views, and the iris exposure study tested occlusion. This measures the actual lid surfaces.",
+  "finding": "Both eyes had no positive projected rim gap in 60 of 543 samples. The sampled windows were 62.75–63.5, 99.875–102.375 and 298.75–302.625. At frames 63, 102 and 302 the upper rim at center sat about 0.97 mm below and 0.40 mm behind the lower. Each eye had 353 crossing triangle pairs, including 128 central pairs on the right and 114 on the left. The 24 pairs at frame 0 were outside the central region. Each eye had 21 lash-to-lower crossings during full closure and none at frame 0.",
+  "limitation": "The signed gap measures head-space height. A projected overlap can coexist with separation between the paired rim points. Crossings count triangle pairs, including intentional attachment. The test excludes coplanar touches, visibility, shading and motion between samples. It cannot establish a visible defect.",
+  "next": "Inspect the closed seam from the directed camera and both sides before changing the lid depth. Preserve the corner overlap and lash attachment in any correction.",
+  "sources": [
+    {
+      "title": "extract.mjs",
+      "url": "./seamblink/extract.mjs",
+      "note": "Animation and head-space transforms"
+    },
+    {
+      "title": "geometry.py",
+      "url": "./seamblink/geometry.py",
+      "note": "Triangle intersection tests"
+    },
+    {
+      "title": "seam.py",
+      "url": "./seamblink/seam.py",
+      "note": "Rim and lash analysis"
+    },
+    {
+      "title": "trace.json",
+      "url": "./seamblink/trace.json",
+      "note": "Measurements for each pose"
+    },
+    {
+      "title": "test.mjs",
+      "url": "./seamblink/test.mjs",
+      "note": "Numeric replay"
+    }
+  ]
+}

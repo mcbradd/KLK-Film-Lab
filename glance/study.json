@@ -1,0 +1,14 @@
+{
+  "title": "Subframe gaze in the browser",
+  "question": "Do the cubic eye tracks change the intended in-between poses without moving the rest of the frame?",
+  "method": "Substitute the supplied actor into a private copy of the original viewer. Hold frames 27, 27.375, 28, 28.625, 29 and 102 at 1920 × 1080. Compare the entire directed image with a front portrait at 2.1× zoom and a 30 degree oblique portrait. Repeat both renders for each pose and view. Count pixels where any RGB channel changes by more than ten levels. Inspect the affected regions and the full images.",
+  "finding": "The directed comparison found 11 pixels above the threshold at each in-between frame. The front portraits showed 3678 and 3810 pixels, and the oblique portraits showed 2378 and 2351. The visible change followed the irises. Frames 27, 28 and 29 had no pixels above the threshold. At frame 102 one front portrait pixel changed by 16 levels. The directed and oblique images had no pixels above the threshold.",
+  "limitation": "The repeat baseline differed by up to three pixels above the threshold in a directed image. The measured small changes can include raster variation. Held samples do not establish the appearance of continuous eye movement. The oblique camera hides one eye behind the head.",
+  "next": "Review the in-between eye motion during continuous playback at the portrait camera.",
+  "sources": [
+    {"title":"Viewer harness","url":"./glance/measure.py","note":"Pass the private original viewer and candidate GLB. Requires Python Playwright and Chrome."},
+    {"title":"Pixel analysis","url":"./glance/analyze.py","note":"Pass the private run directory. Requires Pillow and NumPy."},
+    {"title":"Comparison records","url":"./glance/trace.json","note":"Whole-frame image differences and repeat controls."},
+    {"title":"Closed-eye control","url":"./iris/result.json","note":"Separate render test masking only the eye inserts."}
+  ]
+}

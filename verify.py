@@ -81,6 +81,18 @@ with sync_playwright() as p:
   if name=='#guardarm':
    assert '297.99999' in page.locator('#plot').inner_text()
    assert '2.2' in page.locator('#plot').inner_text()
+  if name in ('#eyetrack','#lids'):
+   plot=page.locator('#plot')
+   if name=='#eyetrack':
+    plot.get_by_label('Glance frame').press('ArrowLeft')
+    assert 'Frame 28.5' in plot.inner_text()
+   else:
+    assert '0 of 635' in plot.inner_text()
+    plot.get_by_label('Yaw').select_option('-30')
+    assert '635 of 635' in plot.inner_text()
+   page.set_viewport_size({'width':320,'height':640})
+   assert plot.evaluate('e=>e.scrollWidth<=e.clientWidth')
+   page.set_viewport_size({'width':1440,'height':900})
   if name=='#worn':
    plot=page.locator('#plot')
    values=plot.locator('div>span:last-child')

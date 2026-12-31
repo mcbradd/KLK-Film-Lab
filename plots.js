@@ -2,6 +2,13 @@ const swapArea=d=>['Median reduction in held swap area · %',d.groups.filter(g=>
 const primeBars=(d,k='peakGapMS')=>[({peakGapMS:'Longest callback gap · ms',restoreMS:'Preparation through frame zero · ms',openingSamples:'Callbacks during contact',keyToFirstMS:'Play to first callback return · ms'})[k],d.trials.map(r=>[({'2':'F2','14':'F14',both:'Both',none:'None',off:'Hidden',peak:'Ring'})[r.prime]+' '+(r.profile+1),r[k]])]
 const ringLabels=['Wrist','By 6.2','By 8']
 export const plots={
+ blinkfit:d=>['Visible edge samples at frame 102',d.views.map(r=>[r.angle==='direct'?'Directed':r.angle+'°',r.visible[0]])],
+ iris:d=>['Frame 102 · changed pixels inside 5.45 mm',d.frames.filter(r=>r.frame===102).map(r=>[r.view,r.iris])],
+ seamblink:d=>['Central triangle crossings at closure',[['Right',d.right.blink.centralCrossings],['Left',d.left.blink.centralCrossings]]],
+ sight:d=>['Yaw at full portrait occlusion · degrees',d.transitions.map(t=>['Frame '+t.frame,t.full[1]])],
+ lids:d=>['Maximum exposure lost to portrait · percentage points',d.maxOcclusion.map(r=>[r.label,r.points])],
+ glance:d=>['Frame 28.625 · changed pixels above 10 levels',d.frames.filter(r=>r.frame===28.625).map(r=>[r.view,r.gt10])],
+ eyetrack:d=>['Peak cue error · mm',[['Linear',d.original.mm],['Cubic',d.cubic.mm]]],
  offarm:(d,k='worldMM')=>[({worldMM:'Position error · mm',surfaceNdc:'Surface error · NDC × 1 million',shadowNdc:'Shadow error · NDC × 1 million'})[k],d.samples.map((r,i)=>[i?'Patched':'Original',r[k]*(k==='worldMM'?1:1000000)])],
  guardarm:d=>['Forced Final displacement · mm',[297.999,297.99999,298,300].flatMap((f,i)=>{const r=d.rows.find(t=>t.frame===f),label=['A','B','298','300'][i];return [[label+' GLB',r.plainMM],[label+' gate',r.gatedMM]]})],
  bakeview:(d,k='peakGapMS')=>[({peakGapMS:'Longest callback gap · ms',gpuMedianMS:'Median GPU query · ms',gpuPeakMS:'Longest GPU query · ms',cpuMedianMS:'Median callback duration · ms'})[k],d.trials.map(t=>[(t.name==='original'?'Base':'GLB')+' '+t.pair,t[k]])],
@@ -147,6 +154,11 @@ export const plots={
 export async function plot(id,host){
  host.replaceChildren()
  if(!plots[id])return
+ if(id==='eyetrack'||id==='lids'){
+  const {default:data}=await import('./'+id+'/samples.mjs')
+  if(host.dataset.study===id)eyePanel(host,id,data)
+  return
+ }
  if(id==='arcfix'){
   const {default:series}=await import('./arcfix/samples.mjs')
   if(host.dataset.study===id)armChart(host,series)
@@ -433,4 +445,33 @@ function armChart(host,series){
  menu.onchange=draw
  seek.oninput=show
  draw()
+}
+
+function eyePanel(host,id,{rows,counts}){
+ const panel=document.createElement('section')
+ panel.className='clearance'
+ const frames=[...new Set(rows.map(r=>r[0]))]
+ const cues=id==='eyetrack'
+ panel.innerHTML=cues?
+  '<strong></strong><input type="range" aria-label="Glance frame" min="216" max="232" value="229"><aside><span>Frame 27</span><span>29</span></aside><p>Move by eighths of a frame. Compare the distance to the smooth cue with the distance traveled since the preceding sample.</p>':
+  '<form class="timing"><label>Pose<select aria-label="Pose">'+frames.map(f=>'<option value="'+f+'">Frame '+f+'</option>').join('')+'</select></label><label>Yaw<select aria-label="Yaw"><option value="-30">−30°</option><option value="0">0°</option><option value="30">+30°</option></select></label></form><strong></strong><p>Each bar counts visible samples as a percentage of that pupil. The full portrait includes the fringe and strands.</p>'
+ const [pose,yaw]=panel.querySelectorAll('input,select')
+ if(!cues){pose.value=10;yaw.value=30}
+ function paint(){
+  while(host.lastChild&&host.lastChild!==panel)host.lastChild.remove()
+  if(!panel.isConnected)host.append(panel)
+  const title=panel.querySelector('strong')
+  if(cues){
+   const r=rows[+pose.value]
+   title.textContent='Frame '+r[0]
+   bars(host,'Distance from cue · mm',[['Linear',r[1]],['Cubic',r[2]]])
+   bars(host,'Step · mm',[['Linear',r[5]],['Cubic',r[6]]])
+  }else{
+   const [,,a,b]=rows.find(r=>r[0]===+pose.value&&r[1]===+yaw.value)
+   title.textContent='Right pupil · '+b[0]+' of '+counts[0][0]+' visible in portrait'
+   for(const i of [0,3])bars(host,(i?'Left':'Right')+' pupil · visible %',[['Eyes only',100*a[i]/counts.flat()[i]],['Full portrait',100*b[i]/counts.flat()[i]]])
+  }
+ }
+ panel.addEventListener('input',paint)
+ paint()
 }
