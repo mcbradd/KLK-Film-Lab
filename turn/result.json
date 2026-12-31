@@ -1,0 +1,732 @@
+{
+  "source": "1211237bef0d32b60150ccafd8375cb6b8ffc25e9eaa0487511392bd87ba34b4",
+  "viewer": "53543e8cf5484e31cb74a33ddc7596b513657af7cf9cf9ce14107d0e5b38794a",
+  "film": "dac4fa235f03dba2bf3076a9285a6623f0661bb5b1f3ba0a869872add102bc21",
+  "fps": 24,
+  "frameBase": 0,
+  "referencePixels": [
+    1280,
+    720
+  ],
+  "starMotion": [
+    {
+      "start": 36,
+      "end": 42,
+      "matched": 4,
+      "medianXY": [
+        0.5,
+        0.0
+      ],
+      "maxPixels": 1.4142135623730951,
+      "patches": [
+        {
+          "center": [
+            1126,
+            95
+          ],
+          "correlation": 0.9672,
+          "dx": 0,
+          "dy": 0,
+          "returnError": 0.0
+        },
+        {
+          "center": [
+            1215,
+            174
+          ],
+          "correlation": 0.6354,
+          "dx": 0,
+          "dy": 0,
+          "returnError": 1.0
+        },
+        {
+          "center": [
+            99,
+            419
+          ],
+          "correlation": 0.7875,
+          "dx": 1,
+          "dy": -1,
+          "returnError": 1.0
+        },
+        {
+          "center": [
+            319,
+            103
+          ],
+          "correlation": 0.9164,
+          "dx": 0,
+          "dy": 0,
+          "returnError": 0.0
+        },
+        {
+          "center": [
+            935,
+            218
+          ],
+          "correlation": 0.7808,
+          "dx": 1,
+          "dy": 0,
+          "returnError": 1.0
+        },
+        {
+          "center": [
+            1098,
+            454
+          ],
+          "correlation": 0.5583,
+          "dx": 0,
+          "dy": 0,
+          "returnError": 0.0
+        },
+        {
+          "center": [
+            1071,
+            556
+          ],
+          "correlation": 0.7493,
+          "dx": 3,
+          "dy": -1,
+          "returnError": 3.0
+        },
+        {
+          "center": [
+            387,
+            541
+          ],
+          "correlation": 0.6185,
+          "dx": -1,
+          "dy": 1,
+          "returnError": 1.0
+        }
+      ]
+    },
+    {
+      "start": 42,
+      "end": 54,
+      "matched": 6,
+      "medianXY": [
+        0.0,
+        0.0
+      ],
+      "maxPixels": 2.23606797749979,
+      "patches": [
+        {
+          "center": [
+            1126,
+            95
+          ],
+          "correlation": 0.9761,
+          "dx": 0,
+          "dy": 0,
+          "returnError": 0.0
+        },
+        {
+          "center": [
+            1215,
+            174
+          ],
+          "correlation": 0.8891,
+          "dx": 0,
+          "dy": 0,
+          "returnError": 0.0
+        },
+        {
+          "center": [
+            99,
+            419
+          ],
+          "correlation": 0.8335,
+          "dx": -2,
+          "dy": 1,
+          "returnError": 0.0
+        },
+        {
+          "center": [
+            319,
+            103
+          ],
+          "correlation": 0.8155,
+          "dx": 0,
+          "dy": 0,
+          "returnError": 0.0
+        },
+        {
+          "center": [
+            935,
+            218
+          ],
+          "correlation": 0.7819,
+          "dx": 0,
+          "dy": 0,
+          "returnError": 0.0
+        },
+        {
+          "center": [
+            1098,
+            454
+          ],
+          "correlation": 0.5881,
+          "dx": 0,
+          "dy": 0,
+          "returnError": 0.0
+        },
+        {
+          "center": [
+            1071,
+            556
+          ],
+          "correlation": 0.7879,
+          "dx": 0,
+          "dy": 0,
+          "returnError": 0.0
+        },
+        {
+          "center": [
+            387,
+            541
+          ],
+          "correlation": 0.6246,
+          "dx": 0,
+          "dy": 0,
+          "returnError": 0.0
+        }
+      ]
+    },
+    {
+      "start": 36,
+      "end": 54,
+      "matched": 6,
+      "medianXY": [
+        0.0,
+        0.5
+      ],
+      "maxPixels": 1.4142135623730951,
+      "patches": [
+        {
+          "center": [
+            1126,
+            95
+          ],
+          "correlation": 0.9845,
+          "dx": 0,
+          "dy": 0,
+          "returnError": 0.0
+        },
+        {
+          "center": [
+            1215,
+            174
+          ],
+          "correlation": 0.6766,
+          "dx": 0,
+          "dy": 0,
+          "returnError": 1.0
+        },
+        {
+          "center": [
+            99,
+            419
+          ],
+          "correlation": 0.9746,
+          "dx": -1,
+          "dy": 1,
+          "returnError": 0.0
+        },
+        {
+          "center": [
+            319,
+            103
+          ],
+          "correlation": 0.8275,
+          "dx": 0,
+          "dy": 0,
+          "returnError": 0.0
+        },
+        {
+          "center": [
+            935,
+            218
+          ],
+          "correlation": 0.7488,
+          "dx": 0,
+          "dy": 1,
+          "returnError": 0.0
+        },
+        {
+          "center": [
+            1098,
+            454
+          ],
+          "correlation": 0.6999,
+          "dx": 0,
+          "dy": 1,
+          "returnError": 0.0
+        },
+        {
+          "center": [
+            1071,
+            556
+          ],
+          "correlation": 0.8373,
+          "dx": 1,
+          "dy": -1,
+          "returnError": 0.0
+        },
+        {
+          "center": [
+            387,
+            541
+          ],
+          "correlation": 0.914,
+          "dx": -1,
+          "dy": 1,
+          "returnError": 0.0
+        }
+      ]
+    }
+  ],
+  "wideSearch": [
+    {
+      "start": 36,
+      "end": 42,
+      "matched": 5,
+      "medianXY": [
+        0.0,
+        0.0
+      ],
+      "maxPixels": 106.30145812734649,
+      "patches": [
+        {
+          "center": [
+            1126,
+            95
+          ],
+          "correlation": 0.9672,
+          "dx": 0,
+          "dy": 0,
+          "returnError": 0.0
+        },
+        {
+          "center": [
+            1215,
+            174
+          ],
+          "correlation": 0.6354,
+          "dx": 0,
+          "dy": 0,
+          "returnError": 1.0
+        },
+        {
+          "center": [
+            99,
+            419
+          ],
+          "correlation": 0.7875,
+          "dx": 1,
+          "dy": -1,
+          "returnError": 1.0
+        },
+        {
+          "center": [
+            319,
+            103
+          ],
+          "correlation": 0.9164,
+          "dx": 0,
+          "dy": 0,
+          "returnError": 0.0
+        },
+        {
+          "center": [
+            935,
+            218
+          ],
+          "correlation": 0.7808,
+          "dx": 1,
+          "dy": 0,
+          "returnError": 1.0
+        },
+        {
+          "center": [
+            1098,
+            454
+          ],
+          "correlation": 0.5583,
+          "dx": 0,
+          "dy": 0,
+          "returnError": 101.87246929372037
+        },
+        {
+          "center": [
+            1071,
+            556
+          ],
+          "correlation": 0.7493,
+          "dx": 3,
+          "dy": -1,
+          "returnError": 3.0
+        },
+        {
+          "center": [
+            387,
+            541
+          ],
+          "correlation": 0.8604,
+          "dx": -22,
+          "dy": -104,
+          "returnError": 0.0
+        }
+      ]
+    },
+    {
+      "start": 42,
+      "end": 54,
+      "matched": 5,
+      "medianXY": [
+        0.0,
+        0.0
+      ],
+      "maxPixels": 2.23606797749979,
+      "patches": [
+        {
+          "center": [
+            1126,
+            95
+          ],
+          "correlation": 0.9761,
+          "dx": 0,
+          "dy": 0,
+          "returnError": 0.0
+        },
+        {
+          "center": [
+            1215,
+            174
+          ],
+          "correlation": 0.8891,
+          "dx": 0,
+          "dy": 0,
+          "returnError": 0.0
+        },
+        {
+          "center": [
+            99,
+            419
+          ],
+          "correlation": 0.8335,
+          "dx": -2,
+          "dy": 1,
+          "returnError": 0.0
+        },
+        {
+          "center": [
+            319,
+            103
+          ],
+          "correlation": 0.8155,
+          "dx": 0,
+          "dy": 0,
+          "returnError": 0.0
+        },
+        {
+          "center": [
+            935,
+            218
+          ],
+          "correlation": 0.7819,
+          "dx": 0,
+          "dy": 0,
+          "returnError": 143.54441821262157
+        },
+        {
+          "center": [
+            1098,
+            454
+          ],
+          "correlation": 0.6266,
+          "dx": -37,
+          "dy": 101,
+          "returnError": 107.56393447619885
+        },
+        {
+          "center": [
+            1071,
+            556
+          ],
+          "correlation": 0.7879,
+          "dx": 0,
+          "dy": 0,
+          "returnError": 0.0
+        },
+        {
+          "center": [
+            387,
+            541
+          ],
+          "correlation": 0.6765,
+          "dx": -131,
+          "dy": 120,
+          "returnError": 60.90155991434045
+        }
+      ]
+    },
+    {
+      "start": 36,
+      "end": 54,
+      "matched": 5,
+      "medianXY": [
+        0.0,
+        0.0
+      ],
+      "maxPixels": 1.4142135623730951,
+      "patches": [
+        {
+          "center": [
+            1126,
+            95
+          ],
+          "correlation": 0.9845,
+          "dx": 0,
+          "dy": 0,
+          "returnError": 0.0
+        },
+        {
+          "center": [
+            1215,
+            174
+          ],
+          "correlation": 0.6766,
+          "dx": 0,
+          "dy": 0,
+          "returnError": 1.0
+        },
+        {
+          "center": [
+            99,
+            419
+          ],
+          "correlation": 0.9746,
+          "dx": -1,
+          "dy": 1,
+          "returnError": 0.0
+        },
+        {
+          "center": [
+            319,
+            103
+          ],
+          "correlation": 0.8275,
+          "dx": 0,
+          "dy": 0,
+          "returnError": 0.0
+        },
+        {
+          "center": [
+            935,
+            218
+          ],
+          "correlation": 0.7488,
+          "dx": 0,
+          "dy": 1,
+          "returnError": 131.38112497615478
+        },
+        {
+          "center": [
+            1098,
+            454
+          ],
+          "correlation": 0.6999,
+          "dx": 0,
+          "dy": 1,
+          "returnError": 109.11003620199197
+        },
+        {
+          "center": [
+            1071,
+            556
+          ],
+          "correlation": 0.8373,
+          "dx": 1,
+          "dy": -1,
+          "returnError": 0.0
+        },
+        {
+          "center": [
+            387,
+            541
+          ],
+          "correlation": 0.914,
+          "dx": -1,
+          "dy": 1,
+          "returnError": 0.0
+        }
+      ]
+    }
+  ],
+  "cameraDelta": [
+    {
+      "start": 36,
+      "end": 42,
+      "translationM": [
+        0.015507000000000007,
+        0.16869299999999998,
+        -0.806384
+      ],
+      "cameraAzimuthDelta": 0.0,
+      "gainAtZ0": 1.4816303127314427,
+      "yawDelta": [
+        44.00000347855436,
+        46.99995371641444,
+        98.99997650440378
+      ]
+    },
+    {
+      "start": 42,
+      "end": 54,
+      "translationM": [
+        -0.012803000000000002,
+        0.148347,
+        -0.3121130000000001
+      ],
+      "cameraAzimuthDelta": 0.0,
+      "gainAtZ0": 1.2291297616224737,
+      "yawDelta": [
+        8.99996689551054,
+        18.999999561267373,
+        37.00000111398714
+      ]
+    },
+    {
+      "start": 36,
+      "end": 54,
+      "translationM": [
+        0.002704000000000005,
+        0.31704,
+        -1.118497
+      ],
+      "cameraAzimuthDelta": 0.0,
+      "gainAtZ0": 1.8211159131002295,
+      "yawDelta": [
+        52.9999703740649,
+        65.99995327768181,
+        135.99997761839091
+      ]
+    }
+  ],
+  "poses": [
+    {
+      "frame": 36,
+      "camera": [
+        0.041203,
+        1.007916,
+        2.480664
+      ],
+      "target": [
+        0.041203,
+        1.007916,
+        0.0
+      ],
+      "azimuth": 0.0,
+      "fov": 28,
+      "distance": 2.480664,
+      "pelvis": 157.99999927977558,
+      "chest": 171.00000650610895,
+      "head": 156.00000855373145,
+      "projectedShoulderWidth": 159.8157628260452,
+      "projectedShoulderVector": [
+        -158.39538721996428,
+        21.25980609291389
+      ],
+      "authored": [
+        158.0,
+        171.0,
+        156.0
+      ]
+    },
+    {
+      "frame": 42,
+      "camera": [
+        0.05671,
+        1.176609,
+        1.67428
+      ],
+      "target": [
+        0.05671,
+        1.176609,
+        0.0
+      ],
+      "azimuth": 0.0,
+      "fov": 28,
+      "distance": 1.67428,
+      "pelvis": 202.00000275832994,
+      "chest": 217.99996022252338,
+      "head": 254.99998505813522,
+      "projectedShoulderWidth": 202.309658194647,
+      "projectedShoulderVector": [
+        -201.19614435246552,
+        -21.196917146999567
+      ],
+      "authored": [
+        202.0,
+        218.0,
+        255.0
+      ]
+    },
+    {
+      "frame": 54,
+      "camera": [
+        0.043907,
+        1.324956,
+        1.362167
+      ],
+      "target": [
+        0.043907,
+        1.324956,
+        0.0
+      ],
+      "azimuth": 0.0,
+      "fov": 28,
+      "distance": 1.362167,
+      "pelvis": 210.99996965384048,
+      "chest": 236.99995978379076,
+      "head": 291.99998617212236,
+      "projectedShoulderWidth": 171.72675597685515,
+      "projectedShoulderVector": [
+        -171.72422221509146,
+        -0.9328574147448307
+      ],
+      "authored": [
+        211.0,
+        237.0,
+        292.0
+      ]
+    }
+  ],
+  "cycle": [
+    {
+      "center": [
+        1126,
+        95
+      ],
+      "residual": 0.0,
+      "largestShift": 0.0
+    },
+    {
+      "center": [
+        99,
+        419
+      ],
+      "residual": 1.0,
+      "largestShift": 2.23606797749979
+    },
+    {
+      "center": [
+        319,
+        103
+      ],
+      "residual": 0.0,
+      "largestShift": 0.0
+    }
+  ]
+}

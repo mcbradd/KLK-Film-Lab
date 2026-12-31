@@ -10,7 +10,7 @@ globalThis.fetch=async url=>{
 }
 assert.deepEqual(paths.flatMap(p=>p.ids).sort(),Object.keys(plots).sort())
 for(const group of paths)assert.ok(group.ids.includes(group.lead))
-const same=['rates','framing','seat','sound09','threads','actor','decoded','prop','socket','morph','strength','filament','retry','spacing','layers','preference','hinge','subhair','mute','quathair','clearance','elbow','grip','studio','hair','hairfit','rig','blade','revision','mount','wings','gaze','ground','transport','clock','sync']
+const same=['taper','sustain','prime','rates','framing','seat','sound09','threads','actor','decoded','prop','socket','morph','strength','filament','retry','spacing','layers','preference','hinge','subhair','mute','quathair','clearance','elbow','grip','studio','hair','hairfit','rig','blade','revision','mount','wings','gaze','ground','transport','clock','sync']
 const cases={}
 for(const [id,plot] of Object.entries(plots)){
  const directory=new URL(id+'/',root)
@@ -118,3 +118,15 @@ const fitRows=json(new URL('framing/compare.json',root)).rows
 const coverage=g=>fitRows.filter(r=>r[1]===g).map(r=>[r[0],r[4],r[5]])
 for(const g of [0,.5])assert.deepEqual(coverage(1),coverage(g))
 assert.equal(coverage(1).filter(r=>r[2]<r[1]).length,29)
+assert.equal(cases.turn.cycleSupport,3)
+assert.deepEqual(['cameraYaw','pelvis','chest','head'].map(k=>Math.round(cases.turn.intervals[2][k])),[0,53,66,136])
+assert.equal(cases.sustain.length,12)
+assert.ok(cases.sustain.every(r=>r.end===360&&r.full.p95===16.8&&r.full.intervals>800))
+assert.ok(cases.sustain.filter(r=>r.mode.includes('orbit')).every(r=>r.inputs>300))
+assert.deepEqual(cases.sustain.filter(r=>r.mode.startsWith('fit-')).map(r=>r.full.over50),[4,0,4,0])
+assert.deepEqual(cases.prime.map(r=>r.poses.length),[0,4,4,0])
+assert.ok(cases.prime.every(r=>r.end===360))
+assert.deepEqual(cases.prime.map(r=>r.over50.length),[5,0,0,5])
+assert.ok(cases.prime.slice(1,3).every(r=>r.max<=17.1&&r.prep>500))
+assert.deepEqual([cases.taper.originalSweep.baseline.poses,cases.taper.originalSweep.taper.poses,cases.taper.baseline.poses,cases.taper.taper.poses],[7,0,28,6])
+assert.equal(cases.taper.failures.length+cases.taper.newPairs.length,0)

@@ -57,3 +57,16 @@ For a smaller revision 07 review copy, run `python delivery/pack07.py ORIGINAL.h
 The [wing study](https://mcbradd.github.io/KLK-Film-Lab/#wings) now uses 0.040 metres. The previous 40-metre cutoff excluded the whole sample. Discard the earlier outer-clearance finding.
 
 To test three changes together, first create the method 4 build above. Then run `python combined/build.py NEW.html TRIAL.html` and `python combined/measure.py ORIGINAL.html TRIAL.html`. This copy adds the warmer rear wing highlight and quarter-frame-tested hair curve. It leaves the original player intact. The [comparison](https://mcbradd.github.io/KLK-Film-Lab/#combined) flags the raised rear view for further work.
+
+### Revision 09 timing and pose tests
+
+Use a disposable checkout. Capture scripts replace local measurements. The static lab runs from the checked-in numeric traces without downloading a film. Set `FILM_ROOT` to the DCC directory and `THREE_VENDOR` as described in [camera reproduction](framing/README.md). Use the inspection HTML produced by that procedure and place the scratch directory outside this repository.
+
+| Study | Procedure |
+| --- | --- |
+| [Sustained playback](sustain/) | Run `python sustain/measure.py ORIGINAL_HTML INSPECTION_HTML SCRATCH`, then `python sustain/pack.py SCRATCH`. Close other GPU work first. |
+| [First play](prime/) | Run `python prime/capture.py ORIGINAL_HTML`. Allow four uninterrupted takes. |
+| [Camera and pose](turn/) | From DCC run `python PATH_TO_LAB/turn/measure.py REFERENCE_MP4` with NumPy, SciPy and OpenCV installed. Keep the matching revision 09 MP4 and HTML in DCC. |
+| [Wing connector](taper/) | Run `node taper/extract.mjs` against the matching viewer and film source with Three.js r188. |
+
+Use **Analyze data** in the scratch site's appendix to recalculate the results. For fresh timing measurements compare the new values with the published baseline. Exact clock times will vary. The repository checks intentionally verify the committed traces.

@@ -1,0 +1,30 @@
+{
+  "title": "Preparing the first play",
+  "question": "Will drawing four poses before playback remove the long gaps in the first take?",
+  "method": "Open the original viewer in four fresh Chrome profiles at 1920 × 1080. Run control, prepared, prepared, control on an RTX 4090. For the prepared runs, draw frames 2, 66, 156 and 300 in one task before restoring frame zero. Both conditions render frame zero and wait two animation callbacks. Measure preparation separately from intervals during the full take. Output audio is muted.",
+  "finding": "Both untreated takes had five intervals over 50 ms. Their longest gaps reached 99.8 and 166.7 ms. Preparing four poses reduced the longest gaps to 17.1 and 17.0 ms. Preparation took 590 and 646 ms compared with 140 and 143 ms for the controls. The 95th percentile stayed at 16.8 ms in every run, hiding the difference.",
+  "limitation": "Two runs per case on one desktop. The four poses were chosen after looking at first-play stalls. A long callback interval can have several causes. This test cannot separate shader work, texture uploads and scheduling. Fresh profiles share system caches. The initial page load is excluded from preparation.",
+  "next": "Compare background preparation during the poster with explicit material compilation, then repeat on a second GPU before changing the viewer.",
+  "sources": [
+    {
+      "title": "Chrome experiment",
+      "url": "./prime/capture.py",
+      "note": "Pass the original revision 09 HTML path. The harness uses the existing sampling API and never changes the movie file."
+    },
+    {
+      "title": "Callback trace",
+      "url": "./prime/trace.json",
+      "note": "Each row records microseconds from play, movie frame, draw calls and triangles."
+    },
+    {
+      "title": "Drei Preload",
+      "url": "https://github.com/pmndrs/drei/blob/cde4f6aedb2a8a2cc22ea6b6b5209ce4dca3d823/src/core/Preload.tsx",
+      "note": "The MIT-licensed helper temporarily reveals hidden objects, compiles the scene and updates a cube camera. This test renders selected poses directly to cover the changing costumes."
+    },
+    {
+      "title": "Three.js renderer",
+      "url": "https://threejs.org/docs/pages/WebGLRenderer",
+      "note": "The renderer also exposes asynchronous compilation and texture initialization. Neither alternative was timed here."
+    }
+  ]
+}

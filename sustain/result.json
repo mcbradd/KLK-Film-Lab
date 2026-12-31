@@ -1,0 +1,511 @@
+[
+  {
+    "build": "original",
+    "mode": "cold",
+    "inputs": 0,
+    "end": 360,
+    "full": {
+      "intervals": 879,
+      "p50": 16.7,
+      "p95": 16.8,
+      "max": 133.4,
+      "over50": 5
+    },
+    "opening": {
+      "intervals": 291,
+      "p50": 16.7,
+      "p95": 16.8,
+      "max": 83.4,
+      "over50": 2
+    },
+    "middle": {
+      "intervals": 297,
+      "p50": 16.7,
+      "p95": 16.8,
+      "max": 66.7,
+      "over50": 1
+    },
+    "final": {
+      "intervals": 291,
+      "p50": 16.7,
+      "p95": 16.8,
+      "max": 133.4,
+      "over50": 2
+    },
+    "stalls": [
+      {
+        "frame": 3.1584,
+        "ms": 83.4,
+        "priorCallbackMS": 97.2
+      },
+      {
+        "frame": 66.36,
+        "ms": 66.7,
+        "priorCallbackMS": 71.2
+      },
+      {
+        "frame": 156.7632,
+        "ms": 66.7,
+        "priorCallbackMS": 78
+      },
+      {
+        "frame": 300.7704,
+        "ms": 100,
+        "priorCallbackMS": 103
+      },
+      {
+        "frame": 304.3728,
+        "ms": 133.4,
+        "priorCallbackMS": 0.5
+      }
+    ]
+  },
+  {
+    "build": "original",
+    "mode": "orbit1",
+    "inputs": 452,
+    "end": 360,
+    "full": {
+      "intervals": 902,
+      "p50": 16.7,
+      "p95": 16.8,
+      "max": 17.3,
+      "over50": 0
+    },
+    "opening": {
+      "intervals": 299,
+      "p50": 16.7,
+      "p95": 16.8,
+      "max": 16.9,
+      "over50": 0
+    },
+    "middle": {
+      "intervals": 300,
+      "p50": 16.7,
+      "p95": 16.8,
+      "max": 17.3,
+      "over50": 0
+    },
+    "final": {
+      "intervals": 303,
+      "p50": 16.7,
+      "p95": 16.8,
+      "max": 16.9,
+      "over50": 0
+    },
+    "stalls": []
+  },
+  {
+    "build": "original",
+    "mode": "orbit2",
+    "inputs": 452,
+    "end": 360,
+    "full": {
+      "intervals": 902,
+      "p50": 16.7,
+      "p95": 16.8,
+      "max": 17.2,
+      "over50": 0
+    },
+    "opening": {
+      "intervals": 299,
+      "p50": 16.7,
+      "p95": 16.8,
+      "max": 16.9,
+      "over50": 0
+    },
+    "middle": {
+      "intervals": 300,
+      "p50": 16.7,
+      "p95": 16.8,
+      "max": 17.2,
+      "over50": 0
+    },
+    "final": {
+      "intervals": 303,
+      "p50": 16.7,
+      "p95": 16.8,
+      "max": 16.9,
+      "over50": 0
+    },
+    "stalls": []
+  },
+  {
+    "build": "original",
+    "mode": "warm",
+    "inputs": 0,
+    "end": 360,
+    "full": {
+      "intervals": 903,
+      "p50": 16.7,
+      "p95": 16.8,
+      "max": 17.5,
+      "over50": 0
+    },
+    "opening": {
+      "intervals": 299,
+      "p50": 16.7,
+      "p95": 16.8,
+      "max": 17.3,
+      "over50": 0
+    },
+    "middle": {
+      "intervals": 300,
+      "p50": 16.7,
+      "p95": 16.8,
+      "max": 17.5,
+      "over50": 0
+    },
+    "final": {
+      "intervals": 304,
+      "p50": 16.7,
+      "p95": 16.8,
+      "max": 16.9,
+      "over50": 0
+    },
+    "stalls": []
+  },
+  {
+    "build": "original",
+    "mode": "fit-orbit1",
+    "inputs": 443,
+    "end": 360,
+    "full": {
+      "intervals": 883,
+      "p50": 16.7,
+      "p95": 16.8,
+      "max": 116.6,
+      "over50": 4
+    },
+    "opening": {
+      "intervals": 290,
+      "p50": 16.7,
+      "p95": 16.8,
+      "max": 99.9,
+      "over50": 2
+    },
+    "middle": {
+      "intervals": 296,
+      "p50": 16.7,
+      "p95": 16.8,
+      "max": 83.2,
+      "over50": 1
+    },
+    "final": {
+      "intervals": 297,
+      "p50": 16.7,
+      "p95": 16.8,
+      "max": 116.6,
+      "over50": 1
+    },
+    "stalls": [
+      {
+        "frame": 3.4992,
+        "ms": 99.9,
+        "priorCallbackMS": 97.4
+      },
+      {
+        "frame": 66.3024,
+        "ms": 66.7,
+        "priorCallbackMS": 79.8
+      },
+      {
+        "frame": 157.1064,
+        "ms": 83.2,
+        "priorCallbackMS": 92.1
+      },
+      {
+        "frame": 301.1136,
+        "ms": 116.6,
+        "priorCallbackMS": 121.5
+      }
+    ]
+  },
+  {
+    "build": "original",
+    "mode": "fit-orbit2",
+    "inputs": 452,
+    "end": 360,
+    "full": {
+      "intervals": 903,
+      "p50": 16.7,
+      "p95": 16.8,
+      "max": 17.1,
+      "over50": 0
+    },
+    "opening": {
+      "intervals": 299,
+      "p50": 16.7,
+      "p95": 16.8,
+      "max": 16.9,
+      "over50": 0
+    },
+    "middle": {
+      "intervals": 300,
+      "p50": 16.7,
+      "p95": 16.8,
+      "max": 17,
+      "over50": 0
+    },
+    "final": {
+      "intervals": 304,
+      "p50": 16.7,
+      "p95": 16.8,
+      "max": 17.1,
+      "over50": 0
+    },
+    "stalls": []
+  },
+  {
+    "build": "inspection",
+    "mode": "cold",
+    "inputs": 0,
+    "end": 360,
+    "full": {
+      "intervals": 888,
+      "p50": 16.7,
+      "p95": 16.8,
+      "max": 99.9,
+      "over50": 4
+    },
+    "opening": {
+      "intervals": 291,
+      "p50": 16.7,
+      "p95": 16.8,
+      "max": 99.9,
+      "over50": 2
+    },
+    "middle": {
+      "intervals": 297,
+      "p50": 16.7,
+      "p95": 16.8,
+      "max": 66.7,
+      "over50": 1
+    },
+    "final": {
+      "intervals": 300,
+      "p50": 16.7,
+      "p95": 16.8,
+      "max": 83.2,
+      "over50": 1
+    },
+    "stalls": [
+      {
+        "frame": 3.5952,
+        "ms": 99.9,
+        "priorCallbackMS": 96.6
+      },
+      {
+        "frame": 66.3984,
+        "ms": 66.6,
+        "priorCallbackMS": 71.4
+      },
+      {
+        "frame": 156.804,
+        "ms": 66.7,
+        "priorCallbackMS": 75.8
+      },
+      {
+        "frame": 300.0072,
+        "ms": 83.2,
+        "priorCallbackMS": 86.7
+      }
+    ]
+  },
+  {
+    "build": "inspection",
+    "mode": "orbit1",
+    "inputs": 452,
+    "end": 360,
+    "full": {
+      "intervals": 902,
+      "p50": 16.7,
+      "p95": 16.8,
+      "max": 16.9,
+      "over50": 0
+    },
+    "opening": {
+      "intervals": 299,
+      "p50": 16.7,
+      "p95": 16.8,
+      "max": 16.9,
+      "over50": 0
+    },
+    "middle": {
+      "intervals": 300,
+      "p50": 16.7,
+      "p95": 16.8,
+      "max": 16.9,
+      "over50": 0
+    },
+    "final": {
+      "intervals": 303,
+      "p50": 16.7,
+      "p95": 16.8,
+      "max": 16.8,
+      "over50": 0
+    },
+    "stalls": []
+  },
+  {
+    "build": "inspection",
+    "mode": "orbit2",
+    "inputs": 452,
+    "end": 360,
+    "full": {
+      "intervals": 903,
+      "p50": 16.7,
+      "p95": 16.8,
+      "max": 16.9,
+      "over50": 0
+    },
+    "opening": {
+      "intervals": 299,
+      "p50": 16.7,
+      "p95": 16.8,
+      "max": 16.9,
+      "over50": 0
+    },
+    "middle": {
+      "intervals": 300,
+      "p50": 16.7,
+      "p95": 16.8,
+      "max": 16.9,
+      "over50": 0
+    },
+    "final": {
+      "intervals": 304,
+      "p50": 16.7,
+      "p95": 16.8,
+      "max": 16.9,
+      "over50": 0
+    },
+    "stalls": []
+  },
+  {
+    "build": "inspection",
+    "mode": "warm",
+    "inputs": 0,
+    "end": 360,
+    "full": {
+      "intervals": 902,
+      "p50": 16.7,
+      "p95": 16.8,
+      "max": 33.774,
+      "over50": 0
+    },
+    "opening": {
+      "intervals": 298,
+      "p50": 16.7,
+      "p95": 16.8,
+      "max": 33.774,
+      "over50": 0
+    },
+    "middle": {
+      "intervals": 300,
+      "p50": 16.7,
+      "p95": 16.8,
+      "max": 17.4,
+      "over50": 0
+    },
+    "final": {
+      "intervals": 304,
+      "p50": 16.7,
+      "p95": 16.8,
+      "max": 16.9,
+      "over50": 0
+    },
+    "stalls": []
+  },
+  {
+    "build": "inspection",
+    "mode": "fit-orbit1",
+    "inputs": 445,
+    "end": 360,
+    "full": {
+      "intervals": 882,
+      "p50": 16.7,
+      "p95": 16.8,
+      "max": 100,
+      "over50": 4
+    },
+    "opening": {
+      "intervals": 288,
+      "p50": 16.7,
+      "p95": 16.8,
+      "max": 99.9,
+      "over50": 2
+    },
+    "middle": {
+      "intervals": 296,
+      "p50": 16.7,
+      "p95": 16.8,
+      "max": 66.7,
+      "over50": 1
+    },
+    "final": {
+      "intervals": 298,
+      "p50": 16.7,
+      "p95": 16.8,
+      "max": 100,
+      "over50": 1
+    },
+    "stalls": [
+      {
+        "frame": 3.492,
+        "ms": 99.9,
+        "priorCallbackMS": 95.3
+      },
+      {
+        "frame": 66.696,
+        "ms": 83.3,
+        "priorCallbackMS": 95.5
+      },
+      {
+        "frame": 156.7008,
+        "ms": 66.7,
+        "priorCallbackMS": 81.1
+      },
+      {
+        "frame": 300.708,
+        "ms": 100,
+        "priorCallbackMS": 100.5
+      }
+    ]
+  },
+  {
+    "build": "inspection",
+    "mode": "fit-orbit2",
+    "inputs": 452,
+    "end": 360,
+    "full": {
+      "intervals": 902,
+      "p50": 16.7,
+      "p95": 16.8,
+      "max": 17.2,
+      "over50": 0
+    },
+    "opening": {
+      "intervals": 298,
+      "p50": 16.7,
+      "p95": 16.8,
+      "max": 16.9,
+      "over50": 0
+    },
+    "middle": {
+      "intervals": 300,
+      "p50": 16.7,
+      "p95": 16.8,
+      "max": 16.9,
+      "over50": 0
+    },
+    "final": {
+      "intervals": 304,
+      "p50": 16.7,
+      "p95": 16.8,
+      "max": 17.2,
+      "over50": 0
+    },
+    "stalls": []
+  }
+]

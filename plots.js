@@ -1,4 +1,8 @@
 export const plots={
+ taper:d=>['Poses with connector crossings · 685 tested',[['Original',d.baseline.poses],['Taper',d.taper.poses]]],
+ turn:d=>['Turn from frame 36 to 54 · degrees',[['Camera',Math.abs(d.cameraDelta[2].cameraAzimuthDelta)],...d.cameraDelta[2].yawDelta.map((v,i)=>[['Pelvis','Chest','Head'][i],Math.abs(v)])]],
+ sustain:d=>['Longest gap with full-body camera · ms',d.filter(r=>r.mode.startsWith('fit-')).map(r=>[(r.build==='original'?'Original':'Closer')+(r.mode.endsWith('1')?' first':' replay'),r.full.max])],
+ prime:d=>['Longest playback gap · ms',d.map((r,i)=>[(i+1)+(r.poses.length?' prepared':' control'),r.max])],
  framing:d=>['Median front height · % of image',d.summary.map((r,i)=>[i?'Closer':'Original',r.medianHeight])],
  seat:d=>['Half frames with primary crossings',['baseline','rear','calm'].map(k=>[k,d.cases.half[k].contacts[2]])],
  portrait:d=>['Views with an eye pixel change of 8 levels or more',['shot','portrait'].map(k=>[k+' (of '+d.rows.filter(r=>r.mode===k).length+')',d.rows.filter(r=>r.mode===k&&r.eye.changed).length])],

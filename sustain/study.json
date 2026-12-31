@@ -1,0 +1,30 @@
+{
+  "title": "First play and replay at 1080p",
+  "question": "Can a full 15-second take sustain a moving viewpoint at native desktop resolution?",
+  "method": "Run both revision 09 viewers at 1920 × 1080 in Chrome 159 on an RTX 4090. In each fresh profile play once, drag through two full takes and replay without dragging. In two more fresh profiles enable the full-body camera and drag twice per build. Each drag sends about 30 pointer updates per second. Record the animation callback timing and the player’s own work separately. Split the movie at frames 120 and 240.",
+  "finding": "All twelve takes measured 16.7 ms median and 16.8 ms p95. The original and closer full-body cameras each had four gaps over 50 ms during their first drag. The worst gaps were 116.6 and 100 ms respectively. Both repeats stayed within 17.2 ms. Ordinary first playback peaked at 133.4 ms in the original and 99.9 ms in the inspection copy. A smooth replay can conceal a rough first impression.",
+  "limitation": "The first take includes first-use work. The default camera runs its drag trials after playback, while the full-body camera starts with a drag. Compare first and repeat passes within each condition. Browser callbacks cannot establish panel presentation time or GPU cost. Profiles are fresh but OS and driver caches can persist. No hardware budget has been approved.",
+  "next": "Compare an ordinary first play with a short pose preparation pass before exposing the first frame.",
+  "sources": [
+    {
+      "title": "Capture and verify the orbit",
+      "url": "./sustain/measure.py",
+      "note": "Run in a scratch copy with the original HTML, inspection HTML and output directory as arguments. Requires Python Playwright and installed Chrome."
+    },
+    {
+      "title": "Package the measurements",
+      "url": "./sustain/pack.py",
+      "note": "Pass the output directory. Each row holds elapsed microseconds, callback work in microseconds, frame, yaw, draws, triangles and pointer count."
+    },
+    {
+      "title": "Twelve timing traces",
+      "url": "./sustain/trace.json",
+      "note": "The fit passes explicitly check that the full-body camera stays active."
+    },
+    {
+      "title": "stats-gl timer queries",
+      "url": "https://github.com/RenaudRohlinger/stats-gl/blob/dae82f5a4a14d19a3ec21bc47b28a491a668a036/lib/core.ts",
+      "note": "This profiler checks the GPU disjoint flag before accepting timing results. Our interval test measures browser callbacks. No profiler code was bundled."
+    }
+  ]
+}

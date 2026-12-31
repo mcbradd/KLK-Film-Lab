@@ -1,0 +1,20 @@
+{
+  "title": "Camera travel and the actor’s turn",
+  "question": "What changes between frames 36, 42 and 54, and which parts of the turn can the reference establish?",
+  "method": "Read the zero-based frames of the 1280 × 720 reference at 24 fps. Match eight manually selected star patches in the green channel using normalized correlation. Search 35 and 150 pixels around each 51-pixel patch, clipping the search at image borders. Require correlation of at least 0.70 and a reverse match within two pixels. Retain three-frame tracks whose two successive displacements agree with the direct displacement within three pixels. Separately evaluate the embedded 09 rig at (frame + 1)/24 seconds. Measure yaw from the transformed bind forward axis and camera direction from target to lens.",
+  "finding": "Three of eight stars passed the wide-search cycle check. Their largest displacement was 2.24 pixels. A fourth star candidate jumped 106 pixels in the wide search and failed the cycle check. The reference changes from a rear view to a visible eye over the shoulder against an almost fixed star field. In 09 the camera azimuth stayed at zero and the lens held 28 degrees. From 36 to 54 the camera moved 1.1185 m forward and 0.3170 m up. The pelvis turned 53 degrees, the chest 66 and the head 136. At the zero-depth plane the closer camera increased projected scale by 1.821 times.",
+  "limitation": "The reference supplies no camera calibration or static three-dimensional landmarks. A separate background plate could keep stars fixed through a camera move. The three retained tracks give screen displacement only. The measured yaw and travel belong to 09. The test covers three poses, and the scale ratio applies only to a stationary point at zero depth.",
+  "next": "Keep the 09 camera push and articulated turn as an interpretation. Check the near eye and glove against the frame 54 reference before changing the head angle.",
+  "sources": [
+    {
+      "title": "Local measurement procedure",
+      "url": "./turn/measure.py",
+      "note": "Run from DCC with the local reference path as the argument. The output contains checksums and measurements only."
+    },
+    {
+      "title": "Star matches and joint poses",
+      "url": "./turn/result.json",
+      "note": "The trace includes rejected matches and the separate camera and joint measurements."
+    }
+  ]
+}

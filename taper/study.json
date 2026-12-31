@@ -1,0 +1,21 @@
+{
+  "slug": "taper",
+  "title": "Right wing connector clearance during the fold",
+  "question": "Can a narrower foot and a moving rail clear the right hair strands without losing the existing attachments?",
+  "method": "Use the embedded revision 09 actor and wing GLBs and the film pose function. Verify the viewer clock at 24 fps with actor frame plus one and wing frame unchanged. Rebuild the rear seat trial with 50, 86 and 122 mm bank offsets, depth shaping and the keyed collar displacement. Compare the original connector to a right foot tapered from 0.25 to 1 mm radius with 0.3 mm insertion. Ease the right rail along local Y to +8 mm and then -10 mm. Retain the original collar and feather anchor points. Check finite triangle edges in both directions against all visible actor meshes, the wing shells and the seat. Use the original 585 poses plus 100 new 1/32-frame samples from 265 to 267 and 271 to 273.",
+  "finding": "The taper cleared all seven original contact poses. At 685 poses, connector crossings fell from 28 to 6 and summed intersection length dropped from 114.3402 to 16.1087 mm. The remaining right foot crossings against the shared strands occurred at 265.5625, 265.59375, 265.6875, 265.71875, 265.8125 and 265.84375. No new contact times or part pairs appeared. All poses retained eight rail joints, eight shell attachments and two seat contacts.",
+  "limitation": "The trial changes connector geometry and motion. It does not resolve existing shoulder or gorget contact. Edge tests can miss containment, coplanar overlap and crossings between samples. The 1/32-frame sweep covers two short windows. Contact length accumulates triangle segments across samples and does not measure penetration depth. The geometry-only run omits textures, stage effects and blade placement.",
+  "next": "Inspect the right foot and hair strands near frame 265.7. Check the thin end and rail motion in the viewer before choosing the final geometry.",
+  "sources": [
+    {
+      "title": "Rear seat baseline",
+      "url": "./seat/result.json",
+      "note": "The 585-pose rear curve identifies the seven original connector crossings."
+    },
+    {
+      "title": "Mounted wing geometry",
+      "url": "./socket/result.json",
+      "note": "The original bank sockets and intended attachment interfaces supply the reference."
+    }
+  ]
+}
