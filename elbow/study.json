@@ -1,0 +1,15 @@
+{
+  "title": "Elbow travel during the r06 pull",
+  "question": "Can the elbow move more smoothly on frames 6–7 while the wrist follows the original pull?",
+  "method": "Reuse the grip extractor on Lead.glb for frames 0–12 at (f + 1)/24 seconds. Keep the shoulder, wrist, hand pose and cuff sample fixed. At frames 5–10, the two fixed arm lengths constrain the elbow to a circle. Run 24 passes that minimize squared changes in elbow velocity one frame at a time. Project each candidate onto its circle and cap displacement from the original at 15, 30 or 60 mm. Check bone lengths, wrist position and thumb gap to 0.001 mm. Measure steps from frame 0 and second differences centered on frames 1–11.",
+  "finding": "The wrist traveled 252.01 mm on frames 6–7 and 389.73 mm on 7–8. The shoulder-to-wrist direction turned 31.16° and 45.44° respectively. At least 21.94 mm of reach remained throughout. With a 30 mm cap the elbow step on 6–7 fell from 120.80 to 118.53 mm. The larger step on 7–8 fell from 206.47 to 197.87 mm. Peak acceleration fell from 129.75 to 122.48 mm per frame squared. The preceding step grew from 11.67 to 18.79 mm. Even a 60 mm cap left 111.28 mm of travel on 6–7. All trials passed the position checks.",
+  "limitation": "The test measures joint centers at sampled frames. It assumes a rigid hand offset and uses one thumb marker. It excludes joint limits, mesh deformation, collision and motion between samples. The iterative search gives a local solution.",
+  "next": "Inspect the pull from the side at full speed before moving the elbow. Compare the original with the 30 mm trial and check whether the earlier movement changes the anticipation.",
+  "sources": [
+    {
+      "title": "Khronos glTF 2.0 specification",
+      "url": "https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html#skins",
+      "note": "Joint and skin transforms used by the grip extractor. The measurements come from the local r06 archive."
+    }
+  ]
+}

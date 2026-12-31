@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Helical trails · FilmLab</title>
+<style>
+body { margin:0; background:#080e18; color:#eef5ff; font:16px system-ui; }
+main { height:100dvh; display:grid; grid-template-rows:auto 1fr auto; }
+header,footer { padding:1rem; display:flex; align-items:center; justify-content:center; flex-wrap:wrap; gap:1rem; }
+h1 { font-size:1.2rem; margin:0 auto 0 0; }
+button { font:inherit; padding:.5rem .8rem; border-radius:.5rem; background:#182032; border:1px solid #49556c; color:inherit; cursor:pointer; }
+button[aria-pressed=true] { background:#75e9eb; color:#051019; }
+canvas { width:100%; height:100%; min-height:0; cursor:grab; touch-action:none; }
+canvas:active { cursor:grabbing; }
+footer { color:#acbcd3; font-size:.9rem; }
+</style>
+<main>
+<header>
+<h1>Helical trails</h1>
+<button id="eight" aria-pressed="true">8 sides</button>
+<button id="twelve" aria-pressed="false">12 sides</button>
+<button id="reset">Reset view</button>
+</header>
+<canvas aria-label="Sixteen glowing trails wrapped around a solid cylinder" tabindex="0"></canvas>
+<footer>Drag or use arrow keys to orbit <span id="count"></span></footer>
+</main>
+<script src="scene.js"></script>
+</html>

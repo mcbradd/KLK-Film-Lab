@@ -1,0 +1,20 @@
+{
+  "title": "Thumb contact and elbow motion in the r06 opening",
+  "question": "Can the right thumb hold the left cuff for two frames and release without adding an elbow jump?",
+  "method": "Read the verified Lead.glb from Senketsu-06-Source.zip. Sample film frames 0–7 at (f + 1)/24 seconds. Skin the Start mesh with its exported joint weights. At frame zero, find the nearest right-hand vertex to a triangle dominated by the left forearm. Track thumb vertex 2864 and the same barycentric point on triangle 5249, 2213, 2210. Translate the wrist to close the gap while retaining the hand pose. Solve the two arm segments with the authored elbow as the bend guide. Compare continuous contact with weights of 100%, 100%, 75%, 25% and zero from frame 4. Measure world-space elbow travel between frames. Stress reach separately with a target displaced by four initial wrist-to-thumb offsets in the forearm frame.",
+  "finding": "The original marker gap grew from 1.48 to 5.82 mm on frames 0–1. The brief lock closed both gaps and returned to the original motion by frame 4. It increased the largest elbow step through frame 6 from 12.49 to 17.23 mm. Both versions moved the elbow 120.80 mm from frame 6 to 7. Continuous contact stayed within reach but displaced the wrist 458.77 mm at frame 7. The stress test exceeded reach in five poses, with a maximum deficit of 56.03 mm. Clamping preserved both bone lengths and added less than 0.000001 mm of error beyond that deficit.",
+  "limitation": "The opening intentionally pulls away. The two-frame hold is a trial. One skin landmark measures local separation, with hand orientation and finger shape held at their authored values. The solve excludes collision, joint rotation limits and visible deformation. The browser test replays derived measurements without the model.",
+  "next": "Review frames 6–7 in motion and from the side. Check whether the large elbow step reads as a snap. Inspect thumb penetration and the pull timing before adopting a short hold.",
+  "sources": [
+    {
+      "title": "maxt3chno on hand and object contact",
+      "url": "https://x.com/maxt3chno/status/2108637918927417660",
+      "note": "The signed-in search highlighted checking contact across poses. The local post index had no entry. Used as a lead for the measurement."
+    },
+    {
+      "title": "Khronos glTF 2.0 specification",
+      "url": "https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html#skins",
+      "note": "Reference for joint transforms, inverse bind matrices and weighted skinning. The extraction reads the local r06 archive directly."
+    }
+  ]
+}

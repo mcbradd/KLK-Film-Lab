@@ -1,0 +1,25 @@
+{
+  "frames": 120,
+  "steps": 4,
+  "iterations": 8,
+  "radius": 60,
+  "restMm": [
+    96.984139,
+    85.409573,
+    85.152318,
+    80.112171
+  ],
+  "seeks": 121,
+  "bakeSteps": 480,
+  "replaySteps": 29040,
+  "cachedSteps": 0,
+  "cacheBytes": 4840,
+  "fullStateFloat64Bytes": 19360,
+  "replayErrorMm": 0,
+  "cacheErrorMm": 0.000015,
+  "resumeErrorMm": 0,
+  "positionOnlyErrorMm": 22.801337,
+  "bakeMs": 5.2501,
+  "replayMs": 80.457,
+  "cachedMs": 0.1278
+}

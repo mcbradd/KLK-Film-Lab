@@ -1,7 +1,10 @@
+import {plot} from './plots.js'
 const $=s=>document.querySelector(s)
-const studies={playback:'Film capture',rig:'Film data',contact:'Simulation',cloth:'Simulation',trails:'Geometry',sync:'Simulation',transport:'Browser trace',orbit:'Film capture',gaze:'Film data',wings:'Film data',strip:'Simulation',texture:'Film data',webp:'Browser trace'}
+const studies={playback:'Film capture',rig:'Film data',contact:'Simulation',cloth:'Simulation',trails:'Geometry',sync:'Simulation',transport:'Browser trace',orbit:'Film capture',gaze:'Film data',wings:'Film data',strip:'Simulation',texture:'Film data',webp:'Browser trace',cache:'Simulation',ground:'Simulation',grip:'Film data',elbow:'Film data',clock:'Browser trace',tubes:'GPU capture'}
 const load=async url=>{const r=await fetch(url);if(!r.ok)throw Error(url);return r.json()}
-const all=await Promise.all(Object.keys(studies).map(async id=>({id,...await load(id+'/study.json')})))
+const entries=await Promise.allSettled(Object.keys(studies).map(async id=>({id,...await load(id+'/study.json')})))
+const all=entries.filter(e=>e.status==='fulfilled').map(e=>e.value)
+if(all.length!==entries.length)add($('aside'),'p','Some studies could not load. Reload to try again.')
 const rows=(await load('playback/result.json')).runs[0].rows
 const seek=$('#seek'), c=$('canvas'),ctx=c.getContext('2d')
 const byFrame=Array.from({length:361},(_,n)=>rows.reduce((a,b)=>Math.abs(b[0]-n)<Math.abs(a[0]-n)?b:a))
@@ -26,25 +29,30 @@ function nav(){
  if(!JSON.stringify(s).toLowerCase().includes($('#q').value.trim().toLowerCase()))return
  const a=add(box,'a','');a.href='#'+s.id;add(a,'small',String(i+1).padStart(2,'0'));add(a,'span',s.title)
  if(s.id===active)a.setAttribute('aria-current','page')
- a.onclick=()=>{if(innerWidth<741)setTimeout(()=>$('#study').scrollIntoView(),50)}
+ a.onclick=()=>{if(innerWidth<741||$('#study').getBoundingClientRect().top<0)setTimeout(()=>$('#study').scrollIntoView(),50)}
  })
  if(!box.children.length)add(box,'p','No match. Try “orbit” or “contact”.')
 }
-let active
+let active,task
 function show(){
+ task?.terminate()
  const s=all.find(s=>s.id===location.hash.slice(1))||all[0];active=s.id;nav()
  $('.label').textContent=studies[s.id]+' / '+s.id
  $('h2').textContent=s.title;$('#question').textContent=s.question;$('.answer').textContent=s.finding
- $('#data').href=s.id+'/result.json';$('#code').href=s.id+'/test.mjs'
+ $('#data').href=s.id+'/result.json';$('#code').href='https://github.com/mcbradd/KLK-Film-Lab/tree/main/'+s.id
+ $('#demo').hidden=s.id!=='tubes'
+ const chart=$('#plot');chart.dataset.study=s.id;plot(s.id,chart)
  const body=$('#body'),refs=$('#refs');body.replaceChildren();refs.replaceChildren()
  for(const [key,title] of Object.entries({method:'Experiment',limitation:'Limits',next:'Next test'})){add(body,'h3',title);add(body,'p',s[key])}
  for(const x of s.sources){const p=add(refs,'p','');add(p,'a',x.title+' ↗').href=x.url;p.append(' '+x.note)}
  const btn=$('button'),out=$('pre');out.hidden=true;btn.disabled=false;btn.textContent=['Simulation','Geometry'].includes(studies[s.id])?'Run test':'Analyze data'
  btn.onclick=async()=>{
  btn.disabled=true;out.hidden=false;out.textContent='Running…'
- const worker=new Worker('runner.js',{type:'module'})
+ const worker=task=new Worker('runner.js',{type:'module'})
  function finish(text){worker.terminate();if(active===s.id){out.textContent=text;btn.disabled=false}}
- worker.onmessage=e=>finish(JSON.stringify(e.data,null,2));worker.onerror=e=>finish('Error: '+e.message);worker.postMessage(s.id)
+ worker.onmessage=e=>finish(JSON.stringify(e.data,(k,v)=>Array.isArray(v)&&v.length>50?{count:v.length,firstThree:v.slice(0,3),note:'Full baseline in Recorded data'}:v,2));worker.onerror=e=>finish('Error: '+e.message);worker.postMessage(s.id)
  }
 }
 $('#q').oninput=nav;window.onhashchange=show;show()
+$('#road').onclick=e=>{if(e.target.closest('a'))requestAnimationFrame(()=>{$('#road').open=false;$('#study').scrollIntoView()})}
+

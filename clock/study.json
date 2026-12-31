@@ -1,0 +1,30 @@
+{
+  "title": "One seek after a scrub",
+  "question": "Does following the effects track reduce drift and repeated seeks without slowing the scene or breaking playback controls?",
+  "method": "Run python -B FilmLab/clock/measure.py Senketsu-06.html. Use the same r06 file for both variants in headless Chrome with browser output muted and effects enabled. Only the second copy gets the clock patch. Run two passes per rate at 0.25×, 0.5×, 1×, 1.5× and 2×. Drag across frames 48, 120, 80, 208 and 180. Repeat with 250 ms of main-thread blocking before the drag and 333 ms after release. Record two seconds after each release. Compare the continuous scene clock and media time on ready, unpaused callbacks outside seeks. Measure the first active sample above the assigned seek time and the difference between elapsed wall time and scene progress adjusted for rate. Check pause, resume, a direct jump, mute, unmute, completion and replay separately.",
+  "finding": "Chrome 159 on an RTX 4090 recorded 182 seeks in 20 original runs and 20 seeks in 20 patched runs. The patch used one seek per release. Drift exceeded one frame on 1,876 of 2,128 active callbacks before the change and zero of 2,277 afterward. At 2× with blocks, both original passes skipped up to 14 frames. The patched passes skipped none. At 1× the patched scene fell 70–75 ms behind wall time without blocks and 386–397 ms with blocks. The original stayed within 1 ms. Both copies passed all seven control checks.",
+  "limitation": "The two passes ran in fixed order. Headless playback with muted output cannot establish audible sync or physical display timing. The media clock drives the candidate, so lower drift is expected. A callback can read a newer timestamp than the one used to render the frame. Main-thread blocks do not simulate missing audio data.",
+  "next": "Compare a visible cue against audible output on an authorized device. Test autoplay rejection, a stalled decoder and a background tab before changing the viewer.",
+  "sources": [
+    {
+      "title": "Clock patch",
+      "url": "./clock/patch.py",
+      "note": "Requires unique r06 source matches and writes a separate HTML file."
+    },
+    {
+      "title": "Browser harness",
+      "url": "./clock/measure.py",
+      "note": "Uses temporary copies and records the hashes of both builds."
+    },
+    {
+      "title": "Playback trace",
+      "url": "./clock/trace.json",
+      "note": "Event times use milliseconds from observation start. Media time uses seconds."
+    },
+    {
+      "title": "Metrics",
+      "url": "./clock/test.mjs",
+      "note": "Recomputes summaries and individual runs from the trace."
+    }
+  ]
+}

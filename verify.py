@@ -1,0 +1,48 @@
+from playwright.sync_api import sync_playwright
+from pathlib import Path
+import sys,json
+with sync_playwright() as p:
+ b=p.chromium.launch(channel='chrome')
+ page=b.new_page(viewport={'width':1440,'height':900})
+ issues=[]
+ page.on('pageerror',lambda e:issues.append(str(e)))
+ page.on('response',lambda r:issues.append(str(r.status)+r.url) if r.status>=400 else None)
+ r=page.goto(sys.argv[1],wait_until='networkidle')
+ print(r.status,page.title(),flush=True)
+ page.wait_for_selector('nav a',timeout=8000)
+ page.screenshot(path='desktop-lab.png')
+ expected={p.parent.name for p in Path(__file__).resolve().parent.glob('*/study.json')}
+ assert {a.get_attribute('href')[1:] for a in page.locator('nav a').all()}==expected
+ for link in page.locator('nav a').all():
+  name=link.get_attribute('href')
+  link.click()
+  page.wait_for_selector('nav a[aria-current][href="'+name+'"]')
+  page.locator('button').click()
+  page.wait_for_function("!document.querySelector('button').disabled",timeout=12000)
+  value=page.locator('pre').inner_text()
+  print(name,len(value),flush=True)
+  page.wait_for_selector('#plot>div',timeout=5000)
+  assert json.loads(value)
+  if not value.startswith(('{','[')):issues.append(name+value[:100])
+ page.set_viewport_size({'width':390,'height':844})
+ page.evaluate('window.scrollTo(0,0)')
+ page.screenshot(path='phone-lab.png')
+ assert page.evaluate('document.documentElement.scrollWidth')<=390
+ page.locator('#q').fill('cuff')
+ assert page.locator('nav a').count()>0
+ page.locator('#seek').press('End')
+ assert '360' in page.locator('#frame').inner_text()
+ page.goto(sys.argv[1].rstrip('/')+'/tubes/')
+ page.locator('#twelve').click()
+ page.wait_for_selector('#twelve[aria-pressed=true]')
+ assert '36,480' in page.locator('#count').inner_text()
+ c=page.locator('canvas')
+ before=c.screenshot()
+ c.press('ArrowRight')
+ assert before!=c.screenshot()
+ page.locator('#eight').click()
+ page.locator('#reset').click()
+ assert '24,320' in page.locator('#count').inner_text()
+ print(issues)
+ assert not issues
+ b.close()

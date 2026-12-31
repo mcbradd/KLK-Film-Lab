@@ -1,0 +1,12 @@
+{
+  "title": "Glowing tubes behind a solid core",
+  "question": "How does cross-section detail affect the cost of orbiting a held trail, including its glow and occlusion?",
+  "method": "On 2026-12-30, rendered 16 world-space helices with 96 sections and 40 mm radius. Each successive start rises 190 mm to separate overlapping segments. A closed cylinder writes depth before the expanded glow and tube passes. Headless Chrome 159 used WebGL2 on the RTX 4090 through ANGLE D3D11 at 1280 × 777 with antialiasing. After 30 warmup frames per pass, sampled 120 frames at 3° steps in 8, 12, 12, 8 order. Recorded frame intervals in ms and GPU elapsed queries in ns. At zero yaw, counted pixels with a channel of at least 150 in the trails-only image that matched the core-only RGB exactly in the composite.",
+  "finding": "Eight sides submitted 49,020 triangles per frame including glow and core. Twelve submitted 73,340. Both had median frame intervals of 17.6–17.7 ms and no intervals over 25 ms. Median GPU times ranged from 0.108 to 0.260 ms for eight sides and 0.204 to 0.220 ms for twelve. The core hid 16,625 and 16,632 bright pixels respectively. Dragging, switching detail while preserving the view and resetting worked in Chrome.",
+  "limitation": "The GPU measurements varied between repeated passes and overlapped. The sample cannot establish a speed advantage. The depth check covers one pose. Static meshes omit history updates and the synthetic scene has no film assets.",
+  "next": "Compare the same two meshes against moving occluders and measure upload cost as trail history changes.",
+  "sources": [
+    {"title":"Interactive orbit","url":"./tubes/index.html","note":"Drag to orbit and switch between eight and twelve sides at the same angle."},
+    {"title":"Held trail geometry","url":"./trails/test.mjs","note":"The earlier experiment supplied the analytic tangent frames and section counts."}
+  ]
+}

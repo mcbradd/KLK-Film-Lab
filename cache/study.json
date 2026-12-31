@@ -1,0 +1,16 @@
+{
+  "title": "Random access to a simulated tie guide",
+  "question": "How much work does a seek cost, and what state is needed to resume the simulation?",
+  "method": "Reuse the local strip segment solver with four links, a 60 mm moving circle, four substeps per frame and eight projection passes. Bake frames 0 through 120 at 60 Hz. Visit all 121 frames in a permutation starting at 120 and advancing by 73 modulo 121. Compare replay from rest with a Float32 position copy against the Float64 trajectory. Measure the maximum point distance in millimetres. Resume one frame from each of 120 starting positions with and without the previous substep. Node 24.16.0 timings include error checks. Byte counts cover numeric payload only.",
+  "finding": "Replaying every seek took 29,040 substeps and 80.457 ms. Baking took 480 substeps and 5.250 ms. Reading the 4,840-byte cache took 0.128 ms across all seeks with zero solver steps and 0.000015 mm peak error. Restarting with positions alone missed the next frame by up to 22.801337 mm. Restoring the complete Float64 history reproduced every next frame exactly at a numeric cost of 19,360 bytes.",
+  "limitation": "One CPU timing run on a planar guide with synthetic motion. The position-only restart also includes Float32 rounding. These measurements exclude rendering, transfer, interpolation and mesh deformation. Breeze uses a different GPU solver. No external code or assets were imported.",
+  "next": "Use position samples for fixed playback and retain full solver state at edit points. Test a changed wrist motion from a checkpoint and compare the resulting ribbon against a fresh solve.",
+  "sources": [
+    {"title":"Breeze browser demo","url":"https://holtsetio.com/lab/breeze/","note":"The public page loads a WebGPU experiment. The timing trial uses the local strip."},
+    {"title":"Breeze physics source","url":"https://github.com/holtsetio/breeze/blob/0ab82342f9169f20e32b0e90babcc4707e694906/src/physics/verletPhysics.js","note":"The solver stores a per-vertex force, damps it on the next step and advances at 360 steps per second. The local solver instead stores previous positions."},
+    {"title":"Breeze license","url":"https://github.com/holtsetio/breeze/blob/main/LICENSE","note":"The repository lists MIT. The demo credits third-party assets separately."},
+    {"title":"Breeze asset credits","url":"https://github.com/holtsetio/breeze/blob/main/CREDITS.md","note":"Credits identify sources for the statue, environment maps and textures."},
+    {"title":"Holtsetio post","url":"https://x.com/holtsetio/status/1932735718050218048","note":"Read through X search. Treat the creator demonstration as a lead. The numerical results here use an independent solver."},
+    {"title":"Holtsetio post","url":"https://x.com/holtsetio/status/1926961000525201473","note":"Read through X search. Treat the creator demonstration as a lead. The numerical results here use an independent solver."}
+  ]
+}
