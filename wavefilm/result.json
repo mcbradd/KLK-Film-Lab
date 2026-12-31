@@ -1,0 +1,61 @@
+{
+  "frame": 310,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "views": [
+    {
+      "view": "directed",
+      "mode": "single",
+      "changed": 43427,
+      "gt10": 38077,
+      "overActor": 13157,
+      "outside": 24920,
+      "peak": 74,
+      "actorMax": 69,
+      "actorMAE": 1.0984,
+      "mean": 0.3396,
+      "overlapPct": 34.55
+    },
+    {
+      "view": "directed",
+      "mode": "triple",
+      "changed": 194251,
+      "gt10": 169211,
+      "overActor": 14971,
+      "outside": 154240,
+      "peak": 116,
+      "actorMax": 69,
+      "actorMAE": 1.2238,
+      "mean": 2.123,
+      "overlapPct": 8.85
+    },
+    {
+      "view": "behind",
+      "mode": "single",
+      "changed": 73698,
+      "gt10": 39717,
+      "overActor": 100,
+      "outside": 39617,
+      "peak": 27,
+      "actorMax": 11,
+      "actorMAE": 0.1004,
+      "mean": 0.1892,
+      "overlapPct": 0.25
+    },
+    {
+      "view": "behind",
+      "mode": "triple",
+      "changed": 221984,
+      "gt10": 175255,
+      "overActor": 100,
+      "outside": 175155,
+      "peak": 42,
+      "actorMax": 11,
+      "actorMAE": 0.1301,
+      "mean": 0.6557,
+      "overlapPct": 0.06
+    }
+  ]
+}

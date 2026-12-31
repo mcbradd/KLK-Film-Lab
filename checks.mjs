@@ -15,7 +15,7 @@ const catalog=json(new URL('catalog.json',root))
 assert.deepEqual(Object.keys(catalog).sort(),Object.keys(plots).sort())
 const {lessons}=await import('./lessons.js')
 for(const lesson of lessons)assert.ok(lesson.studies.every(id=>catalog[id]),lesson.id)
-const same=['heart','surround','island','fringe','eyetime','eyeview','blinkfit','iris','seamblink','sight','lids','glance','eyetrack','offarm','guardarm','bakeview','bakearm','affview','arcfix','deptharm','finalarm','wearvis','worn','skin09','pose','exposed','bend','start','topology','early','blind','reopen','neck','fullprime','glow', 'ignition', 'handoff', 'spark', 'later', 'feedback', 'rigfit', 'mark', 'slew','grounding','continuity','pull','shared', 'size', 'response', 'timestamps', 'sole','tempo', 'offscreen', 'housing', 'perspective', 'waist', 'filaments','pivot','profile','falloff','sleeve','route09', 'nape', 'scenebc', 'stalls', 'delayed', 'seams09', 'wrap','half','midplay','resident','poster','guides','blocks','transfer09','arc','clocks','preload','neutral','gpu09','taper','sustain','prime','rates','framing','seat','sound09','threads','actor','decoded','prop','socket','morph','strength','filament','retry','spacing','layers','preference','hinge','subhair','mute','quathair','clearance','elbow','grip','studio','hair','hairfit','rig','blade','revision','mount','wings','gaze','ground','transport','clock','sync']
+const same=['waveguard','wavefade','wavefilm','waveseat','wave','heartturn','heart','surround','island','fringe','eyetime','eyeview','blinkfit','iris','seamblink','sight','lids','glance','eyetrack','offarm','guardarm','bakeview','bakearm','affview','arcfix','deptharm','finalarm','wearvis','worn','skin09','pose','exposed','bend','start','topology','early','blind','reopen','neck','fullprime','glow', 'ignition', 'handoff', 'spark', 'later', 'feedback', 'rigfit', 'mark', 'slew','grounding','continuity','pull','shared', 'size', 'response', 'timestamps', 'sole','tempo', 'offscreen', 'housing', 'perspective', 'waist', 'filaments','pivot','profile','falloff','sleeve','route09', 'nape', 'scenebc', 'stalls', 'delayed', 'seams09', 'wrap','half','midplay','resident','poster','guides','blocks','transfer09','arc','clocks','preload','neutral','gpu09','taper','sustain','prime','rates','framing','seat','sound09','threads','actor','decoded','prop','socket','morph','strength','filament','retry','spacing','layers','preference','hinge','subhair','mute','quathair','clearance','elbow','grip','studio','hair','hairfit','rig','blade','revision','mount','wings','gaze','ground','transport','clock','sync']
 const cases={}
 for(const [id,plot] of Object.entries(plots)){
  const directory=new URL(id+'/',root)
@@ -141,6 +141,16 @@ assert.equal(cases.fringe.portraitHits,7747)
 assert.ok(cases.island.pairs.every(t=>t.rightDelta>0&&t.leftDelta<0))
 assert.ok(cases.surround.fixedVariation===0&&cases.surround.directedError===0&&cases.surround.dropPct>69)
 assert.deepEqual(cases.heart.views.map(t=>t.changed),[0,212544])
+assert.equal(cases.heartturn.views.length,32)
+assert.equal(Math.max(...cases.heartturn.frames.map(f=>f.peakNewClip)),15392)
+assert.deepEqual(Object.values(cases.wave.results).map(r=>r.summary.degrees.min),[14,28,198])
+assert.ok(cases.wave.pulses.every(p=>!p.rear))
+assert.ok(Math.abs(cases.waveseat.thin.orthogonal.directOverlapPct-18.19)<.01)
+assert.equal(cases.wavefilm.views.find(v=>v.view==='directed'&&v.mode==='triple').outside,154240)
+assert.equal(cases.wavefade.summary.preserve.totalOverlap,0)
+assert.equal(cases.wavefade.summary.preserve.minimumAbove,49)
+assert.equal(cases.waveguard.views.length,9)
+assert.ok(cases.waveguard.views.filter(v=>v.mode==='guard').every(v=>v.actorMax===0&&v.outside>0&&v.gpuSamples>0))
 const {rows:poses}=(await import('./sleeve/samples.mjs')).default
 assert.ok(poses.every(r=>Math.abs(r[3]-(19-r[2]))<1e-9))
 assert.equal(poses.filter(r=>r[2]>=18).length,109)

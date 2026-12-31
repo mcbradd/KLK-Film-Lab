@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shockwave studio · KLK Film Lab</title>
+<link rel="icon" href="../mark.svg">
+<link rel="stylesheet" href="../vendor/font.css">
+<link rel="stylesheet" href="pulse.css">
+<header><a href="../"><img width="36" height="31" src="../mark.svg" alt="">KLK Film Lab</a><a href="../appendix.html#wave">View study ↗</a></header>
+<main>
+ <section>
+  <h1>Shockwave studio</h1>
+  <p>Can a pulse wrap around a subject without hiding it?</p>
+  <div id="stage">
+   <canvas tabindex="0" aria-label="Orbit the beacon by dragging or using arrow keys"></canvas>
+   <span id="angle"></span>
+   <button id="reset">Reset camera</button>
+   <span id="help">Drag to orbit</span>
+   <p id="error" hidden>3D is unavailable. <a href="../appendix.html#wave">Explore the recorded projections</a></p>
+  </div>
+ </section>
+ <aside>
+  <fieldset><legend>Ring layout</legend><div id="layout"><button data-n="1">Single</button><button data-n="2">Tilted pair</button><button data-n="3" aria-pressed="true">Triple</button></div></fieldset>
+  <fieldset><legend>Profile</legend><div id="profile"><button data-width="thin" aria-pressed="true">Thin</button><button data-width="wide">Wide</button></div></fieldset>
+  <label for="time">Expansion <span id="frame"></span></label>
+  <input id="time" type="range" min="303" max="317.4" step="0.1" value="310">
+  <div id="transport"><button id="play">Play pulse</button><button id="peak">Frame 310</button></div>
+  <button id="guard" aria-pressed="false">Protect silhouette</button>
+  <section id="reading"><strong id="amount">…</strong><span>of the beacon covered by a ring</span>
+   <div id="meter"><i></i></div>
+   <p id="info">Measuring depth…</p></section>
+  <p>Each layout uses 1,152 triangles. The 256 × 256 depth test counts overlap on the beacon before transparency. The rings stay lit for inspection.</p>
+  <p><a href="../appendix.html#waveguard">Check the silhouette mask ↗</a></p>
+  <a href="../appendix.html#waveseat">Compare with the film silhouette ↗</a>
+ </aside>
+</main>
+<script type="module" src="pulse.js"></script>
+</html>

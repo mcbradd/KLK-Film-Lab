@@ -1,0 +1,110 @@
+[
+  {
+    "view": "directed",
+    "mode": "base",
+    "changed": 0,
+    "gt10": 0,
+    "overActor": 0,
+    "outside": 0,
+    "peak": 0,
+    "actorMax": 0,
+    "actorMAE": 0.0,
+    "mean": 0.0
+  },
+  {
+    "view": "directed",
+    "mode": "triple",
+    "changed": 194253,
+    "gt10": 169211,
+    "overActor": 14971,
+    "outside": 154240,
+    "peak": 116,
+    "actorMax": 69,
+    "actorMAE": 1.2237683954789724,
+    "mean": 2.1230156893004115
+  },
+  {
+    "view": "directed",
+    "mode": "guard",
+    "changed": 156427,
+    "gt10": 154059,
+    "overActor": 0,
+    "outside": 154059,
+    "peak": 116,
+    "actorMax": 0,
+    "actorMAE": 0.0,
+    "mean": 1.9836032343106995
+  },
+  {
+    "view": "behind",
+    "mode": "base",
+    "changed": 0,
+    "gt10": 0,
+    "overActor": 0,
+    "outside": 0,
+    "peak": 0,
+    "actorMax": 0,
+    "actorMAE": 0.0,
+    "mean": 0.0
+  },
+  {
+    "view": "behind",
+    "mode": "triple",
+    "changed": 221982,
+    "gt10": 175255,
+    "overActor": 100,
+    "outside": 175155,
+    "peak": 42,
+    "actorMax": 11,
+    "actorMAE": 0.13010536748213447,
+    "mean": 0.6557164673353909
+  },
+  {
+    "view": "behind",
+    "mode": "guard",
+    "changed": 206586,
+    "gt10": 199994,
+    "overActor": 0,
+    "outside": 199994,
+    "peak": 113,
+    "actorMax": 0,
+    "actorMAE": 0.0,
+    "mean": 1.8294023276748972
+  },
+  {
+    "view": "oblique",
+    "mode": "base",
+    "changed": 0,
+    "gt10": 0,
+    "overActor": 0,
+    "outside": 0,
+    "peak": 0,
+    "actorMax": 0,
+    "actorMAE": 0.0,
+    "mean": 0.0
+  },
+  {
+    "view": "oblique",
+    "mode": "triple",
+    "changed": 240202,
+    "gt10": 230851,
+    "overActor": 6657,
+    "outside": 224194,
+    "peak": 126,
+    "actorMax": 58,
+    "actorMAE": 0.6865145525448652,
+    "mean": 3.0088075488683126
+  },
+  {
+    "view": "oblique",
+    "mode": "guard",
+    "changed": 225997,
+    "gt10": 224051,
+    "overActor": 0,
+    "outside": 224051,
+    "peak": 126,
+    "actorMax": 0,
+    "actorMAE": 0.0,
+    "mean": 2.9371457047325102
+  }
+]

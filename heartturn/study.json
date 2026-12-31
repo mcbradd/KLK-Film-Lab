@@ -1,0 +1,13 @@
+{
+  "title": "The heart lamp through the orbit",
+  "question": "How much rear detail does a fixed flash add and how much color reaches the image ceiling?",
+  "method": "Compare the original viewer and a private copy with the nova term of the heart point light freed from camera attenuation. Hold frames 298, 310, 312 and 319 at 1920 × 1080, with yaw every 45 degrees. Repeat the directed and rear views at 310 and 312. Count pixels changing by more than ten levels in any channel. Count newly clipped pixels where no channel previously reached 255 and at least one now does. Count newly white pixels separately. Center brightness is the mean weighted RGB change over x 680–1239 and y 250–849.",
+  "finding": "The directed view matched exactly on three frames and differed by one pixel by one level at 312. Repeated captures varied by up to three levels. The rear center brightened by 4.10–5.47 levels. Between 13414 and 15392 rear pixels newly reached 255, all in red. At 312 the rear gained 24 fully white pixels, while yaw 135 gained 75. The stronger rear highlights preserved visible panel boundaries.",
+  "limitation": "The image ceiling measures encoded RGB saturation. It cannot establish scene-linear clipping. Eight angles and four held poses do not cover continuous playback. The central region includes background.",
+  "next": "Check a lower fixed intensity if preserving more red-channel detail is the priority.",
+  "sources": [
+    {"title":"Private comparison","url":"./heartturn/measure.py","note":"Run with the private viewer path, Chrome and Python Playwright."},
+    {"title":"Pixel measurements","url":"./heartturn/extract.py","note":"Pass the private capture directory. Requires NumPy and Pillow."},
+    {"title":"Single frame trial","url":"./heart/result.json","note":"Original directed and rear comparison at 310."}
+  ]
+}

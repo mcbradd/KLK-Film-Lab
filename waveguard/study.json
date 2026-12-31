@@ -1,0 +1,13 @@
+{
+  "title": "A stencil guard for the three-ring wave",
+  "question": "Can the wave remain visible around the performer while leaving the actor untouched?",
+  "method": "At frame 310 compare the original viewer, three thin rings and guarded rings at 1920 × 1080. Use the directed camera, yaw 180 and yaw 45. The guarded shader retains seeThrough and replaces backLight with 0.48 plus 0.52 times backLight. Opaque actor materials mark the stencil, and the guarded rings draw only where that mark is zero. Compare RGB changes with a separate white silhouette mask. Count pixels above ten levels in any channel, and check the maximum change on the fully covered silhouette. Record twelve WebGL elapsed queries after two warmup samples for each view and mode.",
+  "finding": "The original three rings changed 14971, 100 and 6657 actor pixels above threshold in the directed, rear and oblique views. The stencil version changed zero fully covered actor pixels at any threshold. Outside the actor, directed coverage changed from 154240 to 154059 pixels, rear coverage from 175155 to 199994 and oblique coverage from 224194 to 224051. Median query time increased by 0.0200, 0.0087 and 0.0174 ms relative to the original rings.",
+  "limitation": "The actor mask counts pixels above 200 in every channel and excludes partially covered antialiased edges. All three modes used the stencil-enabled context and actor writes. The time difference does not measure the cost of enabling stencil on an existing viewer. Only one held pose and three camera angles were tested.",
+  "next": "Check the moving wave at grazing angles and confirm that antialiased contours stay stable.",
+  "sources": [
+    {"title":"Browser harness","url":"./waveguard/measure.py","note":"Run with the original viewer path, Chrome and Python Playwright."},
+    {"title":"Silhouette and timing extraction","url":"./waveguard/extract.py","note":"Pass the private run directory. Requires Pillow and NumPy."},
+    {"title":"Original ring comparison","url":"./wavefilm/result.json","note":"Unprotected ring geometry at the same flash."}
+  ]
+}

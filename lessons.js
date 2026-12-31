@@ -7,7 +7,7 @@ export const lessons = [
     why:['Raise the light to separate the dark feathers.','Copper edges separate the feathers. Check the back, too.'],
     tip:'Light the edges that explain the shape. Too much light can wash out the smaller grooves. Here a copper strip follows each bevel, while light skims the surfaces that turn away from you.',
     test:'In the film tests, a copper edge made some rear details clearer but weakened parts of the diagonal outline. Check more than the hero angle.',
-    studies:['edge','rim','contrast','turnlight','surround','heart','sweep','combined']
+    studies:['edge','rim','contrast','turnlight','surround','heart','heartturn','wave','waveseat','wavefilm','wavefade','waveguard','sweep','combined']
   },{
     id:'trails',title:'Energy trails', accent:'#64e1e9',
     ask:'Turn the frozen trail. Watch the white shape inside the gold ring as you switch from tube to ribbon.',

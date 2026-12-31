@@ -2,6 +2,12 @@ const swapArea=d=>['Median reduction in held swap area · %',d.groups.filter(g=>
 const primeBars=(d,k='peakGapMS')=>[({peakGapMS:'Longest callback gap · ms',restoreMS:'Preparation through frame zero · ms',openingSamples:'Callbacks during contact',keyToFirstMS:'Play to first callback return · ms'})[k],d.trials.map(r=>[({'2':'F2','14':'F14',both:'Both',none:'None',off:'Hidden',peak:'Ring'})[r.prime]+' '+(r.profile+1),r[k]])]
 const ringLabels=['Wrist','By 6.2','By 8']
 export const plots={
+ waveguard:d=>['Changed actor pixels above ten RGB levels',d.views.filter(r=>r.mode!=='base').map(r=>[({directed:'Front',oblique:'45°',behind:'Rear'})[r.view]+(r.mode==='guard'?' masked':''),r.overActor])],
+ wavefade:d=>['Rear samples above threshold at frame 310',[['Stage','stage'],['Box','box'],['Silhouette','preserve']].map(([k,v])=>[k,d.summary[v].rear[1][1]])],
+ wavefilm:d=>['Changed pixels outside the actor',d.views.map(r=>[(r.view==='directed'?'Front':'Rear')+(r.mode==='single'?' × 1':' × 3'),r.outside])],
+ waveseat:d=>['Frame 310 · silhouette behind a ring (%)',[['Wide × 1',d.wide.single.directOverlapPct],['Wide × 3',d.wide.orthogonal.directOverlapPct],['Thin × 1',d.thin.single.directOverlapPct],['Thin × 3',d.thin.orthogonal.directOverlapPct]]],
+ wave:d=>['Worst angular coverage · degrees',Object.entries(d.results).map(([k,v])=>[k,v.summary.degrees.min])],
+ heartturn:d=>['Rear pixels newly at the RGB ceiling',d.frames.map(t=>['Frame '+t.frame,t.rearNewClip])],
  heart:d=>['Frame 310 · pixels above ten levels',d.views.map(r=>[r.view,r.gt10])],
  surround:d=>['Light intensity at frame 310',[['Front',d.front],['Rear',d.rear],['Fixed rear',d.front]]],
  island:d=>['Smaller pupil · affected pixels',d.pairs.flatMap(t=>[['Front '+t.frame,Math.min(...t.front)],['Offset '+t.frame,Math.min(...t.tilted)]])],

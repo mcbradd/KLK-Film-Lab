@@ -1,0 +1,14 @@
+{
+  "slug":"wavefade",
+  "title":"Holding a spatial wave outside the actor silhouette",
+  "question":"Can a rear-facing wave retain its energy while leaving the performer clear and avoiding extra brightness in the directed shot?",
+  "method":"Read the original nova and camera attenuation for 62 frames from 279 through 340. Use the Fit camera at five-degree yaw intervals on frames 303, 307, 310, 312 and 315. Sample 48 centerline points on each of three perpendicular rings, with a 0.92 m final scale and a 14.4-frame pulse starting at 303. Trace rays against the visible skinned actor triangles and reject points behind the first hit. Compare the stage fade with a radial exterior lift, whole-actor projected bounds, a scene-depth mask, a radial guard and a scene-depth mask retaining the original seeThrough factor. Count opacity at or above 0.18 and front overlap above 0.01.",
+  "finding":"The stage fade gave zero qualifying rear samples at frames 307, 310 and 312. Retaining seeThrough, lifting the directional factor to 0.48 plus 0.52 times backLight and rejecting all actor-covered rays recovered 73, 96 and 103 of 144. Every Fit angle retained at least 49 qualifying samples across those three poses. No sampled foreground actor overlap remained. The exterior-only lift retained 2,212 foreground overlaps. A projected box suppressed overlap but lost all qualifying points in some views. The directed backLight value was one throughout the 62 frames, so the preserved fade cannot increase opacity there.",
+  "limitation":"Only centerline points and five geometric poses are tested. The mask uses the actor's skinned surfaces and excludes separate unskinned scene parts. It assumes actor depth is available. The CPU rays do not measure tube width, shader brightness, frame cost or actual overdraw. Both the birth and late fade still fall below the threshold. This is a proposed wave, separate from the existing burst.",
+  "next":"Compare a depth-masked trial in the real viewer against the current directed and rear views. Inspect silhouette edges and additive overlap before accepting the timing.",
+  "sources":[
+    {"title":"Spatial wave geometry","url":"./wave/result.json","note":"The prior directional study selected three perpendicular rings."},
+    {"title":"Three-particles depth fade","url":"https://github.com/aiira-co/three-particles/blob/c41abff8650fac9da2b80731260856f4f0412643/README.md#L211-L216","note":"MIT reference for shared depth sampling in WebGPU. The revision 09 viewer uses WebGL and the example supplies no tested integration here."},
+    {"title":"Reproduction guide","url":"./wavefade/README.md","note":"Numeric replay and private geometry procedure."}
+  ]
+}

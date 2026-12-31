@@ -36,7 +36,11 @@ with sync_playwright() as p:
   page.wait_for_function("!document.querySelector('button').disabled",timeout=12000)
   value=page.locator('pre').inner_text()
   print(name,len(value),flush=True)
-  page.wait_for_selector('#plot>div',timeout=5000)
+  try:
+   page.wait_for_selector('#plot>div',timeout=5000)
+  except Exception:
+   print('Chart failure',name,page.url,issues,page.locator('#plot').get_attribute('data-study'),page.locator('#plot').inner_text()[:120],flush=True)
+   raise
   assert json.loads(value)
   if name in ('#tempo','#offscreen'):
    chart=page.locator('#plot')

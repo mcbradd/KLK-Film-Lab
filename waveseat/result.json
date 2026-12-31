@@ -1,0 +1,174 @@
+{
+  "frames": 6,
+  "views": 17,
+  "wide": {
+    "single": {
+      "radius": 1,
+      "directOverlapPct": 17.740220281048234,
+      "directOutsidePct": 3.0494791666666665,
+      "directEffectivePct": null,
+      "maxFitOverlapPct": 39.256090107395444,
+      "maxFitEffectivePct": null
+    },
+    "orthogonal": {
+      "radius": 1,
+      "directOverlapPct": 38.59096088112419,
+      "directOutsidePct": 41.076388888888886,
+      "directEffectivePct": null,
+      "maxFitOverlapPct": 63.78185208203853,
+      "maxFitEffectivePct": null
+    }
+  },
+  "thin": {
+    "single": {
+      "radius": 0.9884498682424802,
+      "directOverlapPct": 8.85681731864793,
+      "directOutsidePct": 1.4270833333333333,
+      "directEffectivePct": 2.0291747548916175,
+      "maxFitOverlapPct": 7.138485080336649,
+      "maxFitEffectivePct": 1.635489724134999
+    },
+    "orthogonal": {
+      "radius": 0.9884498682424802,
+      "directOverlapPct": 18.192176224838587,
+      "directOutsidePct": 7.657552083333333,
+      "directEffectivePct": 4.1679875968828695,
+      "maxFitOverlapPct": 17.74394033561218,
+      "maxFitEffectivePct": 3.5128846807787113
+    }
+  },
+  "finer": {
+    "single": {
+      "radius": 0.9884498682424802,
+      "directOverlapPct": 9.077193148930114,
+      "directOutsidePct": 1.4324001736111112,
+      "directEffectivePct": 2.079664796100366,
+      "maxFitOverlapPct": 7.1429937097298435,
+      "maxFitEffectivePct": 1.6365226907882202
+    },
+    "orthogonal": {
+      "radius": 0.9884498682424802,
+      "directOverlapPct": 18.33372870901931,
+      "directOutsidePct": 7.614583333333333,
+      "directEffectivePct": 4.200418516146264,
+      "maxFitOverlapPct": 18.55242232651953,
+      "maxFitEffectivePct": 3.405771927429982
+    }
+  },
+  "series": [
+    {
+      "frame": 306,
+      "single": {
+        "radius": 0.6611744178861104,
+        "directOverlapPct": 4.564315352697095,
+        "directOutsidePct": 0.3745659722222222,
+        "directEffectivePct": 1.274444709543569,
+        "maxFitOverlapPct": 5.7813989772037795,
+        "maxFitEffectivePct": 1.6142778863656067
+      },
+      "orthogonal": {
+        "radius": 0.6611744178861104,
+        "directOverlapPct": 9.764868603042878,
+        "directOutsidePct": 3.532986111111111,
+        "directEffectivePct": 2.7265392876901813,
+        "maxFitOverlapPct": 13.670198791487872,
+        "maxFitEffectivePct": 2.5484776826731395
+      }
+    },
+    {
+      "frame": 308,
+      "single": {
+        "radius": 0.8417067100818499,
+        "directOverlapPct": 6.964806533151857,
+        "directOutsidePct": 0.8450520833333334,
+        "directEffectivePct": 1.8375320014258856,
+        "maxFitOverlapPct": 5.6572253018452425,
+        "maxFitEffectivePct": 1.4925515133745633
+      },
+      "orthogonal": {
+        "radius": 0.8417067100818499,
+        "directOverlapPct": 14.777367295352906,
+        "directOutsidePct": 6.424479166666667,
+        "directEffectivePct": 3.898727864555202,
+        "maxFitOverlapPct": 15.199193923422726,
+        "maxFitEffectivePct": 3.167414688114342
+      }
+    },
+    {
+      "frame": 310,
+      "single": {
+        "radius": 0.9884498682424802,
+        "directOverlapPct": 8.85681731864793,
+        "directOutsidePct": 1.4270833333333333,
+        "directEffectivePct": 2.0291747548916175,
+        "maxFitOverlapPct": 7.138485080336649,
+        "maxFitEffectivePct": 1.635489724134999
+      },
+      "orthogonal": {
+        "radius": 0.9884498682424802,
+        "directOverlapPct": 18.192176224838587,
+        "directOutsidePct": 7.657552083333333,
+        "directEffectivePct": 4.1679875968828695,
+        "maxFitOverlapPct": 17.74394033561218,
+        "maxFitEffectivePct": 3.5128846807787113
+      }
+    },
+    {
+      "frame": 312,
+      "single": {
+        "radius": 1.1153370689892552,
+        "directOverlapPct": 10.818323326662219,
+        "directOutsidePct": 2.0768229166666665,
+        "directEffectivePct": 1.9777247331554373,
+        "maxFitOverlapPct": 8.382171499074646,
+        "maxFitEffectivePct": 1.5323657271745839
+      },
+      "orthogonal": {
+        "radius": 1.1153370689892552,
+        "directOverlapPct": 21.77006893484545,
+        "directOutsidePct": 8.81032986111111,
+        "directEffectivePct": 3.9798407271514353,
+        "maxFitOverlapPct": 20.449595519601743,
+        "maxFitEffectivePct": 3.042175933066009
+      }
+    },
+    {
+      "frame": 314,
+      "single": {
+        "radius": 1.2287478862768708,
+        "directOverlapPct": 12.698010849909585,
+        "directOutsidePct": 2.6280381944444446,
+        "directEffectivePct": 1.4544147341375775,
+        "maxFitOverlapPct": 9.503557067738942,
+        "maxFitEffectivePct": 1.0885258793218975
+      },
+      "orthogonal": {
+        "radius": 1.2287478862768708,
+        "directOverlapPct": 26.00361663652803,
+        "directOutsidePct": 9.895833333333334,
+        "directEffectivePct": 2.97842265407268,
+        "maxFitOverlapPct": 21.183072246902036,
+        "maxFitEffectivePct": 2.2479077963539265
+      }
+    },
+    {
+      "frame": 316,
+      "single": {
+        "radius": 1.3322375365200592,
+        "directOverlapPct": 13.894597512975025,
+        "directOutsidePct": 3.8111979166666665,
+        "directEffectivePct": 0.5747189654498776,
+        "maxFitOverlapPct": 10.424561132163019,
+        "maxFitEffectivePct": 0.4311886676494982
+      },
+      "orthogonal": {
+        "radius": 1.3322375365200592,
+        "directOverlapPct": 29.34968128461458,
+        "directOutsidePct": 11.735243055555555,
+        "directEffectivePct": 1.2139839566008186,
+        "maxFitOverlapPct": 21.92079825381977,
+        "maxFitEffectivePct": 0.850222165142705
+      }
+    }
+  ]
+}

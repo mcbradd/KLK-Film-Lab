@@ -1,0 +1,13 @@
+{
+  "title": "One ring or three at the flash",
+  "question": "Can a thin shockwave read from the front and back without obscuring the performer?",
+  "method": "Hold frame 310 at 1920 × 1080 in the directed camera and at yaw 180. Compare no wave, a single Y-normal ring and three rings with X, Y and Z normals. Use 48 by 12 segments for one ring or 16 by 12 per ring for three. Set the center to the flash origin and the radius scale to 0.98836 m. Major radius is 135/140 of the scale, radial half-width 5/140 and axial half-width 3/140. Use additive front faces with the stage seeThrough and backLight functions. Set opacity to 0.30 times one minus squared age times nova, with age 7/14.4. Compare pixels changing by more than ten RGB levels against a separate white silhouette render with the stage hidden.",
+  "finding": "The single ring mostly follows the existing horizontal flash. The triple adds a faint faceted circle and a vertical stroke. In the directed image, 38077 and 169211 pixels changed above threshold. Of those, 13157 and 14971 overlapped the silhouette. From behind, 39717 and 175255 pixels changed, with 100 silhouette pixels for each. The rear ring remained faint in the composed image.",
+  "limitation": "A changed pixel measures contribution, not perceptual recognition. Overlap uses the visible silhouette at this pose. The comparison covers only the flash peak and two camera directions. The test used a constant red-pink color and the existing stage attenuation.",
+  "next": "Compare the three-ring version at intermediate orbit angles and test whether higher radial resolution improves the circular outline.",
+  "sources": [
+    {"title":"Private browser harness","url":"./wavefilm/measure.py","note":"Run with the original viewer path, Python Playwright and Chrome."},
+    {"title":"Overlap measurement","url":"./wavefilm/extract.py","note":"Pass the private capture directory. Requires Pillow and NumPy."},
+    {"title":"Pixel counts","url":"./wavefilm/metrics.json","note":"Original and two wave arrangements for each camera."}
+  ]
+}

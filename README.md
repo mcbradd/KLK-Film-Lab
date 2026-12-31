@@ -97,6 +97,10 @@ Use a private scratch checkout for extraction. The tests below read the same rev
 | [Camera exposure](wearvis/), [static transfer](finalarm/) and [crossing length](deptharm/) | Separate visible edges from hidden surfaces. Compare the six-vertex weight edit with the original across 497 poses. |
 | [Offline rendering](offarm/) | Reproduce a one-frame surface and shadow position comparison, then check a pair of 720p OpenGL renders. Patches apply to a scratch copy. |
 | [Forced Final](guardarm/) | A guarded key narrows the interval before frame 298. A viewer check clears the weights at earlier poses, including after a backward seek. |
+| [Shockwave studio](pulse/) and [coverage](wave/) | Orbit a generated test beacon and compare equal-budget meshes. Run python tests/pulse.py with the site URL for controls and mobile tests. Add --ray on localhost to compare GPU depth against CPU ray intersections. |
+| [Silhouette](waveseat/), [rendered rings](wavefilm/) and [rear fade](wavefade/) | Compare projected actor depth, actual RGB changes and candidate opacity masks separately. The studio uses a different subject and keeps the rings illuminated. |
+| [Silhouette stencil](waveguard/) | Compare three captured views at the flash peak. The beacon demo isolates the stencil and keeps its own fixed colors. |
+| [Lamp clipping](heartturn/) | Inspect the encoded RGB ceiling at eight angles and four held poses. |
 | [Rear lighting](heart/) | Hold the same pose in the browser before and after removing the camera attenuation from the point light alone. |
 | [Pupil pixels](island/) and [heart light](surround/) | Compare perspective eye masks against the orbit map, then sample the stationary nova lamp independently through a full turn. |
 | [Orbit map](eyeview/), [fringe masks](fringe/) and [glance playback](eyetime/) | Run the lid extractor in a private working directory, then run grid.py there. Compare visible pupil fractions, first-hit material tests and callback-tagged browser captures separately. |

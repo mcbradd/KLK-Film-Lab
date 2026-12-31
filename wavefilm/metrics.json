@@ -1,0 +1,74 @@
+[
+  {
+    "view": "directed",
+    "mode": "base",
+    "changed": 0,
+    "gt10": 0,
+    "overActor": 0,
+    "outside": 0,
+    "peak": 0,
+    "actorMax": 0,
+    "actorMAE": 0.0,
+    "mean": 0.0
+  },
+  {
+    "view": "directed",
+    "mode": "single",
+    "changed": 43427,
+    "gt10": 38077,
+    "overActor": 13157,
+    "outside": 24920,
+    "peak": 74,
+    "actorMax": 69,
+    "actorMAE": 1.0984159903047683,
+    "mean": 0.339584458590535
+  },
+  {
+    "view": "directed",
+    "mode": "triple",
+    "changed": 194251,
+    "gt10": 169211,
+    "overActor": 14971,
+    "outside": 154240,
+    "peak": 116,
+    "actorMax": 69,
+    "actorMAE": 1.2237655506339737,
+    "mean": 2.123015367798354
+  },
+  {
+    "view": "behind",
+    "mode": "base",
+    "changed": 0,
+    "gt10": 0,
+    "overActor": 0,
+    "outside": 0,
+    "peak": 0,
+    "actorMax": 0,
+    "actorMAE": 0.0,
+    "mean": 0.0
+  },
+  {
+    "view": "behind",
+    "mode": "single",
+    "changed": 73698,
+    "gt10": 39717,
+    "overActor": 100,
+    "outside": 39617,
+    "peak": 27,
+    "actorMax": 11,
+    "actorMAE": 0.10039179547812378,
+    "mean": 0.1891972093621399
+  },
+  {
+    "view": "behind",
+    "mode": "triple",
+    "changed": 221984,
+    "gt10": 175255,
+    "overActor": 100,
+    "outside": 175155,
+    "peak": 42,
+    "actorMax": 11,
+    "actorMAE": 0.13010536748213447,
+    "mean": 0.6557169495884774
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "slug":"wave",
+  "title":"A shockwave that holds up through a full orbit",
+  "question":"How much of an expanding ring remains visible from the weakest angles, and does the final flash leave enough time for the wave to read?",
+  "method":"Build a horizontal torus, a pair tilted by plus and minus 30 degrees and three mutually perpendicular rings. Give each layout 1,152 triangles and the same flattened tube profile. Project the geometry along 2,048 Fibonacci sphere directions, six axis directions and two tilted normals. Measure the minimum radial reach of the combined projected hulls and count one-degree directions that reach 80 percent of the outer radius. Separately rasterize the actual triangles to measure occupied area against the outer disk. Sample the original r09 nova and rear attenuation at sixteenth-frame intervals. Test independent 0.6-second waves starting at 298, 303 and 308. Use a half-radius and 0.18 opacity threshold as a timing screen.",
+  "finding":"The worst sampled angular coverage is 14 degrees for a single ring, 28 for the tilted pair and 198 for the orthogonal triple. Median coverage is 102, 242 and 360 degrees. The weakest minimum reach rises from 5.71 percent to 6.60 percent and then 70.03 percent. The triple fills at least 62.45 percent of the disk at the sampled resolution. At twice the resolution its weakest sampled direction fills 61.67 percent. The frame 303 trial clears both timing thresholds from 306.4375 through 315.4375 in front. None of the three starts clears both at the rear when the stage's 0.205 fade is applied.",
+  "limitation":"The directional test measures orthographic geometry without the actor, stage, shader or additive overlap. Hull reach describes an outer envelope. The raster counts include boundary pixels and depend on resolution. The timing threshold is a chosen numerical screen. The original film supplies the nova and fade values, while the trial wave is hypothetical. The test cannot establish visual readability or playback cost.",
+  "next":"Compare the orthogonal triple with a thinner profile against the existing burst at the rear and both quarters. Check actor occlusion and the cost of overlapping additive surfaces.",
+  "sources":[
+    {"title":"Cel-Lab shockwave implementation","url":"https://github.com/FoundryLogger/cel-lab/blob/9b0f4e3867ef19ff4657632092c46366f659b4a9/cel-lab.html#L9425-L9458","note":"GPL-3.0-or-later reference for the torus and timing parameters. This study independently constructs the geometry and includes no project code."},
+    {"title":"Cel-Lab license","url":"https://github.com/FoundryLogger/cel-lab/blob/9b0f4e3867ef19ff4657632092c46366f659b4a9/LICENSE","note":"GNU General Public License version 3 or later."},
+    {"title":"The heart light through a full orbit","url":"./surround/result.json","note":"The existing stage fade motivates a separate timing check."},
+    {"title":"Reproduction guide","url":"./wave/README.md","note":"Numeric replay and geometry procedure."}
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "slug": "waveseat",
+  "title": "How much of the performer does the pulse cover?",
+  "question": "Can three orthogonal rings extend the pulse beyond the silhouette without overwhelming the performer?",
+  "method": "Use a private scratch directory with Node, NumPy and Numba. Set FILM_ROOT to the directory containing Senketsu-09.html, FILM_SOURCE to the directory containing film.js and THREE_VENDOR to the local studies directory containing Three.js r188. Run node extract.mjs, python -B measure.py and python -B timed.py. Project the posed actor with the directed camera and 16 Fit views. Rasterize the nearest actor and ring depth at 640 × 360. Repeat frame 310 at 1280 × 720. Compare the broad 1 m profile with a thinner timed pulse centered 0.25 m behind the hips-to-chest interpolation at 52%. Use one horizontal ring or three rings with X, Y and Z normals. Both layouts have 1,152 triangles. Start at frame 303 and let age reach one over 14.4 frames. The outer radius in meters is 1.4 times the sum of 0.3 and ten times the square root of age, divided by 10.3. Scale the major radius and radial and axial half-widths by 135, 5 and 3 over 140. Weight foreground overlap by the existing protective fade and a peak opacity of 0.30.",
+  "finding": "At frame 310 the wide three-ring profile covered 38.59% of the directed silhouette and up to 63.78% in Fit. With narrower rings and a 0.988 m outer radius, projected coverage fell to 18.19% directed and 17.74% at the worst Fit angle. The single equivalent covered 8.86% directed and 7.14% at worst in Fit. Outside the actor, the three-ring footprint covered 7.66% of the directed image versus 1.43% for one. Opacity-weighted overlap was 4.17% versus 2.03%. Doubling resolution yielded 18.33% versus 9.08% geometric overlap.",
+  "limitation": "The rasterizer tests the nearest ring surface against the actor only. It omits material response, alpha masks, additive accumulation, the blade, other effects and between-sample motion. The weighted measure estimates coverage and does not predict final color. Wide and thin versions have slightly different outer radii.",
+  "next": "Compare the thin three-ring pulse against the single ring and unmodified flash in matched front, rear and tilted views. Check whether the face and hands stay readable.",
+  "sources": [
+    {
+      "title": "extract.mjs",
+      "url": "./waveseat/extract.mjs",
+      "note": "Posed actor and camera matrices"
+    },
+    {
+      "title": "rings.py",
+      "url": "./waveseat/rings.py",
+      "note": "Wide control profile"
+    },
+    {
+      "title": "thin.py",
+      "url": "./waveseat/thin.py",
+      "note": "Narrow pulse profile"
+    },
+    {
+      "title": "measure.py",
+      "url": "./waveseat/measure.py",
+      "note": "Peak raster comparison"
+    },
+    {
+      "title": "timed.py",
+      "url": "./waveseat/timed.py",
+      "note": "Protective fade and depth comparison"
+    },
+    {
+      "title": "peak.json",
+      "url": "./waveseat/peak.json",
+      "note": "Wide control samples"
+    },
+    {
+      "title": "timed.json",
+      "url": "./waveseat/timed.json",
+      "note": "Six frames of camera measurements"
+    },
+    {
+      "title": "resolution.json",
+      "url": "./waveseat/resolution.json",
+      "note": "Higher-resolution check"
+    },
+    {
+      "title": "test.mjs",
+      "url": "./waveseat/test.mjs",
+      "note": "Summary replay"
+    }
+  ]
+}
