@@ -97,6 +97,9 @@ Use a private scratch checkout for extraction. The tests below read the same rev
 | [Camera exposure](wearvis/), [static transfer](finalarm/) and [crossing length](deptharm/) | Separate visible edges from hidden surfaces. Compare the six-vertex weight edit with the original across 497 poses. |
 | [Offline rendering](offarm/) | Reproduce a one-frame surface and shadow position comparison, then check a pair of 720p OpenGL renders. Patches apply to a scratch copy. |
 | [Forced Final](guardarm/) | A guarded key narrows the interval before frame 298. A viewer check clears the weights at earlier poses, including after a backward seek. |
+| [Rear lighting](heart/) | Hold the same pose in the browser before and after removing the camera attenuation from the point light alone. |
+| [Pupil pixels](island/) and [heart light](surround/) | Compare perspective eye masks against the orbit map, then sample the stationary nova lamp independently through a full turn. |
+| [Orbit map](eyeview/), [fringe masks](fringe/) and [glance playback](eyetime/) | Run the lid extractor in a private working directory, then run grid.py there. Compare visible pupil fractions, first-hit material tests and callback-tagged browser captures separately. |
 | [Gaze cues](eyetrack/) and [browser comparison](glance/) | Compare linear and cubic exports at eighth frames and four captured schedules, then repeat the camera and portrait captures. |
 | [Lid coverage](lids/), [fringe](sight/) and [contact](seamblink/) | Trace both pupils against the lids and full portrait. Check first-hit colors and measure lid intersections separately. |
 | [Insert masks](iris/) and [pigment boundary](blinkfit/) | Compare the rendered mask with the authored color boundary at full closure. |

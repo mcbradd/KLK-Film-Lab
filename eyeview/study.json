@@ -1,0 +1,12 @@
+{
+"title":"Where can both eyes be seen?",
+"question":"How much room does the camera have to move before the head or hair hides a pupil?",
+"method":"Trace 635 right and 546 left pupil vertices against the posed eyes, portrait and strands. Use 72 yaw angles and 13 elevations at five-degree steps for each of ten poses. For each view, take the lower visible fraction of the two pupils across nine open poses. Score a camera position by the lowest fraction anywhere in a five-by-five neighborhood spanning ±10° in yaw and elevation. Break ties by distance to the frontal direction. Test the closed blink separately.",
+"finding":"A view at −5° yaw and −15° elevation retained at least 88.83% of each pupil sample set throughout the tested neighborhood. Eight other centers tied. Straight ahead retained 84.25% across its neighborhood. At eye level the lower fraction dropped from 88.83% at +20° yaw to 49.29% at +25° and zero at +30°. The blink at frame 63 stayed covered in all 936 directions. All 30 shared cases matched the earlier lid test.",
+"limitation":"These are head-relative orthographic samples. The score measures exposed vertices. It ignores projection size, lighting, other objects and the artistic value of a particular angle. The grid covers a full turn at elevations from −30° to +30°. Unsampled frames and directions can differ.",
+"next":"Keep the frontal view for review. In the separate perspective test, the offset lost left pupil pixels at both poses. Check more poses before offering a portrait preset.",
+"sources":[
+{"title":"Private geometry extractor","url":"./lids/extract.mjs","note":"Uses the same r09 inputs as the original lid study."},
+{"title":"Orthographic visibility grid","url":"./eyeview/grid.py","note":"Run on the extracted head in a private directory with Python, NumPy, SciPy and Numba."},
+{"title":"All 9,360 measurements","url":"./eyeview/samples.mjs","note":"Frame, then right and left visible counts. Elevation increases by row and yaw by column."}
+]}

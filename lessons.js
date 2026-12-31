@@ -7,7 +7,7 @@ export const lessons = [
     why:['Raise the light to separate the dark feathers.','Copper edges separate the feathers. Check the back, too.'],
     tip:'Light the edges that explain the shape. Too much light can wash out the smaller grooves. Here a copper strip follows each bevel, while light skims the surfaces that turn away from you.',
     test:'In the film tests, a copper edge made some rear details clearer but weakened parts of the diagonal outline. Check more than the hero angle.',
-    studies:['edge','rim','contrast','turnlight','sweep','combined']
+    studies:['edge','rim','contrast','turnlight','surround','heart','sweep','combined']
   },{
     id:'trails',title:'Energy trails', accent:'#64e1e9',
     ask:'Turn the frozen trail. Watch the white shape inside the gold ring as you switch from tube to ribbon.',
@@ -63,7 +63,7 @@ export const lessons = [
     why:['The wide shot includes the edges of the island. The lens takes in a larger angle.','The gate fills more of the shot. The mountain stays lined up because the camera has not moved.'],
     tip:'A longer lens narrows the view from a fixed position. Move the camera instead and nearby objects shift against the background. Drag to try that second change.',
     test:'The miniature uses a 24 mm sensor height and an exaggerated zoom. The film experiment transfers a much smaller lens edit to specific frames.',
-    studies:['lens','edit','drag','orbit','blind','playback','framing','portrait','eyetrack','glance','lids','sight','seamblink','iris','blinkfit','turn','sustain','prime','preload','poster','midplay','stalls','delayed','offscreen','response','continuity','feedback','spark','later','fullprime','early','start']
+    studies:['lens','edit','drag','orbit','blind','playback','framing','portrait','eyetrack','glance','eyetime','lids','eyeview','island','sight','fringe','seamblink','iris','blinkfit','turn','sustain','prime','preload','poster','midplay','stalls','delayed','offscreen','response','continuity','feedback','spark','later','fullprime','early','start']
   },{
     id:'ground',title:'Landing marks',accent:'#8fcbff',initial:1,
     ask:'The player jumped past a step. At frame 240, switch to visited steps only. Which footprint disappears?',

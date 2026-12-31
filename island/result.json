@@ -1,0 +1,295 @@
+{
+  "resolution": [
+    1920,
+    1080
+  ],
+  "frames": [
+    {
+      "frame": 10,
+      "yaw": 0,
+      "elevation": 0,
+      "right": 185,
+      "left": 181,
+      "rightPeak": 82,
+      "leftPeak": 105,
+      "rightBox": [
+        840,
+        603,
+        854,
+        619
+      ],
+      "leftBox": [
+        1063,
+        598,
+        1078,
+        613
+      ]
+    },
+    {
+      "frame": 10,
+      "yaw": -5,
+      "elevation": -15,
+      "right": 199,
+      "left": 156,
+      "rightPeak": 122,
+      "leftPeak": 119,
+      "rightBox": [
+        861,
+        534,
+        877,
+        548
+      ],
+      "leftBox": [
+        1085,
+        534,
+        1099,
+        548
+      ]
+    },
+    {
+      "frame": 10,
+      "yaw": 30,
+      "elevation": 0,
+      "right": 0,
+      "left": 175,
+      "rightPeak": 1,
+      "leftPeak": 130,
+      "rightBox": null,
+      "leftBox": [
+        922,
+        599,
+        937,
+        614
+      ]
+    },
+    {
+      "frame": 10,
+      "yaw": 45,
+      "elevation": 0,
+      "right": 0,
+      "left": 168,
+      "rightPeak": 1,
+      "leftPeak": 186,
+      "rightBox": null,
+      "leftBox": [
+        853,
+        598,
+        866,
+        613
+      ]
+    },
+    {
+      "frame": 10,
+      "yaw": 55,
+      "elevation": 0,
+      "right": 18,
+      "left": 140,
+      "rightPeak": 118,
+      "leftPeak": 190,
+      "rightBox": [
+        710,
+        602,
+        711,
+        611
+      ],
+      "leftBox": [
+        812,
+        598,
+        823,
+        613
+      ]
+    },
+    {
+      "frame": 10,
+      "yaw": 60,
+      "elevation": 0,
+      "right": 0,
+      "left": 116,
+      "rightPeak": 1,
+      "leftPeak": 184,
+      "rightBox": null,
+      "leftBox": [
+        794,
+        597,
+        804,
+        612
+      ]
+    },
+    {
+      "frame": 10,
+      "yaw": 65,
+      "elevation": 0,
+      "right": 0,
+      "left": 91,
+      "rightPeak": 5,
+      "leftPeak": 177,
+      "rightBox": null,
+      "leftBox": [
+        777,
+        598,
+        786,
+        612
+      ]
+    },
+    {
+      "frame": 48,
+      "yaw": 0,
+      "elevation": 0,
+      "right": 185,
+      "left": 197,
+      "rightPeak": 114,
+      "leftPeak": 95,
+      "rightBox": [
+        842,
+        602,
+        857,
+        617
+      ],
+      "leftBox": [
+        1067,
+        597,
+        1082,
+        612
+      ]
+    },
+    {
+      "frame": 48,
+      "yaw": -5,
+      "elevation": -15,
+      "right": 203,
+      "left": 174,
+      "rightPeak": 149,
+      "leftPeak": 81,
+      "rightBox": [
+        863,
+        532,
+        879,
+        547
+      ],
+      "leftBox": [
+        1089,
+        533,
+        1103,
+        547
+      ]
+    },
+    {
+      "frame": 48,
+      "yaw": 30,
+      "elevation": 0,
+      "right": 0,
+      "left": 185,
+      "rightPeak": 1,
+      "leftPeak": 112,
+      "rightBox": null,
+      "leftBox": [
+        926,
+        597,
+        941,
+        613
+      ]
+    },
+    {
+      "frame": 48,
+      "yaw": 45,
+      "elevation": 0,
+      "right": 0,
+      "left": 151,
+      "rightPeak": 0,
+      "leftPeak": 151,
+      "rightBox": null,
+      "leftBox": [
+        857,
+        598,
+        869,
+        612
+      ]
+    },
+    {
+      "frame": 48,
+      "yaw": 55,
+      "elevation": 0,
+      "right": 15,
+      "left": 141,
+      "rightPeak": 66,
+      "leftPeak": 208,
+      "rightBox": [
+        710,
+        601,
+        711,
+        611
+      ],
+      "leftBox": [
+        815,
+        596,
+        826,
+        611
+      ]
+    },
+    {
+      "frame": 48,
+      "yaw": 60,
+      "elevation": 0,
+      "right": 1,
+      "left": 123,
+      "rightPeak": 21,
+      "leftPeak": 206,
+      "rightBox": [
+        710,
+        608,
+        710,
+        608
+      ],
+      "leftBox": [
+        797,
+        596,
+        806,
+        611
+      ]
+    },
+    {
+      "frame": 48,
+      "yaw": 65,
+      "elevation": 0,
+      "right": 0,
+      "left": 103,
+      "rightPeak": 0,
+      "leftPeak": 197,
+      "rightBox": null,
+      "leftBox": [
+        780,
+        596,
+        788,
+        610
+      ]
+    }
+  ],
+  "pairs": [
+    {
+      "frame": 10,
+      "front": [
+        185,
+        181
+      ],
+      "tilted": [
+        199,
+        156
+      ],
+      "rightDelta": 14,
+      "leftDelta": -25
+    },
+    {
+      "frame": 48,
+      "front": [
+        185,
+        197
+      ],
+      "tilted": [
+        203,
+        174
+      ],
+      "rightDelta": 18,
+      "leftDelta": -23
+    }
+  ]
+}

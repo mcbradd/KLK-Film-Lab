@@ -1,0 +1,251 @@
+{
+  "build": "53543e8cf5484e31cb74a33ddc7596b513657af7cf9cf9ce14107d0e5b38794a",
+  "actor": "5629a6681683eb37fd8432dde60a5a6c22a31b70e0c08e4e99e8214f20fc6eed",
+  "chrome": "159.0.8154.113",
+  "resolution": [
+    1920,
+    1080
+  ],
+  "trials": [
+    {
+      "name": "original",
+      "pair": 1,
+      "callbacks": 22,
+      "captures": 21,
+      "poses": [
+        27.1944,
+        27.5928,
+        27.9936,
+        28.3968,
+        28.7952
+      ],
+      "errorMM": [
+        0.1738357,
+        0.2088092,
+        0.003968,
+        0.2055074,
+        0.1797444
+      ],
+      "peakErrorMM": 0.2088092,
+      "captureMS": [
+        149.857,
+        166.53,
+        183.192,
+        199.88,
+        216.564
+      ],
+      "minCaptureGapMS": 16.662,
+      "maxCaptureGapMS": 16.688,
+      "peakGapMS": 16.8,
+      "gpuMedianMS": 0.668672,
+      "gpuSamples": 22,
+      "rightEyeStepRGB": [
+        2.4311111,
+        4.3587778,
+        4.5811111,
+        4.6776667,
+        4.4804444
+      ]
+    },
+    {
+      "name": "original",
+      "pair": 2,
+      "callbacks": 21,
+      "captures": 21,
+      "poses": [
+        27.1944,
+        27.5976,
+        27.996,
+        28.3944,
+        28.7952
+      ],
+      "errorMM": [
+        0.1738357,
+        0.2073195,
+        0.0024753,
+        0.2047261,
+        0.1797444
+      ],
+      "peakErrorMM": 0.2073195,
+      "captureMS": [
+        166.477,
+        183.098,
+        199.75,
+        216.429,
+        233.097
+      ],
+      "minCaptureGapMS": 16.621,
+      "maxCaptureGapMS": 16.679,
+      "peakGapMS": 16.8,
+      "gpuMedianMS": 2.32448,
+      "gpuSamples": 21,
+      "rightEyeStepRGB": [
+        2.4268889,
+        4.4047778,
+        4.5657778,
+        4.6391111,
+        4.4978889
+      ]
+    },
+    {
+      "name": "original",
+      "pair": 3,
+      "callbacks": 21,
+      "captures": 21,
+      "poses": [
+        27.1944,
+        27.5952,
+        27.996,
+        28.3968,
+        28.7952
+      ],
+      "errorMM": [
+        0.1738357,
+        0.2080792,
+        0.0024753,
+        0.2055074,
+        0.1797444
+      ],
+      "peakErrorMM": 0.2080792,
+      "captureMS": [
+        166.485,
+        183.1,
+        199.766,
+        216.448,
+        233.099
+      ],
+      "minCaptureGapMS": 16.615,
+      "maxCaptureGapMS": 16.682,
+      "peakGapMS": 16.8,
+      "gpuMedianMS": 1.737728,
+      "gpuSamples": 21,
+      "rightEyeStepRGB": [
+        2.4277778,
+        4.3836667,
+        4.5871111,
+        4.659,
+        4.4804444
+      ]
+    },
+    {
+      "name": "cubic",
+      "pair": 1,
+      "callbacks": 21,
+      "captures": 21,
+      "poses": [
+        27.1944,
+        27.5952,
+        27.9936,
+        28.3944,
+        28.7928
+      ],
+      "errorMM": [
+        0.0001588,
+        0.0001478,
+        0.0001201,
+        0.0001206,
+        0.0001749
+      ],
+      "peakErrorMM": 0.0001749,
+      "captureMS": [
+        149.901,
+        166.528,
+        183.221,
+        199.868,
+        216.541
+      ],
+      "minCaptureGapMS": 16.627,
+      "maxCaptureGapMS": 16.693,
+      "peakGapMS": 16.8,
+      "gpuMedianMS": 0.611328,
+      "gpuSamples": 21,
+      "rightEyeStepRGB": [
+        1.0222222,
+        4.0287778,
+        5.9147778,
+        5.8962222,
+        4.3162222
+      ]
+    },
+    {
+      "name": "cubic",
+      "pair": 2,
+      "callbacks": 21,
+      "captures": 21,
+      "poses": [
+        27.1824,
+        27.5832,
+        27.984,
+        28.3848,
+        28.7832
+      ],
+      "errorMM": [
+        0.000209,
+        0.0001475,
+        0.0001078,
+        0.0001565,
+        0.0000905
+      ],
+      "peakErrorMM": 0.000209,
+      "captureMS": [
+        165.966,
+        182.678,
+        199.296,
+        215.976,
+        232.635
+      ],
+      "minCaptureGapMS": 16.618,
+      "maxCaptureGapMS": 16.712,
+      "peakGapMS": 16.8,
+      "gpuMedianMS": 1.906688,
+      "gpuSamples": 21,
+      "rightEyeStepRGB": [
+        0.9607778,
+        3.9477778,
+        5.9092222,
+        5.9081111,
+        4.372
+      ]
+    },
+    {
+      "name": "cubic",
+      "pair": 3,
+      "callbacks": 21,
+      "captures": 21,
+      "poses": [
+        27.1944,
+        27.5928,
+        27.9936,
+        28.392,
+        28.7928
+      ],
+      "errorMM": [
+        0.0001588,
+        0.0002063,
+        0.0001201,
+        0.0000841,
+        0.0001749
+      ],
+      "peakErrorMM": 0.0002063,
+      "captureMS": [
+        166.382,
+        183.054,
+        199.707,
+        216.402,
+        233.042
+      ],
+      "minCaptureGapMS": 16.64,
+      "maxCaptureGapMS": 16.695,
+      "peakGapMS": 16.9,
+      "gpuMedianMS": 2.231296,
+      "gpuSamples": 21,
+      "rightEyeStepRGB": [
+        1.0173333,
+        4.0001111,
+        5.9414444,
+        5.8698889,
+        4.3463333
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "title": "A narrow pupil sightline",
+  "question": "Does the far eye become readable around 60 degrees, and does the tilted portrait improve both eyes?",
+  "method": "Sample frames 10 and 48 in the original viewer at 1920 × 1080. Position a head-local portrait camera 0.73 m from the target with 2.1× zoom. Test straight on, yaw minus five and elevation minus fifteen, then yaw 30, 45, 55, 60 and 65 degrees. Mask each eye separately inside the 2.34 mm pupil radius. Count pixels changing by more than ten RGB levels in any channel.",
+  "finding": "At 55 degrees the right pupil contributed a two-pixel-wide strip with 18 and 15 pixels. At 60 degrees it contributed zero and one pixel. At 30, 45 and 65 degrees there were none. The left pupil remained exposed. The tilted camera gained 14 and 18 right pupil pixels while losing 25 and 23 left pupil pixels. The straight view gave more balanced counts.",
+  "limitation": "The five oblique samples establish a narrow opening without locating its exact boundaries. A two-pixel strip is insufficient for reading the gaze. Counts describe the configured camera and resolution.",
+  "next": "Use the straight portrait for bilateral inspection and check any alternate camera against the full motion range.",
+  "sources": [
+    {"title":"Browser harness","url":"./island/measure.py","note":"Run with the private viewer path, Python Playwright and Chrome."},
+    {"title":"Mask counts","url":"./island/extract.py","note":"Pass the private run directory. Requires Pillow and NumPy."},
+    {"title":"Separate iris test","url":"./iris/result.json","note":"Original pupil mask and closed-eye controls."}
+  ]
+}

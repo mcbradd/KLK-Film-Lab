@@ -1,0 +1,31 @@
+{
+  "frame": 310,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "views": [
+    {
+      "view": "directed",
+      "changed": 0,
+      "gt10": 0,
+      "peak": 0,
+      "luma": 0,
+      "meanAbs": 0,
+      "centerLuma": 0,
+      "brightened": 0,
+      "changedPct": 0
+    },
+    {
+      "view": "behind",
+      "changed": 212544,
+      "gt10": 151543,
+      "peak": 102,
+      "luma": 0.9427,
+      "meanAbs": 1.2012,
+      "centerLuma": 5.2626,
+      "brightened": 62044,
+      "changedPct": 10.25
+    }
+  ]
+}

@@ -1,0 +1,2305 @@
+{
+  "frames": [
+    10,
+    48,
+    63
+  ],
+  "yaws": [
+    -60,
+    -45,
+    -30,
+    -15,
+    0,
+    15,
+    20,
+    25,
+    30,
+    35,
+    40,
+    45,
+    60
+  ],
+  "pupilSamples": 1181,
+  "portraitHits": 7747,
+  "columns": [
+    "truePositive",
+    "falsePositive",
+    "falseNegative",
+    "trueNegative"
+  ],
+  "summary": {
+    "maxRGB70": [
+      4536,
+      0,
+      0,
+      3211
+    ],
+    "weightAny": [
+      1565,
+      0,
+      2971,
+      3211
+    ],
+    "weightAll": [
+      0,
+      0,
+      4536,
+      3211
+    ],
+    "weightMean": [
+      1565,
+      0,
+      2971,
+      3211
+    ],
+    "centroid": [
+      3895,
+      0,
+      641,
+      3211
+    ],
+    "majority": [
+      4536,
+      2207,
+      0,
+      1004
+    ],
+    "allRGB": [
+      4536,
+      2207,
+      0,
+      1004
+    ],
+    "component": [
+      4536,
+      3211,
+      0,
+      0
+    ]
+  },
+  "rows": [
+    {
+      "frame": 10,
+      "yaw": -60,
+      "firstPortrait": 546,
+      "firstLid": 0,
+      "dark": 0,
+      "methods": {
+        "maxRGB70": [
+          0,
+          0,
+          0,
+          546
+        ],
+        "weightAny": [
+          0,
+          0,
+          0,
+          546
+        ],
+        "weightAll": [
+          0,
+          0,
+          0,
+          546
+        ],
+        "weightMean": [
+          0,
+          0,
+          0,
+          546
+        ],
+        "centroid": [
+          0,
+          0,
+          0,
+          546
+        ],
+        "majority": [
+          0,
+          546,
+          0,
+          0
+        ],
+        "allRGB": [
+          0,
+          546,
+          0,
+          0
+        ],
+        "component": [
+          0,
+          546,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "frame": 10,
+      "yaw": -45,
+      "firstPortrait": 523,
+      "firstLid": 0,
+      "dark": 0,
+      "methods": {
+        "maxRGB70": [
+          0,
+          0,
+          0,
+          523
+        ],
+        "weightAny": [
+          0,
+          0,
+          0,
+          523
+        ],
+        "weightAll": [
+          0,
+          0,
+          0,
+          523
+        ],
+        "weightMean": [
+          0,
+          0,
+          0,
+          523
+        ],
+        "centroid": [
+          0,
+          0,
+          0,
+          523
+        ],
+        "majority": [
+          0,
+          0,
+          0,
+          523
+        ],
+        "allRGB": [
+          0,
+          0,
+          0,
+          523
+        ],
+        "component": [
+          0,
+          523,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "frame": 10,
+      "yaw": -30,
+      "firstPortrait": 0,
+      "firstLid": 0,
+      "dark": 0,
+      "methods": {
+        "maxRGB70": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "weightAny": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "weightAll": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "weightMean": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "centroid": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "majority": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "allRGB": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "component": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "frame": 10,
+      "yaw": -15,
+      "firstPortrait": 0,
+      "firstLid": 0,
+      "dark": 0,
+      "methods": {
+        "maxRGB70": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "weightAny": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "weightAll": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "weightMean": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "centroid": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "majority": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "allRGB": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "component": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "frame": 10,
+      "yaw": 0,
+      "firstPortrait": 0,
+      "firstLid": 0,
+      "dark": 0,
+      "methods": {
+        "maxRGB70": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "weightAny": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "weightAll": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "weightMean": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "centroid": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "majority": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "allRGB": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "component": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "frame": 10,
+      "yaw": 15,
+      "firstPortrait": 0,
+      "firstLid": 0,
+      "dark": 0,
+      "methods": {
+        "maxRGB70": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "weightAny": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "weightAll": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "weightMean": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "centroid": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "majority": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "allRGB": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "component": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "frame": 10,
+      "yaw": 20,
+      "firstPortrait": 0,
+      "firstLid": 0,
+      "dark": 0,
+      "methods": {
+        "maxRGB70": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "weightAny": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "weightAll": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "weightMean": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "centroid": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "majority": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "allRGB": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "component": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "frame": 10,
+      "yaw": 25,
+      "firstPortrait": 249,
+      "firstLid": 0,
+      "dark": 249,
+      "methods": {
+        "maxRGB70": [
+          249,
+          0,
+          0,
+          0
+        ],
+        "weightAny": [
+          249,
+          0,
+          0,
+          0
+        ],
+        "weightAll": [
+          0,
+          0,
+          249,
+          0
+        ],
+        "weightMean": [
+          249,
+          0,
+          0,
+          0
+        ],
+        "centroid": [
+          249,
+          0,
+          0,
+          0
+        ],
+        "majority": [
+          249,
+          0,
+          0,
+          0
+        ],
+        "allRGB": [
+          249,
+          0,
+          0,
+          0
+        ],
+        "component": [
+          249,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "frame": 10,
+      "yaw": 30,
+      "firstPortrait": 635,
+      "firstLid": 0,
+      "dark": 635,
+      "methods": {
+        "maxRGB70": [
+          635,
+          0,
+          0,
+          0
+        ],
+        "weightAny": [
+          547,
+          0,
+          88,
+          0
+        ],
+        "weightAll": [
+          0,
+          0,
+          635,
+          0
+        ],
+        "weightMean": [
+          547,
+          0,
+          88,
+          0
+        ],
+        "centroid": [
+          635,
+          0,
+          0,
+          0
+        ],
+        "majority": [
+          635,
+          0,
+          0,
+          0
+        ],
+        "allRGB": [
+          635,
+          0,
+          0,
+          0
+        ],
+        "component": [
+          635,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "frame": 10,
+      "yaw": 35,
+      "firstPortrait": 635,
+      "firstLid": 0,
+      "dark": 635,
+      "methods": {
+        "maxRGB70": [
+          635,
+          0,
+          0,
+          0
+        ],
+        "weightAny": [
+          0,
+          0,
+          635,
+          0
+        ],
+        "weightAll": [
+          0,
+          0,
+          635,
+          0
+        ],
+        "weightMean": [
+          0,
+          0,
+          635,
+          0
+        ],
+        "centroid": [
+          635,
+          0,
+          0,
+          0
+        ],
+        "majority": [
+          635,
+          0,
+          0,
+          0
+        ],
+        "allRGB": [
+          635,
+          0,
+          0,
+          0
+        ],
+        "component": [
+          635,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "frame": 10,
+      "yaw": 40,
+      "firstPortrait": 635,
+      "firstLid": 0,
+      "dark": 627,
+      "methods": {
+        "maxRGB70": [
+          627,
+          0,
+          0,
+          8
+        ],
+        "weightAny": [
+          0,
+          0,
+          627,
+          8
+        ],
+        "weightAll": [
+          0,
+          0,
+          627,
+          8
+        ],
+        "weightMean": [
+          0,
+          0,
+          627,
+          8
+        ],
+        "centroid": [
+          447,
+          0,
+          180,
+          8
+        ],
+        "majority": [
+          627,
+          8,
+          0,
+          0
+        ],
+        "allRGB": [
+          627,
+          8,
+          0,
+          0
+        ],
+        "component": [
+          627,
+          8,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "frame": 10,
+      "yaw": 45,
+      "firstPortrait": 635,
+      "firstLid": 0,
+      "dark": 165,
+      "methods": {
+        "maxRGB70": [
+          165,
+          0,
+          0,
+          470
+        ],
+        "weightAny": [
+          0,
+          0,
+          165,
+          470
+        ],
+        "weightAll": [
+          0,
+          0,
+          165,
+          470
+        ],
+        "weightMean": [
+          0,
+          0,
+          165,
+          470
+        ],
+        "centroid": [
+          0,
+          0,
+          165,
+          470
+        ],
+        "majority": [
+          165,
+          470,
+          0,
+          0
+        ],
+        "allRGB": [
+          165,
+          470,
+          0,
+          0
+        ],
+        "component": [
+          165,
+          470,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "frame": 10,
+      "yaw": 60,
+      "firstPortrait": 0,
+      "firstLid": 146,
+      "dark": 0,
+      "methods": {
+        "maxRGB70": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "weightAny": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "weightAll": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "weightMean": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "centroid": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "majority": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "allRGB": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "component": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "frame": 48,
+      "yaw": -60,
+      "firstPortrait": 546,
+      "firstLid": 0,
+      "dark": 0,
+      "methods": {
+        "maxRGB70": [
+          0,
+          0,
+          0,
+          546
+        ],
+        "weightAny": [
+          0,
+          0,
+          0,
+          546
+        ],
+        "weightAll": [
+          0,
+          0,
+          0,
+          546
+        ],
+        "weightMean": [
+          0,
+          0,
+          0,
+          546
+        ],
+        "centroid": [
+          0,
+          0,
+          0,
+          546
+        ],
+        "majority": [
+          0,
+          546,
+          0,
+          0
+        ],
+        "allRGB": [
+          0,
+          546,
+          0,
+          0
+        ],
+        "component": [
+          0,
+          546,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "frame": 48,
+      "yaw": -45,
+      "firstPortrait": 481,
+      "firstLid": 0,
+      "dark": 0,
+      "methods": {
+        "maxRGB70": [
+          0,
+          0,
+          0,
+          481
+        ],
+        "weightAny": [
+          0,
+          0,
+          0,
+          481
+        ],
+        "weightAll": [
+          0,
+          0,
+          0,
+          481
+        ],
+        "weightMean": [
+          0,
+          0,
+          0,
+          481
+        ],
+        "centroid": [
+          0,
+          0,
+          0,
+          481
+        ],
+        "majority": [
+          0,
+          0,
+          0,
+          481
+        ],
+        "allRGB": [
+          0,
+          0,
+          0,
+          481
+        ],
+        "component": [
+          0,
+          481,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "frame": 48,
+      "yaw": -30,
+      "firstPortrait": 0,
+      "firstLid": 0,
+      "dark": 0,
+      "methods": {
+        "maxRGB70": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "weightAny": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "weightAll": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "weightMean": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "centroid": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "majority": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "allRGB": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "component": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "frame": 48,
+      "yaw": -15,
+      "firstPortrait": 0,
+      "firstLid": 0,
+      "dark": 0,
+      "methods": {
+        "maxRGB70": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "weightAny": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "weightAll": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "weightMean": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "centroid": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "majority": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "allRGB": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "component": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "frame": 48,
+      "yaw": 0,
+      "firstPortrait": 0,
+      "firstLid": 0,
+      "dark": 0,
+      "methods": {
+        "maxRGB70": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "weightAny": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "weightAll": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "weightMean": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "centroid": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "majority": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "allRGB": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "component": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "frame": 48,
+      "yaw": 15,
+      "firstPortrait": 0,
+      "firstLid": 0,
+      "dark": 0,
+      "methods": {
+        "maxRGB70": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "weightAny": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "weightAll": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "weightMean": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "centroid": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "majority": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "allRGB": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "component": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "frame": 48,
+      "yaw": 20,
+      "firstPortrait": 0,
+      "firstLid": 0,
+      "dark": 0,
+      "methods": {
+        "maxRGB70": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "weightAny": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "weightAll": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "weightMean": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "centroid": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "majority": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "allRGB": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "component": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "frame": 48,
+      "yaw": 25,
+      "firstPortrait": 322,
+      "firstLid": 0,
+      "dark": 322,
+      "methods": {
+        "maxRGB70": [
+          322,
+          0,
+          0,
+          0
+        ],
+        "weightAny": [
+          322,
+          0,
+          0,
+          0
+        ],
+        "weightAll": [
+          0,
+          0,
+          322,
+          0
+        ],
+        "weightMean": [
+          322,
+          0,
+          0,
+          0
+        ],
+        "centroid": [
+          322,
+          0,
+          0,
+          0
+        ],
+        "majority": [
+          322,
+          0,
+          0,
+          0
+        ],
+        "allRGB": [
+          322,
+          0,
+          0,
+          0
+        ],
+        "component": [
+          322,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "frame": 48,
+      "yaw": 30,
+      "firstPortrait": 635,
+      "firstLid": 0,
+      "dark": 635,
+      "methods": {
+        "maxRGB70": [
+          635,
+          0,
+          0,
+          0
+        ],
+        "weightAny": [
+          447,
+          0,
+          188,
+          0
+        ],
+        "weightAll": [
+          0,
+          0,
+          635,
+          0
+        ],
+        "weightMean": [
+          447,
+          0,
+          188,
+          0
+        ],
+        "centroid": [
+          635,
+          0,
+          0,
+          0
+        ],
+        "majority": [
+          635,
+          0,
+          0,
+          0
+        ],
+        "allRGB": [
+          635,
+          0,
+          0,
+          0
+        ],
+        "component": [
+          635,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "frame": 48,
+      "yaw": 35,
+      "firstPortrait": 635,
+      "firstLid": 0,
+      "dark": 635,
+      "methods": {
+        "maxRGB70": [
+          635,
+          0,
+          0,
+          0
+        ],
+        "weightAny": [
+          0,
+          0,
+          635,
+          0
+        ],
+        "weightAll": [
+          0,
+          0,
+          635,
+          0
+        ],
+        "weightMean": [
+          0,
+          0,
+          635,
+          0
+        ],
+        "centroid": [
+          635,
+          0,
+          0,
+          0
+        ],
+        "majority": [
+          635,
+          0,
+          0,
+          0
+        ],
+        "allRGB": [
+          635,
+          0,
+          0,
+          0
+        ],
+        "component": [
+          635,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "frame": 48,
+      "yaw": 40,
+      "firstPortrait": 635,
+      "firstLid": 0,
+      "dark": 568,
+      "methods": {
+        "maxRGB70": [
+          568,
+          0,
+          0,
+          67
+        ],
+        "weightAny": [
+          0,
+          0,
+          568,
+          67
+        ],
+        "weightAll": [
+          0,
+          0,
+          568,
+          67
+        ],
+        "weightMean": [
+          0,
+          0,
+          568,
+          67
+        ],
+        "centroid": [
+          337,
+          0,
+          231,
+          67
+        ],
+        "majority": [
+          568,
+          67,
+          0,
+          0
+        ],
+        "allRGB": [
+          568,
+          67,
+          0,
+          0
+        ],
+        "component": [
+          568,
+          67,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "frame": 48,
+      "yaw": 45,
+      "firstPortrait": 635,
+      "firstLid": 0,
+      "dark": 65,
+      "methods": {
+        "maxRGB70": [
+          65,
+          0,
+          0,
+          570
+        ],
+        "weightAny": [
+          0,
+          0,
+          65,
+          570
+        ],
+        "weightAll": [
+          0,
+          0,
+          65,
+          570
+        ],
+        "weightMean": [
+          0,
+          0,
+          65,
+          570
+        ],
+        "centroid": [
+          0,
+          0,
+          65,
+          570
+        ],
+        "majority": [
+          65,
+          570,
+          0,
+          0
+        ],
+        "allRGB": [
+          65,
+          570,
+          0,
+          0
+        ],
+        "component": [
+          65,
+          570,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "frame": 48,
+      "yaw": 60,
+      "firstPortrait": 0,
+      "firstLid": 157,
+      "dark": 0,
+      "methods": {
+        "maxRGB70": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "weightAny": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "weightAll": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "weightMean": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "centroid": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "majority": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "allRGB": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "component": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "frame": 63,
+      "yaw": -60,
+      "firstPortrait": 0,
+      "firstLid": 1181,
+      "dark": 0,
+      "methods": {
+        "maxRGB70": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "weightAny": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "weightAll": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "weightMean": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "centroid": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "majority": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "allRGB": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "component": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "frame": 63,
+      "yaw": -45,
+      "firstPortrait": 0,
+      "firstLid": 1181,
+      "dark": 0,
+      "methods": {
+        "maxRGB70": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "weightAny": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "weightAll": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "weightMean": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "centroid": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "majority": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "allRGB": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "component": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "frame": 63,
+      "yaw": -30,
+      "firstPortrait": 0,
+      "firstLid": 1181,
+      "dark": 0,
+      "methods": {
+        "maxRGB70": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "weightAny": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "weightAll": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "weightMean": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "centroid": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "majority": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "allRGB": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "component": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "frame": 63,
+      "yaw": -15,
+      "firstPortrait": 0,
+      "firstLid": 1181,
+      "dark": 0,
+      "methods": {
+        "maxRGB70": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "weightAny": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "weightAll": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "weightMean": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "centroid": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "majority": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "allRGB": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "component": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "frame": 63,
+      "yaw": 0,
+      "firstPortrait": 0,
+      "firstLid": 1181,
+      "dark": 0,
+      "methods": {
+        "maxRGB70": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "weightAny": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "weightAll": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "weightMean": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "centroid": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "majority": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "allRGB": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "component": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "frame": 63,
+      "yaw": 15,
+      "firstPortrait": 0,
+      "firstLid": 1181,
+      "dark": 0,
+      "methods": {
+        "maxRGB70": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "weightAny": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "weightAll": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "weightMean": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "centroid": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "majority": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "allRGB": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "component": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "frame": 63,
+      "yaw": 20,
+      "firstPortrait": 0,
+      "firstLid": 1181,
+      "dark": 0,
+      "methods": {
+        "maxRGB70": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "weightAny": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "weightAll": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "weightMean": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "centroid": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "majority": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "allRGB": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "component": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "frame": 63,
+      "yaw": 25,
+      "firstPortrait": 0,
+      "firstLid": 1181,
+      "dark": 0,
+      "methods": {
+        "maxRGB70": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "weightAny": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "weightAll": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "weightMean": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "centroid": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "majority": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "allRGB": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "component": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "frame": 63,
+      "yaw": 30,
+      "firstPortrait": 0,
+      "firstLid": 1181,
+      "dark": 0,
+      "methods": {
+        "maxRGB70": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "weightAny": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "weightAll": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "weightMean": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "centroid": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "majority": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "allRGB": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "component": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "frame": 63,
+      "yaw": 35,
+      "firstPortrait": 0,
+      "firstLid": 1181,
+      "dark": 0,
+      "methods": {
+        "maxRGB70": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "weightAny": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "weightAll": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "weightMean": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "centroid": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "majority": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "allRGB": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "component": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "frame": 63,
+      "yaw": 40,
+      "firstPortrait": 0,
+      "firstLid": 1181,
+      "dark": 0,
+      "methods": {
+        "maxRGB70": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "weightAny": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "weightAll": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "weightMean": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "centroid": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "majority": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "allRGB": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "component": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "frame": 63,
+      "yaw": 45,
+      "firstPortrait": 0,
+      "firstLid": 1181,
+      "dark": 0,
+      "methods": {
+        "maxRGB70": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "weightAny": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "weightAll": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "weightMean": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "centroid": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "majority": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "allRGB": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "component": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "frame": 63,
+      "yaw": 60,
+      "firstPortrait": 0,
+      "firstLid": 1181,
+      "dark": 0,
+      "methods": {
+        "maxRGB70": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "weightAny": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "weightAll": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "weightMean": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "centroid": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "majority": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "allRGB": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "component": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ]
+}

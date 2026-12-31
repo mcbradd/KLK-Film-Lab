@@ -1,0 +1,15 @@
+{
+  "slug":"fringe",
+  "title":"Classifying the integrated fringe at the pupil",
+  "question":"Can hair weights, mesh connectivity or base color distinguish the fringe from skin along the eye sightline?",
+  "method":"Trace head-local orthographic rays from 1,181 pupil vertices at frames 10, 48 and 63 across thirteen yaw angles. Retain portrait hits only when the portrait is closer than the gaze mesh and separate strands. Interpolate UVs and sample the nearest unlit base color texel. Compare its RGB distance to median nose, cheek and forehead fringe references. Test hair weights, connected components, vertex and centroid colors and a per-hit maximum channel threshold of 70 on the 8-bit source texture. Count agreement and disagreement against the nearest reference color.",
+  "finding":"Of 7,747 portrait first hits, 4,536 were closest to the fringe reference. Any hair weight caught 1,565 and missed all 635 at +35 degrees in both open poses. The connected component containing the fringe also included all 3,211 skin-like hits. Centroid color missed 641 fringe-like hits. Vertex majority incorrectly included 2,207 skin-like hits. The per-hit threshold matched all reference classifications. At blink frame 63 the gaze mesh was first for every pupil sample at all thirteen angles.",
+  "limitation":"The reference and the threshold use the same texture. Agreement measures color separation on these rays and cannot establish a semantic hair label. The threshold was selected after inspection. The test excludes lighting, filtering, mipmaps, other wardrobe surfaces and the blade. A renderer must preserve eyelid depth and separate the portrait from other blockers.",
+  "next":"Check the nearest surface and unlit mask in the actual portrait view. Include a blink and the skin-heavy +45 degree view before testing any reveal.",
+  "sources":[
+    {"title":"Pupil sightlines","url":"./sight/result.json","note":"The first-hit analysis identified the dark surface in the portrait."},
+    {"title":"HoyoToon eye stencil controls","url":"https://github.com/Hoyotoon/HoyoToon/blob/d9e5ca2f312bf16fba89dee67d32c08b482dcda4/Shaders/Genshin%20Impact/HoyoToonGenshin.shader#L976-L1003","note":"GPL-3.0 implementation lead only. The custom mask, threshold and angle fade suggest an experiment. No shader code is included."},
+    {"title":"HoyoToon license","url":"https://github.com/Hoyotoon/HoyoToon/blob/d9e5ca2f312bf16fba89dee67d32c08b482dcda4/LICENSE","note":"GNU General Public License version 3."},
+    {"title":"Reproduction guide","url":"./fringe/README.md","note":"Numeric replay and private geometry procedure."}
+  ]
+}

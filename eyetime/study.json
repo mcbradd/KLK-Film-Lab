@@ -1,0 +1,14 @@
+{
+  "title": "The quick glance at playback speed",
+  "question": "Does the cubic track improve the sampled gaze in real playback, and do those poses reach browser capture?",
+  "method": "Run three short passes per actor in headless Chrome. Start at frame 24 and play through frame 32 at normal speed. Use the front portrait camera at 2.1× zoom. At each animation callback, sample one fully weighted pupil vertex per eye in head space. Compare the larger error against the authored smoothstep from frame 27 to 29. Mark the callback index in a small corner square and decode it from 960 × 540 browser captures. Compare successive eye regions and record WebGL elapsed queries.",
+  "finding": "Every pass sampled and captured five poses in the glance. The largest sampled error fell from 0.2088092 mm to 0.000209 mm. The first cubic pass had smaller initial RGB changes and larger changes near the middle of the glance. Capture gaps during the glance were 16.615–16.712 ms. The maximum callback gap was 16.9 ms. GPU median timings varied from 0.61 to 2.33 ms across runs.",
+  "limitation": "The corner tag identifies a browser capture, without establishing monitor dwell. The timing includes instrumentation and screencast work. The two actors ran in separate groups. GPU timing varied enough that the test cannot establish a speed advantage. The camera looked directly at the eyes in the portrait view.",
+  "next": "Check the same glance at lower refresh rates and in the directed shot.",
+  "sources": [
+    {"title":"Browser playback harness","url":"./eyetime/measure.py","note":"Pass the original private viewer and cubic actor paths. Requires Python Playwright and Chrome."},
+    {"title":"Capture matching","url":"./eyetime/extract.py","note":"Pass the private run directory. Requires NumPy and Pillow."},
+    {"title":"Measured timing","url":"./eyetime/metrics.json","note":"Actual callback times, sampled pupil displacement, GPU queries and captured image steps."},
+    {"title":"Held comparisons","url":"./glance/result.json","note":"Original versus cubic images at matched integer and fractional poses."}
+  ]
+}

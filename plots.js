@@ -2,6 +2,12 @@ const swapArea=d=>['Median reduction in held swap area · %',d.groups.filter(g=>
 const primeBars=(d,k='peakGapMS')=>[({peakGapMS:'Longest callback gap · ms',restoreMS:'Preparation through frame zero · ms',openingSamples:'Callbacks during contact',keyToFirstMS:'Play to first callback return · ms'})[k],d.trials.map(r=>[({'2':'F2','14':'F14',both:'Both',none:'None',off:'Hidden',peak:'Ring'})[r.prime]+' '+(r.profile+1),r[k]])]
 const ringLabels=['Wrist','By 6.2','By 8']
 export const plots={
+ heart:d=>['Frame 310 · pixels above ten levels',d.views.map(r=>[r.view,r.gt10])],
+ surround:d=>['Light intensity at frame 310',[['Front',d.front],['Rear',d.rear],['Fixed rear',d.front]]],
+ island:d=>['Smaller pupil · affected pixels',d.pairs.flatMap(t=>[['Front '+t.frame,Math.min(...t.front)],['Offset '+t.frame,Math.min(...t.tilted)]])],
+ fringe:d=>['Disagreements with color reference',[['Hair weights',d.summary.weightAny],['Connected',d.summary.component],['Centroid',d.summary.centroid],['Per hit',d.summary.maxRGB70]].map(([k,v])=>[k,v[1]+v[2]])],
+ eyetime:d=>['Peak error during playback · mm',d.trials.map(t=>[t.name+' '+t.pair,t.peakErrorMM])],
+ eyeview:d=>['Both pupils · minimum visible % over ±10°',[['Front',100*d.front],['Offset',100*d.best.min]]],
  blinkfit:d=>['Visible edge samples at frame 102',d.views.map(r=>[r.angle==='direct'?'Directed':r.angle+'°',r.visible[0]])],
  iris:d=>['Frame 102 · changed pixels inside 5.45 mm',d.frames.filter(r=>r.frame===102).map(r=>[r.view,r.iris])],
  seamblink:d=>['Central triangle crossings at closure',[['Right',d.right.blink.centralCrossings],['Left',d.left.blink.centralCrossings]]],
@@ -154,6 +160,40 @@ export const plots={
 export async function plot(id,host){
  host.replaceChildren()
  if(!plots[id])return
+ if(id==='surround'){
+  const {rows}=await (await fetch('./surround/trace.json')).json()
+  if(host.dataset.study!==id)return
+  const panel=document.createElement('section')
+  panel.className='clearance'
+  panel.innerHTML=`<strong>Heart light intensity</strong>
+   <p>Orange follows the original lamp. Aqua keeps the lamp fixed as the camera turns. Both versions keep the fade on the surrounding effects.</p>
+   <svg viewBox="0 0 320 114" role="img" aria-label="Lamp intensity over one orbit"></svg>
+   <aside><span>Front</span><span>Rear</span><span>Front</span></aside>
+   <output aria-live="polite"></output>
+   <label>Camera angle<input type="range" aria-label="Lamp angle" min="0" max="360" step="5" value="180"></label>
+   <label>Film frame<input type="range" aria-label="Lamp frame" min="279" max="340" value="310"></label>
+   <p>The scale stays fixed across frames. Compare the <a href="#heart">rear image measurements</a> after shading and exposure.</p>`
+  host.append(panel)
+  const [angle,frame]=panel.querySelectorAll('input')
+  const peak=Math.max(...rows.flatMap(r=>r.angles.map(a=>Math.max(a.fixed,a.intensity))))
+  const x=yaw=>4+yaw*312/360,y=n=>108-100*n/peak
+  function update(){
+   const row=rows[frame.value-279],sample=row.angles[angle.value/5]
+   const line=(key,color,w)=>'<polyline fill="none" stroke="'+color+'" stroke-width="'+w+'" points="'+row.angles.map(a=>x(a.yaw)+','+y(a[key])).join(' ')+'"/>'
+   panel.querySelector('svg').innerHTML='<path stroke="#637085" d="M4 8V108H316"/>'+line('fixed','#70e8dc',5)+line('intensity','#ffad73',2)+'<path stroke="#fff" d="M'+x(sample.yaw)+' 4v105"/><circle fill="#ffad73" stroke="#111" cx="'+x(sample.yaw)+'" cy="'+y(sample.intensity)+'" r="4"/>'
+   panel.querySelector('output').textContent='Frame '+row.frame+' · '+sample.yaw+'° · Original '+sample.intensity.toFixed(3)+' · Fixed '+sample.fixed.toFixed(3)
+   while(host.lastChild!==panel)host.lastChild.remove()
+   bars(host,'Selected angle',[['Original',sample.intensity],['Fixed',sample.fixed]])
+  }
+  panel.addEventListener('input',update)
+  update()
+  return
+ }
+ if(id==='eyeview'){
+  const {floor,margin,run}=await import('./eyeview/test.mjs')
+  if(host.dataset.study===id)orbitMap(host,floor,margin,run())
+  return
+ }
  if(id==='eyetrack'||id==='lids'){
   const {default:data}=await import('./'+id+'/samples.mjs')
   if(host.dataset.study===id)eyePanel(host,id,data)
@@ -474,4 +514,45 @@ function eyePanel(host,id,{rows,counts}){
  }
  panel.addEventListener('input',paint)
  paint()
+}
+
+function orbitMap(host,floor,margin,result){
+ const panel=document.createElement('section')
+ panel.className='clearance'
+ panel.innerHTML=`<strong>Pupil visibility across nine open poses</strong>
+  <p>Brighter cells expose more of both pupils. Select a direction on the map or use the sliders. The top row looks down from +30°.</p>
+  <svg viewBox="0 0 432 104" role="img" aria-label="Head-relative orbit. Brightest views cluster near the center." style="cursor:crosshair"></svg>
+  <aside><span>−180°</span><span>Front</span><span>+175°</span></aside>
+  <output aria-live="polite"></output>
+  <label>Yaw<input aria-label="Head yaw" type="range" min="-180" max="175" step="5" value="0"></label>
+  <label>Elevation<input aria-label="Head elevation" type="range" min="-30" max="30" step="5" value="0"></label>
+  <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:12px"><input type="button" value="Front"><input type="button" value="Test offset"></div>
+  <p>The white box covers ±10° in both directions. The minimum counts the less exposed pupil across all sampled poses. The <a href="#island">perspective test</a> showed more balanced pupils straight ahead in both rendered poses.</p>`
+ host.append(panel)
+ const svg=panel.querySelector('svg')
+ const [yaw,pitch,front,offset]=panel.querySelectorAll('input')
+ const pct=n=>(100*n).toFixed(1)+'%'
+ svg.innerHTML=floor.map((v,i)=>'<rect x="'+i%72*6+'" y="'+(12-Math.floor(i/72))*8+'" width="6" height="8" fill="rgb('+[25+70*v,40+207*v,62+164*v].map(Math.round).join(',')+')"/>').join('')+
+  '<g fill="none" stroke="white" stroke-width="2.5" style="filter:drop-shadow(0px 1px 1px #081a26)"><rect width="30" height="40"/><rect width="30" height="40"/><circle r="4" stroke="#070b14" fill="#ffae75"/></g>'
+ const [box,wrap,dot]=svg.querySelector('g').children
+ function draw(){
+  const col=36+yaw.value/5,row=6+pitch.value/5,i=72*row+col,x=col*6+3,y=(12-row)*8+4
+  dot.setAttribute('cx',x);dot.setAttribute('cy',y)
+  const m=margin(i)
+  for(const [el,shift] of [[box,0],[wrap,x<216?432:-432]]){
+   el.setAttribute('x',x-15+shift);el.setAttribute('y',y-20)
+   el.style.display=m===null?'none':''
+  }
+  panel.querySelector('output').textContent='Yaw '+yaw.value+'° · Elevation '+pitch.value+'° · Here '+pct(floor[i])+' · '+(m===null?'Window extends beyond grid':'Window minimum '+pct(m))
+ }
+ function select(a,e){yaw.value=a;pitch.value=e;draw()}
+ front.onclick=()=>select(0,0)
+ offset.onclick=()=>select(result.best.yaw,result.best.pitch)
+ svg.onclick=e=>{
+  const p=new DOMPoint(e.clientX,e.clientY).matrixTransform(svg.getScreenCTM().inverse())
+  select((Math.floor(p.x/6)-36)*5,(6-Math.floor(p.y/8))*5)
+ }
+ panel.addEventListener('input',draw)
+ draw()
+ bars(host,...plots.eyeview(result))
 }

@@ -1,0 +1,36 @@
+{
+  "slug": "surround",
+  "title": "The heart light through a full orbit",
+  "question": "Does turning the camera change illumination on a held pose during the final flash?",
+  "method": "Set FILM_ROOT to the directory containing Senketsu-09.html, FILM_SOURCE to the directory containing film.js and THREE_VENDOR to the studies folder with Three.js r188. Run node light.mjs in private scratch space. Sample Fit at five-degree yaw intervals for frames 279 through 340. Compare the original with a temporary stage that removes camera attenuation from the heart light alone. Check the effects fade and compare all 361 directed frames. Estimate the change in direct illumination at facing triangle centroids on the Final body using geometric normals and the Three.js distance falloff. Bound the Fit camera distance from the sky center at the minimum UI zoom of 0.35.",
+  "finding": "At frame 310 the stationary light dropped from 5.130 to 1.544 between front and rear, a 69.9% change. The trial held intensity constant throughout each orbit and matched every directed frame. The simulated rear change in direct illumination reached 12.12 at the 95th percentile of facing triangles. The largest camera distance bound was 20.92 m inside the 22 m dome.",
+  "limitation": "The CPU test measures light settings and unshadowed illumination. It omits texture, reflections, occlusion and display response. The camera bound covers integer poses and the UI zoom limit. The effects fade remains camera-dependent.",
+  "next": "Compare matched browser images at the rear and both rear quarters during the flash.",
+  "sources": [
+    {
+      "title": "Three.js r188 point light falloff",
+      "url": "https://github.com/mrdoob/three.js/blob/r188/src/renderers/shaders/ShaderChunk/lights_pars_begin.glsl.js",
+      "note": "Distance and cutoff terms used in the illumination estimate."
+    },
+    {
+      "title": "Sky enclosure",
+      "url": "https://threejs.org/manual/pages/backgrounds.html",
+      "note": "Inside-facing sphere and separate background approaches."
+    },
+    {
+      "title": "Orbit sampler",
+      "url": "./surround/light.mjs",
+      "note": "Creates the temporary stage in memory."
+    },
+    {
+      "title": "Orbit trace",
+      "url": "./surround/trace.json",
+      "note": "Intensity and attenuation for each frame and yaw."
+    },
+    {
+      "title": "Summary replay",
+      "url": "./surround/test.mjs",
+      "note": "Computes the front and rear difference and checks the fixed-light control."
+    }
+  ]
+}

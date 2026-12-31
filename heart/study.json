@@ -1,0 +1,13 @@
+{
+  "title": "A rear view of the heart light",
+  "question": "Can the heart lamp illuminate the back of the costume while preserving the directed frame?",
+  "method": "Hold frame 310 at 1920 × 1080 in the directed view and after a 180 degree orbit. In a private viewer copy remove the attenuation multiplier only from the nova contribution to the Flash heart point light. Match the single bundled expression to the named lamp in the source stage. Compare all RGB pixels. The brightness measure weights encoded RGB with coefficients 0.2126, 0.7152 and 0.0722. The central rectangle spans x 680–1239 and y 250–849.",
+  "finding": "The directed image matched pixel for pixel. The rear image changed in 212544 pixels, with 151543 above ten levels in at least one RGB channel. Mean weighted brightness rose by 0.94 levels across the image and 5.26 levels in the central region. The back panels and collar picked up brighter red highlights.",
+  "limitation": "The measurements cover one held pose and two angles. The central rectangle includes background. The encoded brightness difference does not measure physical illuminance or guarantee preservation of other frames.",
+  "next": "Compare the full orbit and the flash onset and decay before adopting the change.",
+  "sources": [
+    {"title":"Private viewer comparison","url":"./heart/measure.py","note":"Run with the original viewer path, Chrome and Python Playwright."},
+    {"title":"Pixel analysis","url":"./heart/extract.py","note":"Pass the private run directory. Requires NumPy and Pillow."},
+    {"title":"Image measurements","url":"./heart/metrics.json","note":"Raw numerical summaries for both camera positions."}
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "frames": 62,
+  "yaws": 73,
+  "frame": 310,
+  "front": 5.129505859375,
+  "rear": 1.5440558593749998,
+  "dropPct": 69.8985457526481,
+  "maximumDelta": 3.5854500000000002,
+  "fixedVariation": 0,
+  "directedError": 0,
+  "rearIrradianceP95": 12.122047189404826,
+  "domeMetres": 22,
+  "maximumCameraMetres": 20.920149943536522,
+  "maximumCameraFrame": 24
+}
