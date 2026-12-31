@@ -1,0 +1,25 @@
+{
+  "title": "Connecting the wing banks to the collar",
+  "question": "Can moving arms connect the shorter stack while keeping the feathers clear during the fold?",
+  "method": "Match the revision 08 viewer GLB. Move the banks 50, 86 and 122 mm along collar negative Z. Compress each bank along that axis about its pivot. Retain full depth within a projected radius of 10 mm and ease to half depth at 60 mm. Build ten capped octagonal prisms with 320 triangles. Each side has one foot on the gorget, one rail and three arms. Track the nearest original shell triangle centroid on each bank. Test both directions of triangle edge crossings at 286 half-frame poses from 155 to 297.5. Allow only each foot and arm against its own rail, each foot against the same side's gorget parts .001 and .003, and each arm against its own primary shell .001. Limit shell contacts to 1.5 mm in local coordinates from the connector end. Compare the combined projected bounds with the original banks.",
+  "finding": "Every pose had eight rail junctions and eight shell attachments. Anchor gaps rounded to zero at 0.0001 mm. The largest attachment radius was 1.3069 mm. No unintended crossings were detected. The maximum horizontal edge shifts were 0 mm at the front, 86.2671 mm at 45 degrees and 122.1374 mm in profile. The arms varied from 1.7997 to 49.2352 mm long. A pin moved up to 8.9108 mm relative to its socket in half a frame.",
+  "limitation": "The joins overlap and the arms change length. This is a geometric test of a deforming mount. Depth compression changes the feather profiles as the banks rotate. The test omits the actor, self-intersections within individual banks and the appearance of the finished assembly. Edge tests can miss containment, coplanar overlap and crossings between samples. Projection bounds omit internal gaps and occlusion.",
+  "next": "Inspect the moving mount against the actor at the reveal and fold. Check intermediate poses, surface normals and the changing arm lengths in the viewer.",
+  "sources": [
+    {
+      "title": "Bank spacing control",
+      "url": "./spacing/result.json",
+      "note": "The detached 72 mm stack shifted the profile by 194 mm."
+    },
+    {
+      "title": "Original projection bounds",
+      "url": "./layers/result.json",
+      "note": "The baseline wing GLB matches revision 08 byte for byte."
+    },
+    {
+      "title": "Three.js r188 ray tests",
+      "url": "https://github.com/mrdoob/three.js/blob/r188/src/math/Ray.js",
+      "note": "The extractor checks each edge over its finite length."
+    }
+  ]
+}

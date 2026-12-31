@@ -10,7 +10,7 @@ globalThis.fetch=async url=>{
 }
 assert.deepEqual(paths.flatMap(p=>p.ids).sort(),Object.keys(plots).sort())
 for(const group of paths)assert.ok(group.ids.includes(group.lead))
-const same=['strength','filament','retry','spacing','layers','preference','hinge','subhair','mute','quathair','clearance','elbow','grip','studio','hair','hairfit','rig','blade','revision','mount','wings','gaze','ground','transport','clock','sync']
+const same=['socket','morph','strength','filament','retry','spacing','layers','preference','hinge','subhair','mute','quathair','clearance','elbow','grip','studio','hair','hairfit','rig','blade','revision','mount','wings','gaze','ground','transport','clock','sync']
 const cases={}
 for(const [id,plot] of Object.entries(plots)){
  const directory=new URL(id+'/',root)
@@ -72,3 +72,20 @@ assert.equal(cases.filament.single.affectedBefore,19)
 assert.deepEqual([cases.strength.poses,cases.strength.before,cases.strength.after,cases.strength.newHead],[481,80,0,0])
 assert.equal(cases.fraction.comparisons,3640)
 assert.equal(cases.fraction.peakFrame,166.5)
+assert.equal(cases.socket.unintended.length+cases.socket.missing.length,0)
+assert.equal(cases.socket.poses,286)
+assert.ok(cases.refit.contact.peakPalmMM<.001&&cases.refit.contact.catchWristMM>20)
+assert.ok(cases.morph.runs[2].independentOffsetMM<.22&&cases.morph.runs[0].independentOffsetMM>3)
+const geometry=json(new URL('mechanism/links.json',root))
+assert.equal(geometry.length,286)
+const arms=[]
+geometry.forEach(([frame,links],i)=>{
+ assert.equal(frame,155+i/2)
+ assert.equal(links.length,10)
+ for(const [name,a,b,r,t] of links){
+  assert.ok(r>0&&t>0)
+  if(name.startsWith('arm'))arms.push(Math.hypot(...a.map((x,k)=>x-b[k])))
+ }
+})
+assert.equal(arms.length,1716)
+assert.deepEqual([Math.min(...arms),Math.max(...arms)].map(x=>+x.toFixed(4)),cases.socket.armLengthMM)

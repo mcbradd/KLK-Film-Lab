@@ -1,7 +1,7 @@
 import {paths} from './paths.js'
 import {plot} from './plots.js'
 const $=s=>document.querySelector(s)
-const studies={playback:'Film capture',rig:'Film data',contact:'Simulation',cloth:'Simulation',trails:'Geometry',sync:'Simulation',transport:'Browser trace',orbit:'Film capture',gaze:'Film data',wings:'Film data',strip:'Simulation',texture:'Film data',webp:'Browser trace',cache:'Simulation',ground:'Simulation',grip:'Film data',elbow:'Film data',clock:'Browser trace',tubes:'GPU capture',hair:'Film data',blade:'Film data',wind:'Browser trace · 07',revision:'Film data · 06 vs 07',mount:'Film data · 07',hairfit:'Film data',studio:'MCP retrieval',drag:'Browser trace · 07',contrast:'Browser trace · 07',rim:'Browser trace · 07',edit:'Blender · 07',lens:'Browser trace · 07',clearance:'Film data · 07',delivery:'Browser trace · 07',quathair:'Film data · 07',turnlight:'Browser trace · 07',subhair:'Film data · 07',mute:'Browser trace · 07',combined:'Browser trace · 07',hinge:'Film data · 07',edge:'Browser trace · 07',layers:'Film data · 07',preference:'Browser trace · 07',sweep:'Browser trace · 07',spacing:'Film data · 08',take:'Browser + Blender · 08',retry:'Browser trace · 08',filament:'Blender · 08',fraction:'Browser + Blender · 08',strength:'Blender · 08'}
+const studies={playback:'Film capture',rig:'Film data',contact:'Simulation',cloth:'Simulation',trails:'Geometry',sync:'Simulation',transport:'Browser trace',orbit:'Film capture',gaze:'Film data',wings:'Film data',strip:'Simulation',texture:'Film data',webp:'Browser trace',cache:'Simulation',ground:'Simulation',grip:'Film data',elbow:'Film data',clock:'Browser trace',tubes:'GPU capture',hair:'Film data',blade:'Film data',wind:'Browser trace · 07',revision:'Film data · 06 vs 07',mount:'Film data · 07',hairfit:'Film data',studio:'MCP retrieval',drag:'Browser trace · 07',contrast:'Browser trace · 07',rim:'Browser trace · 07',edit:'Blender · 07',lens:'Browser trace · 07',clearance:'Film data · 07',delivery:'Browser trace · 07',quathair:'Film data · 07',turnlight:'Browser trace · 07',subhair:'Film data · 07',mute:'Browser trace · 07',combined:'Browser trace · 07',hinge:'Film data · 07',edge:'Browser trace · 07',layers:'Film data · 07',preference:'Browser trace · 07',sweep:'Browser trace · 07',spacing:'Film data · 08',take:'Browser + Blender · 08',retry:'Browser trace · 08',filament:'Blender · 08',fraction:'Browser + Blender · 08',strength:'Blender · 08',refit:'Tripo + Blender · 08',morph:'Three.js · 08',socket:'Film data · 08'}
 const load=async url=>{const r=await fetch(url);if(!r.ok)throw Error(url);return r.json()}
 const entries=await Promise.allSettled(Object.keys(studies).map(async id=>({id,...await load(id+'/study.json')})))
 const all=entries.filter(e=>e.status==='fulfilled').map(e=>e.value)
@@ -75,7 +75,8 @@ function show(){
  $('.label').textContent=studies[s.id]+' / study '+String(all.indexOf(s)+1).padStart(2,'0')
  $('h2').textContent=s.title;$('#question').textContent=s.question;$('.answer').textContent=s.finding
  $('#data').href=s.id+'/result.json';$('#code').href='https://github.com/mcbradd/KLK-Film-Lab/tree/main/'+s.id
- $('#demo').hidden=s.id!=='tubes'
+ $('#demo').hidden=!['tubes','socket'].includes(s.id)
+ $('#demo').href=s.id==='socket'?'./mechanism/':'./tubes/'
  const chart=$('#plot');chart.dataset.study=s.id;plot(s.id,chart)
  const body=$('#body'),refs=$('#refs');body.replaceChildren();refs.replaceChildren()
  for(const [key,title] of Object.entries({method:'Experiment',limitation:'Limits',next:'Next test'})){add(body,'h3',title);add(body,'p',s[key])}

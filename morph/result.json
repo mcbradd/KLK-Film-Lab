@@ -1,0 +1,50 @@
+{
+  "vertices": 7872,
+  "independentSamples": 64,
+  "weightAt260_5": 0,
+  "peakMM": 5.997930589105012,
+  "runs": [
+    {
+      "variant": "groom",
+      "keys": 361,
+      "extraBytes": 0,
+      "matched": 7872,
+      "localMM": 0,
+      "wholeOffsetMM": 0.00030360894964597863,
+      "independentOffsetMM": 3.116007756011167,
+      "independentWeightError": 0.5195237398474999,
+      "independentPoseMM": 3.1154259409791747,
+      "weightAt260_5": 0.4999961853318522,
+      "offsetAt260_5MM": 2.998779404798703,
+      "peakMM": 5.99775475835315
+    },
+    {
+      "variant": "fine4",
+      "keys": 370,
+      "extraBytes": 3284,
+      "matched": 7872,
+      "localMM": 0,
+      "wholeOffsetMM": 0.0003174110393399226,
+      "independentOffsetMM": 0.49222367290332397,
+      "independentWeightError": 0.0820394750917437,
+      "independentPoseMM": 0.4928140768969409,
+      "weightAt260_5": 0.000015258323443845256,
+      "offsetAt260_5MM": 0.000091513390939013,
+      "peakMM": 5.9977090012104215
+    },
+    {
+      "variant": "fine8",
+      "keys": 382,
+      "extraBytes": 3380,
+      "matched": 7872,
+      "localMM": 0,
+      "wholeOffsetMM": 0.0003137809501840952,
+      "independentOffsetMM": 0.21105975140903932,
+      "independentWeightError": 0.03515625,
+      "independentPoseMM": 0.21164177296184863,
+      "weightAt260_5": 0.000009535972024455117,
+      "offsetAt260_5MM": 0.00005719298955600615,
+      "peakMM": 5.997743322732795
+    }
+  ]
+}

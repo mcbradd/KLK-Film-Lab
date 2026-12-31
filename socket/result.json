@@ -1,0 +1,37 @@
+{
+  "sha256": "a87c44bf13669a20513d525e5a77050a57a1d3110448f83a494c9f60fd5f89b8",
+  "three": "188",
+  "embeddedMatch": true,
+  "poses": 286,
+  "offsetsMM": [
+    -50,
+    -86,
+    -122
+  ],
+  "missing": [],
+  "unintended": [],
+  "maxGapMM": 0,
+  "maxEdgeShiftMM": [
+    0,
+    86.2671,
+    122.1374
+  ],
+  "armLengthMM": [
+    1.7997,
+    49.2352
+  ],
+  "peakRelativeMovementMM": 8.9108,
+  "interfaceLabels": [
+    "foot L / 02 | Gorget L.001",
+    "foot L / 02 | Gorget L.003",
+    "arm 1 L / 06 | Primaries 1 L.001",
+    "arm 2 L / 06 | Primaries 2 L.001",
+    "arm 3 L / 06 | Primaries 3 L.001",
+    "foot R / 02 | Gorget R.001",
+    "foot R / 02 | Gorget R.003",
+    "arm 1 R / 06 | Primaries 1 R.001",
+    "arm 2 R / 06 | Primaries 2 R.001",
+    "arm 3 R / 06 | Primaries 3 R.001"
+  ],
+  "maxInterfaceRadiusLocalMM": 1.3069
+}

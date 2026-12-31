@@ -1,0 +1,25 @@
+{
+  "title": "Studio rig transfer at the blade catch",
+  "question": "How much of the hand error comes from rest axes, and what does matching the grip cost at the wrist and elbow?",
+  "method": "Verify 65 unique names, every parent link and the Studio bind positions against the earlier export. Align the shoulder line by rotating the Studio rig −90 degrees around vertical. Scale by 1.842834 to match hips-to-head distance. Anchor the hips to revision 08 at 17 poses. Copy local rotations by name, then repeat after converting each rotation between rest bases. Measure upper-arm elevation from downward vertical and joint position errors in millimetres. Solve both arms toward the wrists using the authored elbow plane. Repeat with the right hand targeting the mean of four middle and ring finger joints. Preserve segment lengths and hand orientation.",
+  "finding": "Rest-axis conversion lowered median shoulder error from 5.59 to 4.46 mm and elevation error from 4.35 to 2.78 degrees across 34 arms. Median wrist error grew from 47.19 to 63.00 mm. A wrist solve reduced that median below 0.001 mm but left the grip marker 23.58 mm away at frame 15. Targeting the marker reduced its error below 0.001 mm across all poses. At the catch the wrist then missed by 23.58 mm. The largest elbow error was 44.97 mm at frame 24.",
+  "limitation": "The grip marker is a joint average. Matching it cannot demonstrate glove contact. The transfer uses the original Studio proportions and tests isolated poses without skinning, joint limits or continuity checks. The grip target is a diagnostic throughout the shot, including frames without a blade.",
+  "next": "Use rest-axis conversion before a grip solve during the catch. Check elbow movement around frame 24 and verify actual glove clearance before adopting it.",
+  "sources": [
+    {
+      "title": "Studio export verification",
+      "url": "./studio/study.json",
+      "note": "The same recovered GLB supplied the rest transforms."
+    },
+    {
+      "title": "Blade marker definition",
+      "url": "./mount/study.json",
+      "note": "The earlier mount study defines the four-joint average used for this comparison."
+    },
+    {
+      "title": "Blender transfer and endpoint checks",
+      "url": "./refit/extract.py",
+      "note": "The script verifies the source and master hashes and exports only scalar errors."
+    }
+  ]
+}

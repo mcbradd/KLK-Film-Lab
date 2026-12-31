@@ -1,0 +1,15 @@
+{
+  "title": "Preserving the strand correction between frames",
+  "question": "How closely does the exported groom follow the Blender shape key when the viewer scrubs between frames?",
+  "method": "Run python FilmLab/morph/reproduce.py with the local corrected groom. Blender 5.2 exports the skinned strands and the Clearance 259 key. Three r188 plays both clips at Blender frame divided by 24. Film frame 259 maps to Blender frame 260. Compare the evaluated position with and without the key across 7,872 matched vertices. Add quarter or eighth frame weights between Blender frames 258 and 261. Reserve 64 intervening sixteenth frame samples for comparison.",
+  "finding": "The standard export matched whole frames within 0.001 mm of displacement. At Blender frame 260.5 it kept half the correction after the source returned to zero. Maximum displacement error at the independent times fell from 3.116 mm to 0.492 mm with quarter frame keys and 0.211 mm with eighth frame keys. The eighth frame version added 3,380 bytes.",
+  "limitation": "The comparison covers one groom, Blender frames 256 through 264 and CPU evaluation. The largest sampled error is specific to those times. Contact and visual quality require separate checks.",
+  "next": "Check body and portrait clearance at the subframes with the largest residual error before adopting the refined sampler.",
+  "sources": [
+    {"title":"Reproduction script","url":"./morph/reproduce.py","note":"Builds local GLBs in a temporary directory and records derived measurements."},
+    {"title":"Blender capture","url":"./morph/export.py","note":"Evaluates the rig with the shape key active and muted."},
+    {"title":"Weight sampler","url":"./morph/refine.py","note":"Adds local samples to the weight track while retaining the existing rig animation."},
+    {"title":"Three.js evaluation","url":"./morph/compare.mjs","note":"Decodes both clips and measures skinned displacement."},
+    {"title":"Sample measurements","url":"./morph/trace.json","note":"Includes build and file hashes. Each run stores decoded weight, maximum displacement error, maximum pose error and peak displacement in millimeters."}
+  ]
+}

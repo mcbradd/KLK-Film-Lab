@@ -1,6 +1,6 @@
 # KLK Film Lab
 
-[Open the live lab](https://mcbradd.github.io/KLK-Film-Lab/) · [Orbit the trail prototype](https://mcbradd.github.io/KLK-Film-Lab/tubes/)
+[Open the live lab](https://mcbradd.github.io/KLK-Film-Lab/) · [Inspect the wing mount](https://mcbradd.github.io/KLK-Film-Lab/mechanism/) · [Orbit the trail prototype](https://mcbradd.github.io/KLK-Film-Lab/tubes/)
 
 Investigate a 361-frame, 24 fps WebGL transformation shot with three looks and a freely moving camera. Each study includes a decision, its limitations, a next test and links to evidence. The film master is unchanged. Production approval remains open.
 

@@ -1,4 +1,7 @@
 export const plots={
+ socket:d=>['Maximum outline shift · mm',['Front','Diagonal','Profile'].map((k,i)=>[k,d.maxEdgeShiftMM[i]])],
+ refit:d=>['Palm error at the catch · mm',['naive','aligned','fitted','contact'].map((k,i)=>[['By name','Rest axes','Wrist target','Grip target'][i],d.rows.find(r=>r.frame===15)[k].palm])],
+ morph:d=>['Peak error between keys · mm',d.runs.map((r,i)=>[['Whole frame','Quarter','Eighth'][i],r.independentOffsetMM])],
  strength:d=>['Poses with body contact across 13 strengths',[['Original',d.before],['Weighted lift',d.after]]],
  fraction:d=>['Peak error · millidegrees',[['Original',d.peakDegrees.quarterSamples*1000],['Half frame',d.peakDegrees.halfBake*1000],['Quarter frame',d.peakDegrees.quarterBake*1000]]],
  filament:d=>['Affected poses near frame 259',[['Original',d.single.affectedBefore],['Selective lift',d.single.affectedAfter]]],
