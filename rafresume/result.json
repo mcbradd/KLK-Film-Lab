@@ -1,0 +1,126 @@
+{
+  "fps": 24,
+  "lastFrame": 360,
+  "rates": [
+    0.25,
+    1,
+    2
+  ],
+  "holds": [
+    0,
+    0.125,
+    84.5,
+    298.25,
+    359.75
+  ],
+  "pauses": [
+    0,
+    250,
+    1500
+  ],
+  "lags": [
+    0,
+    0.25,
+    0.5,
+    1
+  ],
+  "trials": [
+    {
+      "intervalMs": 8,
+      "runs": 180,
+      "stale": 135,
+      "backwards": 108,
+      "fixedBackwards": 0,
+      "wholeBins": 3,
+      "maxRollback": 0.384,
+      "maxClampedError": 0,
+      "freshMismatch": 0,
+      "ends": 180
+    },
+    {
+      "intervalMs": 16,
+      "runs": 180,
+      "stale": 135,
+      "backwards": 108,
+      "fixedBackwards": 0,
+      "wholeBins": 15,
+      "maxRollback": 0.768,
+      "maxClampedError": 0,
+      "freshMismatch": 0,
+      "ends": 180
+    },
+    {
+      "intervalMs": 24,
+      "runs": 180,
+      "stale": 135,
+      "backwards": 108,
+      "fixedBackwards": 0,
+      "wholeBins": 27,
+      "maxRollback": 1.152,
+      "maxClampedError": 0,
+      "freshMismatch": 0,
+      "ends": 180
+    },
+    {
+      "intervalMs": 33,
+      "runs": 180,
+      "stale": 135,
+      "backwards": 108,
+      "fixedBackwards": 0,
+      "wholeBins": 33,
+      "maxRollback": 1.584,
+      "maxClampedError": 0,
+      "freshMismatch": 0,
+      "ends": 180
+    },
+    {
+      "intervalMs": 50,
+      "runs": 180,
+      "stale": 135,
+      "backwards": 108,
+      "fixedBackwards": 0,
+      "wholeBins": 45,
+      "maxRollback": 2.4,
+      "maxClampedError": 0,
+      "freshMismatch": 0,
+      "ends": 180
+    }
+  ],
+  "totals": {
+    "runs": 900,
+    "stale": 675,
+    "backwards": 540,
+    "fixedBackwards": 0,
+    "wholeBins": 123,
+    "freshMismatch": 0,
+    "ends": 900
+  },
+  "repeat": {
+    "replacements": 75,
+    "activeReplacements": 15,
+    "pausedCallbacks": 90,
+    "endpointChecks": 15
+  },
+  "trace": [
+    {
+      "ms": -16,
+      "naive": 84.116,
+      "clamped": 84.5
+    },
+    {
+      "ms": 0,
+      "naive": 84.5,
+      "clamped": 84.5
+    },
+    {
+      "ms": 16,
+      "naive": 84.884,
+      "clamped": 84.884
+    },
+    {
+      "ms": 32,
+      "naive": 85.268,
+      "clamped": 85.268
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Resume after a fractional seek</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#151b29;color:#f2f4f8;font:16px/1.5 system-ui,sans-serif}
+main{max-width:880px;margin:auto;padding:24px 18px}
+a{color:#ffba80}
+h1{font-size:clamp(24px,4vw,35px);line-height:1.2;letter-spacing:-.025em}
+p{color:#c7cdde;max-width:70ch}
+fieldset{border:0;padding:0;margin:0;display:grid;gap:15px;grid-template-columns:1fr 1fr}
+label{display:flex;align-items:center;justify-content:space-between;gap:10px}
+input,select,button{font:inherit;color:inherit;accent-color:#ffb574}
+select,button{background:#2d374c;border:1px solid #59647c;border-radius:6px;padding:8px 12px}
+input{width:100%;margin:0 0 12px}
+output,td{font-variant-numeric:tabular-nums}
+button{cursor:pointer;min-height:44px}
+button:hover{background:#43516d}
+#run{background:#ffb574;color:#181f30;border-color:transparent}
+nav{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}
+table{border-collapse:collapse;width:100%;font-size:15px}
+td,th{text-align:right;padding:10px 2px;border-bottom:1px solid #3d4659}
+td:first-child,th:first-child{text-align:left}
+td:last-child{color:#72e4c3}
+td[data-reversed=true]{color:#ffab85}
+#message{min-height:3em;font-size:14px}
+@media(max-width:520px){fieldset{grid-template-columns:1fr}main{padding:18px 12px}table{font-size:13px}nav{gap:6px}button{padding:8px}}
+</style>
+<main>
+<a href="../appendix.html#rafresume">Back to the study</a>
+<h1>Resume from a held frame</h1>
+<p>Choose a fractional frame and a callback interval. The first simulated timestamp is one interval before the resume time. The second callback arrives one interval after it.</p>
+<label for="held">Held frame <output id="frame">84.5</output></label>
+<input id="held" type="range" min="0" max="360" step=".125" value="84.5">
+<fieldset>
+<label>Interval <select id="interval"><option>8</option><option selected>16</option><option>24</option><option>33</option><option>50</option></select>ms</label>
+<label>Speed <select id="rate"><option>.25</option><option selected>1</option><option>2</option></select>×</label>
+</fieldset>
+<nav><button id="run">Simulate</button><button id="native">Use browser callbacks</button></nav>
+<table><thead><tr><th scope="col">Sample</th><th scope="col">Elapsed ms</th><th scope="col">Direct</th><th scope="col">Clamped</th></tr></thead>
+<tbody id="rows"></tbody></table>
+<p id="message" role="status"></p>
+</main>
+<script type="module" src="./demo.mjs"></script>
+</html>
