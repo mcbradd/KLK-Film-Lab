@@ -1,0 +1,16 @@
+{
+  "slug": "grounding",
+  "title": "A fading contact patch beneath each shoe",
+  "question": "Can a small mark follow the shoe without introducing a flat ground plane?",
+  "method": "Sample the revision 09 actor every quarter frame from 0 to 360. Build a 32-triangle ellipse below each shoe with radii of 85 and 45 mm. Use the toe direction to orient it. Place it 2 mm below the lowest selected vertex. Fade from full strength at 3 mm of authored lift to zero at 27 mm. Compare the ankle, the centroid of the lowest 5 mm of shoe vertices, a smoothed weighted centroid, a bounded version and a contact-constrained version. Smooth the position relative to the foot over five samples. Restrict the final footprint to an ellipse of 66 and 32 mm about the lowest point and limit light displacement to 5 mm. Check the key, pink rim and a grazing direction. Project the contact gap from eight yaw angles at 0.09 radians of elevation.",
+  "finding": "The ankle mark missed the lowest point by more than 10 mm in 1160 of 2109 supported samples under the key light. The raw patch cleared the key and rim but missed four times under grazing light. Unconstrained smoothing missed 376 times under grazing light. The constrained patch kept the lowest point 2 mm away under all three lights. Its largest projected gap across the low angles was 1.2393 mm. It covered 92 to 94 percent of the low shoe vertices on average. Mean motion relative to the ankle fell from 0.056 to 0.026 m/s against the raw patch. The peak still reached 2.19 m/s. The lift gate hid 528 samples and faded 207.",
+  "limitation": "This is proposed geometry without a visible floor. The test measures distance to the triangle patch and geometric projection. It does not establish how the mark reads in the final image. The lift gate uses the motion channels. The smoothing filter looks two samples ahead and resets across costume changes. The 10 mm threshold is a diagnostic choice.",
+  "next": "Inspect the heel-to-toe transfers and the visibility of the fading mark against the existing stage before integrating this effect.",
+  "sources": [
+    {
+      "title": "Sole measurement",
+      "url": "./sole/result.json",
+      "note": "The existing stage has no floor receiver. The shoe vertices provide the contact locations."
+    }
+  ]
+}

@@ -20,11 +20,14 @@ with sync_playwright() as p:
  page.screenshot(path='desktop-lab.png')
  expected={p.parent.name for p in Path(__file__).resolve().parent.glob('*/study.json')}
  assert {a.get_attribute('href')[1:] for a in page.locator('nav a').all()}==expected
+ resources=page.evaluate("performance.getEntriesByType('resource').map(e=>e.name)")
+ assert sum(s.endswith('/catalog.json') for s in resources)==1
+ assert not any(s.endswith('/study.json') for s in resources)
  for link in page.locator('nav a').all():
   name=link.get_attribute('href')
   link.click()
   page.wait_for_selector('nav a[aria-current][href="'+name+'"]')
-  page.locator('button').click()
+  page.locator('#study .line button').click()
   page.wait_for_function("!document.querySelector('button').disabled",timeout=12000)
   value=page.locator('pre').inner_text()
   print(name,len(value),flush=True)
@@ -37,6 +40,16 @@ with sync_playwright() as p:
    assert values==(['14,006','12,449','12,588','18,983','18,946','19,475'] if name=='#tempo' else ['0.4']*3),values
    page.set_viewport_size({'width':320,'height':640})
    assert chart.evaluate('e=>e.scrollWidth<=e.clientWidth')
+   page.set_viewport_size({'width':1440,'height':900})
+  if name=='#timestamps':
+   box=page.locator('#device')
+   page.set_viewport_size({'width':320,'height':700})
+   box.get_by_label('Latency hint').select_option('playback')
+   box.get_by_role('button').click()
+   page.wait_for_function("document.querySelectorAll('#device dd').length===4",timeout=12000)
+   assert 'Hz' in box.locator('output').inner_text()
+   assert box.evaluate('e=>e.scrollWidth<=e.clientWidth')
+   box.screenshot(path='private-clock.png')
    page.set_viewport_size({'width':1440,'height':900})
   if name=='#sleeve':
    joint=page.locator('#joint')

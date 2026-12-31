@@ -11,11 +11,16 @@ globalThis.fetch=async url=>{
 }
 assert.deepEqual(paths.flatMap(p=>p.ids).sort(),Object.keys(plots).sort())
 for(const group of paths)assert.ok(group.ids.includes(group.lead))
-const same=['tempo', 'offscreen', 'housing', 'perspective', 'waist', 'filaments','pivot','profile','falloff','sleeve','route09', 'nape', 'scenebc', 'stalls', 'delayed', 'seams09', 'wrap','half','midplay','resident','poster','guides','blocks','transfer09','arc','clocks','preload','neutral','gpu09','taper','sustain','prime','rates','framing','seat','sound09','threads','actor','decoded','prop','socket','morph','strength','filament','retry','spacing','layers','preference','hinge','subhair','mute','quathair','clearance','elbow','grip','studio','hair','hairfit','rig','blade','revision','mount','wings','gaze','ground','transport','clock','sync']
+const catalog=json(new URL('catalog.json',root))
+assert.deepEqual(Object.keys(catalog).sort(),Object.keys(plots).sort())
+const {lessons}=await import('./lessons.js')
+for(const lesson of lessons)assert.ok(lesson.studies.every(id=>catalog[id]),lesson.id)
+const same=['grounding','continuity','pull','shared', 'size', 'response', 'timestamps', 'sole','tempo', 'offscreen', 'housing', 'perspective', 'waist', 'filaments','pivot','profile','falloff','sleeve','route09', 'nape', 'scenebc', 'stalls', 'delayed', 'seams09', 'wrap','half','midplay','resident','poster','guides','blocks','transfer09','arc','clocks','preload','neutral','gpu09','taper','sustain','prime','rates','framing','seat','sound09','threads','actor','decoded','prop','socket','morph','strength','filament','retry','spacing','layers','preference','hinge','subhair','mute','quathair','clearance','elbow','grip','studio','hair','hairfit','rig','blade','revision','mount','wings','gaze','ground','transport','clock','sync']
 const cases={}
 for(const [id,plot] of Object.entries(plots)){
  const directory=new URL(id+'/',root)
  const study=json(new URL('study.json',directory))
+ assert.deepEqual(catalog[id],study,id+' catalog stale. Run node catalog.mjs')
  for(const key of ['title','question','method','finding','limitation','next'])assert.ok(study[key]?.trim(),id+' '+key)
  assert.ok(!/[ÂÃ�]/.test(JSON.stringify(study)),id+' text encoding')
  for(const ref of study.sources){
@@ -41,6 +46,15 @@ assert.ok(cases.offscreen.trials.every(t=>t.confirmed&&t.endFrame===360&&t.peakS
 assert.ok(cases.tempo.cuts.every(c=>c.modes[3].medianSum<c.modes[1].medianSum))
 assert.ok(cases.perspective.every(t=>t.frames===9))
 for(const d of [cases.filaments,cases.waist])assert.ok(d.groups.filter(g=>g.guard).every(g=>g.maxRegionPercent.every(n=>n===0)))
+assert.ok(cases.shared.reverted&&cases.shared.identicalHeadPositions&&cases.shared.looks.every(r=>r.joints===128&&r.changedPositions===1))
+assert.ok(cases.response.trials.every(t=>t.confirmed&&t.endFrame===360&&t.skipped.length>0))
+assert.ok(cases.timestamps.runs.every(r=>r.clockAdvance===0&&r.resumed.backwards>0))
+assert.equal(cases.sole.poses,1441)
+assert.ok(cases.size.views.near.meanNewCoveragePx2>cases.size.views.front.meanNewCoveragePx2)
+assert.ok(cases.grounding.variants.at(-1).lights.every(v=>v.missesBeyond10MM===0))
+assert.ok(cases.continuity.trials.every(t=>t.confirmed))
+assert.equal(cases.pull.crossed+cases.pull.expandedCrossed,0)
+assert.equal(cases.pull.surface.lastBelow1,2.265625)
 const {rows:poses}=(await import('./sleeve/samples.mjs')).default
 assert.ok(poses.every(r=>Math.abs(r[3]-(19-r[2]))<1e-9))
 assert.equal(poses.filter(r=>r[2]>=18).length,109)

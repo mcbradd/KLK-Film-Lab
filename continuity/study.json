@@ -1,0 +1,15 @@
+{
+  "title": "Opening continuity during warmup",
+  "question": "Does delaying readiness or playing a short compositor sequence preserve the first 24 fps poses after an early Play?",
+  "method": "Send one trusted Space event during frame 66 warmup in each fresh headless Chrome session. The delayed path queues Play until frames 2, 66, 156 and 300 are primed. The buffered path pre-renders frames 0–12 onto separate full-resolution canvases and drives their opacity with stepped Web Animations. The stagger variant starts the animation after two callbacks. Compare 960 × 540 browser screencast JPEGs with a slow reference run of the same poses. A match has mean absolute RGB error below 0.01 in the central 700 × 350 region. Image rows contain time from keydown, all 13 reference errors and the difference from the preceding capture. The first change exceeds one RGB level on average.",
+  "finding": "Delayed readiness took 3403.6 ms. Frame zero appeared 594.61 ms after Play and the image changed at 761.33 ms. Worker submissions jumped from frame 0.47 to 4.07. The three buffered runs reached readiness in 1745–1813 ms. Frame zero appeared after 79–81 ms and the first change after 146–164 ms. One run captured all 13 opening poses. The others missed frame 2 or frame 1. After the initial hold, consecutive captured poses were usually 33–50 ms apart.",
+  "limitation": "A missing screencast sample can reflect browser capture loss. The delayed path renders fractional poses, so its skipped frames come from the submission trace. The buffered paths count missing exact image matches. The HUD measure is a second animation callback. It cannot prove when controls became visible. Startup includes capture overhead. Each variant had only one or two runs and the stagger trials ended after the opening handoff.",
+  "next": "Repeat the test with a headed browser and an external high-speed capture to separate missed presentation from missed screencast samples.",
+  "sources": [
+    {"title":"Opening test","url":"./continuity/measure.py","note":"Run with the private viewer path, --run --repeats 1 and --mode reference, delay or buffer in separate invocations. Requires Node, Python Playwright and Chrome."},
+    {"title":"Staggered start","url":"./continuity/stagger/measure.py","note":"Use --mode buffer --run --repeats 2 for the shorter opening trace."},
+    {"title":"Pixel comparisons","url":"./continuity/extract.py","note":"Pass the reference, delay, buffer and stagger run directories in that order. Requires Pillow and NumPy."},
+    {"title":"Opening measurements","url":"./continuity/trace.json","note":"The replay script uses only numeric distances, submission times and callback records."},
+    {"title":"Earlier preview test","url":"./response/result.json","note":"A single cover canvas advanced on the host animation callback."}
+  ]
+}

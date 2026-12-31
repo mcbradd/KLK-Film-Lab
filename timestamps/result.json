@@ -1,0 +1,173 @@
+{
+  "browser": "159.0.8154.113",
+  "runs": [
+    {
+      "hint": "interactive",
+      "sampleRate": 48000,
+      "baseMS": 10,
+      "outputMS": 40,
+      "pauseMS": 250.9,
+      "clockAdvance": 0,
+      "initial": {
+        "samples": 100,
+        "missing": 3,
+        "repeats": 11,
+        "lag": {
+          "p50": 56.796,
+          "p95": 61.925,
+          "peak": 62.309
+        },
+        "age": {
+          "p50": 6,
+          "p95": 10,
+          "peak": 10.6
+        },
+        "firstLag": 24.971,
+        "backwards": 3
+      },
+      "resumed": {
+        "samples": 100,
+        "missing": 0,
+        "repeats": 11,
+        "lag": {
+          "p50": 48.143,
+          "p95": 52.869,
+          "peak": 53.102
+        },
+        "age": {
+          "p50": 5.5,
+          "p95": 9.5,
+          "peak": 10.6
+        },
+        "firstLag": 34.908,
+        "backwards": 1
+      }
+    },
+    {
+      "hint": "playback",
+      "sampleRate": 48000,
+      "baseMS": 20,
+      "outputMS": 56,
+      "pauseMS": 250.5,
+      "clockAdvance": 0,
+      "initial": {
+        "samples": 100,
+        "missing": 0,
+        "repeats": 55,
+        "lag": {
+          "p50": 61.655,
+          "p95": 70.655,
+          "peak": 72.189
+        },
+        "age": {
+          "p50": 9.9,
+          "p95": 19,
+          "peak": 21
+        },
+        "firstLag": 34.189,
+        "backwards": 2
+      },
+      "resumed": {
+        "samples": 100,
+        "missing": 0,
+        "repeats": 55,
+        "lag": {
+          "p50": 62.258,
+          "p95": 70.908,
+          "peak": 73.089
+        },
+        "age": {
+          "p50": 9.9,
+          "p95": 19,
+          "peak": 20.4
+        },
+        "firstLag": 53.255,
+        "backwards": 1
+      }
+    },
+    {
+      "hint": "interactive",
+      "sampleRate": 48000,
+      "baseMS": 10,
+      "outputMS": 40,
+      "pauseMS": 251,
+      "clockAdvance": 0,
+      "initial": {
+        "samples": 100,
+        "missing": 1,
+        "repeats": 11,
+        "lag": {
+          "p50": 47.815,
+          "p95": 52.597,
+          "peak": 53.439
+        },
+        "age": {
+          "p50": 5,
+          "p95": 9.5,
+          "peak": 10.6
+        },
+        "firstLag": 12.202,
+        "backwards": 3
+      },
+      "resumed": {
+        "samples": 100,
+        "missing": 0,
+        "repeats": 12,
+        "lag": {
+          "p50": 47.916,
+          "p95": 52.376,
+          "peak": 52.874
+        },
+        "age": {
+          "p50": 5,
+          "p95": 9.6,
+          "peak": 10
+        },
+        "firstLag": 34.866,
+        "backwards": 1
+      }
+    },
+    {
+      "hint": "playback",
+      "sampleRate": 48000,
+      "baseMS": 20,
+      "outputMS": 56,
+      "pauseMS": 250.6,
+      "clockAdvance": 0,
+      "initial": {
+        "samples": 100,
+        "missing": 1,
+        "repeats": 55,
+        "lag": {
+          "p50": 63.537,
+          "p95": 72.852,
+          "peak": 73.164
+        },
+        "age": {
+          "p50": 9.9,
+          "p95": 19.1,
+          "peak": 20.1
+        },
+        "firstLag": 35.096,
+        "backwards": 2
+      },
+      "resumed": {
+        "samples": 100,
+        "missing": 0,
+        "repeats": 55,
+        "lag": {
+          "p50": 62.774,
+          "p95": 71.394,
+          "peak": 72.889
+        },
+        "age": {
+          "p50": 9.3,
+          "p95": 18.5,
+          "peak": 19.9
+        },
+        "firstLag": 54.181,
+        "backwards": 1
+      }
+    }
+  ]
+}

@@ -10,6 +10,8 @@ The playground uses original illustrations built in real-time 3D. The film measu
 
 Read the [master plan](plan/03.md), [blind review record](plan/reviews.md), [delivery plan](plan/delivery.md) and [selection record](plan/catalog.md). Editable geometry lives in `scenes/`. Each lesson defines its own camera and updates from normalized time. `studio.js` provides shared lighting and rendering. The scene starts from `lessons.js` and `play.js`.
 
+Run `node catalog.mjs` after changing a study or department list. The catalog keeps the appendix searchable with one request. The individual study files remain the source of truth.
+
 Serve from the repository root with `python -m http.server 8237 --bind 127.0.0.1`. Run the following against the local URL, then repeat the three browser checks against Pages. Use Node 24, Python with Playwright and Pillow, and installed Chrome.
 
 ```sh
@@ -90,6 +92,13 @@ Use a private scratch checkout for extraction. The tests below read the same rev
 | [Costume cuts](seams09/) and [wrap](wrap/) | In a scratch checkout run `python DIR/capture.py ORIGINAL_HTML PRIVATE_DIRECTORY` for each study. Use separate directories outside the checkout for viewer copies and images. |
 | [In-scene BC7](scenebc/) | Set PRIVATE_WORK to an empty scratch directory, BC7_CAPTURE to the raw blocks from blocks/capture.py, ORIGINAL_HTML and LEAD_GLB to the revision 09 inputs. Run build.py then `measure.py --run` in a scratch checkout. Compare PRIVATE_WORK/result.json with scenebc/trace.json. |
 | [Startup](stalls/) and [deferred diagnostics](delayed/) | Run each check.mjs with Node to verify instrumentation before measuring the private viewer. |
+| [Opening frames](continuity/) | Use measure.py with the reference, delay and buffer modes, then stagger/measure.py. Give extract.py the run directories in the documented order. |
+| [Foot contact](grounding/) | Run extract.mjs with the sole study’s inputs. Recompute the sampled gaps and speed in the study worker. |
+| [Glove pull](pull/) | Set R06_ZIP, R09_GLB and FILM_JS to the pinned archive, Lead GLB and viewer source. Run measure.py using NumPy and SciPy. |
+| [Portrait](shared/) | In a private folder run edit.py on the original r09 Blender scene. Reopen Trial.blend and run cast.py with CAST_DIRECTORY pointing to the original three GLBs. |
+| [Visibility](size/) and [soles](sole/) | Use the sleeve setup for each extract.mjs. The sole study also loads the original stage and motion. |
+| [Buffered response](response/) | Run reference/measure.py and measure.py in separate private scratch copies with the r09 viewer. Give extract.py the two run folders in that order. |
+| [Audio clock](timestamps/) | Run capture.py in a scratch checkout. The device panel uses the same estimator on a silent graph and keeps results in the current tab. |
 | [Moving ribbons](tempo/), [open strips](filaments/) and [waist](waist/) | Use the costume cut command below in separate private scratch folders. The tempo study uses a 60° orbit, while the others use held cameras. |
 | [Worker](offscreen/) | Run `python offscreen/measure.py ORIGINAL_HTML --run --repeats 3` in a disposable private copy. Give the resulting private result.json to extract.py to produce the public timing trace. |
 | [Housing](housing/) and [perspective](perspective/) | Use the sleeve setup for housing/extract.mjs. Set MOTION_JSON to the local camera track before running perspective/measure.py with the Blender setup below. |

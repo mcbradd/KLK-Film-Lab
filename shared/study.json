@@ -1,0 +1,15 @@
+{
+  "title": "One shared portrait edit across three looks",
+  "question": "Does a single reversible edit survive reopening and three independent character exports?",
+  "method": "Copy the scripts into a fresh scratch folder. Run Blender 5.2 with --factory-startup -b Senketsu-09.blend --python-exit-code 1 -P edit.py. Raise portrait crown vertex 3428 by 0.25 mm in world rest space. Save and reopen Trial.blend, compare every mesh's rest positions and all visible mesh positions and bone transforms at frames 15, 156 and 343, then restore the original coordinate in memory. Set CAST_DIRECTORY to the original r09 standalone GLBs. Run Blender with --factory-startup -b Trial.blend --python-exit-code 1 -P cast.py. Export each look separately and compare mesh accessors, animation output and inverse binds. Reimport each GLB into an empty scene and check the changed vertex and Head joint at 11 poses.",
+  "finding": "The single shared portrait carried the change into Start, Mid and Final. No other evaluated vertex or joint changed at the three source checks. Restoring the coordinate recovered the original measurements. Each GLB changed one exported position and the portrait normals. The three head position buffers matched. Other mesh attributes, motion outputs and inverse binds matched their original counterparts. Reimported vertex positions stayed within 0.00060 mm of the edited source across all 33 pose checks.",
+  "limitation": "This was a deliberately small crown edit. It tests geometric propagation and the independent exports. The checks do not cover appearance, all subframes or edits that change topology or weights. The trial files were local and the master was untouched.",
+  "next": "Use the same comparison for a proposed portrait revision before assigning it to the film.",
+  "sources": [
+    {"title":"Editable copy test","url":"./shared/edit.py","note":"Checks the source hash, saves and reopens the disposable copy, and restores the vertex in memory."},
+    {"title":"Standalone export test","url":"./shared/cast.py","note":"Compares the independently exported looks with their original GLBs and checks reimported poses."},
+    {"title":"Portrait color handling","url":"./shared/complexion.py","note":"Retains the original export step for the portrait color attribute."},
+    {"title":"Numeric evidence","url":"./shared/trace.json","note":"Includes source and export hashes, measured shifts and round-trip errors."},
+    {"title":"Summary worker","url":"./shared/test.mjs","note":"Verifies shared positions and summarizes each exported look."}
+  ]
+}

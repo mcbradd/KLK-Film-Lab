@@ -1,0 +1,15 @@
+{
+  "title": "The first visible frame after Play",
+  "question": "Can pre-rendering the opening frames keep the film moving during worker warmup?",
+  "method": "Pre-render frames 0–7 at full resolution and keep them on a cover canvas. In two fresh headless Chrome sessions at 1920 × 1080, send one trusted Space event from DevTools inside the worker draw of frame 66. The clock advances while the cover displays the latest available whole frame. Hide the cover once the worker catches up. Compare decoded 960 × 540 browser screencast JPEGs in the central 700 × 350 region to an independent frame-zero sample from the same build. Image rows give milliseconds from keydown, mean absolute RGB difference from the reference and difference from the previous capture. The reference run used a single preview that reverted to zero. Its early and later zero captures matched exactly.",
+  "finding": "The first captured frame zero appeared at 16.91 and 17.79 ms. The first changed film pixels appeared at 200.26 and 184.44 ms. The cover skipped frames 1–2 and 1–3. The worker caught up at frames 5.15 and 6.41. Both runs reached frame 360. A fast handler still left a visible hold of 183.35 and 166.65 ms.",
+  "limitation": "Screencast timestamps measure browser captures. They cannot establish monitor scanout or account for every intermediate frame. The screencast adds work and the warmup pose differs from the earlier worker test. The skipped frames come from cover writes. The first callback read the Pause label and the second callback timed another opportunity to update the HUD. Neither proves when the label appeared. Only directed playback with muted audio was tested.",
+  "next": "Compare a shorter warmup and a clock that advances with visible frames. Measure whether fewer omissions justify any added delay.",
+  "sources": [
+    {"title":"Capture harness","url":"./response/measure.py","note":"Run with the private viewer path, --run and --repeats 2. Requires Node, Chrome and Python Playwright."},
+    {"title":"Reference trial","url":"./response/reference/measure.py","note":"Run with the same viewer and --run. Keep both private run directories for extraction."},
+    {"title":"Pixel measurements","url":"./response/extract.py","note":"Run with the reference and buffered run directories in that order. Requires Pillow and NumPy."},
+    {"title":"Capture trace","url":"./response/trace.json","note":"Only numerical differences and timing data are included."},
+    {"title":"Earlier worker trial","url":"./offscreen/result.json","note":"Frame 2 warmup without the preview buffer or screencast."}
+  ]
+}

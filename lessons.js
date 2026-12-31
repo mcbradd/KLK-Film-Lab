@@ -31,7 +31,7 @@ export const lessons = [
     why:['The arm keeps the old bend. The lines show how far its pads slip away from the part.','The solver bends the elbow to meet the part. Push it too far and the arm runs out of reach.'],
     tip:'Inverse kinematics works backward from the point you want to touch. Solve for the wrist, allow for the length of the hand and check the fingertips.',
     test:'This arm bends in one plane with a chosen elbow direction. It cannot stretch. Real hands also need finger poses, shoulder motion and collision checks.',
-    studies:['contact','refit','grip','elbow','clearance','mount','blade','revision','rig','prop','neutral','transfer09']
+    studies:['contact','refit','grip','pull','elbow','clearance','mount','blade','revision','rig','prop','neutral','transfer09','shared']
   },{
     id:'surface',title:'Surface detail',accent:'#7fdcbd',
     ask:'Play the moving light and switch off the moth pattern. Does the outline of the medal change?',
@@ -47,7 +47,7 @@ export const lessons = [
     why:['The feather roots sit on the pin. From the side you can see how tightly the layers are packed.','There is space between the layers, but their roots now float behind the pin. Turn to a side view.'],
     tip:'Clearing an overlap can break an attachment. Check the roots throughout the fold. The front view alone can hide a large gap.',
     test:'This model exaggerates the offset. The measured mount held the feathers together, but its connectors hit the actor. Check the body as well as the hinge.',
-    studies:['layers','hinge','wings','spacing','socket','actor','carrier','seat','taper','arc','guides','route09','sleeve','pivot','housing']
+    studies:['layers','hinge','wings','spacing','socket','actor','carrier','seat','taper','arc','guides','route09','sleeve','pivot','housing','size']
   },{
     id:'hair',title:'Hair clearance',accent:'#e6a5cc',
     ask:'Follow the highlighted lock past the shoulder. Can you lift it clear without moving the rest of the hair?',
@@ -63,7 +63,7 @@ export const lessons = [
     why:['The wide shot includes the edges of the island. The lens takes in a larger angle.','The gate fills more of the shot. The mountain stays lined up because the camera has not moved.'],
     tip:'A longer lens narrows the view from a fixed position. Move the camera instead and nearby objects shift against the background. Drag to try that second change.',
     test:'The miniature uses a 24 mm sensor height and an exaggerated zoom. The film experiment transfers a much smaller lens edit to specific frames.',
-    studies:['lens','edit','drag','orbit','playback','framing','portrait','turn','sustain','prime','preload','poster','midplay','stalls','delayed','offscreen']
+    studies:['lens','edit','drag','orbit','playback','framing','portrait','turn','sustain','prime','preload','poster','midplay','stalls','delayed','offscreen','response','continuity']
   },{
     id:'ground',title:'Landing marks',accent:'#8fcbff',initial:1,
     ask:'The player jumped past a step. At frame 240, switch to visited steps only. Which footprint disappears?',
@@ -71,7 +71,7 @@ export const lessons = [
     why:['A skipped landing leaves no mark in the player’s memory. Try rebuilding the marks from the clock.','The floor checks recent steps. At frame 240 both prints appear, even after a jump.'],
     tip:'Store each landing time and position. When a player rewinds, draw only the marks that are still young enough to be visible.',
     test:'At frame 240, the example skips the right step at 231 and visits the left at 239. Each mark lasts 36 frames. The timing and positions come from the public cue list. The footprints are illustrative.',
-    studies:['ground']
+    studies:['ground','sole','grounding']
   }
 ]
 export const byId = new Map(lessons.map(item=>[item.id,item]))

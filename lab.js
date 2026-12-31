@@ -2,13 +2,23 @@ import {lessons} from './lessons.js'
 import {paths} from './paths.js'
 import {plot} from './plots.js'
 const $=s=>document.querySelector(s)
-const studies={tempo:'Orbit timing · 09',offscreen:'Worker playback · 09',housing:'Socket fit · 09',perspective:'Moving camera · 09',waist:'Ribbon spacing · 09',filaments:'Open ribbons · 09',pivot:'Pivot limits · 09',profile:'Projection · 09',sleeve:'Sliding joint · 09',falloff:'Portrait surface · 09',route09:'Geometry · 09',nape:'Portrait · 09',scenebc:'BC7 in motion · 09',stalls:'First use · 09',delayed:'WebGL · 09',seams09:'Look changes · 09',wrap:'Ribbon trial · 09',half:'Surface detail · 09',midplay:'Play input · 09',resident:'Texture storage · 09',poster:'First play · 09',transfer09:'Tripo + Blender · 09',guides:'Geometry · 09',blocks:'KTX2 + Chrome · 09',arc:'Geometry · 09',clocks:'GPU clocks · 09',preload:'First play · 09',neutral:'Tripo + Blender · 09',gpu09:'GPU timer · 09',taper:'Geometry · 09',sustain:'1080p · 09',prime:'1080p · 09',turn:'Camera analysis · 09',rates:'Browser trace · 09',playback:'Film capture',rig:'Film data',contact:'Simulation',cloth:'Simulation',trails:'Geometry',sync:'Simulation',transport:'Browser trace',orbit:'Film capture',gaze:'Film data',wings:'Film data',strip:'Simulation',texture:'Film data',webp:'Browser trace',cache:'Simulation',ground:'Simulation',grip:'Film data',elbow:'Film data',clock:'Browser trace',tubes:'GPU capture',hair:'Film data',blade:'Film data',wind:'Browser trace · 07',revision:'Film data · 06 vs 07',mount:'Film data · 07',hairfit:'Film data',studio:'MCP retrieval',drag:'Browser trace · 07',contrast:'Browser trace · 07',rim:'Browser trace · 07',edit:'Blender · 07',lens:'Browser trace · 07',clearance:'Film data · 07',delivery:'Browser trace · 07',quathair:'Film data · 07',turnlight:'Browser trace · 07',subhair:'Film data · 07',mute:'Browser trace · 07',combined:'Browser trace · 07',hinge:'Film data · 07',edge:'Browser trace · 07',layers:'Film data · 07',preference:'Browser trace · 07',sweep:'Browser trace · 07',spacing:'Film data · 08',take:'Browser + Blender · 08',retry:'Browser trace · 08',filament:'Blender · 08',fraction:'Browser + Blender · 08',strength:'Blender · 08',refit:'Tripo + Blender · 08',morph:'Three.js · 08',socket:'Film data · 08',modules:'Chrome + Blender · 09',carrier:'Browser trace · 09',prop:'Three.js + Blender · 09',actor:'Film data · 09',decoded:'Blender + glTF · 09',threads:'GPU capture · 09',framing:'Camera + Chrome · 09',seat:'Film data · 09',portrait:'Browser trace · 09',sound09:'Browser trace · 09'}
+const studies={continuity:'Opening frames · 09',grounding:'Contact patch · 09',pull:'Glove contact · 09',shared:'Shared portrait · 09',size:'Detail at scale · 09',response:'Buffered playback · 09',timestamps:'Audio output · 09',sole:'Foot placement · 09',tempo:'Orbit timing · 09',offscreen:'Worker playback · 09',housing:'Socket fit · 09',perspective:'Moving camera · 09',waist:'Ribbon spacing · 09',filaments:'Open ribbons · 09',pivot:'Pivot limits · 09',profile:'Projection · 09',sleeve:'Sliding joint · 09',falloff:'Portrait surface · 09',route09:'Geometry · 09',nape:'Portrait · 09',scenebc:'BC7 in motion · 09',stalls:'First use · 09',delayed:'WebGL · 09',seams09:'Look changes · 09',wrap:'Ribbon trial · 09',half:'Surface detail · 09',midplay:'Play input · 09',resident:'Texture storage · 09',poster:'First play · 09',transfer09:'Tripo + Blender · 09',guides:'Geometry · 09',blocks:'KTX2 + Chrome · 09',arc:'Geometry · 09',clocks:'GPU clocks · 09',preload:'First play · 09',neutral:'Tripo + Blender · 09',gpu09:'GPU timer · 09',taper:'Geometry · 09',sustain:'1080p · 09',prime:'1080p · 09',turn:'Camera analysis · 09',rates:'Browser trace · 09',playback:'Film capture',rig:'Film data',contact:'Simulation',cloth:'Simulation',trails:'Geometry',sync:'Simulation',transport:'Browser trace',orbit:'Film capture',gaze:'Film data',wings:'Film data',strip:'Simulation',texture:'Film data',webp:'Browser trace',cache:'Simulation',ground:'Simulation',grip:'Film data',elbow:'Film data',clock:'Browser trace',tubes:'GPU capture',hair:'Film data',blade:'Film data',wind:'Browser trace · 07',revision:'Film data · 06 vs 07',mount:'Film data · 07',hairfit:'Film data',studio:'MCP retrieval',drag:'Browser trace · 07',contrast:'Browser trace · 07',rim:'Browser trace · 07',edit:'Blender · 07',lens:'Browser trace · 07',clearance:'Film data · 07',delivery:'Browser trace · 07',quathair:'Film data · 07',turnlight:'Browser trace · 07',subhair:'Film data · 07',mute:'Browser trace · 07',combined:'Browser trace · 07',hinge:'Film data · 07',edge:'Browser trace · 07',layers:'Film data · 07',preference:'Browser trace · 07',sweep:'Browser trace · 07',spacing:'Film data · 08',take:'Browser + Blender · 08',retry:'Browser trace · 08',filament:'Blender · 08',fraction:'Browser + Blender · 08',strength:'Blender · 08',refit:'Tripo + Blender · 08',morph:'Three.js · 08',socket:'Film data · 08',modules:'Chrome + Blender · 09',carrier:'Browser trace · 09',prop:'Three.js + Blender · 09',actor:'Film data · 09',decoded:'Blender + glTF · 09',threads:'GPU capture · 09',framing:'Camera + Chrome · 09',seat:'Film data · 09',portrait:'Browser trace · 09',sound09:'Browser trace · 09'}
 const load=async url=>{const r=await fetch(url);if(!r.ok)throw Error(url);return r.json()}
-const entries=await Promise.allSettled(Object.keys(studies).map(async id=>({id,...await load(id+'/study.json')})))
-const all=entries.filter(e=>e.status==='fulfilled').map(e=>e.value)
-if(all.length!==entries.length)add($('aside'),'p','Some studies could not load. Reload to try again.')
+const keys=Object.keys(studies)
+async function readCatalog(){
+ try{
+  const data=await load('catalog.json')
+  if(keys.every(id=>data[id]?.title&&data[id]?.sources?.length))return keys.map(id=>({id,...data[id]}))
+ }catch{}
+ const entries=await Promise.allSettled(keys.map(async id=>({id,...await load(id+'/study.json')})))
+ const valid=entries.filter(e=>e.status==='fulfilled').map(e=>e.value)
+ if(valid.length!==entries.length)add($('aside'),'p','Some studies could not load. Reload to try again.')
+ return valid
+}
+const [all,comparison]=await Promise.all([readCatalog(),load('framing/compare.json')])
+const searchIndex=new Map(all.map(s=>[s.id,(studies[s.id]+' '+JSON.stringify(s)).toLowerCase()]))
 const seek=$('#seek'),c=$('canvas'),ctx=c.getContext('2d')
-const {rows}=await load('framing/compare.json')
+const {rows}=comparison
 const data=rows.filter(r=>r[1]===1)
 function draw(){
  const w=c.clientWidth,h=c.clientHeight,f=+seek.value
@@ -62,7 +72,7 @@ function nav(){
  const list=selected?selected.ids.map(id=>byId.get(id)).filter(Boolean):all
  list.forEach(s=>{
  const i=all.indexOf(s)
- if(!(studies[s.id]+' '+JSON.stringify(s)).toLowerCase().includes($('#q').value.trim().toLowerCase()))return
+ if(!searchIndex.get(s.id).includes($('#q').value.trim().toLowerCase()))return
  const a=add(box,'a','');a.href='#'+s.id;add(a,'small',String(i+1).padStart(2,'0'));add(a,'span',s.title)
  if(s.id===active)a.setAttribute('aria-current','page')
  a.onclick=()=>{if(innerWidth<741||$('#study').getBoundingClientRect().top<0)setTimeout(()=>$('#study').scrollIntoView(),50)}
@@ -70,7 +80,7 @@ function nav(){
  $('#status').textContent=box.children.length+' of '+all.length+' studies'
  if(!box.children.length)add(box,'p','No match. Try “orbit” or “contact”.')
 }
-let active,task
+let active,task,stopClock
 function show(){
  task?.terminate()
  const s=all.find(s=>s.id===location.hash.slice(1))||all[0];active=s.id
@@ -98,6 +108,10 @@ function show(){
  $('#data').href=s.id+'/result.json';$('#code').href='https://github.com/mcbradd/KLK-Film-Lab/tree/main/'+s.id
  $('#demo').hidden=!['tubes','socket'].includes(s.id)
  $('#demo').href=s.id==='socket'?'./mechanism/':'./tubes/'
+ stopClock?.()
+ const probe=$('#device')
+ probe.hidden=s.id!=='timestamps'
+ if(!probe.hidden)import('./timestamps/device.js').then(({mount})=>{if(active==='timestamps')stopClock=mount(probe)})
  const joint=$('#joint')
  joint.hidden=s.id!=='sleeve'
  joint.replaceChildren()

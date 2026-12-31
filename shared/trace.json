@@ -1,0 +1,94 @@
+{
+  "edit": {
+    "sourceSha256": "7dbff29e62b56fee556ac509433f756eccdecca2b1842e49e65c7c22021bd84f",
+    "trialSha256": "4a7b1ad6cb7fe1b72c96a07c3eb7d9d58ff70e7e3c9bab93886cc13293fe4461",
+    "version": "5.2.0 LTS",
+    "vertex": 3428,
+    "sharedInstances": 1,
+    "meshCount": 97,
+    "rigJoints": 128,
+    "reverted": true,
+    "poses": [
+      {
+        "look": "Start",
+        "frame": 15,
+        "tipMM": 0.24993076920509338,
+        "otherMM": 0.0
+      },
+      {
+        "look": "Mid",
+        "frame": 156,
+        "tipMM": 0.2500239610671997,
+        "otherMM": 0.0
+      },
+      {
+        "look": "Final",
+        "frame": 343,
+        "tipMM": 0.25005003809928894,
+        "otherMM": 0.0
+      }
+    ]
+  },
+  "casts": [
+    {
+      "look": "Start",
+      "sha256": "b2849b02719bb9d247ac78fdc2e7fc46a444ffa5e73108b53aca1ed6138dab92",
+      "sourceSha256": "de5d20dc7fe80269e4e17d54a8b6de6214b934c6346b841a27a4fe87d0a3d440",
+      "meshCount": 11,
+      "joints": 128,
+      "changedAttributes": [
+        "POSITION",
+        "NORMAL"
+      ],
+      "splitVertices": 1,
+      "exportedMM": 0.25010108947753906,
+      "motionUnchanged": true,
+      "headDigest": "7387d3b6e5bbb5c668a328dd876605389cf6bf3ae5232992ffa053c1b451c556",
+      "importHelpers": 1,
+      "reopened": true,
+      "poseChecks": 11,
+      "maxPoseMM": 0.0005967910401523113,
+      "maxJointMM": 0.0002568289637565613
+    },
+    {
+      "look": "Mid",
+      "sha256": "cab50e4cf392e4de04834343e61e7af40d0cc9921f4d75b3d45f530457c00724",
+      "sourceSha256": "26afb0d26d8877c1adf81ab05797469b619563fd6df7c0e4b170120579e45e7e",
+      "meshCount": 4,
+      "joints": 128,
+      "changedAttributes": [
+        "POSITION",
+        "NORMAL"
+      ],
+      "splitVertices": 1,
+      "exportedMM": 0.25010108947753906,
+      "motionUnchanged": true,
+      "headDigest": "7387d3b6e5bbb5c668a328dd876605389cf6bf3ae5232992ffa053c1b451c556",
+      "importHelpers": 1,
+      "reopened": true,
+      "poseChecks": 11,
+      "maxPoseMM": 0.0005967910401523113,
+      "maxJointMM": 0.0002568289637565613
+    },
+    {
+      "look": "Final",
+      "sha256": "cbdfad4eefe3a6c2cc87d2407a5c0f18428825d0c55ba472eab7184246d260fd",
+      "sourceSha256": "442c51f8236cc3100e4f977876a983b4a14dbb9ae76e5f7526c5fca08011963c",
+      "meshCount": 4,
+      "joints": 128,
+      "changedAttributes": [
+        "POSITION",
+        "NORMAL"
+      ],
+      "splitVertices": 1,
+      "exportedMM": 0.25010108947753906,
+      "motionUnchanged": true,
+      "headDigest": "7387d3b6e5bbb5c668a328dd876605389cf6bf3ae5232992ffa053c1b451c556",
+      "importHelpers": 1,
+      "reopened": true,
+      "poseChecks": 11,
+      "maxPoseMM": 0.0005967910401523113,
+      "maxJointMM": 0.0002568289637565613
+    }
+  ]
+}

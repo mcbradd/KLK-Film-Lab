@@ -1,0 +1,59 @@
+{
+  "build": "53543e8cf5484e31cb74a33ddc7596b513657af7cf9cf9ce14107d0e5b38794a",
+  "chrome": "159.0.8154.113",
+  "resolution": [
+    1920,
+    1080
+  ],
+  "trials": [
+    {
+      "confirmed": true,
+      "queueMS": 1.9,
+      "firstRAFms": 17.2,
+      "hudMS": 162.7,
+      "zeroMS": 16.91,
+      "firstMotionMS": 200.26,
+      "holdMS": 183.35,
+      "previewFrames": [
+        0,
+        3,
+        4,
+        5
+      ],
+      "skipped": [
+        1,
+        2
+      ],
+      "firstSubmitMS": 222.5,
+      "catchupFrame": 5.15,
+      "peakGapMS": 133.3,
+      "readyMS": 1984.1,
+      "endFrame": 360
+    },
+    {
+      "confirmed": true,
+      "queueMS": 0.3,
+      "firstRAFms": 1.8,
+      "hudMS": 17.9,
+      "zeroMS": 17.79,
+      "firstMotionMS": 184.44,
+      "holdMS": 166.65,
+      "previewFrames": [
+        0,
+        4,
+        5,
+        6
+      ],
+      "skipped": [
+        1,
+        2,
+        3
+      ],
+      "firstSubmitMS": 260.8,
+      "catchupFrame": 6.41,
+      "peakGapMS": 150,
+      "readyMS": 1786.1,
+      "endFrame": 360
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "sharedInstances": 1,
+  "vertex": 3428,
+  "reverted": true,
+  "maxOtherMM": 0,
+  "identicalHeadPositions": true,
+  "maxPoseMM": 0.0005967910401523113,
+  "maxJointMM": 0.0002568289637565613,
+  "looks": [
+    {
+      "name": "Start",
+      "frame": 15,
+      "tipMM": 0.24993076920509338,
+      "exportedMM": 0.25010108947753906,
+      "meshes": 11,
+      "joints": 128,
+      "changedPositions": 1,
+      "attributes": [
+        "POSITION",
+        "NORMAL"
+      ],
+      "unchangedMotion": true,
+      "reopened": true,
+      "poseChecks": 11
+    },
+    {
+      "name": "Mid",
+      "frame": 156,
+      "tipMM": 0.2500239610671997,
+      "exportedMM": 0.25010108947753906,
+      "meshes": 4,
+      "joints": 128,
+      "changedPositions": 1,
+      "attributes": [
+        "POSITION",
+        "NORMAL"
+      ],
+      "unchangedMotion": true,
+      "reopened": true,
+      "poseChecks": 11
+    },
+    {
+      "name": "Final",
+      "frame": 343,
+      "tipMM": 0.25005003809928894,
+      "exportedMM": 0.25010108947753906,
+      "meshes": 4,
+      "joints": 128,
+      "changedPositions": 1,
+      "attributes": [
+        "POSITION",
+        "NORMAL"
+      ],
+      "unchangedMotion": true,
+      "reopened": true,
+      "poseChecks": 11
+    }
+  ]
+}

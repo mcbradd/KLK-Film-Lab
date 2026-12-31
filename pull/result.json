@@ -1,0 +1,97 @@
+{
+  "samples": 449,
+  "faces": [
+    690,
+    1130,
+    147
+  ],
+  "expandedFaces": [
+    714,
+    1154
+  ],
+  "marker": {
+    "minimumMM": 0.8220381531840227,
+    "lastBelow1": 0.03125,
+    "countBelow1": 3
+  },
+  "surface": {
+    "minimumMM": 0.005678315996766947,
+    "lastBelow1": 2.265625,
+    "countBelow1": 146
+  },
+  "expanded": {
+    "minimumMM": 0.005678315996766947,
+    "lastBelow1": 2.265625,
+    "countBelow1": 146
+  },
+  "crossed": 0,
+  "expandedCrossed": 0,
+  "initial": {
+    "finger": [
+      "RightHandIndex3",
+      "RightHandIndex3",
+      "RightHandIndex3"
+    ],
+    "opposite": [
+      "LeftHand",
+      "LeftForeArm",
+      "LeftHand"
+    ],
+    "proxyOffsetMM": 23.983237673406478,
+    "wristOffsetMM": 77.16462374850371,
+    "markerWristMM": 99.82468396169725,
+    "thumbMM": 0.185397508791243
+  },
+  "samplesAt": [
+    {
+      "frame": 0,
+      "markerMM": 0.8220381531840227,
+      "surfaceMM": 0.005678315996766947,
+      "expandedMM": 0.005678315996766947
+    },
+    {
+      "frame": 1,
+      "markerMM": 5.415583460087529,
+      "surfaceMM": 0.007755027468494537,
+      "expandedMM": 0.007755027468494537
+    },
+    {
+      "frame": 2,
+      "markerMM": 14.729462143599463,
+      "surfaceMM": 0.45517819819297206,
+      "expandedMM": 0.45517819819297206
+    },
+    {
+      "frame": 3,
+      "markerMM": 28.685375785163956,
+      "surfaceMM": 7.021782944823343,
+      "expandedMM": 7.021782944823343
+    },
+    {
+      "frame": 4,
+      "markerMM": 49.67935193491499,
+      "surfaceMM": 25.228920773821887,
+      "expandedMM": 23.962611548703045
+    },
+    {
+      "frame": 5,
+      "markerMM": 88.55415981184407,
+      "surfaceMM": 52.35910063141935,
+      "expandedMM": 36.63180195834144
+    },
+    {
+      "frame": 6,
+      "markerMM": 145.90328939109722,
+      "surfaceMM": 101.15874683265517,
+      "expandedMM": 101.15874683265517
+    },
+    {
+      "frame": 7,
+      "markerMM": 458.7710332771921,
+      "surfaceMM": 256.7797324753353,
+      "expandedMM": 256.7797324753353
+    }
+  ],
+  "namedTriggers": 0,
+  "effectSocket": "LeftHand"
+}

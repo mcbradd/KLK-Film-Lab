@@ -1,0 +1,16 @@
+{
+  "slug": "sole",
+  "title": "Sole height and shadow anchors",
+  "question": "Do the planted shoes meet the nominal ground, and where would an ankle-centered shadow fall?",
+  "method": "Instantiate the revision 09 film, stage, blade and lighting modules with the viewer assets. Replace texture decoding with placeholders and inspect the actual stage objects and shader bodies. Sample 1441 poses at quarter-frame intervals from 0 through 360. Verify the actor mixer uses frame plus one at 24 fps. Select visible body vertices with more than half of their combined weight on the corresponding foot or toe bones. Compare the lowest vertex to the nominal Y=0 plane. Identify support poses by zero authored lift. Measure the ankle-to-sole displacement and the radius needed to cover all selected vertices within 5 mm of the lowest point. Project the lowest point and its plane projection through a low oblique 35 degree camera at 1920 by 1080.",
+  "finding": "The 18 stage objects included 11 shader meshes and no shadow receivers. Both ankle uniforms followed their bone pivots exactly but none of the shader bodies read them. There was no floor shadow radius or detached floor shadow to measure. No support sample floated more than 10 mm above the nominal plane. The left sole fell more than 10 mm below it at 322 of 1154 support poses and the right at 227 of 955. Most of these came from the Start costume. The largest ankle-centered radii needed to cover the low vertices were 138.34 mm on the left and 149.52 mm on the right. The largest low-view projected differences were 22.73 and 18.76 pixels respectively.",
+  "limitation": "Y=0 is an analytical reference plane. A negative height does not prove clipping against a visible surface. The 10 mm threshold is a diagnostic choice. The low oblique camera is a separate geometric probe. The test does not render the film, estimate shadow opacity or measure the effects of antialiasing. The two foot selections use skin weights and may include footwear beyond the sole.",
+  "next": "Compare a sole-centered contact patch against an ankle-centered patch on the Start costume. Inspect the frame 277 support height mismatch before adding any visible ground plane.",
+  "sources": [
+    {
+      "title": "Footfall timing",
+      "url": "./ground/result.json",
+      "note": "The earlier contact study used stance coordinates. This test evaluates skinned shoe geometry."
+    }
+  ]
+}

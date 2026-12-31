@@ -1,0 +1,16 @@
+{
+  "title": "The opening glove pull and release",
+  "question": "How closely does the anatomical right hand approach the left cuff, and when does the grip separate?",
+  "method": "Set R06_ZIP, R09_GLB and FILM_JS to the source archive, r09 Lead.glb and matching viewer film.js. Run python measure.py with NumPy and SciPy. Verify that the Start mesh retains identical positions, triangle indices, skin weights and named influences from r06. Track thumb vertex 2864 and its original barycentric marker on triangle 5249, 2213, 2210. Evaluate the r09 skin at 449 times from frames 0 to 7 in 1/64-frame increments. Compare 690 right-hand and 1,130 left-hand or forearm triangles by closest vertex-to-face and edge-to-edge distance and segment crossings. Repeat with mixed boundary faces included.",
+  "finding": "The right index tip came within 0.00568 mm of a mixed wrist triangle at frame zero. The original thumb marker gap was 0.822 mm. At frame 2 the marker gap reached 14.73 mm while the nearest surfaces were still 0.455 mm apart. Their last sampled gap below 1 mm occurred at 2.265625. At frame 3 the closest surfaces were 7.02 mm apart. Neither mask found a crossing. The closest left surface point at frame zero was 23.98 mm from the historical marker. The ignition effect attaches to LeftHand. No separate trigger node was identified.",
+  "limitation": "The masks use dominant skin weights to approximate glove surfaces. They do not identify a physical switch, applied force or a defined cuff boundary. Including mixed faces changed frame 5 separation from 52.36 to 36.63 mm. The test checks discrete poses and cannot rule out crossings between samples. It excludes self-contact within either hand.",
+  "next": "Use the surface gap for release timing and identify a dedicated switch marker if the choreography requires a precise activation point.",
+  "sources": [
+    {"title":"Input checks","url":"./pull/inputs.py","note":"Confirms r06 and r09 topology, named influences and the original tracked point."},
+    {"title":"Pose evaluation","url":"./pull/pose.py","note":"Interpolates the original r09 glTF tracks and applies skinning at the film clock."},
+    {"title":"Triangle distance","url":"./pull/geometry.py","note":"Checks both directions of edge intersection and searches candidate surfaces within a conservative distance bound."},
+    {"title":"Measurement script","url":"./pull/measure.py","note":"Checks the cuff effect attachment and measures the fixed marker and both surface selections."},
+    {"title":"Evidence","url":"./pull/trace.json","note":"Contains the sampled clearances, face identifiers and skin classifications."},
+    {"title":"Results worker","url":"./pull/test.mjs","note":"Recalculates the minima, sampled crossing counts and release interval."}
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "actorSHA": "662b8fde07732f973ac4c61738236b0b315d3538bb939140f19531ae0f58b0d7",
+  "wingSHA": "a87c44bf13669a20513d525e5a77050a57a1d3110448f83a494c9f60fd5f89b8",
+  "sourceSHA": "1f77344cdb3205e4ee753cfb0f4432d9b614e74c7ce143d7d679cf5274773955",
+  "three": "188",
+  "stageSHA": "2001eb17c4445ea31eeb3358f054d7d0be2f38d75416891411c2ca49eef9ef50",
+  "motionSHA": "c8428c12378ae2fa72aedecdbddb4c34b46f337c494b4a4e2701086eae770011",
+  "maxAnkleError": 0,
+  "radiiMM": [
+    85,
+    45
+  ],
+  "lights": [
+    [
+      0.4263071227707827,
+      0.6543318628574805,
+      0.6245895054548677
+    ],
+    [
+      -0.4318894504492167,
+      0.4318894504492167,
+      -0.791797325823564
+    ],
+    [
+      0.9636203773987116,
+      0.1505656839685487,
+      -0.2208296698205381
+    ]
+  ],
+  "poses": 1441,
+  "supportSamples": 2109,
+  "activeSamples": 2354,
+  "fadingSamples": 207,
+  "hiddenSamples": 528,
+  "variants": [
+    {
+      "name": "ankle",
+      "meanSpeedMps": 0,
+      "peakSpeedMps": 0,
+      "lights": [
+        {
+          "missesBeyond10MM": 1160,
+          "maxDistanceMM": 72.9937,
+          "meanPatchCoverage": 0.41916,
+          "maxProjectedGapMM": 70.9378,
+          "minProjectedHeightMM": 8.0783
+        },
+        {
+          "missesBeyond10MM": 1249,
+          "maxDistanceMM": 74.2332,
+          "meanPatchCoverage": 0.39468,
+          "maxProjectedGapMM": 74.2291,
+          "minProjectedHeightMM": 8.0783
+        },
+        {
+          "missesBeyond10MM": 988,
+          "maxDistanceMM": 85.3754,
+          "meanPatchCoverage": 0.39682,
+          "maxProjectedGapMM": 81.7949,
+          "minProjectedHeightMM": 8.0783
+        }
+      ]
+    },
+    {
+      "name": "sole",
+      "meanSpeedMps": 0.05576,
+      "peakSpeedMps": 2.8096,
+      "lights": [
+        {
+          "missesBeyond10MM": 0,
+          "maxDistanceMM": 2.8611,
+          "meanPatchCoverage": 0.9551,
+          "maxProjectedGapMM": 2.4488,
+          "minProjectedHeightMM": 8.0783
+        },
+        {
+          "missesBeyond10MM": 0,
+          "maxDistanceMM": 2.757,
+          "meanPatchCoverage": 0.95056,
+          "maxProjectedGapMM": 2.7568,
+          "minProjectedHeightMM": 8.0783
+        },
+        {
+          "missesBeyond10MM": 4,
+          "maxDistanceMM": 14.6471,
+          "meanPatchCoverage": 0.93746,
+          "maxProjectedGapMM": 11.8068,
+          "minProjectedHeightMM": 8.0783
+        }
+      ]
+    },
+    {
+      "name": "smoothed",
+      "meanSpeedMps": 0.02441,
+      "peakSpeedMps": 1.18201,
+      "lights": [
+        {
+          "missesBeyond10MM": 2,
+          "maxDistanceMM": 17.8403,
+          "meanPatchCoverage": 0.90642,
+          "maxProjectedGapMM": 16.8804,
+          "minProjectedHeightMM": 8.0783
+        },
+        {
+          "missesBeyond10MM": 1,
+          "maxDistanceMM": 16.3772,
+          "meanPatchCoverage": 0.89037,
+          "maxProjectedGapMM": 13.7819,
+          "minProjectedHeightMM": 8.0783
+        },
+        {
+          "missesBeyond10MM": 376,
+          "maxDistanceMM": 30.0766,
+          "meanPatchCoverage": 0.75695,
+          "maxProjectedGapMM": 28.3025,
+          "minProjectedHeightMM": 8.0783
+        }
+      ]
+    },
+    {
+      "name": "bounded",
+      "meanSpeedMps": 0.0521,
+      "peakSpeedMps": 2.70401,
+      "lights": [
+        {
+          "missesBeyond10MM": 0,
+          "maxDistanceMM": 6.1745,
+          "meanPatchCoverage": 0.9567,
+          "maxProjectedGapMM": 4.6607,
+          "minProjectedHeightMM": 8.0783
+        },
+        {
+          "missesBeyond10MM": 0,
+          "maxDistanceMM": 5.1625,
+          "meanPatchCoverage": 0.95192,
+          "maxProjectedGapMM": 4.7483,
+          "minProjectedHeightMM": 8.0783
+        },
+        {
+          "missesBeyond10MM": 1,
+          "maxDistanceMM": 10.4307,
+          "meanPatchCoverage": 0.9562,
+          "maxProjectedGapMM": 7.6668,
+          "minProjectedHeightMM": 8.0783
+        }
+      ]
+    },
+    {
+      "name": "constrained",
+      "meanSpeedMps": 0.02642,
+      "peakSpeedMps": 2.19214,
+      "lights": [
+        {
+          "missesBeyond10MM": 0,
+          "maxDistanceMM": 2,
+          "meanPatchCoverage": 0.93183,
+          "maxProjectedGapMM": 1.021,
+          "minProjectedHeightMM": 8.0783
+        },
+        {
+          "missesBeyond10MM": 0,
+          "maxDistanceMM": 2,
+          "meanPatchCoverage": 0.93837,
+          "maxProjectedGapMM": 1.199,
+          "minProjectedHeightMM": 8.0783
+        },
+        {
+          "missesBeyond10MM": 0,
+          "maxDistanceMM": 2,
+          "meanPatchCoverage": 0.91918,
+          "maxProjectedGapMM": 1.2393,
+          "minProjectedHeightMM": 8.0783
+        }
+      ]
+    }
+  ]
+}

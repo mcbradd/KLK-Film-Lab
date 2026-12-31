@@ -1,0 +1,30 @@
+{
+  "title": "Estimating the audio output clock",
+  "question": "Can a visual clock follow browser output timestamps without moving backward?",
+  "method": "Create a silent Web Audio graph in four fresh Chrome pages. Alternate interactive and playback latency hints. Poll 100 times at approximately 8 ms, suspend for 250 ms and sample 100 more times after resume. Estimate output position by adding timestamp age to its context time. Compare with AudioContext.currentTime at the same poll. Ignore zero timestamps and omit the first 20 valid readings of each phase when summarizing the offset.",
+  "finding": "Median offsets ranged from 47.8 to 56.8 ms with the interactive hint and 61.7 to 63.5 ms with the playback hint. The playback timestamp repeated 55 times per phase. The extrapolated estimate stepped backward at least once in all eight phases, including each resume.",
+  "limitation": "The graph contains only silence. Chrome ran headless with audio muted. Estimates describe the browser timing model on this machine. They do not establish acoustic latency, display timing, film sync or a universal offset. Backward steps are counted over the whole phase, including startup.",
+  "next": "At each resume reject timestamps from the previous transport segment. Compare a monotonic clock with a limited correction rate at each film speed before testing real output.",
+  "sources": [
+    {
+      "title": "Web Audio output timestamps",
+      "url": "https://www.w3.org/TR/webaudio-1.0/#dom-audiocontext-getoutputtimestamp",
+      "note": "The specification defines paired context and performance times and a zero state before processing."
+    },
+    {
+      "title": "Output latency discussion",
+      "url": "https://github.com/WebAudio/web-audio-api/issues/2461",
+      "note": "The discussion distinguishes render time from the output sample position."
+    },
+    {
+      "title": "Silent sampling harness",
+      "url": "./timestamps/capture.py",
+      "note": "Uses Playwright with no microphone or audio file."
+    },
+    {
+      "title": "Raw clock readings",
+      "url": "./timestamps/trace.json",
+      "note": "Each row contains poll time, context clock, output sample time and corresponding performance timestamp in milliseconds."
+    }
+  ]
+}

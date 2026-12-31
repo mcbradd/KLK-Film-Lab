@@ -1,0 +1,21 @@
+{
+  "slug": "size",
+  "title": "How much of the right sleeve housing is visible?",
+  "question": "Do the extra housing surfaces change the authored framing or only the close orbit?",
+  "method": "Use revision 09 film sampling at all 143 integer wing frames, the peak turn at 270.375, the strand contact at 272.3125 and the last half-frame at 297.5. Project into a 1920 by 1080 viewport. Compare the authored view with a rear 180 degree orbit at the maximum interactive zoom of five and a fivefold orbit aimed toward the housing midpoint using the viewer pitch limits. Cast 16 rays per pixel over the projected housings and balls. Count visible housing coverage after the actor, wings, mount, seat, pin and sleeve occlude them. Compare the same rays without housings to estimate additional coverage beyond the plain pin and tube.",
+  "finding": "The housings were visible at 30 of 146 authored poses. Their mean visible footprint was 0.678 square pixels and their peak was 7.313 at frame 282. The additional visible coverage beyond the plain sleeve averaged 0.592 square pixels. The rear orbit showed the housings at 73 poses with a mean of 88.80 square pixels and a peak of 533.75. The aimed orbit showed them at 103 poses with a mean of 370.74 and a peak of 2541.38. Most of the close coverage came from the rail socket.",
+  "limitation": "The comparison estimates geometric coverage at one resolution. The aimed orbit uses a legal camera position at each sample and does not model a continuous camera move. The test excludes stage effects, blade placement, shading and antialiasing. Pixel coverage alone does not establish visible detail or image quality.",
+  "next": "Use the plain sleeve for the fixed shot and inspect the detailed housing on the close orbit before selecting a single representation for interactive playback.",
+  "sources": [
+    {
+      "title": "Socket housing geometry",
+      "url": "./housing/result.json",
+      "note": "The narrow enamel socket and wider rail socket define the two measured footprints."
+    },
+    {
+      "title": "Plain sleeve",
+      "url": "./sleeve/result.json",
+      "note": "The pin and tube supply the simpler comparison at the same endpoints."
+    }
+  ]
+}
