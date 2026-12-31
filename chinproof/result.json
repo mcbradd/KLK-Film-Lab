@@ -1,0 +1,428 @@
+{
+  "build": "f7171861c2cd382efa37da8be3513a6710e31de10ebeb085e790fb73f6964877",
+  "actor": "aeedbb391787f002ce478951c2acfb9e0a86dd13cbcfb524e299305dbb6b1026",
+  "chrome": "159.0.8154.113",
+  "resolution": [
+    1920,
+    1080
+  ],
+  "repeatMax": 1,
+  "frames": [
+    {
+      "frame": 49,
+      "view": "directed",
+      "changed": 4387,
+      "gt10": 1368,
+      "below800": 0,
+      "peak": 180,
+      "bbox": [
+        752,
+        453,
+        870,
+        500
+      ],
+      "chin": [
+        755.2,
+        473.7
+      ],
+      "repeat": null
+    },
+    {
+      "frame": 49,
+      "view": "left",
+      "changed": 19108,
+      "gt10": 8362,
+      "below800": 0,
+      "peak": 173,
+      "bbox": [
+        894,
+        500,
+        1110,
+        582
+      ],
+      "chin": [
+        1108.5,
+        542.4
+      ],
+      "repeat": null
+    },
+    {
+      "frame": 49,
+      "view": "right",
+      "changed": 17143,
+      "gt10": 6894,
+      "below800": 0,
+      "peak": 172,
+      "bbox": [
+        807,
+        501,
+        1004,
+        606
+      ],
+      "chin": [
+        811.5,
+        542.4
+      ],
+      "repeat": null
+    },
+    {
+      "frame": 49,
+      "view": "low",
+      "changed": 25480,
+      "gt10": 13340,
+      "below800": 0,
+      "peak": 168,
+      "bbox": [
+        804,
+        465,
+        1068,
+        575
+      ],
+      "chin": [
+        960,
+        480.9
+      ],
+      "repeat": null
+    },
+    {
+      "frame": 145,
+      "view": "directed",
+      "changed": 1243,
+      "gt10": 498,
+      "below800": 0,
+      "peak": 64,
+      "bbox": [
+        903,
+        342,
+        986,
+        407
+      ],
+      "chin": [
+        945,
+        359.2
+      ],
+      "repeat": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "frame": 145,
+      "view": "left",
+      "changed": 13315,
+      "gt10": 5317,
+      "below800": 0,
+      "peak": 202,
+      "bbox": [
+        913,
+        510,
+        1112,
+        704
+      ],
+      "chin": [
+        1108.5,
+        542.4
+      ],
+      "repeat": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "frame": 145,
+      "view": "right",
+      "changed": 13580,
+      "gt10": 5596,
+      "below800": 0,
+      "peak": 199,
+      "bbox": [
+        807,
+        506,
+        1007,
+        689
+      ],
+      "chin": [
+        811.5,
+        542.4
+      ],
+      "repeat": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "frame": 145,
+      "view": "low",
+      "changed": 19783,
+      "gt10": 8104,
+      "below800": 0,
+      "peak": 170,
+      "bbox": [
+        843,
+        477,
+        1074,
+        687
+      ],
+      "chin": [
+        960,
+        480.9
+      ],
+      "repeat": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "frame": 268,
+      "view": "directed",
+      "changed": 2752,
+      "gt10": 1778,
+      "below800": 0,
+      "peak": 190,
+      "bbox": [
+        1163,
+        483,
+        1231,
+        548
+      ],
+      "chin": [
+        1211.6,
+        501.3
+      ],
+      "repeat": null
+    },
+    {
+      "frame": 268,
+      "view": "left",
+      "changed": 1088,
+      "gt10": 1067,
+      "below800": 0,
+      "peak": 145,
+      "bbox": [
+        952,
+        592,
+        1016,
+        623
+      ],
+      "chin": [
+        1108.5,
+        542.4
+      ],
+      "repeat": null
+    },
+    {
+      "frame": 268,
+      "view": "right",
+      "changed": 37122,
+      "gt10": 16739,
+      "below800": 2872,
+      "peak": 207,
+      "bbox": [
+        808,
+        506,
+        1309,
+        1007
+      ],
+      "chin": [
+        811.5,
+        542.4
+      ],
+      "repeat": null
+    },
+    {
+      "frame": 268,
+      "view": "low",
+      "changed": 34527,
+      "gt10": 20996,
+      "below800": 56,
+      "peak": 185,
+      "bbox": [
+        845,
+        468,
+        1090,
+        918
+      ],
+      "chin": [
+        960,
+        480.9
+      ],
+      "repeat": null
+    },
+    {
+      "frame": 285,
+      "view": "directed",
+      "changed": 1673,
+      "gt10": 949,
+      "below800": 0,
+      "peak": 176,
+      "bbox": [
+        1214,
+        469,
+        1275,
+        495
+      ],
+      "chin": [
+        1269.7,
+        483.2
+      ],
+      "repeat": null
+    },
+    {
+      "frame": 285,
+      "view": "left",
+      "changed": 31259,
+      "gt10": 16185,
+      "below800": 0,
+      "peak": 228,
+      "bbox": [
+        902,
+        514,
+        1108,
+        693
+      ],
+      "chin": [
+        1108.5,
+        542.4
+      ],
+      "repeat": null
+    },
+    {
+      "frame": 285,
+      "view": "right",
+      "changed": 29502,
+      "gt10": 17094,
+      "below800": 0,
+      "peak": 203,
+      "bbox": [
+        809,
+        510,
+        1006,
+        692
+      ],
+      "chin": [
+        811.5,
+        542.4
+      ],
+      "repeat": null
+    },
+    {
+      "frame": 285,
+      "view": "low",
+      "changed": 37171,
+      "gt10": 22395,
+      "below800": 0,
+      "peak": 193,
+      "bbox": [
+        816,
+        478,
+        1084,
+        676
+      ],
+      "chin": [
+        960,
+        480.9
+      ],
+      "repeat": null
+    },
+    {
+      "frame": 289,
+      "view": "directed",
+      "changed": 1407,
+      "gt10": 691,
+      "below800": 0,
+      "peak": 184,
+      "bbox": [
+        1250,
+        446,
+        1302,
+        468
+      ],
+      "chin": [
+        1299.3,
+        458.9
+      ],
+      "repeat": null
+    },
+    {
+      "frame": 289,
+      "view": "left",
+      "changed": 30045,
+      "gt10": 14751,
+      "below800": 0,
+      "peak": 234,
+      "bbox": [
+        903,
+        520,
+        1109,
+        689
+      ],
+      "chin": [
+        1108.5,
+        542.4
+      ],
+      "repeat": null
+    },
+    {
+      "frame": 289,
+      "view": "right",
+      "changed": 28907,
+      "gt10": 16754,
+      "below800": 0,
+      "peak": 201,
+      "bbox": [
+        809,
+        509,
+        1006,
+        689
+      ],
+      "chin": [
+        811.5,
+        542.4
+      ],
+      "repeat": null
+    },
+    {
+      "frame": 289,
+      "view": "low",
+      "changed": 35690,
+      "gt10": 21222,
+      "below800": 0,
+      "peak": 194,
+      "bbox": [
+        816,
+        482,
+        1083,
+        672
+      ],
+      "chin": [
+        960,
+        480.9
+      ],
+      "repeat": null
+    }
+  ]
+}

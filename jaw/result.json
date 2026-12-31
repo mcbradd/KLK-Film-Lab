@@ -1,0 +1,39 @@
+{
+  "poses": 1441,
+  "patchCount": 4,
+  "bindErrorMM": 0.00002128325760092662,
+  "mid": {
+    "jawPct": 0.006854583000625247,
+    "neckPct": 0.00820319439347994,
+    "originalStrainPct": 41.73283657351977,
+    "controlStrainPct": 0.7093210015424178
+  },
+  "jawChinMM": {
+    "frame": 289,
+    "value": 2.4724899721116183
+  },
+  "jawPatchMM": {
+    "frame": 289,
+    "value": 2.8040138346151378
+  },
+  "smirkPatchMM": {
+    "frame": 0,
+    "value": 0
+  },
+  "neckChinMM": {
+    "frame": 49,
+    "value": 2.7397158801719033
+  },
+  "neckPatchMM": {
+    "frame": 49,
+    "value": 18.28997609822375
+  },
+  "originalStrainPct": {
+    "frame": 285,
+    "value": 180.94819241351564
+  },
+  "controlStrainPct": {
+    "frame": 289,
+    "value": 14.310828470419178
+  }
+}

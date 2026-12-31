@@ -1,0 +1,13 @@
+{
+  "slug":"travel",
+  "title":"What the camera push contributes to the turn",
+  "question":"How much of the apparent enlargement comes from the camera in revision 09, and how closely does its star motion match the reference?",
+  "method":"Evaluate the original film module at frames 36, 42 and 54. Project each of the three actor poses through each of the three cameras. Measure horizontal and vertical spans of the shared head meshes and Start body vertices with a left-hand bone influence above 0.5. Compare the dominant star's geometric projection with its green-channel weighted center in the exported video. Measure the corresponding bright patch in the supplied reference. Vary the sampling half-width from 8 to 24 pixels and the green threshold from 150 to 175. Back-project the reference location at frame 36 and test static points at six depths using the revision 09 cameras.",
+  "finding":"Head width rises from 178.04 to 338.75 pixels. With the first camera held it reaches 182.71 pixels. With the pose held it reaches 321.46 pixels. The left-hand span rises from 81.01 to 322.51 pixels, with fixed-camera and fixed-pose endpoints of 120.63 and 135.32 pixels. The dominant star moves 21.99 pixels in projection and 21.83 in the export. The reference patch shifts 1.04 to 5.62 pixels across the ten centroid tests. Along the frame 36 reference ray, moving the star from 36 to 72 m behind the origin cuts predicted drift from 21.50 to 10.95 pixels. Matching the earlier 2.24 pixel track limit would require about 358 m of depth under the current camera path.",
+  "limitation":"The reference does not supply a calibrated camera or a known stationary depth. An animated or separately composited background can produce similar screen motion. The centroid depends on brightness and occlusion. The projected actor bounds include hidden and offscreen vertices and are not silhouette measurements. The camera and pose effects interact. Depth tests describe a hypothetical static star on one ray. The 358 m solution exceeds the 80 m far plane.",
+  "next":"Test only the dominant star at 72 m, retaining its angular size and frame 36 direction. Check clipping during the widest orbit and verify identical head and glove projections before changing the camera.",
+  "sources":[
+    {"title":"Camera travel and the actor’s turn","url":"./turn/result.json","note":"The previous cycle-checked star tracks supply the 2.24 pixel comparison bound."},
+    {"title":"Reproduction guide","url":"./travel/README.md","note":"Numeric replay and private source comparison."}
+  ]
+}

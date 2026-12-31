@@ -2,6 +2,16 @@ const swapArea=d=>['Median reduction in held swap area · %',d.groups.filter(g=>
 const primeBars=(d,k='peakGapMS')=>[({peakGapMS:'Longest callback gap · ms',restoreMS:'Preparation through frame zero · ms',openingSamples:'Callbacks during contact',keyToFirstMS:'Play to first callback return · ms'})[k],d.trials.map(r=>[({'2':'F2','14':'F14',both:'Both',none:'None',off:'Hidden',peak:'Ring'})[r.prime]+' '+(r.profile+1),r[k]])]
 const ringLabels=['Wrist','By 6.2','By 8']
 export const plots={
+ chinproof:d=>['Directed pixels changing above ten levels',d.frames.filter(t=>t.view==='directed').map(r=>['Frame '+r.frame,r.gt10])],
+ chinshape:d=>['Peak strain across the extended patch · %',Object.entries(d.variants).map(([name,r])=>[name,r.peakPct])],
+ chinview:d=>['Directed pixels changing above ten levels',d.frames.filter(t=>t.view==='directed').map(r=>['Frame '+r.frame,r.gt10])],
+ chinfit:d=>['Worst edge across the full region · %',d.trials.map(r=>[r.name,r.peak.value])],
+ jaw:d=>['Local peak edge strain · %',[['Original',d.originalStrainPct.value],['Head control',d.controlStrainPct.value]]],
+ midface:d=>['Landmark error · % of eye spacing in Mid',d.landmarks.map((k,i)=>[k,d.rows[1].errorPct[i]])],
+ skyfix:d=>['Star drift from frame 36 to 54 · px',[['Original',d.baseline[2]],['Anchored',d.trial[2]]]],
+ stability:d=>['Frames with correlation ≥ 0.70',d.tracks.map((t,i)=>[['Upper right','Upper left','Brightest'][i],t.accepted])],
+ travel:d=>['Head width at frame 54 · px',[['Full motion',d.head.actual[2]],['Fixed camera',d.head.fixedCamera[2]],['Fixed pose',d.head.fixedPose[2]]]],
+ wavemotion:d=>['Most partial edge pixels changing above ten levels',[0,130,180,225].map(a=>[a+'°',Math.max(...d.views.filter(v=>v.yaw===a).map(v=>v.edgeGT10))])],
  waveguard:d=>['Changed actor pixels above ten RGB levels',d.views.filter(r=>r.mode!=='base').map(r=>[({directed:'Front',oblique:'45°',behind:'Rear'})[r.view]+(r.mode==='guard'?' masked':''),r.overActor])],
  wavefade:d=>['Rear samples above threshold at frame 310',[['Stage','stage'],['Box','box'],['Silhouette','preserve']].map(([k,v])=>[k,d.summary[v].rear[1][1]])],
  wavefilm:d=>['Changed pixels outside the actor',d.views.map(r=>[(r.view==='directed'?'Front':'Rear')+(r.mode==='single'?' × 1':' × 3'),r.outside])],
@@ -166,6 +176,85 @@ export const plots={
 export async function plot(id,host){
  host.replaceChildren()
  if(!plots[id])return
+ if(id==='chinshape'){
+  const rows=await (await fetch('chinshape/trace.json')).json()
+  if(host.dataset.study!==id)return
+  const panel=document.createElement('section')
+  panel.className='clearance worn'
+  panel.innerHTML=`<strong>Peak strain through the head turn</strong>
+   <svg viewBox="0 0 360 100" role="img" aria-label="Original and trial 30 peak strain over 360 frames"></svg>
+   <input type="range" aria-label="Jaw frame" min="0" max="1440" value="1140">
+   <aside><span>0</span><span>360</span></aside><output></output>
+   <div class="jumps"><input type="button" value="Frame 49"><input type="button" value="Frame 285"></div>
+   <p>Orange tracks the original and aqua tracks trial 30. Compare all four fits on the same set of edges. The bar scale follows the largest value at the selected frame.</p>`
+  host.append(panel)
+  const [seek,first,last]=panel.querySelectorAll('input')
+  const line=(name,color)=>'<polyline fill="none" stroke="'+color+'" stroke-width="1.5" points="'+rows.find(t=>t.name===name).poses.filter((_,i)=>i%4===0).map((r,i)=>i+','+(97-r.peakPct*.3)).join(' ')+'"/>'
+  const chart=line('original','#ffad73')+line('trial30','#70e8dc')
+  const labels={original:'Original',con25:'Local fit',trial30:'Trial 30',trial100:'Trial 100'}
+  function draw(){
+   const f=seek.value/4
+   panel.querySelector('svg').innerHTML=chart+'<path d="M'+f+' 0v99" stroke="#fff"/>'
+   panel.querySelector('output').textContent='Frame '+f
+   while(host.lastChild!==panel)host.lastChild.remove()
+   bars(host,'Peak absolute strain · %',rows.map(t=>[labels[t.name],t.poses[seek.value].peakPct]))
+  }
+  first.onclick=()=>{seek.value=196;draw()}
+  last.onclick=()=>{seek.value=1140;draw()}
+  seek.oninput=draw
+  draw()
+  return
+ }
+ if(id==='travel'||id==='chinfit'){
+  const panel=document.createElement('section')
+  panel.className='clearance'
+  function refresh(caption,values){
+   while(host.lastChild!==panel)host.lastChild.remove()
+   bars(host,caption,values)
+  }
+  if(id==='travel'){
+   const d=await (await fetch('travel/result.json')).json()
+   if(host.dataset.study!==id)return
+   panel.innerHTML=`<form class="timing"><label>Actor pose<select aria-label="Actor pose"></select></label><label>Camera<select aria-label="Camera pose"></select></label></form>
+   <output></output><p>Hold the camera at 36 and change the pose. Then hold the pose at 36 and advance the camera. Both bars use projected width at 1280 × 720.</p>`
+   const [actor,camera]=panel.querySelectorAll('select')
+   for(const field of [actor,camera])d.frames.forEach((f,i)=>field.add(new Option('Frame '+f,i)))
+   actor.value=camera.value='2'
+   host.append(panel)
+   function show(){
+    const value=k=>d[k].grid[actor.value][camera.value][0]
+    panel.querySelector('output').textContent='Head '+value('head').toFixed(1)+' px · Glove '+value('glove').toFixed(1)+' px'
+    refresh('Projected width · px',[['Head',value('head')],['Glove',value('glove')]])
+   }
+   panel.addEventListener('input',show)
+   show()
+  }else{
+   const {default:{samples}}=await import('./chinfit/samples.mjs')
+   if(host.dataset.study!==id)return
+   panel.innerHTML=`<form class="timing"><label>Weight trial<select aria-label="Weight trial"><option value="3">25 point limit</option><option value="2">12 point limit</option><option value="1">Open</option></select></label></form>
+    <svg viewBox="0 0 360 99" role="img" aria-label="Peak strain across 513 edges through the movie"></svg>
+    <input type="range" aria-label="Chin frame" min="0" max="1440" value="196">
+    <aside><span>0</span><span>360</span></aside><output></output>
+    <div class="jumps"><input type="button" value="Frame 49"><input type="button" value="Frame 285"></div>
+    <p>Orange shows the original. Aqua shows the trial. The plot follows the most stretched or compressed edge in the wider region. The four chin edges can tell a different story.</p>`
+   panel.classList.add('worn')
+   host.append(panel)
+   const [choice,seek,first,last]=panel.querySelectorAll('select,input')
+   const line=(data,color)=>'<polyline fill="none" stroke="'+color+'" stroke-width="1.5" points="'+data.filter((_,i)=>i%4===0).map((r,i)=>i+','+(97-r[0]*.3)).join(' ')+'"/>'
+   function show(){
+    const original=samples[0][0],trial=samples[choice.value][0]
+    const frame=seek.value/4,a=original[seek.value],b=trial[seek.value]
+    panel.querySelector('svg').innerHTML=line(original,'#ffad73')+line(trial,'#70e8dc')+'<path d="M'+frame+' 0v99" stroke="#fff"/>'
+    panel.querySelector('output').textContent='Frame '+frame+' · Peak movement '+b[2].toFixed(2)+' mm'
+    refresh('Worst absolute strain · %',[['Original',a[0]],['Trial',b[0]],['Chin before',a[1]],['Chin after',b[1]]])
+   }
+   first.onclick=()=>{seek.value=196;show()}
+   last.onclick=()=>{seek.value=1140;show()}
+   panel.addEventListener('input',show)
+   show()
+  }
+  return
+ }
  if(id==='surround'){
   const {rows}=await (await fetch('./surround/trace.json')).json()
   if(host.dataset.study!==id)return

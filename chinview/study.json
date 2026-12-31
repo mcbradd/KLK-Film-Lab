@@ -1,0 +1,14 @@
+{
+  "title": "Chin weight changes in the rendered portrait",
+  "question": "Does a local skin-weight fit change the lower face without unintended image changes?",
+  "method": "Replace only the actor in a private copy of the original viewer. Compare held frames 49, 145, 268, 285 and 289 at 1920 × 1080. Use the directed camera plus head-local portraits at yaw minus and plus 75 degrees with elevation minus ten, and a low frontal view at minus 25 degrees. The custom camera uses a 0.73 m distance, 27 degree field of view and camera zoom 1. The viewer setting of 2.5 is superseded by the custom camera position. Repeat all four views at frame 145. Count full-image RGB changes above ten levels and inspect paired crops around the chin.",
+  "finding": "The directed shots changed in 66, 115, 961, 198 and 180 pixels above threshold. The low view at 285 changed in 9295 pixels. The candidate altered the chin contour slightly but retained the long point and diagonal neck shading visible in the original. The right profile at 268 showed a secondary change near the hand, with 707 pixels above threshold below image row 800. Repeated frame 145 renders were identical.",
+  "limitation": "Only held views were sampled. Disabling shadow maps removed all 707 secondary pixels below row 800 in the frame 268 right profile. The held views do not establish continuity during motion.",
+  "next": "Inspect the pointed contour in the low view before choosing a stronger shape adjustment.",
+  "sources": [
+    {"title":"Private viewer harness","url":"./chinview/measure.py","note":"Pass the original viewer and candidate actor GLB paths. Requires Python Playwright and Chrome."},
+    {"title":"Image measurements","url":"./chinview/analyze.py","note":"Pass the private run directory. Requires Pillow and NumPy."},
+    {"title":"Shadow control","url":"./chinview/shadow.py","note":"Reproduce with the original viewer and candidate GLB, then pass the new run directory to shadow_metrics.py."},
+    {"title":"Comparison records","url":"./chinview/trace.json","note":"Pixel counts, maximum channel changes and projected chin coordinates."}
+  ]
+}

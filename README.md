@@ -97,6 +97,11 @@ Use a private scratch checkout for extraction. The tests below read the same rev
 | [Camera exposure](wearvis/), [static transfer](finalarm/) and [crossing length](deptharm/) | Separate visible edges from hidden surfaces. Compare the six-vertex weight edit with the original across 497 poses. |
 | [Offline rendering](offarm/) | Reproduce a one-frame surface and shadow position comparison, then check a pair of 720p OpenGL renders. Patches apply to a scratch copy. |
 | [Forced Final](guardarm/) | A guarded key narrows the interval before frame 298. A viewer check clears the weights at earlier poses, including after a backward seek. |
+| [Camera push](travel/), [star tracks](stability/) and [sky anchor](skyfix/) | Separate the actor pose and camera, check patch stability against the source, then compare projected star counts and browser captures. |
+| [Held-out face](midface/), [chin drivers](jaw/) and [weights](chinfit/) | Check Mid after fitting the endpoint cameras. Compare the local chin with the full surrounding edge set and reopen the weight trial. |
+| [Wider jaw fit](chinshape/) and [render check](chinproof/) | Reuse the original weight inputs and compare two wider trials. Inspect the extended trial at low elevation and from both sides. |
+| [Chin render](chinview/) | Use the constrained actor export in the viewer. Repeat the frame 268 comparison with shadows disabled. |
+| [Moving wave](wavemotion/) | Match the held edge masks to the stencil setting, then measure callback gaps with and without a stencil buffer. |
 | [Shockwave studio](pulse/) and [coverage](wave/) | Orbit a generated test beacon and compare equal-budget meshes. Run python tests/pulse.py with the site URL for controls and mobile tests. Add --ray on localhost to compare GPU depth against CPU ray intersections. |
 | [Silhouette](waveseat/), [rendered rings](wavefilm/) and [rear fade](wavefade/) | Compare projected actor depth, actual RGB changes and candidate opacity masks separately. The studio uses a different subject and keeps the rings illuminated. |
 | [Silhouette stencil](waveguard/) | Compare three captured views at the flash peak. The beacon demo isolates the stencil and keeps its own fixed colors. |

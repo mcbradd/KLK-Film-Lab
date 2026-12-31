@@ -1,0 +1,13 @@
+{
+  "slug":"stability",
+  "title":"Which stars stay fixed through the turn?",
+  "question":"Does the brightest star give a reliable estimate of background motion from frames 36 to 54?",
+  "method":"Use all 19 zero-based frames from the 24 fps reference. Match three green-channel patches against frame 36 and the preceding frame with 51-pixel templates and a 35-pixel search radius. Refine the correlation peak by fitting a parabola on each axis. Keep direct matches scoring at least 0.70. Compare displacements to a brightness centroid weighted by green intensity above 175 in a 25-pixel patch. Measure the change in angle and length of the line connecting the two upper stars when both pass.",
+  "finding":"The upper stars retained 19 and 18 matches, with a maximum displacement of 0.94 pixels. Their connecting line rotated by at most 0.0592 degrees and changed length by at most 0.112 percent. The dominant star retained only nine matches. Its bright center disappeared from frames 44 through 50. At frame 42 its centroid moved 6.18 pixels while the correlation peak moved 1.29 pixels. At 54 the two measures were 3.60 and 0.99 pixels.",
+  "limitation":"The two upper patches support a nearly fixed screen orientation in this interval. The clip cannot separate a distant sky from a composited background or establish physical camera motion. Subpixel estimates depend on compression, lighting, the aperture and the chosen patches. A missing centroid means no qualifying sample in the aperture.",
+  "next":"Use the two stable upper stars to test translation compensation, retaining camera rotation through the orbit.",
+  "sources":[
+    {"title":"Camera push and star drift","url":"./travel/result.json","note":"The previous centroid measurements motivated a continuous tracking check."},
+    {"title":"Reproduction guide","url":"./stability/README.md","note":"Numeric replay and private source measurement."}
+  ]
+}

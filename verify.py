@@ -119,6 +119,30 @@ with sync_playwright() as p:
    assert 'Original 5.130' in plot.locator('output').inner_text()
    plot.get_by_label('Lamp frame').press('Home')
    assert 'Frame 279' in plot.locator('output').inner_text()
+  if name in ('#travel','#chinfit'):
+   plot=page.locator('#plot')
+   if name=='#travel':
+    plot.get_by_label('Camera pose').select_option('0')
+    assert 'Head 182.7' in plot.locator('output').inner_text()
+    plot.get_by_label('Actor pose').select_option('0')
+    plot.get_by_label('Camera pose').select_option('2')
+    assert 'Head 321.5' in plot.locator('output').inner_text()
+   else:
+    assert '8.56 mm' in plot.locator('output').inner_text()
+    plot.get_by_role('button',name='Frame 285').click()
+    plot.get_by_label('Weight trial').select_option('1')
+    plot.get_by_label('Chin frame').press('ArrowRight')
+    assert '285.25' in plot.locator('output').inner_text()
+   page.set_viewport_size({'width':320,'height':740})
+   assert plot.evaluate('e=>e.scrollWidth<=e.clientWidth')
+   plot.screenshot(path='private-'+name[1:]+'.png')
+   page.set_viewport_size({'width':1440,'height':900})
+  if name=='#chinshape':
+   plot=page.locator('#plot')
+   plot.get_by_role('button',name='Frame 49').click()
+   assert '300.37' in plot.inner_text()
+   plot.get_by_label('Jaw frame').press('ArrowRight')
+   assert '49.25' in plot.locator('output').inner_text()
   if name=='#worn':
    plot=page.locator('#plot')
    values=plot.locator('div>span:last-child')

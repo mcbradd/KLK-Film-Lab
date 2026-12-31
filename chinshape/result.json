@@ -1,0 +1,58 @@
+{
+  "frames": 1441,
+  "checks": 7,
+  "variants": {
+    "original": {
+      "changed": 0,
+      "records": 0,
+      "peakPct": 300.3661012070942,
+      "p95Pct": 61.52075634544784,
+      "maxRisePct": 111.07453831832021,
+      "opposed": 1385,
+      "lowest": 8057,
+      "screenY": 676.9142891586566,
+      "neckWeight": 0.8109769225120544,
+      "shellMM": 11.53475195358705,
+      "crossings": 16
+    },
+    "con25": {
+      "changed": 25,
+      "records": 40,
+      "peakPct": 189.29156288877397,
+      "p95Pct": 62.96161531745979,
+      "maxRisePct": 0,
+      "opposed": 322,
+      "lowest": 8057,
+      "screenY": 676.9142891586566,
+      "neckWeight": 0.8109769225120544,
+      "shellMM": 11.53475195358705,
+      "crossings": 3
+    },
+    "trial30": {
+      "changed": 51,
+      "records": 80,
+      "peakPct": 87.66885333619494,
+      "p95Pct": 24.285623586783416,
+      "maxRisePct": 30.09436805897353,
+      "opposed": 0,
+      "lowest": 8057,
+      "screenY": 583.84945768334,
+      "neckWeight": 0.1914605092203422,
+      "shellMM": 11.53475195358705,
+      "crossings": 3
+    },
+    "trial100": {
+      "changed": 55,
+      "records": 84,
+      "peakPct": 87.66885333619494,
+      "p95Pct": 22.974682172946153,
+      "maxRisePct": 37.39073003357835,
+      "opposed": 0,
+      "lowest": 8057,
+      "screenY": 566.4452654799481,
+      "neckWeight": 0.07585888872105429,
+      "shellMM": 11.53475195358705,
+      "crossings": 3
+    }
+  }
+}

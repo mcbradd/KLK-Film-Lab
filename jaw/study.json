@@ -1,0 +1,31 @@
+{
+  "slug": "jaw",
+  "title": "What moves the chin during a head turn?",
+  "question": "Can the facial drivers explain the horizontal Mid discrepancy, and how much does the neck influence the chin?",
+  "method": "Set FILM_ROOT to the directory containing Senketsu-09.html, FILM_SOURCE to the directory containing film.js and THREE_VENDOR to the studies folder with Three.js r188. Run node measure.mjs in a private working directory. Select the same chin landmark as the Mid comparison and trace the four vertices within 10 mm along mesh edges. Sample every quarter frame from 0 through 360 in head space. Freeze jaw and smile translations individually and together. In a separate control temporarily substitute the Head skin transform for Neck when sampling the patch, then restore the original transform. Check the camera, head transform and gaze points. Measure horizontal changes with the same eye alignment and projection as the Mid test. Record the largest absolute percentage length change over patch edges.",
+  "finding": "At frame 145 the jaw contributed 0.00685 percentage points and the neck 0.00820 points to the horizontal error of 9.91% of eye spacing. Smile motion contributed zero. The largest jaw-driven chin displacement was 2.47 mm at frame 289. A neighboring vertex with 28.2% neck weight moved 18.29 mm at frame 49. Peak local edge strain fell from 180.95% at frame 285 to 14.31% at frame 289 in the control. Camera, gaze and head checks matched exactly.",
+  "limitation": "This is a four-vertex diagnostic. The control substitutes a transform temporarily and does not establish whether a weight transfer would preserve the rest of the jaw, neck seam or silhouette. The camera calibration remains approximate. Measurements do not establish visual impact.",
+  "next": "Test a bounded local weight redistribution against neighboring edge strain, seam continuity and the original head turn.",
+  "sources": [
+    {
+      "title": "Mid alignment",
+      "url": "./midface/result.json",
+      "note": "Original eye-normalized landmark error."
+    },
+    {
+      "title": "Driver isolation",
+      "url": "./jaw/measure.mjs",
+      "note": "Temporary in-memory controls and pose sampling."
+    },
+    {
+      "title": "Motion trace",
+      "url": "./jaw/trace.json",
+      "note": "Quarter-frame measurements."
+    },
+    {
+      "title": "Summary replay",
+      "url": "./jaw/test.mjs",
+      "note": "Peak and held-out comparisons."
+    }
+  ]
+}

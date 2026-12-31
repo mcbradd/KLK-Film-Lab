@@ -1,0 +1,13 @@
+{
+  "title": "The moving wave and the silhouette edge",
+  "question": "How does a stencil guard behave at grazing angles and during playback?",
+  "method": "Animate the three rings from frame 303 for 14.4 frames, using the flash position and a radius of 1.4 times the quantity 0.3 plus ten times the square root of age, divided by 10.3. Use full-body framing at yaw 0, 130, 180 and 225 degrees. Compare the original rings in a zero-bit stencil context with guarded rings in an eight-bit context. Render separate zero-wave controls in both contexts. At six held poses measure full coverage and partial coverage using the white silhouette mask. Its maximum encoded level was 226 and partial samples were 56, 113 and 169. Run two playback passes per condition from 302 to 318.",
+  "finding": "The guard left fully covered pixels unchanged in 23 of 24 held views. Eight pixels changed by at most four levels at frame 312 in the front view. Partially covered edge pixels retained changes above ten levels, peaking at 431 pixels at yaw 225 and frame 310. The maximum edge change was 69 levels at yaw 130 and frame 307. All 32 playback passes had 41 callbacks and a maximum gap of 17.1 ms.",
+  "limitation": "A partially covered pixel can contain both the actor and background, so a color change there does not prove a failed stencil test. Context changes alone produced individual pixel differences. GPU timer medians varied across runs, preventing a clean estimate of stencil overhead. The wave starts and ends between sampled poses.",
+  "next": "Inspect silhouette edges during an orbit and test a narrow transition outside the stencil if needed.",
+  "sources": [
+    {"title":"Animation harness","url":"./wavemotion/measure.py","note":"Run with the original private viewer path, Chrome and Python Playwright."},
+    {"title":"Image and timing measurements","url":"./wavemotion/extract.py","note":"Pass the private run directory. Requires Pillow and NumPy."},
+    {"title":"Held stencil test","url":"./waveguard/result.json","note":"Earlier three-view comparison at frame 310."}
+  ]
+}

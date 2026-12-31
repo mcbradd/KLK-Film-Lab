@@ -1,0 +1,14 @@
+{
+ "title":"How far should the chin correction spread?",
+ "question":"Can we reduce stretching across the lower face without transferring the worst distortion to a neighboring edge?",
+ "method":"Group coincident portrait vertices and follow the surface up to 55 mm from the chin. Check all 513 edges touching this region, including its boundary. Change only the split between two existing neck and head influences above 1,432 mm. Hold the jaw and smile controls fixed at their existing weights. Fit 41 poses and verify 1,441 quarter frames. Compare a 20 mm displacement allowance with two 12 mm trials limiting each edge’s increase in peak absolute strain to 12 or 25 percentage points on the fit poses. Reopen the 25-point GLB in Three.js and measure every pose again.",
+ "finding":"The original peak reached 300.37%. The 20 mm trial cut it to 106.47% but pushed two additional edges above 100%. The 25-point limit reduced the peak to 189.29% at frame 49 and the number of edges over 100% from 23 to 16. No additional edge crossed that line. Its largest displacement was 8.56 mm. The export changed 40 records at 25 locations, preserving duplicate weights. The reopened positions matched the predicted ones within 0.00009 mm. Validation retained zero errors and the same 17 warnings.",
+ "limitation":"The limits are experimental. The solver sampled this clip and used its peak poses. The quarter-frame replay is a denser check on the same motion. The fit poses constrain a subset of the full replay. Seven triangles still turned more than 90 degrees relative to their rest normals at some point. That test alone cannot distinguish folding from rotation. Large residual strain remains.",
+ "next":"Compare the lower silhouette and adjacent neck at frames 49, 268 and 285 in both profiles. Preserve the original master until close-ups and motion have been reviewed.",
+ "sources":[
+  {"title":"Replay procedure","url":"./chinfit/README.md","note":"Rebuild and reopen the private GLB from the exact viewer revision."},
+  {"title":"Weight solver","url":"./chinfit/solve.py","note":"A bounded fit followed by constrained optimization on individual edge peaks."},
+  {"title":"Quarter-frame checks","url":"./chinfit/samples.mjs","note":"Aggregate measures by pose and peak values by edge."},
+  {"title":"Chin isolation test","url":"./jaw/result.json","note":"The initial four-vertex comparison."}
+ ]
+}

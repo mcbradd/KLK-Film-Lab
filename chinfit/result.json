@@ -1,0 +1,96 @@
+{
+  "edges": 513,
+  "triangles": 350,
+  "locations": 25,
+  "records": 40,
+  "replayMM": [
+    0.00003973093157886783,
+    0.000086190618720127
+  ],
+  "trials": [
+    {
+      "name": "Original",
+      "peak": {
+        "value": 300.366101,
+        "frame": 49
+      },
+      "core": {
+        "value": 180.948192,
+        "frame": 285
+      },
+      "move": {
+        "value": 0,
+        "frame": 0
+      },
+      "p95": 92.175631,
+      "above": 23,
+      "newAbove": 0,
+      "worstIncrease": 0,
+      "minArea": 0.021759,
+      "normalEvents": 1385
+    },
+    {
+      "name": "Open",
+      "peak": {
+        "value": 106.46508,
+        "frame": 49
+      },
+      "core": {
+        "value": 86.131868,
+        "frame": 285
+      },
+      "move": {
+        "value": 16.02911,
+        "frame": 49
+      },
+      "p95": 73.490201,
+      "above": 4,
+      "newAbove": 2,
+      "worstIncrease": 91.580759,
+      "minArea": 0.075348,
+      "normalEvents": 74
+    },
+    {
+      "name": "Limit 12",
+      "peak": {
+        "value": 246.827659,
+        "frame": 49
+      },
+      "core": {
+        "value": 150.22284,
+        "frame": 285
+      },
+      "move": {
+        "value": 5.351818,
+        "frame": 49
+      },
+      "p95": 84.386029,
+      "above": 19,
+      "newAbove": 0,
+      "worstIncrease": 12.000065000000006,
+      "minArea": 0.074707,
+      "normalEvents": 735
+    },
+    {
+      "name": "Limit 25",
+      "peak": {
+        "value": 189.29168,
+        "frame": 49
+      },
+      "core": {
+        "value": 118.635964,
+        "frame": 285
+      },
+      "move": {
+        "value": 8.564497,
+        "frame": 49
+      },
+      "p95": 80.490786,
+      "above": 16,
+      "newAbove": 0,
+      "worstIncrease": 25.00013299999999,
+      "minArea": 0.108437,
+      "normalEvents": 322
+    }
+  ]
+}

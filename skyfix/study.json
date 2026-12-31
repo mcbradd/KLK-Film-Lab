@@ -1,0 +1,14 @@
+{
+  "slug":"skyfix",
+  "title":"Holding ten featured stars through the push",
+  "question":"Can the featured stars retain their framing during the turn while the rest of the field keeps its depth?",
+  "method":"Use the frame 36 camera position as the anchor. In the star vertex shader add the camera displacement from that anchor only for the ten featured instances. Retain view rotation and projection. Evaluate 361 directed cameras and 1,095 Fit orbit views at five poses, three elevations and five-degree yaw intervals. Capture baseline, trial and restored baseline in Chrome at 1280 by 720 for frames 36, 42 and 54 in the directed view and at rear yaw 180 degrees. Compare dominant-star brightness centers and count changes of at least ten levels in any RGB channel. Check the changes against the projected bounds of the ten stars in both versions.",
+  "finding":"The dominant star moved 22.20 pixels from 36 to 54 in the original and 0.104 pixels in the trial. Frame 36 had no changes above one level. Frames 42 and 54 had 47,135 and 45,006 pixels changing by at least ten levels. All lay inside the combined star footprints. The center crop contained five and zero such pixels. Rear captures changed by at most one level. Full-field compensation would have reduced the rear count from 417 to 114 at frame 36. Restricting it to the featured stars changed visible center counts by at most three across the camera grid.",
+  "limitation":"The featured stars now behave like a distant sky and lose translation parallax. This is an inferred depth choice. The projection test counts centers without occlusion. The image check covers six views and cannot establish playback cost or every orbit angle. The directed footprint check uses conservatively expanded projected quads. Brightness centroids vary with bloom and nearby highlights.",
+  "next":"Check the corrected stars through a continuous orbit and compare their motion with the two stable reference patches before changing the background further.",
+  "sources":[
+    {"title":"Source star stability","url":"./stability/result.json","note":"The two upper patches support nearly fixed screen orientation during the turn."},
+    {"title":"Three.js r188 background positioning","url":"https://github.com/mrdoob/three.js/blob/r188/src/renderers/webgl/WebGLBackground.js#L190-L194","note":"The background cube follows camera position while retaining orientation. The trial applies the principle only to selected stars."},
+    {"title":"Reproduction guide","url":"./skyfix/README.md","note":"Private capture procedure and numeric replay."}
+  ]
+}

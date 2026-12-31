@@ -1,0 +1,13 @@
+{
+  "title": "A wider chin correction in the browser",
+  "question": "Does the extended skin-weight fit remove the pointed chin without disturbing the throat?",
+  "method": "Replace only the actor in a private copy of the viewer. Compare frames 49, 145, 268, 285 and 289 at 1920 × 1080. Use the directed camera, head-local profiles at yaw minus and plus 75 degrees with elevation minus ten, and a low frontal view at minus 25 degrees. The portrait camera uses a 0.73 m target distance and 27 degree field of view. Repeat the four views at frame 145. Compare pixel changes above ten levels in any RGB channel and inspect matched lower-face crops.",
+  "finding": "The low-angle point is substantially shorter at frames 285 and 289. Both profiles retain a small angular ledge beneath the jaw and a hard shading transition at the throat. Frame 49 gains a slightly fuller chin. Directed shots changed in 1368, 498, 1778, 949 and 691 pixels above threshold. Repeat captures changed by at most one RGB level.",
+  "limitation": "This is a held-pose comparison. The lower-frame response at 268 may include shadow changes. The earlier candidate showed a shadow response at this angle, but this variant was not independently tested with shadows disabled.",
+  "next": "Check whether a smoother jaw-to-neck weight transition can soften the remaining ledge without moving the mouth.",
+  "sources": [
+    {"title":"Private viewer harness","url":"./chinproof/measure.py","note":"Pass the original viewer and extended actor GLB paths. Requires Python Playwright and Chrome."},
+    {"title":"Pixel comparison","url":"./chinproof/analyze.py","note":"Pass the private run directory. Requires Pillow and NumPy."},
+    {"title":"Earlier local fit","url":"./chinview/result.json","note":"Smaller weight correction and a shadow control at frame 268."}
+  ]
+}

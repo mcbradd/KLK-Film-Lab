@@ -1,0 +1,31 @@
+{
+  "slug": "midface",
+  "title": "A held-out Mid portrait check",
+  "question": "How closely does the shared head align with Mid after estimating camera orientation from Start and Final?",
+  "method": "Use a private working directory with Node, NumPy and SciPy. Set FILM_ROOT to the directory containing Senketsu-09.html, FILM_SOURCE to the directory containing film.js, THREE_VENDOR to the local studies directory containing Three.js r188 and CAST_DIRECTORY to the r09 standalone GLB directory. Run node extract.mjs and python -B measure.py. Compare the position, joint and weight accessors of all three shared meshes. Sample frames 0, 145 and 354 in head space. Use hand-marked eye centers, nose, lip and chin from the three supplied 1216 × 1616 stills, measured on a threefold enlargement of a 260 × 255 crop starting at pixel 500,260. The script includes these point annotations. Align the eye line and divide distances by eye spacing. Average the two weak-perspective orientations fitted from Start and Final nose and lip positions. Apply that orientation to Mid without fitting its nose, lip or chin. Repeat 250 times with independent uniform offsets of up to two original pixels on each marked coordinate.",
+  "finding": "All three exports matched on the tested shared mesh attributes. Mid nose, lip and chin errors were 4.2%, 7.0% and 10.0% of eye spacing. Start measured 0.6%, 3.1% and 7.6%. Final measured 3.2%, 5.1% and 12.1%. The largest Mid residual was horizontal at the chin. The central 90% perturbation ranges overlapped across the three looks for every landmark.",
+  "limitation": "The selected frames give one pose per look. The stills have unknown camera settings, and the eye centers move with gaze. The head landmarks use nearby vertices, including a lip tint proxy and an approximate chin point. Mid was held out of camera calibration only. The simulated ranges describe annotation sensitivity and cannot establish identity or visual approval.",
+  "next": "Track the same chin vertex and its neighbors through the three poses with the original facial weights, then repeat with the jaw and smile drivers frozen at bind while keeping the head transform and projection fixed. Compare the horizontal change with the Mid residual.",
+  "sources": [
+    {
+      "title": "extract.mjs",
+      "url": "./midface/extract.mjs",
+      "note": "Head-space pose sampling"
+    },
+    {
+      "title": "measure.py",
+      "url": "./midface/measure.py",
+      "note": "Landmarks, calibration and uncertainty"
+    },
+    {
+      "title": "trace.json",
+      "url": "./midface/trace.json",
+      "note": "Normalized points and errors"
+    },
+    {
+      "title": "test.mjs",
+      "url": "./midface/test.mjs",
+      "note": "Numeric replay"
+    }
+  ]
+}

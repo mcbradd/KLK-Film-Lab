@@ -1,0 +1,61 @@
+{
+  "slug": "chinshape",
+  "title": "The lower tip of the chin at frame 285",
+  "question": "Which vertex forms the long point in the low view, and can a wider neck-to-head transfer shorten it without opening the throat?",
+  "method": "Use a private working directory with the mesh.json, matrices.json and con25.npy outputs of the chinfit study. Run python -B solve.py and python -B clearance.py with NumPy and SciPy. For local exports set FILM_ROOT to the folder containing Senketsu-09.html and run python -B export.py trial30 and python -B export.py trial100. Weld matching positions for the solve and mirror changes across split vertices. Extend support to 88 mm along mesh edges. Taper the transfer by forward depth and lateral distance. Fit local edge strain and displacement on a subset of poses with two strengths of the target weight penalty. Test 1,441 quarter-frame poses. Project the front jaw region at frame 285 using the head-local camera at −25 degrees and the effective zoom recovered from the chin probe. Compare the 140 affected faces against nearby portrait triangles at seven poses, including the separate neckline shell.",
+  "finding": "Vertex 8057 formed the lowest point in the selected region. Its rest height was 1431.96 mm, just below the earlier solver cutoff. The original and con25 both placed it at pixel row 676.9. Trial 30 moved it to 583.8 and trial 100 to 566.4. Peak edge strain dropped from 189.3% with con25 to 87.7% with both trials. Opposed face samples fell from 322 to zero. Each trial retained the same three crossing samples as con25 and at least 11.53 mm of shell clearance. The largest individual edge regression against con25 was 30.1 and 37.4 percentage points respectively.",
+  "limitation": "The projection uses the measured probe rather than the requested zoom setting. The lowest vertex is a geometric proxy for the visible tip. Crossing tests omit other costume parts and between-sample motion. Opposed normals use the rest face direction in head space. The stronger trial zeroes an unused joint slot on export. These checks do not establish visual quality.",
+  "next": "Compare both trials in low and side views and inspect the two transition edges with increased strain before selecting a correction.",
+  "sources": [
+    {
+      "title": "Original chin fit",
+      "url": "./chinfit/extract.mjs",
+      "note": "Private pose extraction."
+    },
+    {
+      "title": "Earlier constrained solve",
+      "url": "./chinfit/solve.py",
+      "note": "Produces the con25 reference."
+    },
+    {
+      "title": "fit.py",
+      "url": "./chinshape/fit.py",
+      "note": "Welded neighborhood"
+    },
+    {
+      "title": "screen.py",
+      "url": "./chinshape/screen.py",
+      "note": "Low camera projection"
+    },
+    {
+      "title": "solve.py",
+      "url": "./chinshape/solve.py",
+      "note": "Extended transfers"
+    },
+    {
+      "title": "clearance.py",
+      "url": "./chinshape/clearance.py",
+      "note": "Strain and contact checks"
+    },
+    {
+      "title": "geometry.py",
+      "url": "./chinshape/geometry.py",
+      "note": "Triangle tests"
+    },
+    {
+      "title": "export.py",
+      "url": "./chinshape/export.py",
+      "note": "Private GLB writer"
+    },
+    {
+      "title": "trace.json",
+      "url": "./chinshape/trace.json",
+      "note": "Numeric measurements"
+    },
+    {
+      "title": "test.mjs",
+      "url": "./chinshape/test.mjs",
+      "note": "Summary replay"
+    }
+  ]
+}
