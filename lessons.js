@@ -15,7 +15,7 @@ export const lessons = [
     why:['The white line turns inside the ring. The flat ribbon keeps facing you, even on pause.','The white disc shows the round end of the tube. Its edges stay fixed as you turn.'],
     tip:'For a fixed camera, a ribbon can suggest volume with very little geometry. Use a tube when the viewer can pause and walk around the effect.',
     test:'The ring marks a slice through the trail. Look for the core hiding the far side of the stream. The original study tests a larger set of spiral paths.',
-    studies:['trails','tubes']
+    studies:['trails','tubes','gpu09','clocks']
   },{
     id:'scarf',title:'Cloth in wind',accent:'#f699a3',
     ask:'Play the breeze. Compare a gentle ripple with a gust and follow the trim from the fixed end to the tip.',
@@ -31,7 +31,7 @@ export const lessons = [
     why:['The arm keeps the old bend. The lines show how far its pads slip away from the part.','The solver bends the elbow to meet the part. Push it too far and the arm runs out of reach.'],
     tip:'Inverse kinematics works backward from the point you want to touch. Solve for the wrist, allow for the length of the hand and check the fingertips.',
     test:'This arm bends in one plane with a chosen elbow direction. It cannot stretch. Real hands also need finger poses, shoulder motion and collision checks.',
-    studies:['contact','refit','grip','elbow','clearance','mount','blade','revision','rig','prop']
+    studies:['contact','refit','grip','elbow','clearance','mount','blade','revision','rig','prop','neutral']
   },{
     id:'surface',title:'Surface detail',accent:'#7fdcbd',
     ask:'Play the moving light and switch off the moth pattern. Does the outline of the medal change?',
@@ -47,7 +47,7 @@ export const lessons = [
     why:['The feather roots sit on the pin. From the side you can see how tightly the layers are packed.','There is space between the layers, but their roots now float behind the pin. Turn to a side view.'],
     tip:'Clearing an overlap can break an attachment. Check the roots throughout the fold. The front view alone can hide a large gap.',
     test:'This model exaggerates the offset. The measured mount held the feathers together, but its connectors hit the actor. Check the body as well as the hinge.',
-    studies:['layers','hinge','wings','spacing','socket','actor','carrier','seat','taper']
+    studies:['layers','hinge','wings','spacing','socket','actor','carrier','seat','taper','arc']
   },{
     id:'hair',title:'Hair clearance',accent:'#e6a5cc',
     ask:'Follow the highlighted lock past the shoulder. Can you lift it clear without moving the rest of the hair?',
@@ -63,7 +63,7 @@ export const lessons = [
     why:['The wide shot includes the edges of the island. The lens takes in a larger angle.','The gate fills more of the shot. The mountain stays lined up because the camera has not moved.'],
     tip:'A longer lens narrows the view from a fixed position. Move the camera instead and nearby objects shift against the background. Drag to try that second change.',
     test:'The miniature uses a 24 mm sensor height and an exaggerated zoom. The film experiment transfers a much smaller lens edit to specific frames.',
-    studies:['lens','edit','drag','orbit','playback','framing','portrait','turn','sustain','prime']
+    studies:['lens','edit','drag','orbit','playback','framing','portrait','turn','sustain','prime','preload']
   },{
     id:'ground',title:'Landing marks',accent:'#8fcbff',initial:1,
     ask:'The player jumped past a step. At frame 240, switch to visited steps only. Which footprint disappears?',

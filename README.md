@@ -69,4 +69,14 @@ Use a disposable checkout. Capture scripts replace local measurements. The stati
 | [Camera and pose](turn/) | From DCC run `python PATH_TO_LAB/turn/measure.py REFERENCE_MP4` with NumPy, SciPy and OpenCV installed. Keep the matching revision 09 MP4 and HTML in DCC. |
 | [Wing connector](taper/) | Run `node taper/extract.mjs` against the matching viewer and film source with Three.js r188. |
 
+### Reproduce the Studio and GPU comparisons
+
+Keep generated GLBs, HTML copies and Blender files in a private scratch directory. The following commands use the original revision 09 inputs. The two Studio rigs came from the custom Tripo Studio MCP. The documentation and numeric traces are public. Use a fresh scratch path for each Blender export.
+
+- Run `blender -b --factory-startup --python-exit-code 1 --python neutral/extract.py -- ARMOR_GLB UNIFORM_GLB LEAD_GLB SCRATCH` with Blender 5.2. The script writes an editable weight trial and a 65-joint GLB. Run `python neutral/pixels.py UNIFORM_GLB SCRATCH/uniform-weight-trial.glb` with Pillow and NumPy.
+- Set `ORIGINAL_HTML` and `INSPECTION_HTML` to the two pinned viewer files. Run `python gpu09/measure.py --run` followed by `python gpu09/measure.py --run --reverse` on a browser exposing WebGL elapsed queries.
+- In a private copy run `python preload/measure.py ORIGINAL_HTML --run --repeats 1` and use the printed working folder for the six-profile comparison. Run `python preload/extract.py SCRATCH/result.json` on the recorded output to regenerate the numeric trace. This test draws before the poster. The earlier first-play test draws after loading.
+- For the clock comparison, run `python clocks/measure.py --original ORIGINAL_HTML --inspection INSPECTION_HTML --output SCRATCH/trace.json --run` with the NVIDIA command line tools available. See [clock test settings](clocks/README.md). The observer reads device clocks without adjusting them.
+- Run `node arc/extract.mjs` with the same inputs as the taper study to check the curved connector.
+
 Use **Analyze data** in the scratch site's appendix to recalculate the results. For fresh timing measurements compare the new values with the published baseline. Exact clock times will vary. The repository checks intentionally verify the committed traces.

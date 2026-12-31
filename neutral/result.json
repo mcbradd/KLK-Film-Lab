@@ -1,0 +1,36 @@
+{
+  "jointCounts": [
+    65,
+    66,
+    128
+  ],
+  "affected": 8,
+  "coincident": 6,
+  "cases": 7,
+  "modes": [
+    {
+      "id": "original",
+      "seamMM": 156.1561357164427,
+      "edgeChangeMM": 149.4386481652814,
+      "unaffectedMM": 0
+    },
+    {
+      "id": "head",
+      "seamMM": 11.837754863493446,
+      "edgeChangeMM": 12.265052424598919,
+      "unaffectedMM": 0
+    },
+    {
+      "id": "nearest",
+      "seamMM": 0.0001959941750461743,
+      "edgeChangeMM": 1.5934976998366333,
+      "unaffectedMM": 0
+    }
+  ],
+  "reopened": true,
+  "joints": 65,
+  "maxExportMM": 0.0004476407549796722,
+  "weights": 1.30385160446167e-7,
+  "samplersMatch": true,
+  "pixelDelta": 0
+}

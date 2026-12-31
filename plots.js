@@ -1,4 +1,12 @@
 export const plots={
+ arc:d=>['Poses with crossings · curved connector',[['Original grid ('+d.requestedPoses+')',d.requestedHits.length],['Extra probes ('+d.intermediatePoses+')',d.intermediateHits.length]]],
+ clocks:d=>['Median GPU time with effects · monitored sessions · ms',[false,true].map(w=>{
+  const sorted=d.runs.filter(r=>r.monitored&&r.warm===w).flatMap(r=>r.groups.map(g=>g.onMS)).sort((a,b)=>a-b)
+  return [w?'Extended warm-up':'Short warm-up',(sorted[5]+sorted[6])/2]
+ })],
+ preload:d=>['Longest first-play gap · ms',d.runs.map((r,i)=>[(i+1)+' · '+r.mode,r.cold.peakMS])],
+ neutral:d=>['Largest seam gap · mm',d.modes.map((r,i)=>[['Original','Head only','Neighbor'][i],r.seamMM])],
+ gpu09:(d,index=3,effect='on')=>['Median GPU time per scene render · ms',[...d.forward,...d.reverse].map((run,i)=>[(run.name==='original'?'Original':'Closer')+(i%2?' second':' first'),run.groups[index][effect].gpuMS.median])],
  taper:d=>['Poses with connector crossings · 685 tested',[['Original',d.baseline.poses],['Taper',d.taper.poses]]],
  turn:d=>['Turn from frame 36 to 54 · degrees',[['Camera',Math.abs(d.cameraDelta[2].cameraAzimuthDelta)],...d.cameraDelta[2].yawDelta.map((v,i)=>[['Pelvis','Chest','Head'][i],Math.abs(v)])]],
  sustain:d=>['Longest gap with full-body camera · ms',d.filter(r=>r.mode.startsWith('fit-')).map(r=>[(r.build==='original'?'Original':'Closer')+(r.mode.endsWith('1')?' first':' replay'),r.full.max])],
@@ -73,14 +81,43 @@ export const plots={
 export async function plot(id,host){
  host.replaceChildren()
  if(!plots[id])return
- const [caption,values]=plots[id](await (await fetch(id+'/result.json')).json())
+ const data=await (await fetch(id+'/result.json')).json()
  if(host.dataset.study!==id)return
+ if(id==='gpu09'){
+  const controls=document.createElement('form')
+  controls.className='timing'
+  controls.onsubmit=e=>e.preventDefault()
+  const menu=(label,options,initial)=>{
+   const field=document.createElement('label'),select=document.createElement('select')
+   select.setAttribute('aria-label',label)
+   field.append(label,select)
+   for(const [key,value] of options)select.add(new Option(value,key))
+   select.value=initial
+   controls.append(field)
+   return select
+  }
+  const view=menu('Camera and frame',data.forward[0].groups.map(({point:p},i)=>[i,(p.fit?'Full body':'Directed')+' · '+p.frame]),'3')
+  const effects=menu('Effects',[['on','On'],['off','Off']],'on')
+  host.append(controls)
+  const refresh=()=>{
+   while(host.lastChild!==controls)host.lastChild.remove()
+   bars(host,...plots[id](data,+view.value,effects.value))
+   const summary=document.createElement('small')
+   summary.setAttribute('role','status')
+   summary.textContent='The first two rows show the original viewer opening first. The last two reverse the order.'
+   host.append(summary)
+  }
+  controls.onchange=refresh
+  refresh()
+ }else bars(host,...plots[id](data))
+}
+function bars(host,caption,values){
  const title=document.createElement('small');title.textContent=caption;host.append(title)
  const max=Math.max(...values.map(r=>r[1]),1e-8)
  for(const [key,n] of values){
   const row=document.createElement('div'),label=document.createElement('span'),track=document.createElement('div'),bar=document.createElement('i'),amount=document.createElement('span')
   label.textContent=key.replace(/([a-z])([A-Z])/g,'$1 $2')
-  amount.textContent=n.toLocaleString('en-US',{maximumFractionDigits: n<0.01?6:2})
+  amount.textContent=n.toLocaleString('en-US',{maximumFractionDigits: n<0.01?6:n<1?3:2})
   bar.style.width=(n/max*100)+'%'
   track.append(bar);row.append(label,track,amount);host.append(row)
  }

@@ -1,0 +1,14 @@
+{
+  "title": "GPU clock changes during held-pose tests",
+  "question": "Does the slower second viewer persist when we reverse order, observe clocks and extend warm-up?",
+  "method": "Run measure.py with the two viewer paths, --output pointing to a fresh JSON file, and --run. Use eight pairs of fresh Chrome profiles at 1920 × 1080. Cross viewer order, read-only NVIDIA polling at 100 ms and 180 additional warm-up draws. Measure directed frames 13 and 307 and Fit frame 307. Each pose has six balanced blocks of two effects-on and two effects-off queries. Compare effects-on medians at the same pose and viewer with one condition changed. Match each query to the closest device clock observation within 100 ms.",
+  "finding": "All 1,152 queries were valid. Across 24 matched comparisons per factor, the median change was +0.006 ms for second position and +0.004 ms for monitoring. Extra warm-up increased elapsed time in 21 of 24 comparisons with a median change of +0.915 ms. In monitored runs the median effects-on time rose from 0.257 to 1.277 ms. Median graphics clocks were 2520 MHz in all short groups and 517.5 to 930 MHz after extended warm-up. The longer warm-up coincided with lower clocks and slower rendering.",
+  "limitation": "This is one run per condition. Clock readings cover the whole device and approximate query timing. The clock association cannot establish causation. An individual pose can differ substantially even when the median change is small. Held samples do not measure display presentation.",
+  "next": "Repeat the same order comparison during sustained playback with the clock observer to check whether the reduction persists under continuous drawing.",
+  "sources": [
+    {"title":"Portable viewer and clock harness","url":"./clocks/measure.py","note":"Uses supplied file paths and explicit launch authorization. The unmonitored runs use no NVIDIA command."},
+    {"title":"Elapsed queries","url":"./clocks/profile.js","note":"Checks fixed camera state and isolates invalid, disjoint and pending draws."},
+    {"title":"Measurement trace","url":"./clocks/trace.json","note":"Includes both file hashes, per-query times and read-only clock samples."},
+    {"title":"Matched analysis","url":"./clocks/test.mjs","note":"Separates order, observation and warm-up effects while holding the remaining factors fixed."}
+  ]
+}

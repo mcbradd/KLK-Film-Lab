@@ -1,0 +1,227 @@
+{
+  "roundtrip": {
+    "vertices": 17918,
+    "joints": 65,
+    "maxWeightError": 1.30385160446167e-07,
+    "maxRestMM": 0.00044764075823877647,
+    "maxPoseMM": [
+      0.0004476407549796722,
+      0.00044709691967599087,
+      0.0004476407549796722,
+      0.0004476407549796722,
+      0.00044709691967599087,
+      0.00044728311955343587,
+      0.0004476407549796722
+    ]
+  },
+  "sha": [
+    "96d9356e8407fa9738dbe20d17adf82a1cc408daf37d59e7cb96a3b51e1f8226",
+    "a1a6896bd610f7c606e1775f4ee8fffc953dd7b30d75f0f0fd556a4641c664da",
+    "662b8fde07732f973ac4c61738236b0b315d3538bb939140f19531ae0f58b0d7"
+  ],
+  "version": "5.2.0 LTS",
+  "counts": [
+    65,
+    66,
+    128
+  ],
+  "vertices": 17908,
+  "affected": 8,
+  "coincident": 6,
+  "distancesMM": [
+    0.00012472770549720735,
+    0.00012472770549720735,
+    3.7503992207348347,
+    0.00018345770058658672,
+    0.00012472770549720735,
+    0.00012472770549720735,
+    3.7503992207348347,
+    0.00018345770058658672
+  ],
+  "edges": 14,
+  "cases": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      100,
+      0,
+      0
+    ],
+    [
+      0,
+      35,
+      10
+    ],
+    [
+      0,
+      -35,
+      -10
+    ],
+    [
+      100,
+      65,
+      15
+    ],
+    [
+      -100,
+      -65,
+      -15
+    ],
+    [
+      0,
+      0,
+      30
+    ]
+  ],
+  "original": [
+    {
+      "seamMM": 0.00012567297190077783,
+      "edgeChangeMM": 4.4424164102538355e-05,
+      "unaffectedMM": 0.0
+    },
+    {
+      "seamMM": 100.00000819571879,
+      "edgeChangeMM": 97.98427972571349,
+      "unaffectedMM": 0.0
+    },
+    {
+      "seamMM": 41.954174705324796,
+      "edgeChangeMM": 35.313494315084995,
+      "unaffectedMM": 0.0
+    },
+    {
+      "seamMM": 41.74579766494696,
+      "edgeChangeMM": 41.72926516990777,
+      "unaffectedMM": 0.0
+    },
+    {
+      "seamMM": 156.1561357164427,
+      "edgeChangeMM": 149.4386481652814,
+      "unaffectedMM": 0.0
+    },
+    {
+      "seamMM": 101.70195610661679,
+      "edgeChangeMM": 95.46575905822966,
+      "unaffectedMM": 0.0
+    },
+    {
+      "seamMM": 39.66436698858971,
+      "edgeChangeMM": 33.41422645146394,
+      "unaffectedMM": 0.0
+    }
+  ],
+  "head": [
+    {
+      "seamMM": 0.0001834576960968784,
+      "edgeChangeMM": 8.303189522919363e-05,
+      "unaffectedMM": 0.0
+    },
+    {
+      "seamMM": 0.0001834576960968784,
+      "edgeChangeMM": 8.303189522919363e-05,
+      "unaffectedMM": 0.0
+    },
+    {
+      "seamMM": 6.054946602854297,
+      "edgeChangeMM": 3.0700276077179396,
+      "unaffectedMM": 0.0
+    },
+    {
+      "seamMM": 6.421573976276815,
+      "edgeChangeMM": 6.74509791651119,
+      "unaffectedMM": 0.0
+    },
+    {
+      "seamMM": 10.977559312402795,
+      "edgeChangeMM": 8.519983210582799,
+      "unaffectedMM": 0.0
+    },
+    {
+      "seamMM": 11.837754863493446,
+      "edgeChangeMM": 12.265052424598919,
+      "unaffectedMM": 0.0
+    },
+    {
+      "seamMM": 3.4680166877587557,
+      "edgeChangeMM": 2.284078785161022,
+      "unaffectedMM": 0.0
+    }
+  ],
+  "nearest": [
+    {
+      "seamMM": 0.0001834576960968784,
+      "edgeChangeMM": 8.303189522919363e-05,
+      "unaffectedMM": 0.0
+    },
+    {
+      "seamMM": 0.0001834576960968784,
+      "edgeChangeMM": 8.303189522919363e-05,
+      "unaffectedMM": 0.0
+    },
+    {
+      "seamMM": 0.0001802055034406159,
+      "edgeChangeMM": 0.788959247912609,
+      "unaffectedMM": 0.0
+    },
+    {
+      "seamMM": 0.00018671101460071904,
+      "edgeChangeMM": 0.7921966616270442,
+      "unaffectedMM": 0.0
+    },
+    {
+      "seamMM": 0.00018189185285171421,
+      "edgeChangeMM": 1.478679695279993,
+      "unaffectedMM": 0.0
+    },
+    {
+      "seamMM": 0.0001959941750461743,
+      "edgeChangeMM": 1.5934976998366333,
+      "unaffectedMM": 0.0
+    },
+    {
+      "seamMM": 0.00018907453925087332,
+      "edgeChangeMM": 1.0213912578260829,
+      "unaffectedMM": 0.0
+    }
+  ],
+  "reopened": [
+    {
+      "seamMM": 0.0001834576960968784,
+      "edgeChangeMM": 8.303189522919363e-05,
+      "unaffectedMM": 0.0
+    },
+    {
+      "seamMM": 0.0001834576960968784,
+      "edgeChangeMM": 8.303189522919363e-05,
+      "unaffectedMM": 0.0
+    },
+    {
+      "seamMM": 0.0001802055034406159,
+      "edgeChangeMM": 0.788959247912609,
+      "unaffectedMM": 0.0
+    },
+    {
+      "seamMM": 0.00018671101460071904,
+      "edgeChangeMM": 0.7921966616270442,
+      "unaffectedMM": 0.0
+    },
+    {
+      "seamMM": 0.00018189185285171421,
+      "edgeChangeMM": 1.478679695279993,
+      "unaffectedMM": 0.0
+    },
+    {
+      "seamMM": 0.0001959941750461743,
+      "edgeChangeMM": 1.5934976998366333,
+      "unaffectedMM": 0.0
+    },
+    {
+      "seamMM": 0.00018907453925087332,
+      "edgeChangeMM": 1.0213912578260829,
+      "unaffectedMM": 0.0
+    }
+  ]
+}

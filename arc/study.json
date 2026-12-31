@@ -1,0 +1,31 @@
+{
+  "slug": "arc",
+  "title": "Crossings between sampled poses",
+  "question": "Can a curved right foot clear the strands without changing its width or attachment points?",
+  "method": "Rebuild the tapered revision 09 mount and seat using the viewer clock. Sweep 20 octagonal sections along a quadratic arc. Retain the original endpoint positions and interpolate each ring radius from 0.25 to 1 mm at full collar scale. Use a keyed local Y and Z midpoint offset with cubic Hermite interpolation between 1/64-frame keys. Compare the original 685 poses and 64 additional samples between 265 and 267. Independently test 40 intervening 1/128-frame poses from 265.4375 to 266.0625. Measure triangle edge crossings in both directions, verify the mount contacts and compare the length and midpoint motion of the two foot paths.",
+  "finding": "The arc cleared all 749 poses on the original and 1/64-frame grids. Three of the 40 intervening poses still crossed the shared strands at 265.6796875, 265.7421875 and 265.8046875. The straight taper crossed at 26 of the combined 789 poses. The arc kept its endpoints and ring radii within 0.000001 mm and retained all attachments. Its peak midpoint displacement was 4.67 mm. The fastest sampled midpoint offset change was 3.52 m/s at 24 fps and the foot length increased by up to 12.35 percent.",
+  "limitation": "The clean 1/64 grid includes the keys used to choose the curve. The 1/128 samples reveal crossings between those keys. Speed is a finite difference of the local offset and excludes motion of the collar. The arc is a geometric trial without a material model. Edge tests can miss containment, coplanar overlap and crossings between samples.",
+  "next": "Inspect the three missed poses and the rapid changes in direction. Test a different attachment route before accepting the motion.",
+  "sources": [
+    {
+      "title": "Bend and crossing times",
+      "url": "./arc/arc.png",
+      "note": "Local Y and Z displacement above the straight and curved contact samples. The three narrow red marks show where the curve still touches hair."
+    },
+    {
+      "title": "Plot source",
+      "url": "./arc/plot.py",
+      "note": "Run with Matplotlib to render the graph from samples.mjs."
+    },
+    {
+      "title": "Taper baseline",
+      "url": "./taper/result.json",
+      "note": "The straight foot establishes the reference radius and endpoint locations."
+    },
+    {
+      "title": "Rear seat",
+      "url": "./seat/result.json",
+      "note": "The test retains the keyed collar displacement and connected seat."
+    }
+  ]
+}

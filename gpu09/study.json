@@ -1,0 +1,45 @@
+{
+  "title": "GPU time for effects at held poses",
+  "question": "How much elapsed GPU time does the effects toggle add at a fixed camera, and do measurements depend on viewer order?",
+  "method": "Set ORIGINAL_HTML and INSPECTION_HTML to the two viewer paths. Run measure.py --run and measure.py --run --reverse on Chrome 159 with an RTX 4090 at 1920 × 1080. Sample frames 13, 170, 259 and 307 at yaw 0, 90, 180 and 270 in directed and Fit modes. Warm up six samples per pose. Alternate six blocks of four samples in on, off, off, on and reverse order. Verify the exact camera and held state after each draw. Use WebGL 2 elapsed queries and poll asynchronously. Exclude disjoint, pending and invalid samples. Compare the two mean times within each complete block.",
+  "finding": "All 768 elapsed queries were valid. At directed frame 307, median effects-on time was 0.337 ms for the original first and 0.877 ms for inspection second. With the order reversed, inspection first measured 0.305 ms and original second measured 0.877 ms. The same order dependence appeared with effects off. At Fit frame 307, the paired effect cost was 0.156 ms for original first and 0.592 ms for inspection second. Reversed order yielded 0.180 ms for inspection first and 0.588 ms for original second. These results do not establish a penalty from the inspection changes.",
+  "limitation": "A held sample measures GPU elapsed time for render commands. It excludes layout, audio and display presentation. Each order uses one session per viewer. GPU clock state was uncontrolled. The cameras matched within each effects comparison and across directed builds. Fit cameras differed across builds.",
+  "next": "Read the follow-up clock study. Across eight pairs, extra warm-up had a larger median effect than viewer order. Record both clocks and workload history before comparing viewers.",
+  "sources": [
+    {
+      "title": "Browser test",
+      "url": "./gpu09/measure.py",
+      "note": "Checks the original and inspection hashes, viewport and device."
+    },
+    {
+      "title": "GPU timer queries",
+      "url": "./gpu09/profile.js",
+      "note": "Issues one elapsed query per animation callback and accepts only completed valid samples."
+    },
+    {
+      "title": "First order",
+      "url": "./gpu09/trace.json",
+      "note": "Original first, then inspection."
+    },
+    {
+      "title": "Reversed order",
+      "url": "./gpu09/reverse-trace.json",
+      "note": "Inspection first, then original."
+    },
+    {
+      "title": "Paired comparison",
+      "url": "./gpu09/test.mjs",
+      "note": "Computes the on minus off estimate within each four-sample block."
+    },
+    {
+      "title": "WebGL elapsed queries",
+      "url": "https://registry.khronos.org/webgl/extensions/EXT_disjoint_timer_query_webgl2/",
+      "note": "Only elapsed results from completed queries outside a disjoint period count."
+    },
+    {
+      "title": "GPU timers in Spector",
+      "url": "https://x.com/luruke/status/1957732581610320175",
+      "note": "An X lead on pass-level GPU timing. Our test uses a separate WebGL query for each pose draw."
+    }
+  ]
+}

@@ -1,0 +1,2334 @@
+{
+  "runs": [
+    {
+      "name": "original",
+      "monitored": false,
+      "warm": false,
+      "position": 1,
+      "clockCount": 0,
+      "groups": [
+        {
+          "point": {
+            "frame": 13,
+            "yaw": 0,
+            "pitch": 0,
+            "fit": false
+          },
+          "valid": 24,
+          "excluded": 0,
+          "onMS": 0.20736,
+          "offMS": 0.096256,
+          "pairedMS": 0.134912,
+          "pairs": 6,
+          "clockMatches": 0,
+          "graphicsMHz": null,
+          "memoryMHz": null
+        },
+        {
+          "point": {
+            "frame": 307,
+            "yaw": 270,
+            "pitch": 0,
+            "fit": false
+          },
+          "valid": 24,
+          "excluded": 0,
+          "onMS": 0.297984,
+          "offMS": 0.06348799999999999,
+          "pairedMS": 0.23296,
+          "pairs": 6,
+          "clockMatches": 0,
+          "graphicsMHz": null,
+          "memoryMHz": null
+        },
+        {
+          "point": {
+            "frame": 307,
+            "yaw": 270,
+            "pitch": 0,
+            "fit": true
+          },
+          "valid": 24,
+          "excluded": 0,
+          "onMS": 0.813056,
+          "offMS": 0.42854400000000004,
+          "pairedMS": 0.367872,
+          "pairs": 6,
+          "clockMatches": 0,
+          "graphicsMHz": null,
+          "memoryMHz": null
+        }
+      ]
+    },
+    {
+      "name": "inspection",
+      "monitored": false,
+      "warm": false,
+      "position": 2,
+      "clockCount": 0,
+      "groups": [
+        {
+          "point": {
+            "frame": 13,
+            "yaw": 0,
+            "pitch": 0,
+            "fit": false
+          },
+          "valid": 24,
+          "excluded": 0,
+          "onMS": 0.210944,
+          "offMS": 0.101888,
+          "pairedMS": 0.112896,
+          "pairs": 6,
+          "clockMatches": 0,
+          "graphicsMHz": null,
+          "memoryMHz": null
+        },
+        {
+          "point": {
+            "frame": 307,
+            "yaw": 270,
+            "pitch": 0,
+            "fit": false
+          },
+          "valid": 24,
+          "excluded": 0,
+          "onMS": 0.308736,
+          "offMS": 0.075264,
+          "pairedMS": 0.237312,
+          "pairs": 6,
+          "clockMatches": 0,
+          "graphicsMHz": null,
+          "memoryMHz": null
+        },
+        {
+          "point": {
+            "frame": 307,
+            "yaw": 270,
+            "pitch": 0,
+            "fit": true
+          },
+          "valid": 24,
+          "excluded": 0,
+          "onMS": 1.10592,
+          "offMS": 0.580608,
+          "pairedMS": 0.379648,
+          "pairs": 6,
+          "clockMatches": 0,
+          "graphicsMHz": null,
+          "memoryMHz": null
+        }
+      ]
+    },
+    {
+      "name": "inspection",
+      "monitored": true,
+      "warm": false,
+      "position": 1,
+      "clockCount": 20,
+      "groups": [
+        {
+          "point": {
+            "frame": 13,
+            "yaw": 0,
+            "pitch": 0,
+            "fit": false
+          },
+          "valid": 24,
+          "excluded": 0,
+          "onMS": 0.22323199999999999,
+          "offMS": 0.098816,
+          "pairedMS": 0.12262400000000001,
+          "pairs": 6,
+          "clockMatches": 24,
+          "graphicsMHz": 2520,
+          "memoryMHz": 10251
+        },
+        {
+          "point": {
+            "frame": 307,
+            "yaw": 270,
+            "pitch": 0,
+            "fit": false
+          },
+          "valid": 24,
+          "excluded": 0,
+          "onMS": 0.285184,
+          "offMS": 0.07416,
+          "pairedMS": 0.212768,
+          "pairs": 6,
+          "clockMatches": 24,
+          "graphicsMHz": 2520,
+          "memoryMHz": 10251
+        },
+        {
+          "point": {
+            "frame": 307,
+            "yaw": 270,
+            "pitch": 0,
+            "fit": true
+          },
+          "valid": 24,
+          "excluded": 0,
+          "onMS": 0.254816,
+          "offMS": 0.07103999999999999,
+          "pairedMS": 0.18376,
+          "pairs": 6,
+          "clockMatches": 24,
+          "graphicsMHz": 2520,
+          "memoryMHz": 10251
+        }
+      ]
+    },
+    {
+      "name": "original",
+      "monitored": true,
+      "warm": false,
+      "position": 2,
+      "clockCount": 20,
+      "groups": [
+        {
+          "point": {
+            "frame": 13,
+            "yaw": 0,
+            "pitch": 0,
+            "fit": false
+          },
+          "valid": 24,
+          "excluded": 0,
+          "onMS": 0.208896,
+          "offMS": 0.103936,
+          "pairedMS": 0.10752,
+          "pairs": 6,
+          "clockMatches": 24,
+          "graphicsMHz": 2520,
+          "memoryMHz": 10251
+        },
+        {
+          "point": {
+            "frame": 307,
+            "yaw": 270,
+            "pitch": 0,
+            "fit": false
+          },
+          "valid": 24,
+          "excluded": 0,
+          "onMS": 0.289232,
+          "offMS": 0.069472,
+          "pairedMS": 0.22048,
+          "pairs": 6,
+          "clockMatches": 24,
+          "graphicsMHz": 2520,
+          "memoryMHz": 10251
+        },
+        {
+          "point": {
+            "frame": 307,
+            "yaw": 270,
+            "pitch": 0,
+            "fit": true
+          },
+          "valid": 24,
+          "excluded": 0,
+          "onMS": 0.217088,
+          "offMS": 0.06328,
+          "pairedMS": 0.153928,
+          "pairs": 6,
+          "clockMatches": 24,
+          "graphicsMHz": 2520,
+          "memoryMHz": 10251
+        }
+      ]
+    },
+    {
+      "name": "original",
+      "monitored": true,
+      "warm": true,
+      "position": 1,
+      "clockCount": 50,
+      "groups": [
+        {
+          "point": {
+            "frame": 13,
+            "yaw": 0,
+            "pitch": 0,
+            "fit": false
+          },
+          "valid": 24,
+          "excluded": 0,
+          "onMS": 1.0629119999999999,
+          "offMS": 0.6768639999999999,
+          "pairedMS": 0.384,
+          "pairs": 6,
+          "clockMatches": 24,
+          "graphicsMHz": 930,
+          "memoryMHz": 810
+        },
+        {
+          "point": {
+            "frame": 307,
+            "yaw": 270,
+            "pitch": 0,
+            "fit": false
+          },
+          "valid": 24,
+          "excluded": 0,
+          "onMS": 1.2902399999999998,
+          "offMS": 0.475136,
+          "pairedMS": 0.786432,
+          "pairs": 6,
+          "clockMatches": 24,
+          "graphicsMHz": 840,
+          "memoryMHz": 810
+        },
+        {
+          "point": {
+            "frame": 307,
+            "yaw": 270,
+            "pitch": 0,
+            "fit": true
+          },
+          "valid": 24,
+          "excluded": 0,
+          "onMS": 2.134016,
+          "offMS": 1.017344,
+          "pairedMS": 1.023744,
+          "pairs": 6,
+          "clockMatches": 24,
+          "graphicsMHz": 705,
+          "memoryMHz": 810
+        }
+      ]
+    },
+    {
+      "name": "inspection",
+      "monitored": true,
+      "warm": true,
+      "position": 2,
+      "clockCount": 50,
+      "groups": [
+        {
+          "point": {
+            "frame": 13,
+            "yaw": 0,
+            "pitch": 0,
+            "fit": false
+          },
+          "valid": 24,
+          "excluded": 0,
+          "onMS": 1.026048,
+          "offMS": 0.625664,
+          "pairedMS": 0.43264,
+          "pairs": 6,
+          "clockMatches": 24,
+          "graphicsMHz": 660,
+          "memoryMHz": 810
+        },
+        {
+          "point": {
+            "frame": 307,
+            "yaw": 270,
+            "pitch": 0,
+            "fit": false
+          },
+          "valid": 24,
+          "excluded": 0,
+          "onMS": 1.3291520000000001,
+          "offMS": 0.49305599999999994,
+          "pairedMS": 0.836352,
+          "pairs": 6,
+          "clockMatches": 24,
+          "graphicsMHz": 615,
+          "memoryMHz": 810
+        },
+        {
+          "point": {
+            "frame": 307,
+            "yaw": 270,
+            "pitch": 0,
+            "fit": true
+          },
+          "valid": 24,
+          "excluded": 0,
+          "onMS": 1.263104,
+          "offMS": 0.50944,
+          "pairedMS": 0.7388159999999999,
+          "pairs": 6,
+          "clockMatches": 24,
+          "graphicsMHz": 517.5,
+          "memoryMHz": 810
+        }
+      ]
+    },
+    {
+      "name": "inspection",
+      "monitored": false,
+      "warm": true,
+      "position": 1,
+      "clockCount": 0,
+      "groups": [
+        {
+          "point": {
+            "frame": 13,
+            "yaw": 0,
+            "pitch": 0,
+            "fit": false
+          },
+          "valid": 24,
+          "excluded": 0,
+          "onMS": 0.19507200000000002,
+          "offMS": 0.09216,
+          "pairedMS": 0.105568,
+          "pairs": 6,
+          "clockMatches": 0,
+          "graphicsMHz": null,
+          "memoryMHz": null
+        },
+        {
+          "point": {
+            "frame": 307,
+            "yaw": 270,
+            "pitch": 0,
+            "fit": false
+          },
+          "valid": 24,
+          "excluded": 0,
+          "onMS": 0.284672,
+          "offMS": 0.07270399999999999,
+          "pairedMS": 0.21616000000000002,
+          "pairs": 6,
+          "clockMatches": 0,
+          "graphicsMHz": null,
+          "memoryMHz": null
+        },
+        {
+          "point": {
+            "frame": 307,
+            "yaw": 270,
+            "pitch": 0,
+            "fit": true
+          },
+          "valid": 24,
+          "excluded": 0,
+          "onMS": 0.244224,
+          "offMS": 0.066048,
+          "pairedMS": 0.178488,
+          "pairs": 6,
+          "clockMatches": 0,
+          "graphicsMHz": null,
+          "memoryMHz": null
+        }
+      ]
+    },
+    {
+      "name": "original",
+      "monitored": false,
+      "warm": true,
+      "position": 2,
+      "clockCount": 0,
+      "groups": [
+        {
+          "point": {
+            "frame": 13,
+            "yaw": 0,
+            "pitch": 0,
+            "fit": false
+          },
+          "valid": 24,
+          "excluded": 0,
+          "onMS": 1.076224,
+          "offMS": 0.654336,
+          "pairedMS": 0.388864,
+          "pairs": 6,
+          "clockMatches": 0,
+          "graphicsMHz": null,
+          "memoryMHz": null
+        },
+        {
+          "point": {
+            "frame": 307,
+            "yaw": 270,
+            "pitch": 0,
+            "fit": false
+          },
+          "valid": 24,
+          "excluded": 0,
+          "onMS": 1.980928,
+          "offMS": 0.815104,
+          "pairedMS": 1.135616,
+          "pairs": 6,
+          "clockMatches": 0,
+          "graphicsMHz": null,
+          "memoryMHz": null
+        },
+        {
+          "point": {
+            "frame": 307,
+            "yaw": 270,
+            "pitch": 0,
+            "fit": true
+          },
+          "valid": 24,
+          "excluded": 0,
+          "onMS": 1.7822719999999999,
+          "offMS": 0.9763839999999999,
+          "pairedMS": 0.6464,
+          "pairs": 6,
+          "clockMatches": 0,
+          "graphicsMHz": null,
+          "memoryMHz": null
+        }
+      ]
+    },
+    {
+      "name": "original",
+      "monitored": false,
+      "warm": true,
+      "position": 1,
+      "clockCount": 0,
+      "groups": [
+        {
+          "point": {
+            "frame": 13,
+            "yaw": 0,
+            "pitch": 0,
+            "fit": false
+          },
+          "valid": 24,
+          "excluded": 0,
+          "onMS": 1.013248,
+          "offMS": 0.5995520000000001,
+          "pairedMS": 0.423424,
+          "pairs": 6,
+          "clockMatches": 0,
+          "graphicsMHz": null,
+          "memoryMHz": null
+        },
+        {
+          "point": {
+            "frame": 307,
+            "yaw": 270,
+            "pitch": 0,
+            "fit": false
+          },
+          "valid": 24,
+          "excluded": 0,
+          "onMS": 1.314816,
+          "offMS": 0.48128,
+          "pairedMS": 0.816384,
+          "pairs": 6,
+          "clockMatches": 0,
+          "graphicsMHz": null,
+          "memoryMHz": null
+        },
+        {
+          "point": {
+            "frame": 307,
+            "yaw": 270,
+            "pitch": 0,
+            "fit": true
+          },
+          "valid": 24,
+          "excluded": 0,
+          "onMS": 1.107968,
+          "offMS": 0.479744,
+          "pairedMS": 0.605696,
+          "pairs": 6,
+          "clockMatches": 0,
+          "graphicsMHz": null,
+          "memoryMHz": null
+        }
+      ]
+    },
+    {
+      "name": "inspection",
+      "monitored": false,
+      "warm": true,
+      "position": 2,
+      "clockCount": 0,
+      "groups": [
+        {
+          "point": {
+            "frame": 13,
+            "yaw": 0,
+            "pitch": 0,
+            "fit": false
+          },
+          "valid": 24,
+          "excluded": 0,
+          "onMS": 0.9958400000000001,
+          "offMS": 0.60928,
+          "pairedMS": 0.37632,
+          "pairs": 6,
+          "clockMatches": 0,
+          "graphicsMHz": null,
+          "memoryMHz": null
+        },
+        {
+          "point": {
+            "frame": 307,
+            "yaw": 270,
+            "pitch": 0,
+            "fit": false
+          },
+          "valid": 24,
+          "excluded": 0,
+          "onMS": 1.3163520000000002,
+          "offMS": 0.48895999999999995,
+          "pairedMS": 0.8209919999999999,
+          "pairs": 6,
+          "clockMatches": 0,
+          "graphicsMHz": null,
+          "memoryMHz": null
+        },
+        {
+          "point": {
+            "frame": 307,
+            "yaw": 270,
+            "pitch": 0,
+            "fit": true
+          },
+          "valid": 24,
+          "excluded": 0,
+          "onMS": 1.232384,
+          "offMS": 0.5114879999999999,
+          "pairedMS": 0.7004159999999999,
+          "pairs": 6,
+          "clockMatches": 0,
+          "graphicsMHz": null,
+          "memoryMHz": null
+        }
+      ]
+    },
+    {
+      "name": "inspection",
+      "monitored": true,
+      "warm": true,
+      "position": 1,
+      "clockCount": 50,
+      "groups": [
+        {
+          "point": {
+            "frame": 13,
+            "yaw": 0,
+            "pitch": 0,
+            "fit": false
+          },
+          "valid": 24,
+          "excluded": 0,
+          "onMS": 1.093632,
+          "offMS": 0.6579200000000001,
+          "pairedMS": 0.43187200000000003,
+          "pairs": 6,
+          "clockMatches": 24,
+          "graphicsMHz": 795,
+          "memoryMHz": 810
+        },
+        {
+          "point": {
+            "frame": 307,
+            "yaw": 270,
+            "pitch": 0,
+            "fit": false
+          },
+          "valid": 24,
+          "excluded": 0,
+          "onMS": 1.3573119999999999,
+          "offMS": 0.534528,
+          "pairedMS": 0.815616,
+          "pairs": 6,
+          "clockMatches": 24,
+          "graphicsMHz": 690,
+          "memoryMHz": 810
+        },
+        {
+          "point": {
+            "frame": 307,
+            "yaw": 270,
+            "pitch": 0,
+            "fit": true
+          },
+          "valid": 24,
+          "excluded": 0,
+          "onMS": 1.212416,
+          "offMS": 0.5493760000000001,
+          "pairedMS": 0.643072,
+          "pairs": 6,
+          "clockMatches": 24,
+          "graphicsMHz": 630,
+          "memoryMHz": 810
+        }
+      ]
+    },
+    {
+      "name": "original",
+      "monitored": true,
+      "warm": true,
+      "position": 2,
+      "clockCount": 50,
+      "groups": [
+        {
+          "point": {
+            "frame": 13,
+            "yaw": 0,
+            "pitch": 0,
+            "fit": false
+          },
+          "valid": 24,
+          "excluded": 0,
+          "onMS": 1.035264,
+          "offMS": 0.6266879999999999,
+          "pairedMS": 0.45184,
+          "pairs": 6,
+          "clockMatches": 24,
+          "graphicsMHz": 780,
+          "memoryMHz": 810
+        },
+        {
+          "point": {
+            "frame": 307,
+            "yaw": 270,
+            "pitch": 0,
+            "fit": false
+          },
+          "valid": 24,
+          "excluded": 0,
+          "onMS": 1.330688,
+          "offMS": 0.502272,
+          "pairedMS": 0.888064,
+          "pairs": 6,
+          "clockMatches": 24,
+          "graphicsMHz": 705,
+          "memoryMHz": 810
+        },
+        {
+          "point": {
+            "frame": 307,
+            "yaw": 270,
+            "pitch": 0,
+            "fit": true
+          },
+          "valid": 24,
+          "excluded": 0,
+          "onMS": 2.00704,
+          "offMS": 1.154048,
+          "pairedMS": 0.7807999999999999,
+          "pairs": 6,
+          "clockMatches": 24,
+          "graphicsMHz": 600,
+          "memoryMHz": 607.5
+        }
+      ]
+    },
+    {
+      "name": "original",
+      "monitored": true,
+      "warm": false,
+      "position": 1,
+      "clockCount": 20,
+      "groups": [
+        {
+          "point": {
+            "frame": 13,
+            "yaw": 0,
+            "pitch": 0,
+            "fit": false
+          },
+          "valid": 24,
+          "excluded": 0,
+          "onMS": 0.210432,
+          "offMS": 0.09984,
+          "pairedMS": 0.11392,
+          "pairs": 6,
+          "clockMatches": 24,
+          "graphicsMHz": 2520,
+          "memoryMHz": 10251
+        },
+        {
+          "point": {
+            "frame": 307,
+            "yaw": 270,
+            "pitch": 0,
+            "fit": false
+          },
+          "valid": 24,
+          "excluded": 0,
+          "onMS": 0.283648,
+          "offMS": 0.06912,
+          "pairedMS": 0.213432,
+          "pairs": 6,
+          "clockMatches": 24,
+          "graphicsMHz": 2520,
+          "memoryMHz": 10251
+        },
+        {
+          "point": {
+            "frame": 307,
+            "yaw": 270,
+            "pitch": 0,
+            "fit": true
+          },
+          "valid": 24,
+          "excluded": 0,
+          "onMS": 0.388608,
+          "offMS": 0.282112,
+          "pairedMS": 0.28390400000000005,
+          "pairs": 6,
+          "clockMatches": 24,
+          "graphicsMHz": 2520,
+          "memoryMHz": 10251
+        }
+      ]
+    },
+    {
+      "name": "inspection",
+      "monitored": true,
+      "warm": false,
+      "position": 2,
+      "clockCount": 21,
+      "groups": [
+        {
+          "point": {
+            "frame": 13,
+            "yaw": 0,
+            "pitch": 0,
+            "fit": false
+          },
+          "valid": 24,
+          "excluded": 0,
+          "onMS": 0.21145599999999998,
+          "offMS": 0.104448,
+          "pairedMS": 0.10547200000000001,
+          "pairs": 6,
+          "clockMatches": 24,
+          "graphicsMHz": 2520,
+          "memoryMHz": 10251
+        },
+        {
+          "point": {
+            "frame": 307,
+            "yaw": 270,
+            "pitch": 0,
+            "fit": false
+          },
+          "valid": 24,
+          "excluded": 0,
+          "onMS": 0.30310400000000004,
+          "offMS": 0.068096,
+          "pairedMS": 0.23654399999999998,
+          "pairs": 6,
+          "clockMatches": 24,
+          "graphicsMHz": 2520,
+          "memoryMHz": 10251
+        },
+        {
+          "point": {
+            "frame": 307,
+            "yaw": 270,
+            "pitch": 0,
+            "fit": true
+          },
+          "valid": 24,
+          "excluded": 0,
+          "onMS": 0.25856,
+          "offMS": 0.060927999999999996,
+          "pairedMS": 0.19712,
+          "pairs": 6,
+          "clockMatches": 24,
+          "graphicsMHz": 2520,
+          "memoryMHz": 10251
+        }
+      ]
+    },
+    {
+      "name": "inspection",
+      "monitored": false,
+      "warm": false,
+      "position": 1,
+      "clockCount": 0,
+      "groups": [
+        {
+          "point": {
+            "frame": 13,
+            "yaw": 0,
+            "pitch": 0,
+            "fit": false
+          },
+          "valid": 24,
+          "excluded": 0,
+          "onMS": 0.20428800000000003,
+          "offMS": 0.095744,
+          "pairedMS": 0.10880000000000001,
+          "pairs": 6,
+          "clockMatches": 0,
+          "graphicsMHz": null,
+          "memoryMHz": null
+        },
+        {
+          "point": {
+            "frame": 307,
+            "yaw": 270,
+            "pitch": 0,
+            "fit": false
+          },
+          "valid": 24,
+          "excluded": 0,
+          "onMS": 0.287232,
+          "offMS": 0.073216,
+          "pairedMS": 0.218088,
+          "pairs": 6,
+          "clockMatches": 0,
+          "graphicsMHz": null,
+          "memoryMHz": null
+        },
+        {
+          "point": {
+            "frame": 307,
+            "yaw": 270,
+            "pitch": 0,
+            "fit": true
+          },
+          "valid": 24,
+          "excluded": 0,
+          "onMS": 0.246784,
+          "offMS": 0.066944,
+          "pairedMS": 0.18002400000000002,
+          "pairs": 6,
+          "clockMatches": 0,
+          "graphicsMHz": null,
+          "memoryMHz": null
+        }
+      ]
+    },
+    {
+      "name": "original",
+      "monitored": false,
+      "warm": false,
+      "position": 2,
+      "clockCount": 0,
+      "groups": [
+        {
+          "point": {
+            "frame": 13,
+            "yaw": 0,
+            "pitch": 0,
+            "fit": false
+          },
+          "valid": 24,
+          "excluded": 0,
+          "onMS": 0.203776,
+          "offMS": 0.09523200000000001,
+          "pairedMS": 0.112896,
+          "pairs": 6,
+          "clockMatches": 0,
+          "graphicsMHz": null,
+          "memoryMHz": null
+        },
+        {
+          "point": {
+            "frame": 307,
+            "yaw": 270,
+            "pitch": 0,
+            "fit": false
+          },
+          "valid": 24,
+          "excluded": 0,
+          "onMS": 0.295936,
+          "offMS": 0.062464,
+          "pairedMS": 0.233216,
+          "pairs": 6,
+          "clockMatches": 0,
+          "graphicsMHz": null,
+          "memoryMHz": null
+        },
+        {
+          "point": {
+            "frame": 307,
+            "yaw": 270,
+            "pitch": 0,
+            "fit": true
+          },
+          "valid": 24,
+          "excluded": 0,
+          "onMS": 0.23193599999999998,
+          "offMS": 0.059392,
+          "pairedMS": 0.173824,
+          "pairs": 6,
+          "clockMatches": 0,
+          "graphicsMHz": null,
+          "memoryMHz": null
+        }
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "mode": "position",
+      "controls": {
+        "name": "original",
+        "monitored": false,
+        "warm": false
+      },
+      "point": {
+        "frame": 13,
+        "yaw": 0,
+        "pitch": 0,
+        "fit": false
+      },
+      "deltaMS": -0.003583999999999976,
+      "firstMS": 0.20736,
+      "secondMS": 0.203776,
+      "firstMHz": null,
+      "secondMHz": null
+    },
+    {
+      "mode": "position",
+      "controls": {
+        "name": "original",
+        "monitored": false,
+        "warm": false
+      },
+      "point": {
+        "frame": 307,
+        "yaw": 270,
+        "pitch": 0,
+        "fit": false
+      },
+      "deltaMS": -0.0020480000000000498,
+      "firstMS": 0.297984,
+      "secondMS": 0.295936,
+      "firstMHz": null,
+      "secondMHz": null
+    },
+    {
+      "mode": "position",
+      "controls": {
+        "name": "original",
+        "monitored": false,
+        "warm": false
+      },
+      "point": {
+        "frame": 307,
+        "yaw": 270,
+        "pitch": 0,
+        "fit": true
+      },
+      "deltaMS": -0.5811200000000001,
+      "firstMS": 0.813056,
+      "secondMS": 0.23193599999999998,
+      "firstMHz": null,
+      "secondMHz": null
+    },
+    {
+      "mode": "position",
+      "controls": {
+        "name": "inspection",
+        "monitored": true,
+        "warm": false
+      },
+      "point": {
+        "frame": 13,
+        "yaw": 0,
+        "pitch": 0,
+        "fit": false
+      },
+      "deltaMS": -0.011776000000000009,
+      "firstMS": 0.22323199999999999,
+      "secondMS": 0.21145599999999998,
+      "firstMHz": 2520,
+      "secondMHz": 2520
+    },
+    {
+      "mode": "position",
+      "controls": {
+        "name": "inspection",
+        "monitored": true,
+        "warm": false
+      },
+      "point": {
+        "frame": 307,
+        "yaw": 270,
+        "pitch": 0,
+        "fit": false
+      },
+      "deltaMS": 0.017920000000000047,
+      "firstMS": 0.285184,
+      "secondMS": 0.30310400000000004,
+      "firstMHz": 2520,
+      "secondMHz": 2520
+    },
+    {
+      "mode": "position",
+      "controls": {
+        "name": "inspection",
+        "monitored": true,
+        "warm": false
+      },
+      "point": {
+        "frame": 307,
+        "yaw": 270,
+        "pitch": 0,
+        "fit": true
+      },
+      "deltaMS": 0.003744000000000025,
+      "firstMS": 0.254816,
+      "secondMS": 0.25856,
+      "firstMHz": 2520,
+      "secondMHz": 2520
+    },
+    {
+      "mode": "position",
+      "controls": {
+        "name": "original",
+        "monitored": true,
+        "warm": true
+      },
+      "point": {
+        "frame": 13,
+        "yaw": 0,
+        "pitch": 0,
+        "fit": false
+      },
+      "deltaMS": -0.027647999999999895,
+      "firstMS": 1.0629119999999999,
+      "secondMS": 1.035264,
+      "firstMHz": 930,
+      "secondMHz": 780
+    },
+    {
+      "mode": "position",
+      "controls": {
+        "name": "original",
+        "monitored": true,
+        "warm": true
+      },
+      "point": {
+        "frame": 307,
+        "yaw": 270,
+        "pitch": 0,
+        "fit": false
+      },
+      "deltaMS": 0.04044800000000026,
+      "firstMS": 1.2902399999999998,
+      "secondMS": 1.330688,
+      "firstMHz": 840,
+      "secondMHz": 705
+    },
+    {
+      "mode": "position",
+      "controls": {
+        "name": "original",
+        "monitored": true,
+        "warm": true
+      },
+      "point": {
+        "frame": 307,
+        "yaw": 270,
+        "pitch": 0,
+        "fit": true
+      },
+      "deltaMS": -0.12697599999999998,
+      "firstMS": 2.134016,
+      "secondMS": 2.00704,
+      "firstMHz": 705,
+      "secondMHz": 600
+    },
+    {
+      "mode": "position",
+      "controls": {
+        "name": "inspection",
+        "monitored": false,
+        "warm": true
+      },
+      "point": {
+        "frame": 13,
+        "yaw": 0,
+        "pitch": 0,
+        "fit": false
+      },
+      "deltaMS": 0.800768,
+      "firstMS": 0.19507200000000002,
+      "secondMS": 0.9958400000000001,
+      "firstMHz": null,
+      "secondMHz": null
+    },
+    {
+      "mode": "position",
+      "controls": {
+        "name": "inspection",
+        "monitored": false,
+        "warm": true
+      },
+      "point": {
+        "frame": 307,
+        "yaw": 270,
+        "pitch": 0,
+        "fit": false
+      },
+      "deltaMS": 1.0316800000000002,
+      "firstMS": 0.284672,
+      "secondMS": 1.3163520000000002,
+      "firstMHz": null,
+      "secondMHz": null
+    },
+    {
+      "mode": "position",
+      "controls": {
+        "name": "inspection",
+        "monitored": false,
+        "warm": true
+      },
+      "point": {
+        "frame": 307,
+        "yaw": 270,
+        "pitch": 0,
+        "fit": true
+      },
+      "deltaMS": 0.9881599999999999,
+      "firstMS": 0.244224,
+      "secondMS": 1.232384,
+      "firstMHz": null,
+      "secondMHz": null
+    },
+    {
+      "mode": "position",
+      "controls": {
+        "name": "original",
+        "monitored": false,
+        "warm": true
+      },
+      "point": {
+        "frame": 13,
+        "yaw": 0,
+        "pitch": 0,
+        "fit": false
+      },
+      "deltaMS": 0.06297600000000014,
+      "firstMS": 1.013248,
+      "secondMS": 1.076224,
+      "firstMHz": null,
+      "secondMHz": null
+    },
+    {
+      "mode": "position",
+      "controls": {
+        "name": "original",
+        "monitored": false,
+        "warm": true
+      },
+      "point": {
+        "frame": 307,
+        "yaw": 270,
+        "pitch": 0,
+        "fit": false
+      },
+      "deltaMS": 0.666112,
+      "firstMS": 1.314816,
+      "secondMS": 1.980928,
+      "firstMHz": null,
+      "secondMHz": null
+    },
+    {
+      "mode": "position",
+      "controls": {
+        "name": "original",
+        "monitored": false,
+        "warm": true
+      },
+      "point": {
+        "frame": 307,
+        "yaw": 270,
+        "pitch": 0,
+        "fit": true
+      },
+      "deltaMS": 0.6743039999999998,
+      "firstMS": 1.107968,
+      "secondMS": 1.7822719999999999,
+      "firstMHz": null,
+      "secondMHz": null
+    },
+    {
+      "mode": "position",
+      "controls": {
+        "name": "inspection",
+        "monitored": true,
+        "warm": true
+      },
+      "point": {
+        "frame": 13,
+        "yaw": 0,
+        "pitch": 0,
+        "fit": false
+      },
+      "deltaMS": -0.06758399999999987,
+      "firstMS": 1.093632,
+      "secondMS": 1.026048,
+      "firstMHz": 795,
+      "secondMHz": 660
+    },
+    {
+      "mode": "position",
+      "controls": {
+        "name": "inspection",
+        "monitored": true,
+        "warm": true
+      },
+      "point": {
+        "frame": 307,
+        "yaw": 270,
+        "pitch": 0,
+        "fit": false
+      },
+      "deltaMS": -0.02815999999999974,
+      "firstMS": 1.3573119999999999,
+      "secondMS": 1.3291520000000001,
+      "firstMHz": 690,
+      "secondMHz": 615
+    },
+    {
+      "mode": "position",
+      "controls": {
+        "name": "inspection",
+        "monitored": true,
+        "warm": true
+      },
+      "point": {
+        "frame": 307,
+        "yaw": 270,
+        "pitch": 0,
+        "fit": true
+      },
+      "deltaMS": 0.050688000000000066,
+      "firstMS": 1.212416,
+      "secondMS": 1.263104,
+      "firstMHz": 630,
+      "secondMHz": 517.5
+    },
+    {
+      "mode": "position",
+      "controls": {
+        "name": "original",
+        "monitored": true,
+        "warm": false
+      },
+      "point": {
+        "frame": 13,
+        "yaw": 0,
+        "pitch": 0,
+        "fit": false
+      },
+      "deltaMS": -0.0015360000000000096,
+      "firstMS": 0.210432,
+      "secondMS": 0.208896,
+      "firstMHz": 2520,
+      "secondMHz": 2520
+    },
+    {
+      "mode": "position",
+      "controls": {
+        "name": "original",
+        "monitored": true,
+        "warm": false
+      },
+      "point": {
+        "frame": 307,
+        "yaw": 270,
+        "pitch": 0,
+        "fit": false
+      },
+      "deltaMS": 0.005583999999999978,
+      "firstMS": 0.283648,
+      "secondMS": 0.289232,
+      "firstMHz": 2520,
+      "secondMHz": 2520
+    },
+    {
+      "mode": "position",
+      "controls": {
+        "name": "original",
+        "monitored": true,
+        "warm": false
+      },
+      "point": {
+        "frame": 307,
+        "yaw": 270,
+        "pitch": 0,
+        "fit": true
+      },
+      "deltaMS": -0.17152,
+      "firstMS": 0.388608,
+      "secondMS": 0.217088,
+      "firstMHz": 2520,
+      "secondMHz": 2520
+    },
+    {
+      "mode": "position",
+      "controls": {
+        "name": "inspection",
+        "monitored": false,
+        "warm": false
+      },
+      "point": {
+        "frame": 13,
+        "yaw": 0,
+        "pitch": 0,
+        "fit": false
+      },
+      "deltaMS": 0.0066559999999999675,
+      "firstMS": 0.20428800000000003,
+      "secondMS": 0.210944,
+      "firstMHz": null,
+      "secondMHz": null
+    },
+    {
+      "mode": "position",
+      "controls": {
+        "name": "inspection",
+        "monitored": false,
+        "warm": false
+      },
+      "point": {
+        "frame": 307,
+        "yaw": 270,
+        "pitch": 0,
+        "fit": false
+      },
+      "deltaMS": 0.021504000000000023,
+      "firstMS": 0.287232,
+      "secondMS": 0.308736,
+      "firstMHz": null,
+      "secondMHz": null
+    },
+    {
+      "mode": "position",
+      "controls": {
+        "name": "inspection",
+        "monitored": false,
+        "warm": false
+      },
+      "point": {
+        "frame": 307,
+        "yaw": 270,
+        "pitch": 0,
+        "fit": true
+      },
+      "deltaMS": 0.859136,
+      "firstMS": 0.246784,
+      "secondMS": 1.10592,
+      "firstMHz": null,
+      "secondMHz": null
+    },
+    {
+      "mode": "monitored",
+      "controls": {
+        "name": "original",
+        "position": 1,
+        "warm": false
+      },
+      "point": {
+        "frame": 13,
+        "yaw": 0,
+        "pitch": 0,
+        "fit": false
+      },
+      "deltaMS": 0.003072000000000019,
+      "firstMS": 0.20736,
+      "secondMS": 0.210432,
+      "firstMHz": null,
+      "secondMHz": 2520
+    },
+    {
+      "mode": "monitored",
+      "controls": {
+        "name": "original",
+        "position": 1,
+        "warm": false
+      },
+      "point": {
+        "frame": 307,
+        "yaw": 270,
+        "pitch": 0,
+        "fit": false
+      },
+      "deltaMS": -0.014336000000000015,
+      "firstMS": 0.297984,
+      "secondMS": 0.283648,
+      "firstMHz": null,
+      "secondMHz": 2520
+    },
+    {
+      "mode": "monitored",
+      "controls": {
+        "name": "original",
+        "position": 1,
+        "warm": false
+      },
+      "point": {
+        "frame": 307,
+        "yaw": 270,
+        "pitch": 0,
+        "fit": true
+      },
+      "deltaMS": -0.424448,
+      "firstMS": 0.813056,
+      "secondMS": 0.388608,
+      "firstMHz": null,
+      "secondMHz": 2520
+    },
+    {
+      "mode": "monitored",
+      "controls": {
+        "name": "inspection",
+        "position": 2,
+        "warm": false
+      },
+      "point": {
+        "frame": 13,
+        "yaw": 0,
+        "pitch": 0,
+        "fit": false
+      },
+      "deltaMS": 0.0005119999999999847,
+      "firstMS": 0.210944,
+      "secondMS": 0.21145599999999998,
+      "firstMHz": null,
+      "secondMHz": 2520
+    },
+    {
+      "mode": "monitored",
+      "controls": {
+        "name": "inspection",
+        "position": 2,
+        "warm": false
+      },
+      "point": {
+        "frame": 307,
+        "yaw": 270,
+        "pitch": 0,
+        "fit": false
+      },
+      "deltaMS": -0.00563199999999997,
+      "firstMS": 0.308736,
+      "secondMS": 0.30310400000000004,
+      "firstMHz": null,
+      "secondMHz": 2520
+    },
+    {
+      "mode": "monitored",
+      "controls": {
+        "name": "inspection",
+        "position": 2,
+        "warm": false
+      },
+      "point": {
+        "frame": 307,
+        "yaw": 270,
+        "pitch": 0,
+        "fit": true
+      },
+      "deltaMS": -0.84736,
+      "firstMS": 1.10592,
+      "secondMS": 0.25856,
+      "firstMHz": null,
+      "secondMHz": 2520
+    },
+    {
+      "mode": "monitored",
+      "controls": {
+        "name": "inspection",
+        "position": 1,
+        "warm": true
+      },
+      "point": {
+        "frame": 13,
+        "yaw": 0,
+        "pitch": 0,
+        "fit": false
+      },
+      "deltaMS": 0.8985599999999999,
+      "firstMS": 0.19507200000000002,
+      "secondMS": 1.093632,
+      "firstMHz": null,
+      "secondMHz": 795
+    },
+    {
+      "mode": "monitored",
+      "controls": {
+        "name": "inspection",
+        "position": 1,
+        "warm": true
+      },
+      "point": {
+        "frame": 307,
+        "yaw": 270,
+        "pitch": 0,
+        "fit": false
+      },
+      "deltaMS": 1.0726399999999998,
+      "firstMS": 0.284672,
+      "secondMS": 1.3573119999999999,
+      "firstMHz": null,
+      "secondMHz": 690
+    },
+    {
+      "mode": "monitored",
+      "controls": {
+        "name": "inspection",
+        "position": 1,
+        "warm": true
+      },
+      "point": {
+        "frame": 307,
+        "yaw": 270,
+        "pitch": 0,
+        "fit": true
+      },
+      "deltaMS": 0.9681919999999999,
+      "firstMS": 0.244224,
+      "secondMS": 1.212416,
+      "firstMHz": null,
+      "secondMHz": 630
+    },
+    {
+      "mode": "monitored",
+      "controls": {
+        "name": "original",
+        "position": 2,
+        "warm": true
+      },
+      "point": {
+        "frame": 13,
+        "yaw": 0,
+        "pitch": 0,
+        "fit": false
+      },
+      "deltaMS": -0.04096000000000011,
+      "firstMS": 1.076224,
+      "secondMS": 1.035264,
+      "firstMHz": null,
+      "secondMHz": 780
+    },
+    {
+      "mode": "monitored",
+      "controls": {
+        "name": "original",
+        "position": 2,
+        "warm": true
+      },
+      "point": {
+        "frame": 307,
+        "yaw": 270,
+        "pitch": 0,
+        "fit": false
+      },
+      "deltaMS": -0.6502399999999999,
+      "firstMS": 1.980928,
+      "secondMS": 1.330688,
+      "firstMHz": null,
+      "secondMHz": 705
+    },
+    {
+      "mode": "monitored",
+      "controls": {
+        "name": "original",
+        "position": 2,
+        "warm": true
+      },
+      "point": {
+        "frame": 307,
+        "yaw": 270,
+        "pitch": 0,
+        "fit": true
+      },
+      "deltaMS": 0.22476800000000008,
+      "firstMS": 1.7822719999999999,
+      "secondMS": 2.00704,
+      "firstMHz": null,
+      "secondMHz": 600
+    },
+    {
+      "mode": "monitored",
+      "controls": {
+        "name": "original",
+        "position": 1,
+        "warm": true
+      },
+      "point": {
+        "frame": 13,
+        "yaw": 0,
+        "pitch": 0,
+        "fit": false
+      },
+      "deltaMS": 0.04966399999999993,
+      "firstMS": 1.013248,
+      "secondMS": 1.0629119999999999,
+      "firstMHz": null,
+      "secondMHz": 930
+    },
+    {
+      "mode": "monitored",
+      "controls": {
+        "name": "original",
+        "position": 1,
+        "warm": true
+      },
+      "point": {
+        "frame": 307,
+        "yaw": 270,
+        "pitch": 0,
+        "fit": false
+      },
+      "deltaMS": -0.024576000000000153,
+      "firstMS": 1.314816,
+      "secondMS": 1.2902399999999998,
+      "firstMHz": null,
+      "secondMHz": 840
+    },
+    {
+      "mode": "monitored",
+      "controls": {
+        "name": "original",
+        "position": 1,
+        "warm": true
+      },
+      "point": {
+        "frame": 307,
+        "yaw": 270,
+        "pitch": 0,
+        "fit": true
+      },
+      "deltaMS": 1.0260479999999998,
+      "firstMS": 1.107968,
+      "secondMS": 2.134016,
+      "firstMHz": null,
+      "secondMHz": 705
+    },
+    {
+      "mode": "monitored",
+      "controls": {
+        "name": "inspection",
+        "position": 2,
+        "warm": true
+      },
+      "point": {
+        "frame": 13,
+        "yaw": 0,
+        "pitch": 0,
+        "fit": false
+      },
+      "deltaMS": 0.030208000000000013,
+      "firstMS": 0.9958400000000001,
+      "secondMS": 1.026048,
+      "firstMHz": null,
+      "secondMHz": 660
+    },
+    {
+      "mode": "monitored",
+      "controls": {
+        "name": "inspection",
+        "position": 2,
+        "warm": true
+      },
+      "point": {
+        "frame": 307,
+        "yaw": 270,
+        "pitch": 0,
+        "fit": false
+      },
+      "deltaMS": 0.012799999999999923,
+      "firstMS": 1.3163520000000002,
+      "secondMS": 1.3291520000000001,
+      "firstMHz": null,
+      "secondMHz": 615
+    },
+    {
+      "mode": "monitored",
+      "controls": {
+        "name": "inspection",
+        "position": 2,
+        "warm": true
+      },
+      "point": {
+        "frame": 307,
+        "yaw": 270,
+        "pitch": 0,
+        "fit": true
+      },
+      "deltaMS": 0.03072000000000008,
+      "firstMS": 1.232384,
+      "secondMS": 1.263104,
+      "firstMHz": null,
+      "secondMHz": 517.5
+    },
+    {
+      "mode": "monitored",
+      "controls": {
+        "name": "inspection",
+        "position": 1,
+        "warm": false
+      },
+      "point": {
+        "frame": 13,
+        "yaw": 0,
+        "pitch": 0,
+        "fit": false
+      },
+      "deltaMS": 0.01894399999999996,
+      "firstMS": 0.20428800000000003,
+      "secondMS": 0.22323199999999999,
+      "firstMHz": null,
+      "secondMHz": 2520
+    },
+    {
+      "mode": "monitored",
+      "controls": {
+        "name": "inspection",
+        "position": 1,
+        "warm": false
+      },
+      "point": {
+        "frame": 307,
+        "yaw": 270,
+        "pitch": 0,
+        "fit": false
+      },
+      "deltaMS": -0.0020479999999999943,
+      "firstMS": 0.287232,
+      "secondMS": 0.285184,
+      "firstMHz": null,
+      "secondMHz": 2520
+    },
+    {
+      "mode": "monitored",
+      "controls": {
+        "name": "inspection",
+        "position": 1,
+        "warm": false
+      },
+      "point": {
+        "frame": 307,
+        "yaw": 270,
+        "pitch": 0,
+        "fit": true
+      },
+      "deltaMS": 0.008031999999999984,
+      "firstMS": 0.246784,
+      "secondMS": 0.254816,
+      "firstMHz": null,
+      "secondMHz": 2520
+    },
+    {
+      "mode": "monitored",
+      "controls": {
+        "name": "original",
+        "position": 2,
+        "warm": false
+      },
+      "point": {
+        "frame": 13,
+        "yaw": 0,
+        "pitch": 0,
+        "fit": false
+      },
+      "deltaMS": 0.005119999999999986,
+      "firstMS": 0.203776,
+      "secondMS": 0.208896,
+      "firstMHz": null,
+      "secondMHz": 2520
+    },
+    {
+      "mode": "monitored",
+      "controls": {
+        "name": "original",
+        "position": 2,
+        "warm": false
+      },
+      "point": {
+        "frame": 307,
+        "yaw": 270,
+        "pitch": 0,
+        "fit": false
+      },
+      "deltaMS": -0.006703999999999988,
+      "firstMS": 0.295936,
+      "secondMS": 0.289232,
+      "firstMHz": null,
+      "secondMHz": 2520
+    },
+    {
+      "mode": "monitored",
+      "controls": {
+        "name": "original",
+        "position": 2,
+        "warm": false
+      },
+      "point": {
+        "frame": 307,
+        "yaw": 270,
+        "pitch": 0,
+        "fit": true
+      },
+      "deltaMS": -0.014847999999999972,
+      "firstMS": 0.23193599999999998,
+      "secondMS": 0.217088,
+      "firstMHz": null,
+      "secondMHz": 2520
+    },
+    {
+      "mode": "warm",
+      "controls": {
+        "name": "original",
+        "position": 1,
+        "monitored": false
+      },
+      "point": {
+        "frame": 13,
+        "yaw": 0,
+        "pitch": 0,
+        "fit": false
+      },
+      "deltaMS": 0.8058879999999999,
+      "firstMS": 0.20736,
+      "secondMS": 1.013248,
+      "firstMHz": null,
+      "secondMHz": null
+    },
+    {
+      "mode": "warm",
+      "controls": {
+        "name": "original",
+        "position": 1,
+        "monitored": false
+      },
+      "point": {
+        "frame": 307,
+        "yaw": 270,
+        "pitch": 0,
+        "fit": false
+      },
+      "deltaMS": 1.016832,
+      "firstMS": 0.297984,
+      "secondMS": 1.314816,
+      "firstMHz": null,
+      "secondMHz": null
+    },
+    {
+      "mode": "warm",
+      "controls": {
+        "name": "original",
+        "position": 1,
+        "monitored": false
+      },
+      "point": {
+        "frame": 307,
+        "yaw": 270,
+        "pitch": 0,
+        "fit": true
+      },
+      "deltaMS": 0.29491200000000006,
+      "firstMS": 0.813056,
+      "secondMS": 1.107968,
+      "firstMHz": null,
+      "secondMHz": null
+    },
+    {
+      "mode": "warm",
+      "controls": {
+        "name": "inspection",
+        "position": 2,
+        "monitored": false
+      },
+      "point": {
+        "frame": 13,
+        "yaw": 0,
+        "pitch": 0,
+        "fit": false
+      },
+      "deltaMS": 0.784896,
+      "firstMS": 0.210944,
+      "secondMS": 0.9958400000000001,
+      "firstMHz": null,
+      "secondMHz": null
+    },
+    {
+      "mode": "warm",
+      "controls": {
+        "name": "inspection",
+        "position": 2,
+        "monitored": false
+      },
+      "point": {
+        "frame": 307,
+        "yaw": 270,
+        "pitch": 0,
+        "fit": false
+      },
+      "deltaMS": 1.007616,
+      "firstMS": 0.308736,
+      "secondMS": 1.3163520000000002,
+      "firstMHz": null,
+      "secondMHz": null
+    },
+    {
+      "mode": "warm",
+      "controls": {
+        "name": "inspection",
+        "position": 2,
+        "monitored": false
+      },
+      "point": {
+        "frame": 307,
+        "yaw": 270,
+        "pitch": 0,
+        "fit": true
+      },
+      "deltaMS": 0.1264639999999999,
+      "firstMS": 1.10592,
+      "secondMS": 1.232384,
+      "firstMHz": null,
+      "secondMHz": null
+    },
+    {
+      "mode": "warm",
+      "controls": {
+        "name": "inspection",
+        "position": 1,
+        "monitored": true
+      },
+      "point": {
+        "frame": 13,
+        "yaw": 0,
+        "pitch": 0,
+        "fit": false
+      },
+      "deltaMS": 0.8704,
+      "firstMS": 0.22323199999999999,
+      "secondMS": 1.093632,
+      "firstMHz": 2520,
+      "secondMHz": 795
+    },
+    {
+      "mode": "warm",
+      "controls": {
+        "name": "inspection",
+        "position": 1,
+        "monitored": true
+      },
+      "point": {
+        "frame": 307,
+        "yaw": 270,
+        "pitch": 0,
+        "fit": false
+      },
+      "deltaMS": 1.0721279999999997,
+      "firstMS": 0.285184,
+      "secondMS": 1.3573119999999999,
+      "firstMHz": 2520,
+      "secondMHz": 690
+    },
+    {
+      "mode": "warm",
+      "controls": {
+        "name": "inspection",
+        "position": 1,
+        "monitored": true
+      },
+      "point": {
+        "frame": 307,
+        "yaw": 270,
+        "pitch": 0,
+        "fit": true
+      },
+      "deltaMS": 0.9576,
+      "firstMS": 0.254816,
+      "secondMS": 1.212416,
+      "firstMHz": 2520,
+      "secondMHz": 630
+    },
+    {
+      "mode": "warm",
+      "controls": {
+        "name": "original",
+        "position": 2,
+        "monitored": true
+      },
+      "point": {
+        "frame": 13,
+        "yaw": 0,
+        "pitch": 0,
+        "fit": false
+      },
+      "deltaMS": 0.826368,
+      "firstMS": 0.208896,
+      "secondMS": 1.035264,
+      "firstMHz": 2520,
+      "secondMHz": 780
+    },
+    {
+      "mode": "warm",
+      "controls": {
+        "name": "original",
+        "position": 2,
+        "monitored": true
+      },
+      "point": {
+        "frame": 307,
+        "yaw": 270,
+        "pitch": 0,
+        "fit": false
+      },
+      "deltaMS": 1.0414560000000002,
+      "firstMS": 0.289232,
+      "secondMS": 1.330688,
+      "firstMHz": 2520,
+      "secondMHz": 705
+    },
+    {
+      "mode": "warm",
+      "controls": {
+        "name": "original",
+        "position": 2,
+        "monitored": true
+      },
+      "point": {
+        "frame": 307,
+        "yaw": 270,
+        "pitch": 0,
+        "fit": true
+      },
+      "deltaMS": 1.789952,
+      "firstMS": 0.217088,
+      "secondMS": 2.00704,
+      "firstMHz": 2520,
+      "secondMHz": 600
+    },
+    {
+      "mode": "warm",
+      "controls": {
+        "name": "original",
+        "position": 1,
+        "monitored": true
+      },
+      "point": {
+        "frame": 13,
+        "yaw": 0,
+        "pitch": 0,
+        "fit": false
+      },
+      "deltaMS": 0.8524799999999999,
+      "firstMS": 0.210432,
+      "secondMS": 1.0629119999999999,
+      "firstMHz": 2520,
+      "secondMHz": 930
+    },
+    {
+      "mode": "warm",
+      "controls": {
+        "name": "original",
+        "position": 1,
+        "monitored": true
+      },
+      "point": {
+        "frame": 307,
+        "yaw": 270,
+        "pitch": 0,
+        "fit": false
+      },
+      "deltaMS": 1.006592,
+      "firstMS": 0.283648,
+      "secondMS": 1.2902399999999998,
+      "firstMHz": 2520,
+      "secondMHz": 840
+    },
+    {
+      "mode": "warm",
+      "controls": {
+        "name": "original",
+        "position": 1,
+        "monitored": true
+      },
+      "point": {
+        "frame": 307,
+        "yaw": 270,
+        "pitch": 0,
+        "fit": true
+      },
+      "deltaMS": 1.7454079999999998,
+      "firstMS": 0.388608,
+      "secondMS": 2.134016,
+      "firstMHz": 2520,
+      "secondMHz": 705
+    },
+    {
+      "mode": "warm",
+      "controls": {
+        "name": "inspection",
+        "position": 2,
+        "monitored": true
+      },
+      "point": {
+        "frame": 13,
+        "yaw": 0,
+        "pitch": 0,
+        "fit": false
+      },
+      "deltaMS": 0.8145920000000001,
+      "firstMS": 0.21145599999999998,
+      "secondMS": 1.026048,
+      "firstMHz": 2520,
+      "secondMHz": 660
+    },
+    {
+      "mode": "warm",
+      "controls": {
+        "name": "inspection",
+        "position": 2,
+        "monitored": true
+      },
+      "point": {
+        "frame": 307,
+        "yaw": 270,
+        "pitch": 0,
+        "fit": false
+      },
+      "deltaMS": 1.026048,
+      "firstMS": 0.30310400000000004,
+      "secondMS": 1.3291520000000001,
+      "firstMHz": 2520,
+      "secondMHz": 615
+    },
+    {
+      "mode": "warm",
+      "controls": {
+        "name": "inspection",
+        "position": 2,
+        "monitored": true
+      },
+      "point": {
+        "frame": 307,
+        "yaw": 270,
+        "pitch": 0,
+        "fit": true
+      },
+      "deltaMS": 1.004544,
+      "firstMS": 0.25856,
+      "secondMS": 1.263104,
+      "firstMHz": 2520,
+      "secondMHz": 517.5
+    },
+    {
+      "mode": "warm",
+      "controls": {
+        "name": "inspection",
+        "position": 1,
+        "monitored": false
+      },
+      "point": {
+        "frame": 13,
+        "yaw": 0,
+        "pitch": 0,
+        "fit": false
+      },
+      "deltaMS": -0.009216000000000002,
+      "firstMS": 0.20428800000000003,
+      "secondMS": 0.19507200000000002,
+      "firstMHz": null,
+      "secondMHz": null
+    },
+    {
+      "mode": "warm",
+      "controls": {
+        "name": "inspection",
+        "position": 1,
+        "monitored": false
+      },
+      "point": {
+        "frame": 307,
+        "yaw": 270,
+        "pitch": 0,
+        "fit": false
+      },
+      "deltaMS": -0.0025600000000000067,
+      "firstMS": 0.287232,
+      "secondMS": 0.284672,
+      "firstMHz": null,
+      "secondMHz": null
+    },
+    {
+      "mode": "warm",
+      "controls": {
+        "name": "inspection",
+        "position": 1,
+        "monitored": false
+      },
+      "point": {
+        "frame": 307,
+        "yaw": 270,
+        "pitch": 0,
+        "fit": true
+      },
+      "deltaMS": -0.0025600000000000067,
+      "firstMS": 0.246784,
+      "secondMS": 0.244224,
+      "firstMHz": null,
+      "secondMHz": null
+    },
+    {
+      "mode": "warm",
+      "controls": {
+        "name": "original",
+        "position": 2,
+        "monitored": false
+      },
+      "point": {
+        "frame": 13,
+        "yaw": 0,
+        "pitch": 0,
+        "fit": false
+      },
+      "deltaMS": 0.8724480000000001,
+      "firstMS": 0.203776,
+      "secondMS": 1.076224,
+      "firstMHz": null,
+      "secondMHz": null
+    },
+    {
+      "mode": "warm",
+      "controls": {
+        "name": "original",
+        "position": 2,
+        "monitored": false
+      },
+      "point": {
+        "frame": 307,
+        "yaw": 270,
+        "pitch": 0,
+        "fit": false
+      },
+      "deltaMS": 1.684992,
+      "firstMS": 0.295936,
+      "secondMS": 1.980928,
+      "firstMHz": null,
+      "secondMHz": null
+    },
+    {
+      "mode": "warm",
+      "controls": {
+        "name": "original",
+        "position": 2,
+        "monitored": false
+      },
+      "point": {
+        "frame": 307,
+        "yaw": 270,
+        "pitch": 0,
+        "fit": true
+      },
+      "deltaMS": 1.550336,
+      "firstMS": 0.23193599999999998,
+      "secondMS": 1.7822719999999999,
+      "firstMHz": null,
+      "secondMHz": null
+    }
+  ]
+}

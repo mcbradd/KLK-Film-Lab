@@ -1,1 +1,5 @@
 vendor/three.js linguist-vendored -whitespace
+# Preserve the exact observer bytes used by the recorded trials.
+gpu09/profile.js -text whitespace=cr-at-eol
+clocks/profile.js -text whitespace=cr-at-eol
+preload/observe.js -text whitespace=cr-at-eol

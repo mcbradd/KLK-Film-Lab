@@ -1,0 +1,215 @@
+{
+  "build": "53543e8cf5484e31cb74a33ddc7596b513657af7cf9cf9ce14107d0e5b38794a",
+  "chrome": "159.0.8154.113",
+  "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4090 (0x00002684) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "resolution": [
+    1920,
+    1080
+  ],
+  "primes": [
+    2,
+    66,
+    156,
+    300
+  ],
+  "runs": [
+    {
+      "mode": "baseline",
+      "readyMS": 1344,
+      "warmMS": 0,
+      "programs": 10,
+      "textures": 11,
+      "cold": {
+        "samples": 882,
+        "gapsOverBudget": 5,
+        "p95MS": 16.8,
+        "peakMS": 100,
+        "peakSubmitMS": 109.7,
+        "peakGPUms": 87.08,
+        "newPrograms": 12
+      },
+      "warm": {
+        "samples": 903,
+        "gapsOverBudget": 0,
+        "p95MS": 16.8,
+        "peakMS": 17.1,
+        "peakSubmitMS": 1.1,
+        "peakGPUms": 18.4,
+        "newPrograms": 0
+      },
+      "parity": {
+        "peak": 0,
+        "changed": 0,
+        "over8": 0,
+        "repeatPeak": 5,
+        "repeatChanged": 77,
+        "repeatOver8": 0
+      }
+    },
+    {
+      "mode": "compile",
+      "readyMS": 1481.8,
+      "warmMS": 237.6,
+      "programs": 18,
+      "textures": 11,
+      "cold": {
+        "samples": 884,
+        "gapsOverBudget": 3,
+        "p95MS": 16.8,
+        "peakMS": 183.4,
+        "peakSubmitMS": 95,
+        "peakGPUms": 109.69,
+        "newPrograms": 2
+      },
+      "warm": {
+        "samples": 903,
+        "gapsOverBudget": 0,
+        "p95MS": 16.8,
+        "peakMS": 17,
+        "peakSubmitMS": 1.5,
+        "peakGPUms": 14.42,
+        "newPrograms": 0
+      },
+      "parity": {
+        "peak": 11,
+        "changed": 110,
+        "over8": 7,
+        "repeatPeak": 12,
+        "repeatChanged": 51,
+        "repeatOver8": 10
+      }
+    },
+    {
+      "mode": "draw",
+      "readyMS": 2210.7,
+      "warmMS": 1445.1,
+      "programs": 22,
+      "textures": 14,
+      "cold": {
+        "samples": 900,
+        "gapsOverBudget": 1,
+        "p95MS": 16.8,
+        "peakMS": 83.2,
+        "peakSubmitMS": 2.2,
+        "peakGPUms": 16.63,
+        "newPrograms": 0
+      },
+      "warm": {
+        "samples": 903,
+        "gapsOverBudget": 0,
+        "p95MS": 16.8,
+        "peakMS": 17.1,
+        "peakSubmitMS": 1.2,
+        "peakGPUms": 22.17,
+        "newPrograms": 0
+      },
+      "parity": {
+        "peak": 12,
+        "changed": 107,
+        "over8": 12,
+        "repeatPeak": 12,
+        "repeatChanged": 68,
+        "repeatOver8": 12
+      }
+    },
+    {
+      "mode": "draw",
+      "readyMS": 3211.5,
+      "warmMS": 2025.9,
+      "programs": 22,
+      "textures": 14,
+      "cold": {
+        "samples": 898,
+        "gapsOverBudget": 1,
+        "p95MS": 16.8,
+        "peakMS": 116.7,
+        "peakSubmitMS": 1.9,
+        "peakGPUms": 20.44,
+        "newPrograms": 0
+      },
+      "warm": {
+        "samples": 903,
+        "gapsOverBudget": 0,
+        "p95MS": 16.8,
+        "peakMS": 17,
+        "peakSubmitMS": 1.3,
+        "peakGPUms": 19.09,
+        "newPrograms": 0
+      },
+      "parity": {
+        "peak": 20,
+        "changed": 139,
+        "over8": 1,
+        "repeatPeak": 7,
+        "repeatChanged": 110,
+        "repeatOver8": 0
+      }
+    },
+    {
+      "mode": "compile",
+      "readyMS": 1521.2,
+      "warmMS": 243.3,
+      "programs": 18,
+      "textures": 11,
+      "cold": {
+        "samples": 884,
+        "gapsOverBudget": 2,
+        "p95MS": 16.8,
+        "peakMS": 216.6,
+        "peakSubmitMS": 149.2,
+        "peakGPUms": 177.78,
+        "newPrograms": 2
+      },
+      "warm": {
+        "samples": 903,
+        "gapsOverBudget": 0,
+        "p95MS": 16.8,
+        "peakMS": 17,
+        "peakSubmitMS": 1.2,
+        "peakGPUms": 14.75,
+        "newPrograms": 0
+      },
+      "parity": {
+        "peak": 5,
+        "changed": 77,
+        "over8": 0,
+        "repeatPeak": 12,
+        "repeatChanged": 67,
+        "repeatOver8": 11
+      }
+    },
+    {
+      "mode": "baseline",
+      "readyMS": 1495.7,
+      "warmMS": 0,
+      "programs": 10,
+      "textures": 11,
+      "cold": {
+        "samples": 878,
+        "gapsOverBudget": 5,
+        "p95MS": 16.8,
+        "peakMS": 133.4,
+        "peakSubmitMS": 136.4,
+        "peakGPUms": 92.41,
+        "newPrograms": 12
+      },
+      "warm": {
+        "samples": 903,
+        "gapsOverBudget": 0,
+        "p95MS": 16.8,
+        "peakMS": 17,
+        "peakSubmitMS": 3.3,
+        "peakGPUms": 8.62,
+        "newPrograms": 0
+      },
+      "parity": {
+        "peak": 13,
+        "changed": 133,
+        "over8": 16,
+        "repeatPeak": 13,
+        "repeatChanged": 109,
+        "repeatOver8": 13
+      }
+    }
+  ]
+}

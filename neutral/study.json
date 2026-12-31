@@ -1,0 +1,15 @@
+{
+  "title": "Eight vertices left behind by a head turn",
+  "question": "What happens to the extra joint in the uniform when motion uses the film skeleton?",
+  "method": "Retrieve the existing armor and uniform GLBs with the custom Tripo Studio MCP. Compare joint names with the revision 09 lead. In Blender 5.2 evaluate seven static poses with up to 100 mm of hip translation, 65° of local head rotation and 30° of local tilt. Compare the original weights, assigning all eight vertices to the head, and copying the nearest valid weights. Measure separation at six nearly coincident pairs and length change on all 14 incident edges. Remove the unused joint, reopen the editable copy and reimport a fresh GLB.",
+  "finding": "The armor used 65 joints. The uniform used 66. Eight of its 17,908 vertices depended entirely on an independent root called neutral_bone. The largest seam gap fell from 156.16 mm to 11.84 mm with head-only weights and below 0.001 mm with neighboring weights. The largest edge change fell from 149.44 to 1.59 mm. All other vertices stayed fixed relative to the untreated poses. The reopened file repeated the measurements exactly. The exported rig had 65 joints and all three decoded textures matched.",
+  "limitation": "These are stress poses on a retrieved candidate at its imported scale. Six vertices had coincident donors within 0.001 mm. Two used donors 3.75 mm away. A nearby vertex on another surface could carry different weights. Export split ten additional vertices. Each reimported vertex had a matching rest position and weight set, with maximum pose difference below 0.001 mm. This does not establish visual identity, choreography or material appearance.",
+  "next": "Check the corrected region against the moving hair and collar before using this candidate in a shot. Retain the original Studio export for comparison.",
+  "sources": [
+    {"title":"Skinning and inverse binds","url":"https://github.khronos.org/glTF-Tutorials/gltfTutorial/gltfTutorial_020_Skins.html","note":"The glTF tutorial explains how each joint and weight contributes to the deformed position."},
+    {"title":"Blender experiment","url":"./neutral/extract.py","note":"Supply armor, uniform, revision 09 Lead.glb and a fresh scratch folder. Hash checks pin all three inputs."},
+    {"title":"Seven pose comparisons","url":"./neutral/trace.json","note":"Each pose lists local travel in millimeters and two angles in degrees. No model or signed download link is included."},
+    {"title":"Texture comparison","url":"./neutral/pixels.py","note":"Compare the uniform with the exported GLB. The Blender exporter warned about a shared sampler. Both sampler settings and decoded RGBA values matched."},
+    {"title":"Decoded texture checks","url":"./neutral/pixels.json","note":"Maximum absolute channel differences for three 4096 × 4096 textures."}
+  ]
+}

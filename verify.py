@@ -30,6 +30,18 @@ with sync_playwright() as p:
   print(name,len(value),flush=True)
   page.wait_for_selector('#plot>div',timeout=5000)
   assert json.loads(value)
+  if name=='#gpu09':
+   chart=page.locator('#plot')
+   assert [x.inner_text() for x in chart.locator('div>span:last-child').all()]==['0.337','0.877','0.305','0.877']
+   for view in ['3','7']:
+    chart.get_by_label('Camera and frame').select_option(view)
+    chart.get_by_label('Effects').select_option('off')
+    values=[x.inner_text() for x in chart.locator('div>span:last-child').all()]
+    assert values==(['0.085','0.402','0.073','0.416'] if view=='3' else ['0.059','0.399','0.07','0.416']),values
+    chart.get_by_label('Effects').select_option('on')
+   page.set_viewport_size({'width':320,'height':620})
+   assert chart.evaluate('e=>e.scrollWidth<=e.clientWidth')
+   page.set_viewport_size({'width':1440,'height':900})
   if not value.startswith(('{','[')):issues.append(name+value[:100])
  page.locator('#area').select_option(label='Editing & delivery')
  page.wait_for_selector('nav a[aria-current][href="#edit"]')

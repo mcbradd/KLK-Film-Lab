@@ -1,3 +1,4 @@
+import {createHash} from 'node:crypto'
 import fs from 'node:fs'
 import assert from 'node:assert/strict'
 import {paths} from './paths.js'
@@ -10,7 +11,7 @@ globalThis.fetch=async url=>{
 }
 assert.deepEqual(paths.flatMap(p=>p.ids).sort(),Object.keys(plots).sort())
 for(const group of paths)assert.ok(group.ids.includes(group.lead))
-const same=['taper','sustain','prime','rates','framing','seat','sound09','threads','actor','decoded','prop','socket','morph','strength','filament','retry','spacing','layers','preference','hinge','subhair','mute','quathair','clearance','elbow','grip','studio','hair','hairfit','rig','blade','revision','mount','wings','gaze','ground','transport','clock','sync']
+const same=['arc','clocks','preload','neutral','gpu09','taper','sustain','prime','rates','framing','seat','sound09','threads','actor','decoded','prop','socket','morph','strength','filament','retry','spacing','layers','preference','hinge','subhair','mute','quathair','clearance','elbow','grip','studio','hair','hairfit','rig','blade','revision','mount','wings','gaze','ground','transport','clock','sync']
 const cases={}
 for(const [id,plot] of Object.entries(plots)){
  const directory=new URL(id+'/',root)
@@ -130,3 +131,31 @@ assert.deepEqual(cases.prime.map(r=>r.over50.length),[5,0,0,5])
 assert.ok(cases.prime.slice(1,3).every(r=>r.max<=17.1&&r.prep>500))
 assert.deepEqual([cases.taper.originalSweep.baseline.poses,cases.taper.originalSweep.taper.poses,cases.taper.baseline.poses,cases.taper.taper.poses],[7,0,28,6])
 assert.equal(cases.taper.failures.length+cases.taper.newPairs.length,0)
+const weights=cases.neutral
+assert.deepEqual(weights.jointCounts,[65,66,128])
+assert.ok(weights.reopened&&weights.joints===65&&weights.affected===8&&weights.coincident===6)
+assert.ok(weights.modes[2].seamMM<.001&&weights.maxExportMM<.001&&weights.modes[2].unaffectedMM===0)
+assert.ok(weights.samplersMatch&&weights.pixelDelta===0)
+const orders=Object.values(cases.gpu09)
+assert.deepEqual(orders.map(a=>a.map(b=>b.name)),[['original','inspection'],['inspection','original']])
+const groups=orders.flatMap(a=>a.flatMap(b=>b.groups))
+assert.equal(groups.length,32)
+assert.ok(groups.every(g=>g.status.valid===24&&g.pairedDeltaMS.n===6&&!g.disjointEvents))
+for(const i of [0,1,2,3,4,5,6,7])for(const effects of ['on','off']){
+ const [,rows]=plots.gpu09(cases.gpu09,i,effects)
+ assert.ok(rows.length===4&&rows.every(([,n])=>n>0))
+}
+assert.deepEqual(cases.preload.runs.map(r=>r.cold.gapsOverBudget),[5,3,1,1,2,5])
+assert.ok(cases.preload.runs.every(r=>r.warm.peakMS<=17.1))
+assert.equal(cases.clocks.runs.length,16)
+assert.ok(cases.clocks.runs.every(r=>r.groups.length===3&&r.groups.every(g=>g.valid===24&&g.excluded===0&&g.pairs===6)))
+assert.equal(cases.clocks.comparisons.filter(r=>r.mode==='warm'&&r.deltaMS>0).length,21)
+assert.deepEqual(plots.clocks(cases.clocks)[1].map(r=>+r[1].toFixed(3)),[.257,1.277])
+assert.equal(cases.arc.failures.length+cases.arc.requestedHits.length,0)
+assert.deepEqual(cases.arc.intermediateHits,[265.6796875,265.7421875,265.8046875])
+assert.ok(cases.arc.peakLengthIncreasePct>12&&cases.arc.peakSampleSpeedMps>3.5)
+for(const dir of ['gpu09','clocks']){
+ const data=json(new URL(dir+'/trace.json',root))
+ const hash=createHash('sha256').update(fs.readFileSync(new URL(dir+'/profile.js',root))).digest('hex')
+ assert.equal(hash,(dir==='gpu09'?data[0]:data).scriptSha256)
+}

@@ -1,0 +1,29 @@
+{
+  "samplersMatch": true,
+  "textures": [
+    {
+      "shape": [
+        4096,
+        4096,
+        4
+      ],
+      "maxDelta": 0
+    },
+    {
+      "shape": [
+        4096,
+        4096,
+        4
+      ],
+      "maxDelta": 0
+    },
+    {
+      "shape": [
+        4096,
+        4096,
+        4
+      ],
+      "maxDelta": 0
+    }
+  ]
+}

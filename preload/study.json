@@ -1,0 +1,18 @@
+{
+  "title": "Shader preparation before the first play",
+  "question": "Can preparing four representative poses reduce first-use stalls without moving too much work into startup?",
+  "method": "Use six fresh Chrome profiles in baseline, compile, draw, draw, compile, baseline order. In the two trials prepare frames 2, 66, 156 and 300 before the poster. Await compileAsync for each pose or render each pose and wait for a GPU fence. Measure navigation to ready and two full 1080p passes per profile on the RTX 4090. Log animation callback gaps, submission duration, GPU elapsed time and new programs. Reject disjoint query results. Compare ten decoded RGB views against the first baseline and a repeat within the same profile.",
+  "finding": "Both baseline plays exceeded 41.67 ms five times. Compile reduced the counts to three and two, but peak gaps rose from 100 and 133.4 ms to 183.4 and 216.6 ms. Drawing first left one gap per pass, at 83.2 and 116.7 ms. The draw trial opened no new programs during playback and kept peak submissions below 2.3 ms. Ready time rose from 1.34–1.50 s to 2.21–3.21 s. All warm peaks stayed at or below 17.1 ms. The largest draw difference covered 139 pixels, with up to 12 exceeding eight levels. Baseline profiles differed by up to 133 pixels, with 16 exceeding eight levels. The draw trial reached a 20-level peak against 13 between baselines.",
+  "limitation": "Fresh profiles do not guarantee a cold driver cache. The draw trial includes a fence and the shader trial does not. GPU queries can affect scheduling. A callback gap includes work beyond the measured render. The test compares two runs per condition on one desktop. Pixel differences remain and the test cannot assign each stall to compilation or upload.",
+  "next": "Keep the original startup for now. Try priming only the opening and wing reveal, then measure the remaining early gap with a browser trace and repeat the image comparison.",
+  "sources": [
+    {"title":"Three.js compilation comparison","url":"https://x.com/superhoge/status/1128438246638333953","note":"The X demonstration combined an extension and other optimizations. It prompted an isolated test."},
+    {"title":"GPU timer example","url":"https://x.com/luruke/status/1957732581610320175","note":"The reported composite duration applies to a different scene."},
+    {"title":"Animation timing","url":"https://x.com/w15038510619/status/2134453795614609494","note":"This X lead highlights refresh-dependent animation. The viewer already advances from elapsed time."},
+    {"title":"Three.js r188 renderer","url":"https://github.com/mrdoob/three.js/blob/r188/src/renderers/WebGLRenderer.js#L1446","note":"The renderer polls readiness for current programs. This does not guarantee that texture or geometry uploads have completed."},
+    {"title":"WebGL timer queries","url":"https://registry.khronos.org/webgl/extensions/EXT_disjoint_timer_query_webgl2/","note":"The observer checks query completion and disjoint status before reading elapsed time."},
+    {"title":"Private viewer test","url":"./preload/measure.py","note":"Supply the matching 09 HTML and use --run --repeats 1 for the measured sequence."},
+    {"title":"Timing observer","url":"./preload/observe.js","note":"The instrumentation records all renders without saving film images."},
+    {"title":"Callback data","url":"./preload/trace.json","note":"Rows contain frame, callback gap, CPU submission time, GPU elapsed time and new program count."}
+  ]
+}
