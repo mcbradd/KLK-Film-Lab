@@ -1,4 +1,8 @@
 export const plots={
+ framing:d=>['Median front height · % of image',d.summary.map((r,i)=>[i?'Closer':'Original',r.medianHeight])],
+ seat:d=>['Half frames with primary crossings',['baseline','rear','calm'].map(k=>[k,d.cases.half[k].contacts[2]])],
+ portrait:d=>['Views with an eye pixel change of 8 levels or more',['shot','portrait'].map(k=>[k,d.rows.filter(r=>r.mode===k&&r.eye.changed).length])],
+ sound09:d=>['Absolute median offset during orbit · ms',d.runs.filter(r=>!r.blocked).map(r=>[r.variant,Math.abs(r.phases.orbit.medianMS)])],
  modules:d=>['Downloaded GLBs · MB',Object.entries(d.files).map(([k,r])=>[k,r.bytes/1e6])],
  prop:d=>['Peak grip error · mm',d.variants.map((r,i)=>[['Whole frame','Quarter','Eighth','Adaptive','Blender'][i],r.peakGripMM])],
  actor:d=>['Poses with actor crossings',[['Original feathers',d.baseline.primaries.poses],['Revised feathers',d.changed.primaries.poses],['Connectors',d.connectors.poses]]],

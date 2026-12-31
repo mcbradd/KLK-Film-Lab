@@ -10,7 +10,7 @@ globalThis.fetch=async url=>{
 }
 assert.deepEqual(paths.flatMap(p=>p.ids).sort(),Object.keys(plots).sort())
 for(const group of paths)assert.ok(group.ids.includes(group.lead))
-const same=['threads','actor','decoded','prop','socket','morph','strength','filament','retry','spacing','layers','preference','hinge','subhair','mute','quathair','clearance','elbow','grip','studio','hair','hairfit','rig','blade','revision','mount','wings','gaze','ground','transport','clock','sync']
+const same=['framing','seat','sound09','threads','actor','decoded','prop','socket','morph','strength','filament','retry','spacing','layers','preference','hinge','subhair','mute','quathair','clearance','elbow','grip','studio','hair','hairfit','rig','blade','revision','mount','wings','gaze','ground','transport','clock','sync']
 const cases={}
 for(const [id,plot] of Object.entries(plots)){
  const directory=new URL(id+'/',root)
@@ -99,3 +99,14 @@ assert.equal(cases.actor.changed.primaries.poses,77)
 assert.equal(cases.decoded.runs.filter(r=>r.revision==='r09'&&r.body===0).length,7)
 assert.equal(cases.threads.saved,3525024)
 assert.equal(cases.threads.passes.length,8)
+assert.equal(cases.framing.samples,4323)
+assert.ok(cases.framing.summary[1].minMarginMM>50&&cases.framing.summary[1].medianHeight>75)
+assert.equal(cases.portrait.blade.blocked,6)
+assert.ok(cases.seat.maxTransform<1e-5)
+assert.equal(cases.seat.seat.missing.length+cases.seat.seat.unintended.length,0)
+assert.equal(cases.sound09.runs.filter(r=>r.blocked&&r.denied===1).length,2)
+assert.ok(!/[ÂÃâ�]/.test(fs.readFileSync(new URL('index.html',root),'utf8')))
+assert.ok(cases.framing.mixed.marginMM>70&&cases.framing.held.marginMM>55)
+assert.equal(cases.portrait.offset.center.blocked,15)
+assert.equal(cases.portrait.offset.yaw30.blocked,0)
+assert.equal(cases.portrait.offset.counterexample.eyePixels,10)

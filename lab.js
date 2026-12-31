@@ -2,28 +2,38 @@ import {lessons} from './lessons.js'
 import {paths} from './paths.js'
 import {plot} from './plots.js'
 const $=s=>document.querySelector(s)
-const studies={playback:'Film capture',rig:'Film data',contact:'Simulation',cloth:'Simulation',trails:'Geometry',sync:'Simulation',transport:'Browser trace',orbit:'Film capture',gaze:'Film data',wings:'Film data',strip:'Simulation',texture:'Film data',webp:'Browser trace',cache:'Simulation',ground:'Simulation',grip:'Film data',elbow:'Film data',clock:'Browser trace',tubes:'GPU capture',hair:'Film data',blade:'Film data',wind:'Browser trace · 07',revision:'Film data · 06 vs 07',mount:'Film data · 07',hairfit:'Film data',studio:'MCP retrieval',drag:'Browser trace · 07',contrast:'Browser trace · 07',rim:'Browser trace · 07',edit:'Blender · 07',lens:'Browser trace · 07',clearance:'Film data · 07',delivery:'Browser trace · 07',quathair:'Film data · 07',turnlight:'Browser trace · 07',subhair:'Film data · 07',mute:'Browser trace · 07',combined:'Browser trace · 07',hinge:'Film data · 07',edge:'Browser trace · 07',layers:'Film data · 07',preference:'Browser trace · 07',sweep:'Browser trace · 07',spacing:'Film data · 08',take:'Browser + Blender · 08',retry:'Browser trace · 08',filament:'Blender · 08',fraction:'Browser + Blender · 08',strength:'Blender · 08',refit:'Tripo + Blender · 08',morph:'Three.js · 08',socket:'Film data · 08',modules:'Chrome + Blender · 09',carrier:'Browser trace · 09',prop:'Three.js + Blender · 09',actor:'Film data · 09',decoded:'Blender + glTF · 09',threads:'GPU capture · 09'}
+const studies={playback:'Film capture',rig:'Film data',contact:'Simulation',cloth:'Simulation',trails:'Geometry',sync:'Simulation',transport:'Browser trace',orbit:'Film capture',gaze:'Film data',wings:'Film data',strip:'Simulation',texture:'Film data',webp:'Browser trace',cache:'Simulation',ground:'Simulation',grip:'Film data',elbow:'Film data',clock:'Browser trace',tubes:'GPU capture',hair:'Film data',blade:'Film data',wind:'Browser trace · 07',revision:'Film data · 06 vs 07',mount:'Film data · 07',hairfit:'Film data',studio:'MCP retrieval',drag:'Browser trace · 07',contrast:'Browser trace · 07',rim:'Browser trace · 07',edit:'Blender · 07',lens:'Browser trace · 07',clearance:'Film data · 07',delivery:'Browser trace · 07',quathair:'Film data · 07',turnlight:'Browser trace · 07',subhair:'Film data · 07',mute:'Browser trace · 07',combined:'Browser trace · 07',hinge:'Film data · 07',edge:'Browser trace · 07',layers:'Film data · 07',preference:'Browser trace · 07',sweep:'Browser trace · 07',spacing:'Film data · 08',take:'Browser + Blender · 08',retry:'Browser trace · 08',filament:'Blender · 08',fraction:'Browser + Blender · 08',strength:'Blender · 08',refit:'Tripo + Blender · 08',morph:'Three.js · 08',socket:'Film data · 08',modules:'Chrome + Blender · 09',carrier:'Browser trace · 09',prop:'Three.js + Blender · 09',actor:'Film data · 09',decoded:'Blender + glTF · 09',threads:'GPU capture · 09',framing:'Camera + Chrome · 09',seat:'Film data · 09',portrait:'Browser trace · 09',sound09:'Browser trace · 09'}
 const load=async url=>{const r=await fetch(url);if(!r.ok)throw Error(url);return r.json()}
 const entries=await Promise.allSettled(Object.keys(studies).map(async id=>({id,...await load(id+'/study.json')})))
 const all=entries.filter(e=>e.status==='fulfilled').map(e=>e.value)
 if(all.length!==entries.length)add($('aside'),'p','Some studies could not load. Reload to try again.')
-const rows=(await load('playback/result.json')).runs[0].rows
-const seek=$('#seek'), c=$('canvas'),ctx=c.getContext('2d')
-const byFrame=Array.from({length:361},(_,n)=>rows.reduce((a,b)=>Math.abs(b[0]-n)<Math.abs(a[0]-n)?b:a))
+const seek=$('#seek'),c=$('canvas'),ctx=c.getContext('2d'),wind=$('#wind')
+const {rows}=await load('framing/compare.json')
+const series=new Map([0,.5,1].map(g=>[g,rows.filter(r=>r[1]===g)]))
 function draw(){
  const w=c.clientWidth,h=c.clientHeight,f=+seek.value
  c.width=w*2;c.height=h*2;ctx.scale(2,2)
- const at=n=>byFrame[n]
- const max=Math.max(...rows.map(r=>r[3]))
- for(let i=0;i<=360;i+=2){
-  const x=i*(w-2)/360,y=h-at(i)[3]/max*(h-8)
-  ctx.fillStyle=i<=f?'#ffb47b':'#46536c';ctx.fillRect(x,y,Math.max(1,w/180-0.65),h-y)
+ const data=series.get(+wind.value),at=data[Math.round(f*4)]
+ const x=i=>28+i*(w-32)/1440,y=v=>h-6-(v-30)*(h-14)/60
+ ctx.font='10px monospace'
+ for(const v of [40,60,80]){
+  ctx.fillStyle='#b1aeae';ctx.fillText(v+'%',0,y(v)+3)
+  ctx.fillStyle='#393939';ctx.fillRect(28,y(v),w-28,1)
  }
- ctx.fillStyle='#fff';ctx.fillRect(f*(w-2)/360,0,2,h)
- $('#count').textContent=at(f)[3].toLocaleString('en-US')
- $('#frame').textContent='F '+String(f).padStart(3,'0')+' · '+at(f)[2]+' draws'
+ for(const [k,color] of [[4,'#ccc8c2'],[5,'#ff7156']]){
+  ctx.strokeStyle=color;ctx.lineWidth=1.8;ctx.beginPath()
+  data.forEach((row,i)=>ctx.lineTo(x(i),y(row[k])));ctx.stroke()
+  ctx.fillStyle=color;ctx.beginPath();ctx.arc(x(f*4),y(at[k]),4,0,2*Math.PI);ctx.fill()
+ }
+ ctx.fillStyle='#eee';ctx.fillRect(x(f*4),0,1,h)
+ $('#frame').textContent='F '+f
+ $('#count').innerHTML='Original '+at[4].toFixed(1)+'% &nbsp; <em>Closer '+at[5].toFixed(1)+'%</em>'
 }
-seek.oninput=draw;window.onresize=draw;c.onpointermove=e=>{if(e.pointerType==='mouse'||e.buttons){seek.value=Math.round(e.offsetX/c.clientWidth*360);draw()}};draw()
+function point(e){seek.value=(e.clientX-c.getBoundingClientRect().left-28)*360/(c.clientWidth-32);draw()}
+seek.oninput=wind.onchange=window.onresize=draw
+c.onpointerdown=e=>{c.setPointerCapture(e.pointerId);point(e)}
+c.onpointermove=e=>{if(e.pointerType==='mouse'||c.hasPointerCapture(e.pointerId))point(e)}
+draw()
 function add(parent,tag,text){const a=document.createElement(tag);a.textContent=text;parent.append(a);return a}
 const byId=new Map(all.map(s=>[s.id,s]))
 const linkTo=(box,id,prefix='')=>{
@@ -100,7 +110,7 @@ function show(){
  worker.onmessage=e=>finish(JSON.stringify(e.data,(k,v)=>Array.isArray(v)&&v.length>50?{count:v.length,firstThree:v.slice(0,3),note:'Full baseline in Recorded data'}:v,2));worker.onerror=e=>finish('Error: '+e.message);worker.postMessage(s.id)
  }
 }
-$('#recent').onclick=e=>{
+$('#cameraLink').onclick=$('#recent').onclick=e=>{
  if(!e.target.closest('a'))return
  $('#q').value='';$('#area').value='';nav()
  setTimeout(()=>$('#study').scrollIntoView(),50)

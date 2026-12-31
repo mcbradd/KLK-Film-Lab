@@ -1,0 +1,2490 @@
+{
+  "build": "53543e8cf5484e31cb74a33ddc7596b513657af7cf9cf9ce14107d0e5b38794a",
+  "rows": [
+    {
+      "frame": 6,
+      "mode": "shot",
+      "yaw": 0,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 68,
+        "changed": 0,
+        "strong": 0,
+        "peak": 0,
+        "edgeSamples": 73,
+        "before": 2395.884,
+        "after": 2395.884
+      },
+      "face": {
+        "pixels": 2263,
+        "changed": 0,
+        "strong": 0,
+        "peak": 7,
+        "edgeSamples": 3504,
+        "before": 58457.103,
+        "after": 58443.129
+      },
+      "unblocked": 141,
+      "bladeMeshes": 16,
+      "bladeHidden": 68
+    },
+    {
+      "frame": 6,
+      "mode": "portrait",
+      "yaw": -12,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 1814,
+        "changed": 0,
+        "strong": 0,
+        "peak": 0,
+        "edgeSamples": 3205,
+        "before": 56215.524,
+        "after": 56215.524
+      },
+      "face": {
+        "pixels": 52865,
+        "changed": 29,
+        "strong": 9,
+        "peak": 50,
+        "edgeSamples": 94595,
+        "before": 968455.934,
+        "after": 968289.042
+      },
+      "unblocked": 3353,
+      "bladeMeshes": 16,
+      "bladeHidden": 1814
+    },
+    {
+      "frame": 6,
+      "mode": "portrait",
+      "yaw": 0,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 1962,
+        "changed": 0,
+        "strong": 0,
+        "peak": 0,
+        "edgeSamples": 3555,
+        "before": 60680.697,
+        "after": 60680.697
+      },
+      "face": {
+        "pixels": 55127,
+        "changed": 11,
+        "strong": 0,
+        "peak": 22,
+        "edgeSamples": 98854,
+        "before": 1038128.31,
+        "after": 1038177.155
+      },
+      "unblocked": 3396,
+      "bladeMeshes": 16,
+      "bladeHidden": 1962
+    },
+    {
+      "frame": 6,
+      "mode": "portrait",
+      "yaw": 12,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 1804,
+        "changed": 0,
+        "strong": 0,
+        "peak": 0,
+        "edgeSamples": 3246,
+        "before": 58538.914,
+        "after": 58538.914
+      },
+      "face": {
+        "pixels": 56236,
+        "changed": 5,
+        "strong": 1,
+        "peak": 42,
+        "edgeSamples": 101432,
+        "before": 1084725.675,
+        "after": 1084782.669
+      },
+      "unblocked": 3327,
+      "bladeMeshes": 16,
+      "bladeHidden": 1804
+    },
+    {
+      "frame": 10,
+      "mode": "shot",
+      "yaw": 0,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 54,
+        "changed": 0,
+        "strong": 0,
+        "peak": 0,
+        "edgeSamples": 54,
+        "before": 1534.656,
+        "after": 1534.656
+      },
+      "face": {
+        "pixels": 1864,
+        "changed": 5,
+        "strong": 5,
+        "peak": 48,
+        "edgeSamples": 2843,
+        "before": 49707.628,
+        "after": 49733.291
+      },
+      "unblocked": 113,
+      "bladeMeshes": 16,
+      "bladeHidden": 54
+    },
+    {
+      "frame": 10,
+      "mode": "portrait",
+      "yaw": -12,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 1829,
+        "changed": 0,
+        "strong": 0,
+        "peak": 0,
+        "edgeSamples": 3244,
+        "before": 43238.107,
+        "after": 43238.107
+      },
+      "face": {
+        "pixels": 54716,
+        "changed": 23,
+        "strong": 13,
+        "peak": 49,
+        "edgeSamples": 97992,
+        "before": 1020580.301,
+        "after": 1020742.714
+      },
+      "unblocked": 3350,
+      "bladeMeshes": 16,
+      "bladeHidden": 1829
+    },
+    {
+      "frame": 10,
+      "mode": "portrait",
+      "yaw": 0,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 1941,
+        "changed": 0,
+        "strong": 0,
+        "peak": 0,
+        "edgeSamples": 3520,
+        "before": 49874.521,
+        "after": 49874.521
+      },
+      "face": {
+        "pixels": 56401,
+        "changed": 27,
+        "strong": 19,
+        "peak": 58,
+        "edgeSamples": 101176,
+        "before": 1128334.84,
+        "after": 1128584.25
+      },
+      "unblocked": 3377,
+      "bladeMeshes": 16,
+      "bladeHidden": 1941
+    },
+    {
+      "frame": 10,
+      "mode": "portrait",
+      "yaw": 12,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 1788,
+        "changed": 0,
+        "strong": 0,
+        "peak": 0,
+        "edgeSamples": 3217,
+        "before": 45140.182,
+        "after": 45140.182
+      },
+      "face": {
+        "pixels": 56856,
+        "changed": 31,
+        "strong": 16,
+        "peak": 50,
+        "edgeSamples": 102483,
+        "before": 1139165.804,
+        "after": 1138966.857
+      },
+      "unblocked": 3310,
+      "bladeMeshes": 16,
+      "bladeHidden": 1788
+    },
+    {
+      "frame": 15,
+      "mode": "shot",
+      "yaw": 0,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 10,
+        "changed": 0,
+        "strong": 0,
+        "peak": 0,
+        "edgeSamples": 5,
+        "before": 187.863,
+        "after": 187.863
+      },
+      "face": {
+        "pixels": 1086,
+        "changed": 23,
+        "strong": 0,
+        "peak": 29,
+        "edgeSamples": 1723,
+        "before": 33381.283,
+        "after": 33344.94
+      },
+      "unblocked": 49,
+      "bladeMeshes": 16,
+      "bladeHidden": 10
+    },
+    {
+      "frame": 15,
+      "mode": "portrait",
+      "yaw": -12,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 1831,
+        "changed": 0,
+        "strong": 0,
+        "peak": 0,
+        "edgeSamples": 3240,
+        "before": 56077.226,
+        "after": 56077.226
+      },
+      "face": {
+        "pixels": 56444,
+        "changed": 24,
+        "strong": 0,
+        "peak": 16,
+        "edgeSamples": 101371,
+        "before": 1092223.459,
+        "after": 1092245.031
+      },
+      "unblocked": 3351,
+      "bladeMeshes": 16,
+      "bladeHidden": 1831
+    },
+    {
+      "frame": 15,
+      "mode": "portrait",
+      "yaw": 0,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 1935,
+        "changed": 0,
+        "strong": 0,
+        "peak": 0,
+        "edgeSamples": 3504,
+        "before": 61689.272,
+        "after": 61689.272
+      },
+      "face": {
+        "pixels": 57767,
+        "changed": 35,
+        "strong": 1,
+        "peak": 35,
+        "edgeSamples": 103889,
+        "before": 1116484.927,
+        "after": 1116494.528
+      },
+      "unblocked": 3373,
+      "bladeMeshes": 16,
+      "bladeHidden": 1935
+    },
+    {
+      "frame": 15,
+      "mode": "portrait",
+      "yaw": 12,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 1759,
+        "changed": 0,
+        "strong": 0,
+        "peak": 0,
+        "edgeSamples": 3155,
+        "before": 56819.578,
+        "after": 56819.578
+      },
+      "face": {
+        "pixels": 57633,
+        "changed": 13,
+        "strong": 0,
+        "peak": 11,
+        "edgeSamples": 104127,
+        "before": 1104289.846,
+        "after": 1104346.885
+      },
+      "unblocked": 3298,
+      "bladeMeshes": 16,
+      "bladeHidden": 1759
+    },
+    {
+      "frame": 30,
+      "mode": "shot",
+      "yaw": 0,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 4,
+        "changed": 0,
+        "strong": 0,
+        "peak": 0,
+        "edgeSamples": 1,
+        "before": 79.816,
+        "after": 79.816
+      },
+      "face": {
+        "pixels": 996,
+        "changed": 19,
+        "strong": 6,
+        "peak": 45,
+        "edgeSamples": 1496,
+        "before": 24235.104,
+        "after": 24433.481
+      },
+      "unblocked": 46,
+      "bladeMeshes": 16,
+      "bladeHidden": 4
+    },
+    {
+      "frame": 30,
+      "mode": "portrait",
+      "yaw": -12,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 1798,
+        "changed": 0,
+        "strong": 0,
+        "peak": 0,
+        "edgeSamples": 3175,
+        "before": 58521.59,
+        "after": 58521.59
+      },
+      "face": {
+        "pixels": 55298,
+        "changed": 33,
+        "strong": 1,
+        "peak": 41,
+        "edgeSamples": 99346,
+        "before": 1068228.551,
+        "after": 1068139.806
+      },
+      "unblocked": 3333,
+      "bladeMeshes": 16,
+      "bladeHidden": 1798
+    },
+    {
+      "frame": 30,
+      "mode": "portrait",
+      "yaw": 0,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 1937,
+        "changed": 0,
+        "strong": 0,
+        "peak": 0,
+        "edgeSamples": 3510,
+        "before": 66287.43,
+        "after": 66287.43
+      },
+      "face": {
+        "pixels": 57412,
+        "changed": 8,
+        "strong": 0,
+        "peak": 17,
+        "edgeSamples": 103349,
+        "before": 1099121.831,
+        "after": 1099085.21
+      },
+      "unblocked": 3367,
+      "bladeMeshes": 16,
+      "bladeHidden": 1937
+    },
+    {
+      "frame": 30,
+      "mode": "portrait",
+      "yaw": 12,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 0,
+        "changed": 0,
+        "strong": 0,
+        "peak": 0,
+        "edgeSamples": 0,
+        "before": 0.0,
+        "after": 0.0
+      },
+      "face": {
+        "pixels": 0,
+        "changed": 0,
+        "strong": 0,
+        "peak": 0,
+        "edgeSamples": 0,
+        "before": 0.0,
+        "after": 0.0
+      },
+      "unblocked": 3299,
+      "bladeMeshes": 16,
+      "bladeHidden": 1779
+    },
+    {
+      "frame": 63,
+      "mode": "shot",
+      "yaw": 0,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 43,
+        "changed": 0,
+        "strong": 0,
+        "peak": 1,
+        "edgeSamples": 48,
+        "before": 1108.24,
+        "after": 1108.665
+      },
+      "face": {
+        "pixels": 3545,
+        "changed": 32,
+        "strong": 10,
+        "peak": 39,
+        "edgeSamples": 6052,
+        "before": 74446.589,
+        "after": 74579.084
+      },
+      "unblocked": 137,
+      "bladeMeshes": 16,
+      "bladeHidden": 43
+    },
+    {
+      "frame": 63,
+      "mode": "portrait",
+      "yaw": -12,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 1759,
+        "changed": 0,
+        "strong": 0,
+        "peak": 0,
+        "edgeSamples": 3112,
+        "before": 27714.598,
+        "after": 27714.598
+      },
+      "face": {
+        "pixels": 56974,
+        "changed": 47,
+        "strong": 0,
+        "peak": 21,
+        "edgeSamples": 102344,
+        "before": 1092404.009,
+        "after": 1092416.623
+      },
+      "unblocked": 3201,
+      "bladeMeshes": 16,
+      "bladeHidden": 1759
+    },
+    {
+      "frame": 63,
+      "mode": "portrait",
+      "yaw": 0,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 1824,
+        "changed": 0,
+        "strong": 0,
+        "peak": 0,
+        "edgeSamples": 3289,
+        "before": 30389.136,
+        "after": 30389.136
+      },
+      "face": {
+        "pixels": 57994,
+        "changed": 17,
+        "strong": 0,
+        "peak": 20,
+        "edgeSamples": 104399,
+        "before": 1170281.289,
+        "after": 1170303.625
+      },
+      "unblocked": 3215,
+      "bladeMeshes": 16,
+      "bladeHidden": 1824
+    },
+    {
+      "frame": 63,
+      "mode": "portrait",
+      "yaw": 12,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 1685,
+        "changed": 0,
+        "strong": 0,
+        "peak": 0,
+        "edgeSamples": 3020,
+        "before": 26943.368,
+        "after": 26943.368
+      },
+      "face": {
+        "pixels": 58219,
+        "changed": 33,
+        "strong": 1,
+        "peak": 33,
+        "edgeSamples": 105307,
+        "before": 1165865.737,
+        "after": 1165892.785
+      },
+      "unblocked": 3158,
+      "bladeMeshes": 16,
+      "bladeHidden": 1685
+    },
+    {
+      "frame": 82,
+      "mode": "shot",
+      "yaw": 0,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 60,
+        "changed": 0,
+        "strong": 0,
+        "peak": 0,
+        "edgeSamples": 69,
+        "before": 2848.279,
+        "after": 2848.279
+      },
+      "face": {
+        "pixels": 1877,
+        "changed": 0,
+        "strong": 0,
+        "peak": 7,
+        "edgeSamples": 2953,
+        "before": 66614.691,
+        "after": 66625.494
+      },
+      "unblocked": 99,
+      "bladeMeshes": 0,
+      "bladeHidden": 60
+    },
+    {
+      "frame": 82,
+      "mode": "portrait",
+      "yaw": -12,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 1821,
+        "changed": 0,
+        "strong": 0,
+        "peak": 0,
+        "edgeSamples": 3184,
+        "before": 76514.82,
+        "after": 76514.82
+      },
+      "face": {
+        "pixels": 54220,
+        "changed": 10,
+        "strong": 7,
+        "peak": 58,
+        "edgeSamples": 97189,
+        "before": 985545.173,
+        "after": 985650.778
+      },
+      "unblocked": 3376,
+      "bladeMeshes": 0,
+      "bladeHidden": 1821
+    },
+    {
+      "frame": 82,
+      "mode": "portrait",
+      "yaw": 0,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 1950,
+        "changed": 0,
+        "strong": 0,
+        "peak": 0,
+        "edgeSamples": 3485,
+        "before": 82385.897,
+        "after": 82385.897
+      },
+      "face": {
+        "pixels": 55770,
+        "changed": 27,
+        "strong": 20,
+        "peak": 58,
+        "edgeSamples": 100015,
+        "before": 1060176.243,
+        "after": 1060167.902
+      },
+      "unblocked": 3403,
+      "bladeMeshes": 0,
+      "bladeHidden": 1950
+    },
+    {
+      "frame": 82,
+      "mode": "portrait",
+      "yaw": 12,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 1750,
+        "changed": 0,
+        "strong": 0,
+        "peak": 0,
+        "edgeSamples": 3107,
+        "before": 77736.947,
+        "after": 77736.947
+      },
+      "face": {
+        "pixels": 55504,
+        "changed": 34,
+        "strong": 18,
+        "peak": 55,
+        "edgeSamples": 99966,
+        "before": 1071252.791,
+        "after": 1071246.72
+      },
+      "unblocked": 3315,
+      "bladeMeshes": 0,
+      "bladeHidden": 1750
+    },
+    {
+      "frame": 101,
+      "mode": "shot",
+      "yaw": 0,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 61,
+        "changed": 0,
+        "strong": 0,
+        "peak": 0,
+        "edgeSamples": 70,
+        "before": 1970.363,
+        "after": 1970.363
+      },
+      "face": {
+        "pixels": 2107,
+        "changed": 1,
+        "strong": 0,
+        "peak": 20,
+        "edgeSamples": 3373,
+        "before": 77760.209,
+        "after": 77823.549
+      },
+      "unblocked": 102,
+      "bladeMeshes": 0,
+      "bladeHidden": 61
+    },
+    {
+      "frame": 101,
+      "mode": "portrait",
+      "yaw": -12,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 1716,
+        "changed": 0,
+        "strong": 0,
+        "peak": 0,
+        "edgeSamples": 3013,
+        "before": 46712.941,
+        "after": 46712.941
+      },
+      "face": {
+        "pixels": 53728,
+        "changed": 25,
+        "strong": 4,
+        "peak": 39,
+        "edgeSamples": 96363,
+        "before": 1019606.97,
+        "after": 1019708.415
+      },
+      "unblocked": 3187,
+      "bladeMeshes": 0,
+      "bladeHidden": 1716
+    },
+    {
+      "frame": 101,
+      "mode": "portrait",
+      "yaw": 0,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 1837,
+        "changed": 0,
+        "strong": 0,
+        "peak": 0,
+        "edgeSamples": 3312,
+        "before": 54711.475,
+        "after": 54711.475
+      },
+      "face": {
+        "pixels": 55560,
+        "changed": 33,
+        "strong": 30,
+        "peak": 58,
+        "edgeSamples": 99754,
+        "before": 1094241.915,
+        "after": 1094290.163
+      },
+      "unblocked": 3224,
+      "bladeMeshes": 0,
+      "bladeHidden": 1837
+    },
+    {
+      "frame": 101,
+      "mode": "portrait",
+      "yaw": 12,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 1657,
+        "changed": 0,
+        "strong": 0,
+        "peak": 0,
+        "edgeSamples": 2973,
+        "before": 49239.083,
+        "after": 49239.083
+      },
+      "face": {
+        "pixels": 55626,
+        "changed": 30,
+        "strong": 1,
+        "peak": 58,
+        "edgeSamples": 100178,
+        "before": 1146187.889,
+        "after": 1146193.283
+      },
+      "unblocked": 3148,
+      "bladeMeshes": 0,
+      "bladeHidden": 1657
+    },
+    {
+      "frame": 102,
+      "mode": "shot",
+      "yaw": 0,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 70,
+        "changed": 0,
+        "strong": 0,
+        "peak": 0,
+        "edgeSamples": 82,
+        "before": 2271.626,
+        "after": 2271.626
+      },
+      "face": {
+        "pixels": 2169,
+        "changed": 1,
+        "strong": 1,
+        "peak": 34,
+        "edgeSamples": 3482,
+        "before": 76590.302,
+        "after": 76631.238
+      },
+      "unblocked": 107,
+      "bladeMeshes": 0,
+      "bladeHidden": 70
+    },
+    {
+      "frame": 102,
+      "mode": "portrait",
+      "yaw": -12,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 1701,
+        "changed": 0,
+        "strong": 0,
+        "peak": 0,
+        "edgeSamples": 2993,
+        "before": 45366.866,
+        "after": 45366.866
+      },
+      "face": {
+        "pixels": 53726,
+        "changed": 24,
+        "strong": 2,
+        "peak": 38,
+        "edgeSamples": 96396,
+        "before": 1003147.386,
+        "after": 1003323.501
+      },
+      "unblocked": 3179,
+      "bladeMeshes": 0,
+      "bladeHidden": 1701
+    },
+    {
+      "frame": 102,
+      "mode": "portrait",
+      "yaw": 0,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 1827,
+        "changed": 0,
+        "strong": 0,
+        "peak": 0,
+        "edgeSamples": 3296,
+        "before": 54883.022,
+        "after": 54883.022
+      },
+      "face": {
+        "pixels": 55745,
+        "changed": 24,
+        "strong": 1,
+        "peak": 36,
+        "edgeSamples": 100082,
+        "before": 1080062.213,
+        "after": 1080059.271
+      },
+      "unblocked": 3215,
+      "bladeMeshes": 0,
+      "bladeHidden": 1827
+    },
+    {
+      "frame": 102,
+      "mode": "portrait",
+      "yaw": 12,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 1650,
+        "changed": 0,
+        "strong": 0,
+        "peak": 0,
+        "edgeSamples": 2953,
+        "before": 49674.76,
+        "after": 49674.76
+      },
+      "face": {
+        "pixels": 55815,
+        "changed": 33,
+        "strong": 2,
+        "peak": 32,
+        "edgeSamples": 100478,
+        "before": 1136482.26,
+        "after": 1136448.367
+      },
+      "unblocked": 3137,
+      "bladeMeshes": 0,
+      "bladeHidden": 1650
+    },
+    {
+      "frame": 116,
+      "mode": "shot",
+      "yaw": 0,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 113,
+        "changed": 51,
+        "strong": 1,
+        "peak": 56,
+        "edgeSamples": 153,
+        "before": 6004.979,
+        "after": 6006.863
+      },
+      "face": {
+        "pixels": 3585,
+        "changed": 1297,
+        "strong": 6,
+        "peak": 59,
+        "edgeSamples": 5839,
+        "before": 116858.465,
+        "after": 117260.788
+      },
+      "unblocked": 196,
+      "bladeMeshes": 0,
+      "bladeHidden": 113
+    },
+    {
+      "frame": 116,
+      "mode": "portrait",
+      "yaw": -12,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 1828,
+        "changed": 10,
+        "strong": 0,
+        "peak": 12,
+        "edgeSamples": 3214,
+        "before": 68958.47,
+        "after": 68930.364
+      },
+      "face": {
+        "pixels": 53621,
+        "changed": 1642,
+        "strong": 26,
+        "peak": 58,
+        "edgeSamples": 96142,
+        "before": 958433.52,
+        "after": 958832.125
+      },
+      "unblocked": 3365,
+      "bladeMeshes": 0,
+      "bladeHidden": 1828
+    },
+    {
+      "frame": 116,
+      "mode": "portrait",
+      "yaw": 0,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 1956,
+        "changed": 14,
+        "strong": 0,
+        "peak": 14,
+        "edgeSamples": 3526,
+        "before": 74558.029,
+        "after": 74528.922
+      },
+      "face": {
+        "pixels": 55439,
+        "changed": 707,
+        "strong": 30,
+        "peak": 85,
+        "edgeSamples": 99456,
+        "before": 1042186.396,
+        "after": 1042990.87
+      },
+      "unblocked": 3396,
+      "bladeMeshes": 0,
+      "bladeHidden": 1956
+    },
+    {
+      "frame": 116,
+      "mode": "portrait",
+      "yaw": 12,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 1763,
+        "changed": 0,
+        "strong": 0,
+        "peak": 3,
+        "edgeSamples": 3162,
+        "before": 69963.334,
+        "after": 69849.156
+      },
+      "face": {
+        "pixels": 55412,
+        "changed": 3552,
+        "strong": 16,
+        "peak": 59,
+        "edgeSamples": 99642,
+        "before": 1063625.953,
+        "after": 1063313.702
+      },
+      "unblocked": 3326,
+      "bladeMeshes": 0,
+      "bladeHidden": 1763
+    },
+    {
+      "frame": 153,
+      "mode": "shot",
+      "yaw": 0,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 219,
+        "changed": 0,
+        "strong": 0,
+        "peak": 0,
+        "edgeSamples": 328,
+        "before": 9326.895,
+        "after": 9326.895
+      },
+      "face": {
+        "pixels": 6271,
+        "changed": 1,
+        "strong": 0,
+        "peak": 18,
+        "edgeSamples": 10316,
+        "before": 160673.67,
+        "after": 160668.453
+      },
+      "unblocked": 383,
+      "bladeMeshes": 0,
+      "bladeHidden": 219
+    },
+    {
+      "frame": 153,
+      "mode": "portrait",
+      "yaw": -12,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 1826,
+        "changed": 0,
+        "strong": 0,
+        "peak": 0,
+        "edgeSamples": 3228,
+        "before": 57054.144,
+        "after": 57054.144
+      },
+      "face": {
+        "pixels": 53267,
+        "changed": 4,
+        "strong": 0,
+        "peak": 8,
+        "edgeSamples": 95336,
+        "before": 937588.335,
+        "after": 937666.223
+      },
+      "unblocked": 3338,
+      "bladeMeshes": 0,
+      "bladeHidden": 1826
+    },
+    {
+      "frame": 153,
+      "mode": "portrait",
+      "yaw": 0,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 1936,
+        "changed": 0,
+        "strong": 0,
+        "peak": 0,
+        "edgeSamples": 3510,
+        "before": 60706.324,
+        "after": 60706.324
+      },
+      "face": {
+        "pixels": 54836,
+        "changed": 1,
+        "strong": 0,
+        "peak": 8,
+        "edgeSamples": 98256,
+        "before": 1039488.462,
+        "after": 1039515.039
+      },
+      "unblocked": 3367,
+      "bladeMeshes": 0,
+      "bladeHidden": 1936
+    },
+    {
+      "frame": 153,
+      "mode": "portrait",
+      "yaw": 12,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 1767,
+        "changed": 0,
+        "strong": 0,
+        "peak": 0,
+        "edgeSamples": 3183,
+        "before": 58447.86,
+        "after": 58447.86
+      },
+      "face": {
+        "pixels": 55053,
+        "changed": 12,
+        "strong": 1,
+        "peak": 44,
+        "edgeSamples": 99095,
+        "before": 1048155.236,
+        "after": 1048202.837
+      },
+      "unblocked": 3295,
+      "bladeMeshes": 0,
+      "bladeHidden": 1767
+    },
+    {
+      "frame": 169,
+      "mode": "shot",
+      "yaw": 0,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 191,
+        "changed": 0,
+        "strong": 0,
+        "peak": 0,
+        "edgeSamples": 273,
+        "before": 9141.451,
+        "after": 9141.451
+      },
+      "face": {
+        "pixels": 5518,
+        "changed": 10,
+        "strong": 0,
+        "peak": 12,
+        "edgeSamples": 9031,
+        "before": 151255.545,
+        "after": 151253.76
+      },
+      "unblocked": 325,
+      "bladeMeshes": 0,
+      "bladeHidden": 191
+    },
+    {
+      "frame": 169,
+      "mode": "portrait",
+      "yaw": -12,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 1830,
+        "changed": 0,
+        "strong": 0,
+        "peak": 0,
+        "edgeSamples": 3193,
+        "before": 66247.804,
+        "after": 66247.804
+      },
+      "face": {
+        "pixels": 53880,
+        "changed": 12,
+        "strong": 0,
+        "peak": 9,
+        "edgeSamples": 96464,
+        "before": 933594.488,
+        "after": 933628.806
+      },
+      "unblocked": 3376,
+      "bladeMeshes": 0,
+      "bladeHidden": 1830
+    },
+    {
+      "frame": 169,
+      "mode": "portrait",
+      "yaw": 0,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 1940,
+        "changed": 0,
+        "strong": 0,
+        "peak": 0,
+        "edgeSamples": 3442,
+        "before": 69937.432,
+        "after": 69937.432
+      },
+      "face": {
+        "pixels": 55649,
+        "changed": 34,
+        "strong": 0,
+        "peak": 13,
+        "edgeSamples": 99746,
+        "before": 1041261.344,
+        "after": 1041282.708
+      },
+      "unblocked": 3406,
+      "bladeMeshes": 0,
+      "bladeHidden": 1940
+    },
+    {
+      "frame": 169,
+      "mode": "portrait",
+      "yaw": 12,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 1749,
+        "changed": 0,
+        "strong": 0,
+        "peak": 0,
+        "edgeSamples": 3081,
+        "before": 65967.451,
+        "after": 65967.451
+      },
+      "face": {
+        "pixels": 55812,
+        "changed": 2,
+        "strong": 0,
+        "peak": 10,
+        "edgeSamples": 100341,
+        "before": 1057898.661,
+        "after": 1057909.7
+      },
+      "unblocked": 3316,
+      "bladeMeshes": 0,
+      "bladeHidden": 1749
+    },
+    {
+      "frame": 187,
+      "mode": "shot",
+      "yaw": 0,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 97,
+        "changed": 0,
+        "strong": 0,
+        "peak": 1,
+        "edgeSamples": 126,
+        "before": 4067.126,
+        "after": 4067.696
+      },
+      "face": {
+        "pixels": 2996,
+        "changed": 3,
+        "strong": 0,
+        "peak": 27,
+        "edgeSamples": 4776,
+        "before": 88852.702,
+        "after": 88850.514
+      },
+      "unblocked": 172,
+      "bladeMeshes": 0,
+      "bladeHidden": 97
+    },
+    {
+      "frame": 187,
+      "mode": "portrait",
+      "yaw": -12,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 1825,
+        "changed": 0,
+        "strong": 0,
+        "peak": 0,
+        "edgeSamples": 3214,
+        "before": 60191.399,
+        "after": 60191.399
+      },
+      "face": {
+        "pixels": 54132,
+        "changed": 20,
+        "strong": 6,
+        "peak": 42,
+        "edgeSamples": 97022,
+        "before": 989435.898,
+        "after": 989589.585
+      },
+      "unblocked": 3329,
+      "bladeMeshes": 0,
+      "bladeHidden": 1825
+    },
+    {
+      "frame": 187,
+      "mode": "portrait",
+      "yaw": 0,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 1936,
+        "changed": 0,
+        "strong": 0,
+        "peak": 0,
+        "edgeSamples": 3510,
+        "before": 63608.212,
+        "after": 63608.212
+      },
+      "face": {
+        "pixels": 55489,
+        "changed": 5,
+        "strong": 2,
+        "peak": 34,
+        "edgeSamples": 99496,
+        "before": 1097394.225,
+        "after": 1097374.64
+      },
+      "unblocked": 3368,
+      "bladeMeshes": 0,
+      "bladeHidden": 1936
+    },
+    {
+      "frame": 187,
+      "mode": "portrait",
+      "yaw": 12,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 1749,
+        "changed": 0,
+        "strong": 0,
+        "peak": 0,
+        "edgeSamples": 3141,
+        "before": 59835.155,
+        "after": 59835.155
+      },
+      "face": {
+        "pixels": 55357,
+        "changed": 0,
+        "strong": 0,
+        "peak": 1,
+        "edgeSamples": 99630,
+        "before": 1091008.968,
+        "after": 1091001.834
+      },
+      "unblocked": 3291,
+      "bladeMeshes": 0,
+      "bladeHidden": 1749
+    },
+    {
+      "frame": 209,
+      "mode": "shot",
+      "yaw": 0,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 16,
+        "changed": 0,
+        "strong": 0,
+        "peak": 0,
+        "edgeSamples": 6,
+        "before": 257.84,
+        "after": 257.84
+      },
+      "face": {
+        "pixels": 1411,
+        "changed": 2,
+        "strong": 0,
+        "peak": 9,
+        "edgeSamples": 2168,
+        "before": 46953.491,
+        "after": 46945.018
+      },
+      "unblocked": 84,
+      "bladeMeshes": 0,
+      "bladeHidden": 16
+    },
+    {
+      "frame": 209,
+      "mode": "portrait",
+      "yaw": -12,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 1820,
+        "changed": 0,
+        "strong": 0,
+        "peak": 0,
+        "edgeSamples": 3224,
+        "before": 63742.727,
+        "after": 63742.727
+      },
+      "face": {
+        "pixels": 54669,
+        "changed": 44,
+        "strong": 11,
+        "peak": 58,
+        "edgeSamples": 98168,
+        "before": 1134176.282,
+        "after": 1134453.894
+      },
+      "unblocked": 3334,
+      "bladeMeshes": 0,
+      "bladeHidden": 1820
+    },
+    {
+      "frame": 209,
+      "mode": "portrait",
+      "yaw": 0,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 1940,
+        "changed": 0,
+        "strong": 0,
+        "peak": 0,
+        "edgeSamples": 3515,
+        "before": 69618.202,
+        "after": 69618.202
+      },
+      "face": {
+        "pixels": 56572,
+        "changed": 20,
+        "strong": 0,
+        "peak": 20,
+        "edgeSamples": 101717,
+        "before": 1105511.773,
+        "after": 1105547.154
+      },
+      "unblocked": 3374,
+      "bladeMeshes": 0,
+      "bladeHidden": 1940
+    },
+    {
+      "frame": 209,
+      "mode": "portrait",
+      "yaw": 12,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 1784,
+        "changed": 0,
+        "strong": 0,
+        "peak": 0,
+        "edgeSamples": 3219,
+        "before": 65267.433,
+        "after": 65267.433
+      },
+      "face": {
+        "pixels": 57037,
+        "changed": 6,
+        "strong": 0,
+        "peak": 11,
+        "edgeSamples": 102984,
+        "before": 1124103.216,
+        "after": 1124136.31
+      },
+      "unblocked": 3313,
+      "bladeMeshes": 0,
+      "bladeHidden": 1784
+    },
+    {
+      "frame": 275,
+      "mode": "shot",
+      "yaw": 0,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 111,
+        "changed": 0,
+        "strong": 0,
+        "peak": 0,
+        "edgeSamples": 98,
+        "before": 2732.944,
+        "after": 2732.944
+      },
+      "face": {
+        "pixels": 8218,
+        "changed": 24,
+        "strong": 4,
+        "peak": 40,
+        "edgeSamples": 13886,
+        "before": 209708.441,
+        "after": 209736.963
+      },
+      "unblocked": 477,
+      "bladeMeshes": 0,
+      "bladeHidden": 111
+    },
+    {
+      "frame": 275,
+      "mode": "portrait",
+      "yaw": -12,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 1847,
+        "changed": 0,
+        "strong": 0,
+        "peak": 0,
+        "edgeSamples": 3287,
+        "before": 67700.668,
+        "after": 67700.668
+      },
+      "face": {
+        "pixels": 57208,
+        "changed": 8,
+        "strong": 1,
+        "peak": 33,
+        "edgeSamples": 103020,
+        "before": 1184646.789,
+        "after": 1184666.235
+      },
+      "unblocked": 3355,
+      "bladeMeshes": 0,
+      "bladeHidden": 1847
+    },
+    {
+      "frame": 275,
+      "mode": "portrait",
+      "yaw": 0,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 1938,
+        "changed": 0,
+        "strong": 0,
+        "peak": 0,
+        "edgeSamples": 3513,
+        "before": 74386.028,
+        "after": 74386.028
+      },
+      "face": {
+        "pixels": 58022,
+        "changed": 5,
+        "strong": 3,
+        "peak": 58,
+        "edgeSamples": 104439,
+        "before": 1163923.757,
+        "after": 1163963.798
+      },
+      "unblocked": 3373,
+      "bladeMeshes": 0,
+      "bladeHidden": 1938
+    },
+    {
+      "frame": 275,
+      "mode": "portrait",
+      "yaw": 12,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 1739,
+        "changed": 0,
+        "strong": 0,
+        "peak": 0,
+        "edgeSamples": 3119,
+        "before": 70356.784,
+        "after": 70356.784
+      },
+      "face": {
+        "pixels": 57167,
+        "changed": 3,
+        "strong": 0,
+        "peak": 10,
+        "edgeSamples": 103190,
+        "before": 1146680.752,
+        "after": 1146677.628
+      },
+      "unblocked": 3297,
+      "bladeMeshes": 0,
+      "bladeHidden": 1739
+    },
+    {
+      "frame": 293,
+      "mode": "shot",
+      "yaw": 0,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 5,
+        "changed": 0,
+        "strong": 0,
+        "peak": 0,
+        "edgeSamples": 2,
+        "before": 35.731,
+        "after": 35.731
+      },
+      "face": {
+        "pixels": 1628,
+        "changed": 35,
+        "strong": 6,
+        "peak": 72,
+        "edgeSamples": 2538,
+        "before": 33271.35,
+        "after": 33498.449
+      },
+      "unblocked": 91,
+      "bladeMeshes": 0,
+      "bladeHidden": 5
+    },
+    {
+      "frame": 293,
+      "mode": "portrait",
+      "yaw": -12,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 1859,
+        "changed": 0,
+        "strong": 0,
+        "peak": 0,
+        "edgeSamples": 3303,
+        "before": 56083.936,
+        "after": 56083.936
+      },
+      "face": {
+        "pixels": 58405,
+        "changed": 12,
+        "strong": 4,
+        "peak": 58,
+        "edgeSamples": 105275,
+        "before": 1168558.157,
+        "after": 1168616.143
+      },
+      "unblocked": 3356,
+      "bladeMeshes": 0,
+      "bladeHidden": 1859
+    },
+    {
+      "frame": 293,
+      "mode": "portrait",
+      "yaw": 0,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 1937,
+        "changed": 0,
+        "strong": 0,
+        "peak": 0,
+        "edgeSamples": 3514,
+        "before": 62573.453,
+        "after": 62573.453
+      },
+      "face": {
+        "pixels": 59791,
+        "changed": 5,
+        "strong": 0,
+        "peak": 18,
+        "edgeSamples": 108053,
+        "before": 1217313.59,
+        "after": 1217309.703
+      },
+      "unblocked": 3369,
+      "bladeMeshes": 0,
+      "bladeHidden": 1937
+    },
+    {
+      "frame": 293,
+      "mode": "portrait",
+      "yaw": 12,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 1832,
+        "changed": 0,
+        "strong": 0,
+        "peak": 0,
+        "edgeSamples": 3308,
+        "before": 61244.401,
+        "after": 61244.401
+      },
+      "face": {
+        "pixels": 60506,
+        "changed": 3,
+        "strong": 0,
+        "peak": 13,
+        "edgeSamples": 109907,
+        "before": 1292008.499,
+        "after": 1291987.169
+      },
+      "unblocked": 3326,
+      "bladeMeshes": 0,
+      "bladeHidden": 1832
+    },
+    {
+      "frame": 298,
+      "mode": "shot",
+      "yaw": 0,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 18,
+        "changed": 0,
+        "strong": 0,
+        "peak": 1,
+        "edgeSamples": 7,
+        "before": 206.815,
+        "after": 206.602
+      },
+      "face": {
+        "pixels": 1363,
+        "changed": 22,
+        "strong": 18,
+        "peak": 58,
+        "edgeSamples": 1851,
+        "before": 29175.55,
+        "after": 29458.663
+      },
+      "unblocked": 116,
+      "bladeMeshes": 0,
+      "bladeHidden": 18
+    },
+    {
+      "frame": 298,
+      "mode": "portrait",
+      "yaw": -12,
+      "restorePeak": 1,
+      "eye": {
+        "pixels": 1831,
+        "changed": 0,
+        "strong": 0,
+        "peak": 0,
+        "edgeSamples": 3261,
+        "before": 52997.581,
+        "after": 52997.581
+      },
+      "face": {
+        "pixels": 53406,
+        "changed": 3538,
+        "strong": 136,
+        "peak": 54,
+        "edgeSamples": 95391,
+        "before": 1176955.295,
+        "after": 1178912.504
+      },
+      "unblocked": 3256,
+      "bladeMeshes": 0,
+      "bladeHidden": 1831
+    },
+    {
+      "frame": 298,
+      "mode": "portrait",
+      "yaw": 0,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 1870,
+        "changed": 0,
+        "strong": 0,
+        "peak": 2,
+        "edgeSamples": 3380,
+        "before": 54867.373,
+        "after": 54865.811
+      },
+      "face": {
+        "pixels": 54370,
+        "changed": 3911,
+        "strong": 146,
+        "peak": 41,
+        "edgeSamples": 97446,
+        "before": 1249910.768,
+        "after": 1251931.542
+      },
+      "unblocked": 3266,
+      "bladeMeshes": 0,
+      "bladeHidden": 1870
+    },
+    {
+      "frame": 298,
+      "mode": "portrait",
+      "yaw": 12,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 1798,
+        "changed": 671,
+        "strong": 0,
+        "peak": 21,
+        "edgeSamples": 3240,
+        "before": 49923.144,
+        "after": 49798.013
+      },
+      "face": {
+        "pixels": 54975,
+        "changed": 10791,
+        "strong": 650,
+        "peak": 47,
+        "edgeSamples": 99060,
+        "before": 1264525.253,
+        "after": 1264693.393
+      },
+      "unblocked": 3232,
+      "bladeMeshes": 0,
+      "bladeHidden": 1798
+    },
+    {
+      "frame": 302,
+      "mode": "shot",
+      "yaw": 0,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 26,
+        "changed": 0,
+        "strong": 0,
+        "peak": 3,
+        "edgeSamples": 12,
+        "before": 109.662,
+        "after": 111.584
+      },
+      "face": {
+        "pixels": 1324,
+        "changed": 26,
+        "strong": 17,
+        "peak": 58,
+        "edgeSamples": 1842,
+        "before": 29690.904,
+        "after": 29833.357
+      },
+      "unblocked": 102,
+      "bladeMeshes": 0,
+      "bladeHidden": 26
+    },
+    {
+      "frame": 302,
+      "mode": "portrait",
+      "yaw": -12,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 1784,
+        "changed": 843,
+        "strong": 192,
+        "peak": 39,
+        "edgeSamples": 3159,
+        "before": 45217.781,
+        "after": 44686.414
+      },
+      "face": {
+        "pixels": 53194,
+        "changed": 11933,
+        "strong": 2662,
+        "peak": 53,
+        "edgeSamples": 94884,
+        "before": 1193787.779,
+        "after": 1192012.038
+      },
+      "unblocked": 3217,
+      "bladeMeshes": 0,
+      "bladeHidden": 1784
+    },
+    {
+      "frame": 302,
+      "mode": "portrait",
+      "yaw": 0,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 1825,
+        "changed": 200,
+        "strong": 17,
+        "peak": 36,
+        "edgeSamples": 3291,
+        "before": 47778.403,
+        "after": 47980.357
+      },
+      "face": {
+        "pixels": 53957,
+        "changed": 3679,
+        "strong": 616,
+        "peak": 51,
+        "edgeSamples": 96524,
+        "before": 1301422.635,
+        "after": 1305648.585
+      },
+      "unblocked": 3215,
+      "bladeMeshes": 0,
+      "bladeHidden": 1825
+    },
+    {
+      "frame": 302,
+      "mode": "portrait",
+      "yaw": 12,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 1727,
+        "changed": 0,
+        "strong": 0,
+        "peak": 1,
+        "edgeSamples": 3093,
+        "before": 44042.936,
+        "after": 44037.261
+      },
+      "face": {
+        "pixels": 54245,
+        "changed": 6949,
+        "strong": 1393,
+        "peak": 57,
+        "edgeSamples": 97620,
+        "before": 1319969.223,
+        "after": 1323007.953
+      },
+      "unblocked": 3176,
+      "bladeMeshes": 0,
+      "bladeHidden": 1727
+    },
+    {
+      "frame": 307,
+      "mode": "shot",
+      "yaw": 0,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 48,
+        "changed": 0,
+        "strong": 0,
+        "peak": 2,
+        "edgeSamples": 44,
+        "before": 1281.354,
+        "after": 1280.461
+      },
+      "face": {
+        "pixels": 1728,
+        "changed": 11,
+        "strong": 11,
+        "peak": 61,
+        "edgeSamples": 2525,
+        "before": 47964.565,
+        "after": 47915.884
+      },
+      "unblocked": 119,
+      "bladeMeshes": 0,
+      "bladeHidden": 48
+    },
+    {
+      "frame": 307,
+      "mode": "portrait",
+      "yaw": -12,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 1846,
+        "changed": 900,
+        "strong": 292,
+        "peak": 42,
+        "edgeSamples": 3282,
+        "before": 58237.043,
+        "after": 57676.668
+      },
+      "face": {
+        "pixels": 53418,
+        "changed": 25751,
+        "strong": 4785,
+        "peak": 74,
+        "edgeSamples": 95311,
+        "before": 1243908.416,
+        "after": 1237677.684
+      },
+      "unblocked": 3326,
+      "bladeMeshes": 0,
+      "bladeHidden": 1846
+    },
+    {
+      "frame": 307,
+      "mode": "portrait",
+      "yaw": 0,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 1928,
+        "changed": 953,
+        "strong": 0,
+        "peak": 17,
+        "edgeSamples": 3493,
+        "before": 63762.02,
+        "after": 63424.914
+      },
+      "face": {
+        "pixels": 54565,
+        "changed": 28724,
+        "strong": 878,
+        "peak": 73,
+        "edgeSamples": 97657,
+        "before": 1372511.928,
+        "after": 1368042.484
+      },
+      "unblocked": 3344,
+      "bladeMeshes": 0,
+      "bladeHidden": 1928
+    },
+    {
+      "frame": 307,
+      "mode": "portrait",
+      "yaw": 12,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 1799,
+        "changed": 685,
+        "strong": 0,
+        "peak": 15,
+        "edgeSamples": 3239,
+        "before": 59772.401,
+        "after": 59573.575
+      },
+      "face": {
+        "pixels": 55013,
+        "changed": 31961,
+        "strong": 3888,
+        "peak": 81,
+        "edgeSamples": 99056,
+        "before": 1408512.381,
+        "after": 1399743.866
+      },
+      "unblocked": 3293,
+      "bladeMeshes": 0,
+      "bladeHidden": 1799
+    },
+    {
+      "frame": 310,
+      "mode": "shot",
+      "yaw": 0,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 59,
+        "changed": 0,
+        "strong": 0,
+        "peak": 2,
+        "edgeSamples": 53,
+        "before": 1413.542,
+        "after": 1412.968
+      },
+      "face": {
+        "pixels": 2036,
+        "changed": 34,
+        "strong": 8,
+        "peak": 62,
+        "edgeSamples": 3037,
+        "before": 60323.459,
+        "after": 60414.26
+      },
+      "unblocked": 133,
+      "bladeMeshes": 0,
+      "bladeHidden": 59
+    },
+    {
+      "frame": 310,
+      "mode": "portrait",
+      "yaw": -12,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 1833,
+        "changed": 890,
+        "strong": 142,
+        "peak": 38,
+        "edgeSamples": 3196,
+        "before": 62536.347,
+        "after": 62155.151
+      },
+      "face": {
+        "pixels": 53446,
+        "changed": 20967,
+        "strong": 3605,
+        "peak": 68,
+        "edgeSamples": 95488,
+        "before": 1269119.519,
+        "after": 1266288.056
+      },
+      "unblocked": 3385,
+      "bladeMeshes": 0,
+      "bladeHidden": 1833
+    },
+    {
+      "frame": 310,
+      "mode": "portrait",
+      "yaw": 0,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 1941,
+        "changed": 928,
+        "strong": 0,
+        "peak": 12,
+        "edgeSamples": 3446,
+        "before": 68491.914,
+        "after": 68306.742
+      },
+      "face": {
+        "pixels": 54808,
+        "changed": 18687,
+        "strong": 427,
+        "peak": 67,
+        "edgeSamples": 98088,
+        "before": 1401828.468,
+        "after": 1400273.125
+      },
+      "unblocked": 3406,
+      "bladeMeshes": 0,
+      "bladeHidden": 1941
+    },
+    {
+      "frame": 310,
+      "mode": "portrait",
+      "yaw": 12,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 1795,
+        "changed": 672,
+        "strong": 0,
+        "peak": 10,
+        "edgeSamples": 3157,
+        "before": 62144.839,
+        "after": 62006.996
+      },
+      "face": {
+        "pixels": 55257,
+        "changed": 25314,
+        "strong": 3137,
+        "peak": 85,
+        "edgeSamples": 99406,
+        "before": 1417494.522,
+        "after": 1411495.378
+      },
+      "unblocked": 3350,
+      "bladeMeshes": 0,
+      "bladeHidden": 1795
+    },
+    {
+      "frame": 312,
+      "mode": "shot",
+      "yaw": 0,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 68,
+        "changed": 0,
+        "strong": 0,
+        "peak": 5,
+        "edgeSamples": 77,
+        "before": 2561.487,
+        "after": 2560.639
+      },
+      "face": {
+        "pixels": 2213,
+        "changed": 17,
+        "strong": 6,
+        "peak": 61,
+        "edgeSamples": 3372,
+        "before": 67754.648,
+        "after": 67838.669
+      },
+      "unblocked": 137,
+      "bladeMeshes": 0,
+      "bladeHidden": 68
+    },
+    {
+      "frame": 312,
+      "mode": "portrait",
+      "yaw": -12,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 1843,
+        "changed": 889,
+        "strong": 63,
+        "peak": 35,
+        "edgeSamples": 3228,
+        "before": 62076.428,
+        "after": 61768.088
+      },
+      "face": {
+        "pixels": 53301,
+        "changed": 14127,
+        "strong": 2613,
+        "peak": 78,
+        "edgeSamples": 95342,
+        "before": 1278710.775,
+        "after": 1278015.115
+      },
+      "unblocked": 3385,
+      "bladeMeshes": 0,
+      "bladeHidden": 1843
+    },
+    {
+      "frame": 312,
+      "mode": "portrait",
+      "yaw": 0,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 1947,
+        "changed": 20,
+        "strong": 0,
+        "peak": 8,
+        "edgeSamples": 3468,
+        "before": 68818.93,
+        "after": 68689.847
+      },
+      "face": {
+        "pixels": 54831,
+        "changed": 8273,
+        "strong": 262,
+        "peak": 78,
+        "edgeSamples": 98157,
+        "before": 1393944.597,
+        "after": 1394926.339
+      },
+      "unblocked": 3404,
+      "bladeMeshes": 0,
+      "bladeHidden": 1947
+    },
+    {
+      "frame": 312,
+      "mode": "portrait",
+      "yaw": 12,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 1789,
+        "changed": 34,
+        "strong": 0,
+        "peak": 8,
+        "edgeSamples": 3155,
+        "before": 62223.149,
+        "after": 62135.376
+      },
+      "face": {
+        "pixels": 55245,
+        "changed": 18287,
+        "strong": 2467,
+        "peak": 76,
+        "edgeSamples": 99358,
+        "before": 1393149.551,
+        "after": 1390290.577
+      },
+      "unblocked": 3344,
+      "bladeMeshes": 0,
+      "bladeHidden": 1789
+    },
+    {
+      "frame": 318,
+      "mode": "shot",
+      "yaw": 0,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 91,
+        "changed": 0,
+        "strong": 0,
+        "peak": 0,
+        "edgeSamples": 114,
+        "before": 3149.017,
+        "after": 3149.017
+      },
+      "face": {
+        "pixels": 2781,
+        "changed": 6,
+        "strong": 6,
+        "peak": 65,
+        "edgeSamples": 4339,
+        "before": 82163.574,
+        "after": 82253.131
+      },
+      "unblocked": 168,
+      "bladeMeshes": 0,
+      "bladeHidden": 91
+    },
+    {
+      "frame": 318,
+      "mode": "portrait",
+      "yaw": -12,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 1849,
+        "changed": 545,
+        "strong": 0,
+        "peak": 18,
+        "edgeSamples": 3257,
+        "before": 61468.305,
+        "after": 61364.105
+      },
+      "face": {
+        "pixels": 53277,
+        "changed": 6961,
+        "strong": 37,
+        "peak": 94,
+        "edgeSamples": 95280,
+        "before": 1173210.167,
+        "after": 1174455.992
+      },
+      "unblocked": 3374,
+      "bladeMeshes": 0,
+      "bladeHidden": 1849
+    },
+    {
+      "frame": 318,
+      "mode": "portrait",
+      "yaw": 0,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 1959,
+        "changed": 0,
+        "strong": 0,
+        "peak": 2,
+        "edgeSamples": 3530,
+        "before": 67329.697,
+        "after": 67242.955
+      },
+      "face": {
+        "pixels": 54774,
+        "changed": 538,
+        "strong": 23,
+        "peak": 75,
+        "edgeSamples": 98095,
+        "before": 1277522.264,
+        "after": 1278803.365
+      },
+      "unblocked": 3397,
+      "bladeMeshes": 0,
+      "bladeHidden": 1959
+    },
+    {
+      "frame": 318,
+      "mode": "portrait",
+      "yaw": 12,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 1781,
+        "changed": 0,
+        "strong": 0,
+        "peak": 3,
+        "edgeSamples": 3177,
+        "before": 60598.533,
+        "after": 60552.185
+      },
+      "face": {
+        "pixels": 55057,
+        "changed": 7018,
+        "strong": 27,
+        "peak": 87,
+        "edgeSamples": 99043,
+        "before": 1282901.915,
+        "after": 1283748.756
+      },
+      "unblocked": 3329,
+      "bladeMeshes": 0,
+      "bladeHidden": 1781
+    },
+    {
+      "frame": 333,
+      "mode": "shot",
+      "yaw": 0,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 167,
+        "changed": 0,
+        "strong": 0,
+        "peak": 0,
+        "edgeSamples": 237,
+        "before": 5795.131,
+        "after": 5795.131
+      },
+      "face": {
+        "pixels": 4999,
+        "changed": 13,
+        "strong": 0,
+        "peak": 23,
+        "edgeSamples": 7989,
+        "before": 126829.431,
+        "after": 126837.998
+      },
+      "unblocked": 320,
+      "bladeMeshes": 0,
+      "bladeHidden": 167
+    },
+    {
+      "frame": 333,
+      "mode": "portrait",
+      "yaw": -12,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 1849,
+        "changed": 0,
+        "strong": 0,
+        "peak": 2,
+        "edgeSamples": 3289,
+        "before": 52560.288,
+        "after": 52575.019
+      },
+      "face": {
+        "pixels": 53424,
+        "changed": 10,
+        "strong": 0,
+        "peak": 13,
+        "edgeSamples": 95587,
+        "before": 1028887.151,
+        "after": 1029118.245
+      },
+      "unblocked": 3365,
+      "bladeMeshes": 0,
+      "bladeHidden": 1849
+    },
+    {
+      "frame": 333,
+      "mode": "portrait",
+      "yaw": 0,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 1946,
+        "changed": 0,
+        "strong": 0,
+        "peak": 0,
+        "edgeSamples": 3527,
+        "before": 57952.247,
+        "after": 57952.247
+      },
+      "face": {
+        "pixels": 54718,
+        "changed": 19,
+        "strong": 0,
+        "peak": 17,
+        "edgeSamples": 97999,
+        "before": 1131074.026,
+        "after": 1131104.617
+      },
+      "unblocked": 3380,
+      "bladeMeshes": 0,
+      "bladeHidden": 1946
+    },
+    {
+      "frame": 333,
+      "mode": "portrait",
+      "yaw": 12,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 1772,
+        "changed": 0,
+        "strong": 0,
+        "peak": 0,
+        "edgeSamples": 3177,
+        "before": 52856.88,
+        "after": 52856.88
+      },
+      "face": {
+        "pixels": 54753,
+        "changed": 10,
+        "strong": 0,
+        "peak": 13,
+        "edgeSamples": 98534,
+        "before": 1125205.75,
+        "after": 1125223.469
+      },
+      "unblocked": 3308,
+      "bladeMeshes": 0,
+      "bladeHidden": 1772
+    },
+    {
+      "frame": 354,
+      "mode": "shot",
+      "yaw": 0,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 265,
+        "changed": 0,
+        "strong": 0,
+        "peak": 0,
+        "edgeSamples": 391,
+        "before": 8493.124,
+        "after": 8493.124
+      },
+      "face": {
+        "pixels": 7810,
+        "changed": 8,
+        "strong": 0,
+        "peak": 8,
+        "edgeSamples": 12762,
+        "before": 167774.427,
+        "after": 167773.704
+      },
+      "unblocked": 519,
+      "bladeMeshes": 0,
+      "bladeHidden": 265
+    },
+    {
+      "frame": 354,
+      "mode": "portrait",
+      "yaw": -12,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 1854,
+        "changed": 0,
+        "strong": 0,
+        "peak": 0,
+        "edgeSamples": 3294,
+        "before": 51672.615,
+        "after": 51672.615
+      },
+      "face": {
+        "pixels": 52937,
+        "changed": 23,
+        "strong": 0,
+        "peak": 9,
+        "edgeSamples": 94697,
+        "before": 954074.355,
+        "after": 954068.903
+      },
+      "unblocked": 3367,
+      "bladeMeshes": 0,
+      "bladeHidden": 1854
+    },
+    {
+      "frame": 354,
+      "mode": "portrait",
+      "yaw": 0,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 1962,
+        "changed": 0,
+        "strong": 0,
+        "peak": 0,
+        "edgeSamples": 3555,
+        "before": 54960.424,
+        "after": 54960.424
+      },
+      "face": {
+        "pixels": 54450,
+        "changed": 25,
+        "strong": 0,
+        "peak": 9,
+        "edgeSamples": 97528,
+        "before": 1045853.874,
+        "after": 1045844.388
+      },
+      "unblocked": 3396,
+      "bladeMeshes": 0,
+      "bladeHidden": 1962
+    },
+    {
+      "frame": 354,
+      "mode": "portrait",
+      "yaw": 12,
+      "restorePeak": 0,
+      "eye": {
+        "pixels": 1782,
+        "changed": 0,
+        "strong": 0,
+        "peak": 0,
+        "edgeSamples": 3193,
+        "before": 51529.687,
+        "after": 51529.687
+      },
+      "face": {
+        "pixels": 54665,
+        "changed": 11,
+        "strong": 0,
+        "peak": 8,
+        "edgeSamples": 98363,
+        "before": 1055102.514,
+        "after": 1055094.355
+      },
+      "unblocked": 3327,
+      "bladeMeshes": 0,
+      "bladeHidden": 1782
+    }
+  ],
+  "chrome": "159.0.8154.113"
+}

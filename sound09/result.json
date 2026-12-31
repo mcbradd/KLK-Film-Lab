@@ -1,0 +1,176 @@
+{
+  "duration": 15.041666666666666,
+  "runs": [
+    {
+      "variant": "original",
+      "blocked": false,
+      "trackMatch": true,
+      "readyMS": 1410.3999999985099,
+      "denied": 0,
+      "coldSeeks": 0,
+      "pauseStable": true,
+      "pausedSeekFrame": 173,
+      "pausedSeekMedia": 3.107242,
+      "orbitDegrees": 252,
+      "phases": {
+        "start": {
+          "samples": 74,
+          "medianMS": -49.84700000000109,
+          "peakMS": 53.63799999999992,
+          "repeated": 0
+        },
+        "orbit": {
+          "samples": 100,
+          "medianMS": -49.81949999999835,
+          "peakMS": 49.98499999999684,
+          "repeated": 0
+        },
+        "resume": {
+          "samples": 71,
+          "medianMS": -56.151333337806086,
+          "peakMS": 56.421333337805635,
+          "repeated": 0
+        },
+        "liveSeek": {
+          "samples": 70,
+          "medianMS": -57.242666672626896,
+          "peakMS": 58.4886666726252,
+          "repeated": 0
+        }
+      }
+    },
+    {
+      "variant": "original",
+      "blocked": true,
+      "trackMatch": true,
+      "readyMS": 1519.2000000029802,
+      "denied": 52,
+      "coldSeeks": 52,
+      "blockedFrames": 43.60252799999997,
+      "gestureRecovered": true,
+      "firstGesture": false,
+      "phases": {
+        "gestureUnmute": {
+          "samples": 50,
+          "medianMS": -70.75649999999678,
+          "peakMS": 70.86199999999599,
+          "repeated": 0
+        }
+      }
+    },
+    {
+      "variant": "clock",
+      "blocked": false,
+      "trackMatch": true,
+      "readyMS": 1570.8999999985099,
+      "denied": 0,
+      "coldSeeks": 0,
+      "pauseStable": true,
+      "pausedSeekFrame": 173,
+      "pausedSeekMedia": 3.017155,
+      "orbitDegrees": 252,
+      "phases": {
+        "start": {
+          "samples": 65,
+          "medianMS": 16.651999999999887,
+          "peakMS": 103.22199999701968,
+          "repeated": 0
+        },
+        "orbit": {
+          "samples": 100,
+          "medianMS": 16.616000000000184,
+          "peakMS": 92.94099999999972,
+          "repeated": 0
+        },
+        "resume": {
+          "samples": 72,
+          "medianMS": 16.610500000000084,
+          "peakMS": 16.88200000000073,
+          "repeated": 4
+        },
+        "liveSeek": {
+          "samples": 70,
+          "medianMS": 16.619999999999635,
+          "peakMS": 16.961999999999477,
+          "repeated": 2
+        }
+      }
+    },
+    {
+      "variant": "clock",
+      "blocked": true,
+      "trackMatch": true,
+      "readyMS": 1591,
+      "denied": 1,
+      "coldSeeks": 1,
+      "blockedFrames": 46.40159999999997,
+      "gestureRecovered": true,
+      "firstGesture": true,
+      "phases": {
+        "gestureRetry": {
+          "samples": 50,
+          "medianMS": 16.615500000000118,
+          "peakMS": 71.11199999999984,
+          "repeated": 4
+        }
+      }
+    },
+    {
+      "variant": "smooth",
+      "blocked": false,
+      "trackMatch": true,
+      "readyMS": 1426.8999999985099,
+      "denied": 0,
+      "coldSeeks": 0,
+      "pauseStable": true,
+      "pausedSeekFrame": 173,
+      "pausedSeekMedia": 3.008844,
+      "orbitDegrees": 252,
+      "phases": {
+        "start": {
+          "samples": 70,
+          "medianMS": 16.29676583623013,
+          "peakMS": 52.49600000447026,
+          "repeated": 0
+        },
+        "orbit": {
+          "samples": 100,
+          "medianMS": 16.60741603102378,
+          "peakMS": 70.31755717599886,
+          "repeated": 0
+        },
+        "resume": {
+          "samples": 71,
+          "medianMS": 16.530065744047917,
+          "peakMS": 32.38133333047166,
+          "repeated": 0
+        },
+        "liveSeek": {
+          "samples": 70,
+          "medianMS": 16.550779904289215,
+          "peakMS": 30.401348267275807,
+          "repeated": 0
+        }
+      }
+    },
+    {
+      "variant": "smooth",
+      "blocked": true,
+      "trackMatch": true,
+      "readyMS": 1540.3999999985099,
+      "denied": 1,
+      "coldSeeks": 1,
+      "blockedFrames": 45.99839999999995,
+      "gestureRecovered": true,
+      "firstGesture": true,
+      "phases": {
+        "gestureRetry": {
+          "samples": 50,
+          "medianMS": 16.084578296161833,
+          "peakMS": 72.05979686913145,
+          "repeated": 0
+        }
+      }
+    }
+  ]
+}

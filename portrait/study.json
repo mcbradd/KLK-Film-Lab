@@ -1,0 +1,30 @@
+{
+  "title": "Eye detail through the revision 09 effects",
+  "question": "Do the stage effects obscure the eyes, or does the blade cross the portrait camera?",
+  "method": "Sample 23 frames in Chrome at 960 × 540 with the shot camera and head tracking at −12, 0 and +12 degrees yaw. Hide stage geometry and the cuff rings while preserving the same lights, pose and camera. Render depth-tested masks for the gaze mesh and front portrait region. Count pixels changing by at least 8 or 32 levels in any RGB channel. Sum absolute luma differences across horizontal and vertical two-pixel spans inside each mask. For frames 24–36 repeat the portrait test at 0, +6 and +12 degrees with the blade hidden in a separate mask pass. Compare fixed portrait yaw at 0 and +30 degrees over 193 samples per view from frame 26 through 38 at 1/16-frame intervals. Render a separate depth mask with all actor and blade meshes present. Check the same offset at frame 12.25.",
+  "finding": "Only frame 116 crossed the 8-level eye threshold in the shot views. Of 113 visible eye pixels, 51 changed and one reached 32 levels. In 15 of 69 portraits the eyes crossed 8 levels. At frame 307 and −12 degrees, 292 of 1,846 eye pixels changed by at least 32 levels. Summed eye contrast dropped by at most 1.18% across portraits. The blade fully blocked the gaze in six of 39 additional views and partially blocked it in two. Hiding the blade restored 1,779 to 1,937 visible eye pixels in the six blocked views. The centered portrait lost all gaze pixels in 15 of 193 samples. At +30 degrees every sample retained at least 1,155 gaze pixels and 52,012 face-region pixels. At frame 12.25 the same offset left just 10 gaze pixels visible.",
+  "limitation": "The mask covers eyelids and iris geometry. The face region uses a rest-space crop and includes some hair. The luma measure can miss local detail loss when other edges brighten. The 8 and 32 level cutoffs describe pixel changes. The test holds lighting fixed and measures selected frames without assessing recognition during motion. The offset preserves a view of the near eye during the crossing. Hair partly covers the far eye. The separate depth mask measures geometry without stage effects.",
+  "next": "Use fixed +30 degrees for portrait inspection around frames 26–38 only. Check the late flare at −12 degrees before adjusting the effects.",
+  "sources": [
+    {
+      "title": "Matched capture procedure",
+      "url": "./portrait/measure.py",
+      "note": "Run with the local revision 09 viewer. Add --blade for the additional views."
+    },
+    {
+      "title": "Depth mask observer",
+      "url": "./portrait/probe.js",
+      "note": "The observer changes materials only on a disposable copy and restores the original render state."
+    },
+    {
+      "url": "./portrait/offset.py",
+      "title": "Fixed-angle comparison",
+      "note": "The independent depth pass preserves the viewer pose, blade and camera. The trace stores counts only."
+    },
+    {
+      "title": "Fringe visibility in a VRM viewer",
+      "url": "https://x.com/memuringo7544/status/2136791462620590081",
+      "note": "Related X lead from the character search. This trial uses depth-tested geometry in the film player. The lead does not establish that overlays survive export."
+    }
+  ]
+}

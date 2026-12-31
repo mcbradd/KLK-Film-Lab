@@ -27,6 +27,8 @@ The bundled Three.js 0.188.0 renderer uses the [MIT license](vendor/LICENSE). It
 ## Research archive
 
 
+The opening plot compares two full-body cameras over the revision 09 shot. Scrub to inspect the height of the combined looks and active props at a chosen wind strength.
+
 Choose a department in the search panel to move through related studies in test order. Open Recommendations by department for the current advice and the experiment behind it.
 
 ## Reproduce a study

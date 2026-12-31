@@ -1,0 +1,15 @@
+{
+  "title": "Effects timing while orbiting and seeking",
+  "question": "Does r09 keep the effects track aligned with the player during input, and can one gesture recover from blocked autoplay?",
+  "method": "Run measure.py, synced.py and smooth.py from DCC with the original r09 viewer and Foley.wav. Compare one cold run and one blocked run per variant on Chrome 159 with an RTX 4090. Verify the embedded WAV hash. Start with Space, orbit by dragging, pause, seek to frame 173, resume and seek during playback. Measure media.currentTime minus player frame divided by 24 on animation callbacks during active, unpaused playback outside seeks. On a fresh profile, start without input and count rejected calls before the sound gesture.",
+  "finding": "The original track clock lagged by a median 49.8 ms during orbit and 56.2 ms after resume. Paused seeking kept the track parked until resume. The original rejected 52 requests before input. Both trials stopped after one rejection and recovered on the first M press. Following the media clock directly repeated four frames during resume. A gradual correction reduced median absolute offset to about 16.6 ms with no repeated frames in the measured phases. A 70.3 ms orbit peak remained.",
+  "limitation": "The clock measurements estimate transport alignment. Chrome output was muted. Speaker latency, actual sound and the timing of onscreen events against individual effects were outside the test. Each variant had one run per condition.",
+  "next": "Repeat the gradual correction at all playback speeds, including background return and end-of-track behavior, before adopting it.",
+  "sources": [
+    {"title":"Original viewer measurement","url":"./sound09/measure.py","note":"Records real input, native promises and embedded track identity."},
+    {"title":"Direct clock trial","url":"./sound09/synced.py","note":"Suppresses repeated autoplay attempts and follows the active media clock."},
+    {"title":"Gradual clock trial","url":"./sound09/smooth.py","note":"Closes 20 percent of the measured difference per callback and limits correction to 45 percent of normal advancement."},
+    {"title":"Timing evidence","url":"./sound09/trace.json","note":"Includes track and viewer hashes, native events and sampled clock values."},
+    {"title":"Transport analysis","url":"./sound09/test.mjs","note":"Computes signed median offsets, absolute peaks and repeated frame counts."}
+  ]
+}

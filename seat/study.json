@@ -1,0 +1,20 @@
+{
+  "title": "A moving seat for the rear collar",
+  "question": "Can a keyed rearward shift reduce actor contact while the collar stays connected?",
+  "method": "Use the revision 09 actor and the connected wing assembly. Sample the actor at frame plus one and the wings at frame, at 24 fps. Translate the whole assembly along local negative Z. Compare its original socket position with two keyed offsets, rear and calm. Cubic smoothstep between keys gives continuous velocity. Test 286 half-frame poses, 285 intervening quarter-frame poses and 14 extra eighth-frame poses around the missed connector crossings. Measure all actor contacts. For the rear curve, attach a capped octagonal post at local x 5 mm, y 40 mm, z -8.5407 mm on the left gorget. Scale its radius of 0.6 mm and its 0.4 mm end overlaps with the collar. Aim it at the first Mid shell surface along positive Z. Count only contacts within 2 mm scaled by collar size at these two endpoints as intentional.",
+  "finding": "At half-frame intervals the rear curve reduced primary crossings from 77 to 33 poses and eliminated the 280 clasp and 16 connector crossings. Gorget crossings increased from 284 to 286 poses. The shift ranged from 18 to 37 mm and changed by up to 6 mm per half-frame. The post maintained both contacts. At quarter-frame intervals the connector crossed the actor at 265.75, 271.25 and 272.25 on both curves. The calm curve limited displacement to 28 mm but retained two clasp crossings at half-frame intervals. The 14 additional eighth-frame probes found four more crossings at 265.625, 265.875, 271.375 and 272.125 on both curves. All seven missed contacts involved the right foot, rail or first arm against the shared strands. The seat maintained both intended contacts at all 585 poses with no unintended seat crossings. Its measured surface gap ranged from 0.8538 to 20.5472 mm.",
+  "limitation": "The post changes length and overlaps its two attachment surfaces. It is a geometric trial without a physical suspension model. The wings and actor still intersect. The test excludes blade, stage and effects. Finite edge tests can miss containment, coplanar contact and crossings between samples. Summed lengths measure intersection segments over poses, not penetration depth or visible area.",
+  "next": "Rework the right foot and first arm near the shared strands and portrait during the fold. Inspect the moving seat and the remaining gorget seams before integrating a fit.",
+  "sources": [
+    {
+      "title": "Actor contact baseline",
+      "url": "./actor/result.json",
+      "note": "The original socket provides the baseline for the connected wing assembly."
+    },
+    {
+      "title": "Connected banks",
+      "url": "./socket/result.json",
+      "note": "The arms and rails retain their relative placement under the translated socket."
+    }
+  ]
+}

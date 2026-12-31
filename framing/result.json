@@ -1,0 +1,37 @@
+{
+  "mixed": {
+    "samples": 1086,
+    "marginMM": 70.2634
+  },
+  "held": {
+    "samples": 1274,
+    "marginMM": 55.0877
+  },
+  "total": 360501156,
+  "samples": 4323,
+  "lower": 87,
+  "summary": [
+    {
+      "medianHeight": 68.584557,
+      "minHeight": 37.287007,
+      "minMarginMM": 58.597,
+      "catchHeight": 40.297663,
+      "sweep": 360.82,
+      "p95": 16.8,
+      "peak": 16.9,
+      "maxDirectedDelta": 0
+    },
+    {
+      "medianHeight": 75.700065,
+      "minHeight": 46.771856,
+      "minMarginMM": 55.088,
+      "catchHeight": 49.962268,
+      "sweep": 361.22,
+      "p95": 16.8,
+      "peak": 17.3,
+      "maxDirectedDelta": 1
+    }
+  ],
+  "visibleVertices": 95301217,
+  "maxRequiredFraction": 0.9496188292102438
+}

@@ -1,0 +1,35 @@
+{
+  "title": "A closer full-body orbit",
+  "question": "Can the inspection camera move closer without losing the feet, hair, wings or blade during a turn?",
+  "method": "Fit a sphere to all three skinned looks, including the blade and wings during their active windows. At each half frame, move the center toward the farthest vertex in 24 diminishing steps and retain the smallest measured radius. Smooth the center offset and the radius separately. Use the vertical half angle to set the inspection distance. Measure 4,323 quarter-frame poses with matched hair, scarf and pleat strengths of 0%, 50% and 100%. A positive distance from every vertex to the sphere boundary protects any orbit at the default zoom and 16:9. Compare nine camera controls and one moving turn in each Chrome build. At two-frame intervals, test six binary combinations of scarf, pleat and hair strength. For 14 held poses, move wind time through the shot in four-frame steps.",
+  "finding": "Median front height rose from 68.6% to 75.7% of the image. At the catch it rose from 40.3% to 50.0%. The nearest sampled vertex stayed 55.1 mm inside the trial sphere. Both 720p turns finished with a 16.8 ms 95th percentile callback interval. Nine directed views differed by at most one channel level. The closer framing makes the opening stance and final pose easier to inspect. The trial retained at least 70.2 mm of margin in 1,086 mixed-strength samples and 55.0 mm in 1,274 held-pose samples.",
+  "limitation": "The height spans the combined looks and active props, including hidden costumes. The trial was smaller at 87 sampled poses. The proof covers sampled geometry at default zoom. It excludes the effects stage, unsampled strengths, intervening phases and edited takes. Timing comes from one Chrome run per build on one desktop. The moving camera can change the perceived scale of the surrounding effects.",
+  "next": "Check the camera on a new actor take and inspect the changing size of surrounding effects through the blade catch.",
+  "sources": [
+    {
+      "title": "Sphere fit in camera-controls",
+      "url": "https://github.com/yomotsu/camera-controls/blob/dev/src/CameraControls.ts",
+      "note": "The perspective distance follows radius divided by the sine of half the limiting angle. The shot-specific motion fit was implemented separately."
+    },
+    {
+      "title": "Reproduction steps",
+      "url": "./framing/README.md",
+      "note": "Rebuild and validate the private inspection copy from the local revision 09 source."
+    },
+    {
+      "title": "Quarter-frame measurements",
+      "url": "./framing/compare.json",
+      "note": "Rows contain frame, wind gain, both margins in metres, both heights as percentages, both radii and center displacement."
+    },
+    {
+      "title": "Browser comparison",
+      "url": "./framing/views.json",
+      "note": "Includes callback times, source frames, yaw and triangle counts. No film images are included."
+    },
+    {
+      "title": "Independent strengths and held poses",
+      "url": "./framing/mixed.json",
+      "note": "Mixed rows contain frame and six margins in mm. Bits 1, 2 and 4 enable scarf, pleats and hair. Held rows contain pose, wind phase and margin in mm."
+    }
+  ]
+}

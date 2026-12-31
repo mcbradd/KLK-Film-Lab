@@ -10,6 +10,15 @@ with sync_playwright() as p:
  r=page.goto(sys.argv[1].rstrip('/')+'/appendix.html',wait_until='networkidle')
  print(r.status,page.title(),flush=True)
  page.wait_for_selector('nav a',timeout=8000)
+ assert '40.3%' in page.locator('#count').inner_text()
+ page.locator('#wind').select_option('0.5')
+ page.locator('#seek').press('ArrowRight')
+ assert '15.25' in page.locator('#frame').inner_text()
+ page.locator('#wind').select_option('1')
+ page.locator('#seek').press('ArrowLeft')
+ page.locator('#cameraLink').click()
+ page.wait_for_selector('nav a[aria-current][href="#framing"]')
+ page.evaluate('window.scrollTo(0,0)')
  page.screenshot(path='desktop-lab.png')
  expected={p.parent.name for p in Path(__file__).resolve().parent.glob('*/study.json')}
  assert {a.get_attribute('href')[1:] for a in page.locator('nav a').all()}==expected
@@ -29,8 +38,8 @@ with sync_playwright() as p:
  assert page.locator('nav a').count()>=5
  page.locator('#area').select_option(value='')
  page.locator('#road summary').click()
- page.locator('#routes a[href="#actor"]').click()
- page.wait_for_selector('nav a[aria-current][href="#actor"]')
+ page.locator('#routes a[href="#seat"]').click()
+ page.wait_for_selector('nav a[aria-current][href="#seat"]')
  page.set_viewport_size({'width':390,'height':844})
  page.evaluate('window.scrollTo(0,0)')
  page.screenshot(path='phone-lab.png')

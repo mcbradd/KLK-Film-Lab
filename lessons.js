@@ -47,7 +47,7 @@ export const lessons = [
     why:['The feather roots sit on the pin. From the side you can see how tightly the layers are packed.','There is space between the layers, but their roots now float behind the pin. Turn to a side view.'],
     tip:'Clearing an overlap can break an attachment. Check the roots throughout the fold. The front view alone can hide a large gap.',
     test:'This model exaggerates the offset. The measured mount held the feathers together, but its connectors hit the actor. Check the body as well as the hinge.',
-    studies:['layers','hinge','wings','spacing','socket','actor','carrier']
+    studies:['layers','hinge','wings','spacing','socket','actor','carrier','seat']
   },{
     id:'hair',title:'Hair clearance',accent:'#e6a5cc',
     ask:'Follow the highlighted lock past the shoulder. Can you lift it clear without moving the rest of the hair?',
@@ -63,7 +63,7 @@ export const lessons = [
     why:['The wide shot includes the edges of the island. The lens takes in a larger angle.','The gate fills more of the shot. The mountain stays lined up because the camera has not moved.'],
     tip:'A longer lens narrows the view from a fixed position. Move the camera instead and nearby objects shift against the background. Drag to try that second change.',
     test:'The miniature uses a 24 mm sensor height and an exaggerated zoom. The film experiment transfers a much smaller lens edit to specific frames.',
-    studies:['lens','edit','drag','orbit','playback']
+    studies:['lens','edit','drag','orbit','playback','framing','portrait']
   },{
     id:'ground',title:'Landing marks',accent:'#8fcbff',initial:1,
     ask:'The player jumped past a step. At frame 240, switch to visited steps only. Which footprint disappears?',
