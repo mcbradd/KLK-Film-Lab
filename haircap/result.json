@@ -1,0 +1,137 @@
+{
+  "views": 24,
+  "added": 2,
+  "vertices": 12862,
+  "uvA": [
+    3.054092303500511e-7,
+    -0.00004472896398510784
+  ],
+  "uvB": [
+    -0.00003181878128089011,
+    -0.000012604773473867681
+  ],
+  "A": {
+    "outside": 4,
+    "maximum": 863
+  },
+  "B": {
+    "outside": 0,
+    "maximum": 863
+  },
+  "samples": [
+    {
+      "frame": 49,
+      "view": "directed",
+      "A": {
+        "changed": 145,
+        "peak": 212,
+        "outside": 0
+      },
+      "B": {
+        "changed": 148,
+        "peak": 209,
+        "outside": 0
+      },
+      "diagonal": {
+        "changed": 123,
+        "peak": 180,
+        "outside": 0
+      }
+    },
+    {
+      "frame": 49,
+      "view": "profile",
+      "A": {
+        "changed": 618,
+        "peak": 172,
+        "outside": 0
+      },
+      "B": {
+        "changed": 639,
+        "peak": 175,
+        "outside": 0
+      },
+      "diagonal": {
+        "changed": 400,
+        "peak": 112,
+        "outside": 0
+      }
+    },
+    {
+      "frame": 49,
+      "view": "raised",
+      "A": {
+        "changed": 779,
+        "peak": 138,
+        "outside": 0
+      },
+      "B": {
+        "changed": 762,
+        "peak": 132,
+        "outside": 0
+      },
+      "diagonal": {
+        "changed": 358,
+        "peak": 24,
+        "outside": 0
+      }
+    },
+    {
+      "frame": 285,
+      "view": "directed",
+      "A": {
+        "changed": 0,
+        "peak": 0,
+        "outside": 4
+      },
+      "B": {
+        "changed": 0,
+        "peak": 0,
+        "outside": 0
+      },
+      "diagonal": {
+        "changed": 0,
+        "peak": 0,
+        "outside": 4
+      }
+    },
+    {
+      "frame": 285,
+      "view": "profile",
+      "A": {
+        "changed": 671,
+        "peak": 186,
+        "outside": 0
+      },
+      "B": {
+        "changed": 666,
+        "peak": 183,
+        "outside": 0
+      },
+      "diagonal": {
+        "changed": 630,
+        "peak": 172,
+        "outside": 0
+      }
+    },
+    {
+      "frame": 285,
+      "view": "raised",
+      "A": {
+        "changed": 863,
+        "peak": 224,
+        "outside": 0
+      },
+      "B": {
+        "changed": 863,
+        "peak": 223,
+        "outside": 0
+      },
+      "diagonal": {
+        "changed": 602,
+        "peak": 48,
+        "outside": 0
+      }
+    }
+  ]
+}

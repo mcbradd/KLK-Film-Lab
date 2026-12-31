@@ -1,0 +1,319 @@
+{
+  "cpuViews": 120,
+  "browserViews": 24,
+  "directed49": {
+    "cpu": {
+      "frame": 49,
+      "view": "directed",
+      "projected": 225,
+      "bare": 156,
+      "visible": 115,
+      "covered": 41,
+      "center": [
+        915.09,
+        202.33
+      ]
+    },
+    "browser": {
+      "frame": 49,
+      "view": "directed",
+      "visible": 102,
+      "bare": 154,
+      "medianRGB": [
+        60,
+        17.5,
+        31
+      ]
+    }
+  },
+  "raised285": {
+    "cpu": {
+      "frame": 285,
+      "view": "90:25",
+      "projected": 1059,
+      "bare": 955,
+      "visible": 771,
+      "covered": 184,
+      "center": [
+        900.97,
+        630.04
+      ]
+    },
+    "browser": {
+      "frame": 285,
+      "view": "raised",
+      "visible": 743,
+      "bare": 932,
+      "medianRGB": [
+        157,
+        29,
+        54
+      ]
+    }
+  },
+  "profile180": {
+    "frame": 180,
+    "view": "profile",
+    "visible": 0,
+    "bare": 0,
+    "medianRGB": null
+  },
+  "all": [
+    {
+      "frame": 0,
+      "view": "directed",
+      "visible": 9,
+      "bare": 15,
+      "medianRGB": [
+        14,
+        3,
+        6
+      ]
+    },
+    {
+      "frame": 0,
+      "view": "profile",
+      "visible": 532,
+      "bare": 629,
+      "medianRGB": [
+        85,
+        43,
+        46.5
+      ]
+    },
+    {
+      "frame": 0,
+      "view": "raised",
+      "visible": 674,
+      "bare": 894,
+      "medianRGB": [
+        36,
+        25,
+        31
+      ]
+    },
+    {
+      "frame": 49,
+      "view": "directed",
+      "visible": 102,
+      "bare": 154,
+      "medianRGB": [
+        60,
+        17.5,
+        31
+      ]
+    },
+    {
+      "frame": 49,
+      "view": "profile",
+      "visible": 548,
+      "bare": 631,
+      "medianRGB": [
+        11,
+        5,
+        9
+      ]
+    },
+    {
+      "frame": 49,
+      "view": "raised",
+      "visible": 698,
+      "bare": 909,
+      "medianRGB": [
+        35,
+        28,
+        34
+      ]
+    },
+    {
+      "frame": 63,
+      "view": "directed",
+      "visible": 66,
+      "bare": 71,
+      "medianRGB": [
+        19,
+        6,
+        11.5
+      ]
+    },
+    {
+      "frame": 63,
+      "view": "profile",
+      "visible": 568,
+      "bare": 633,
+      "medianRGB": [
+        23,
+        19,
+        25
+      ]
+    },
+    {
+      "frame": 63,
+      "view": "raised",
+      "visible": 717,
+      "bare": 923,
+      "medianRGB": [
+        34,
+        28,
+        34
+      ]
+    },
+    {
+      "frame": 145,
+      "view": "directed",
+      "visible": 1,
+      "bare": 1,
+      "medianRGB": [
+        73,
+        8,
+        24
+      ]
+    },
+    {
+      "frame": 145,
+      "view": "profile",
+      "visible": 546,
+      "bare": 631,
+      "medianRGB": [
+        32.5,
+        12,
+        16
+      ]
+    },
+    {
+      "frame": 145,
+      "view": "raised",
+      "visible": 718,
+      "bare": 912,
+      "medianRGB": [
+        33,
+        23,
+        28
+      ]
+    },
+    {
+      "frame": 180,
+      "view": "directed",
+      "visible": 1,
+      "bare": 2,
+      "medianRGB": [
+        6,
+        2,
+        4
+      ]
+    },
+    {
+      "frame": 180,
+      "view": "profile",
+      "visible": 0,
+      "bare": 0,
+      "medianRGB": null
+    },
+    {
+      "frame": 180,
+      "view": "raised",
+      "visible": 687,
+      "bare": 901,
+      "medianRGB": [
+        63,
+        33,
+        41
+      ]
+    },
+    {
+      "frame": 285,
+      "view": "directed",
+      "visible": 0,
+      "bare": 0,
+      "medianRGB": null
+    },
+    {
+      "frame": 285,
+      "view": "profile",
+      "visible": 575,
+      "bare": 651,
+      "medianRGB": [
+        51,
+        19,
+        27
+      ]
+    },
+    {
+      "frame": 285,
+      "view": "raised",
+      "visible": 743,
+      "bare": 932,
+      "medianRGB": [
+        157,
+        29,
+        54
+      ]
+    },
+    {
+      "frame": 302,
+      "view": "directed",
+      "visible": 6,
+      "bare": 13,
+      "medianRGB": [
+        157,
+        24.5,
+        60.5
+      ]
+    },
+    {
+      "frame": 302,
+      "view": "profile",
+      "visible": 556,
+      "bare": 632,
+      "medianRGB": [
+        130.5,
+        44,
+        55
+      ]
+    },
+    {
+      "frame": 302,
+      "view": "raised",
+      "visible": 703,
+      "bare": 921,
+      "medianRGB": [
+        78,
+        38,
+        48
+      ]
+    },
+    {
+      "frame": 354,
+      "view": "directed",
+      "visible": 7,
+      "bare": 17,
+      "medianRGB": [
+        46,
+        2,
+        7
+      ]
+    },
+    {
+      "frame": 354,
+      "view": "profile",
+      "visible": 546,
+      "bare": 627,
+      "medianRGB": [
+        77.5,
+        36.5,
+        39.5
+      ]
+    },
+    {
+      "frame": 354,
+      "view": "raised",
+      "visible": 705,
+      "bare": 909,
+      "medianRGB": [
+        33,
+        23,
+        29
+      ]
+    }
+  ]
+}

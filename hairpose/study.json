@@ -1,0 +1,51 @@
+{
+  "slug": "hairpose",
+  "title": "The opening with the strands in place",
+  "question": "Does the layered hair hide the four-edge opening in the actual film?",
+  "method": "Set FILM_ROOT to the folder containing Senketsu-09.html, FILM_SOURCE to the folder containing film.js and THREE_VENDOR to the studies directory containing Three.js r188. Run node extract.mjs and python -B measure.py in a private directory. Compare the projected depth of two virtual triangles with the portrait and strand meshes at 15 poses and eight views. To repeat in Chrome, run python -B browser.py with the original HTML path, then python -B pixels.py with the generated private folder. Use Playwright, Pillow and NumPy. A temporary green diagnostic surface follows the four posed vertices. Count green pixels at 1920 × 1080 with and without the strands.",
+  "finding": "At frame 285 from yaw 90 and elevation 25 degrees, the CPU test found 771 visible pixels with strands and 955 without. Chrome found 743 and 932. The original image shows a bright angular pink mark in this opening. At frame 49 directed, Chrome found 102 pixels with strands and 154 without. The frame 180 profile was fully hidden, but the raised view exposed 687 pixels.",
+  "limitation": "The CPU comparison omits other occluders and additive effects. The browser threshold excludes partially covered samples and depends on lighting. The green marker identifies exposure and does not predict a repaired surface. Only selected frames and views were checked.",
+  "next": "Test both closure diagonals using neighboring hair materials and weights.",
+  "sources": [
+    {
+      "title": "The original opening",
+      "url": "./hairmark/result.json",
+      "note": "Rest boundary and profile measurement."
+    },
+    {
+      "title": "extract.mjs",
+      "url": "./hairpose/extract.mjs",
+      "note": "Pose and camera extraction"
+    },
+    {
+      "title": "measure.py",
+      "url": "./hairpose/measure.py",
+      "note": "Depth comparison"
+    },
+    {
+      "title": "browser.py",
+      "url": "./hairpose/browser.py",
+      "note": "Temporary diagnostic surface"
+    },
+    {
+      "title": "pixels.py",
+      "url": "./hairpose/pixels.py",
+      "note": "Image analysis"
+    },
+    {
+      "title": "trace.json",
+      "url": "./hairpose/trace.json",
+      "note": "CPU measurements"
+    },
+    {
+      "title": "browser.json",
+      "url": "./hairpose/browser.json",
+      "note": "Browser measurements"
+    },
+    {
+      "title": "test.mjs",
+      "url": "./hairpose/test.mjs",
+      "note": "Summary replay"
+    }
+  ]
+}

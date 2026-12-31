@@ -1,0 +1,41 @@
+{
+  "slug": "hairfinal",
+  "title": "The integrated hair repair",
+  "question": "Does the combined review build reproduce the two-triangle repair with the other corrections active?",
+  "method": "Use private copies of the review builds before and after the repair, in that order. Run python -B compare.py with both HTML paths to inspect the embedded film payload. Run python -B browser.py with the same arguments using Playwright and Chrome. Run python -B pixels.py with the generated private capture directory using Pillow and NumPy. Compare eight poses in directed, profile and raised views at 1920 × 1080. Project the four original boundary vertices and check that the same coordinates are used across builds. Count pixels changing by more than two levels in any RGB channel inside the bounding box with a three-pixel margin and outside it.",
+  "finding": "The film payload gained exactly six indices. Other embedded assets matched. All 24 comparisons reproduced the earlier B trial counts and peak differences. At frame 285 the raised view changed 863 pixels and the directed view changed none. Frame 49 directed changed 148. No pixels outside the opening box exceeded the threshold. The angular gap in the raised view was covered.",
+  "limitation": "The comparison covers the selected views and poses only. Pixel differences below the threshold can remain. The diagnostic hook uses the specific review build and its camera names. The unchanged resource check does not compare all viewer code.",
+  "next": "Inspect the opening during playback at grazing angles on the editable master after the geometry is transferred.",
+  "sources": [
+    {
+      "title": "Earlier diagonal comparison",
+      "url": "./haircap/browser.json",
+      "note": "Reference B measurements."
+    },
+    {
+      "title": "compare.py",
+      "url": "./hairfinal/compare.py",
+      "note": "Embedded asset comparison"
+    },
+    {
+      "title": "browser.py",
+      "url": "./hairfinal/browser.py",
+      "note": "Matched camera capture"
+    },
+    {
+      "title": "pixels.py",
+      "url": "./hairfinal/pixels.py",
+      "note": "Image comparison"
+    },
+    {
+      "title": "browser.json",
+      "url": "./hairfinal/browser.json",
+      "note": "Numeric differences"
+    },
+    {
+      "title": "test.mjs",
+      "url": "./hairfinal/test.mjs",
+      "note": "Summary replay"
+    }
+  ]
+}

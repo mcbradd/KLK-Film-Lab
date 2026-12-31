@@ -1,0 +1,36 @@
+{
+  "slug": "recovery",
+  "title": "Returning to the directed shot after interrupted touch input",
+  "question": "Does the integrated review build restore the camera on the first Reset tap after a short scrub?",
+  "method": "Use Chrome touch emulation at 390 by 844 and 844 by 390 with device scale two. Hold frame 298 in Fit. Drag across the yaw boundary, pinch, lift one contact, move the other and cancel it. Use a fresh drag, scrub directly to 302 and tap Reset immediately. Record the actual camera before sampling an independent directed reference. Drag again and tap Play immediately. Inspect the media element clock during playback and pause. Test canceled, outside, return and multi-contact gestures on Play and verify Enter activation. Separately prepare frames 2, 66, 156, 300 and 0 before two full 1080p desktop runs with the directed camera and automatic orbit.",
+  "finding": "Both layouts held frame 298 throughout the interrupted pinch, released all six captures and reached 302 on the short scrub. The first Reset tap restored yaw zero and matched the directed camera exactly in both cases. The first Play tap resumed at the chosen offset. The audio clock advanced 0.352 and 0.355 seconds over a 350 ms wait and stayed fixed on pause. All eight invalid button gestures left frame and playback unchanged. Enter started and stopped playback in both views. Both RTX 4090 runs logged 902 callbacks. The longest intervals were 17.5 ms directed and 17.6 ms in orbit.",
+  "limitation": "The test ran once per emulated layout. Browser output was muted while the audio element remained unmuted. The clock cannot establish audible synchronization. No physical touch, browser bar changes or visual assessment of the portrait geometry was included. These prepared callback intervals do not measure physical display timing or cold playback.",
+  "next": "Repeat the immediate Reset and Play sequence on physical devices with browser bars visible and hidden.",
+  "sources": [
+    {
+      "title": "Earlier touch candidate",
+      "url": "./touchqa/result.json",
+      "note": "The previous candidate retained the orbit on the first Reset attempt."
+    },
+    {
+      "title": "Integrated build",
+      "url": "./recovery/build.py",
+      "note": "Build from the joinplay review.html and touchfix input.js in that order."
+    },
+    {
+      "title": "Touch input source",
+      "url": "./touchfix/input.js",
+      "note": "The build extends the guarded release behavior to Reset."
+    },
+    {
+      "title": "Reproduction guide",
+      "url": "./recovery/README.md",
+      "note": "Private build and browser procedure."
+    },
+    {
+      "title": "Full playback harness",
+      "url": "./recovery/motion.py",
+      "note": "Run alongside the local review file to capture both camera modes."
+    }
+  ]
+}

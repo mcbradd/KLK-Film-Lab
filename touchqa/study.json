@@ -1,0 +1,14 @@
+{
+  "slug":"touchqa",
+  "title":"Independent mobile input check for the touch candidate",
+  "question":"Does the touch candidate recover after a canceled pinch, seek four frames, return to the director camera and play from the selected view?",
+  "method":"Use Chrome mobile emulation at 390 by 844 and 844 by 390 with device scale two. Hold frame 298 in Fit. Drag across the yaw boundary, pinch, lift one contact, move the other, cancel it and drag again. Scrub directly from 298 to 302 and tap Reset immediately. Compare the resulting frame and camera with an independent directed sample. Drag again and tap Play without a delay. Track the audio element clock through playback and pause. Test canceled, outside, return and multi-contact button gestures, then operate Play with Enter.",
+  "finding":"Both layouts held the pose through the canceled pinch and released all six captures. The short seek reached 302 in both. The first Reset tap delivered no click. Yaw remained near 83 degrees and Fit stayed active. Both first Play taps succeeded after a new drag and preserved their chosen angle. Audio advanced 0.354 and 0.352 seconds over a 350 ms wait and stayed fixed after pause. All eight invalid button gestures left playback and pose unchanged. Enter started and stopped playback in both views.",
+  "limitation":"The directed sample is a separate control after the failed Reset and establishes a fresh camera before the Play test. The browser output was muted. The measured audio clock cannot establish audible synchronization. The test uses one run per simulated layout with no physical touch or changing browser bars.",
+  "next":"Apply the same guarded touch release to Reset and repeat the immediate post-scrub tap without calling the directed sample until the actual reset result is recorded.",
+  "sources":[
+    {"title":"Gesture recovery","url":"./gesture/result.json","note":"The earlier build missed an immediate Play tap."},
+    {"title":"Control-only isolation","url":"./tapstudy/result.json","note":"The control comparison isolated short seeks and suppressed clicks."},
+    {"title":"Reproduction guide","url":"./touchqa/README.md","note":"Private browser procedure and numeric replay."}
+  ]
+}

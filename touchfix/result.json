@@ -1,0 +1,55 @@
+{
+  "chrome": "159.0.8154.113",
+  "views": [
+    {
+      "width": 390,
+      "patched": false,
+      "play": 1,
+      "seek": 3,
+      "safe": true,
+      "alternate": true,
+      "delays": [
+        320
+      ]
+    },
+    {
+      "width": 390,
+      "patched": true,
+      "play": 4,
+      "seek": 5,
+      "safe": true,
+      "alternate": true,
+      "delays": [
+        0,
+        90,
+        160,
+        320
+      ]
+    },
+    {
+      "width": 844,
+      "patched": false,
+      "play": 1,
+      "seek": 3,
+      "safe": true,
+      "alternate": true,
+      "delays": [
+        320
+      ]
+    },
+    {
+      "width": 844,
+      "patched": true,
+      "play": 4,
+      "seek": 5,
+      "safe": true,
+      "alternate": true,
+      "delays": [
+        0,
+        90,
+        160,
+        320
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "slug":"tapstudy",
+  "title":"Why a tap disappears after a drag",
+  "question":"Do the missed Play tap and short seek require the film player to reproduce?",
+  "method":"Use Chrome touch emulation at 390 by 844 and 844 by 390 with GPU and WebGL disabled. Compare minimal HTML controls with the review player's actual markup and CSS after stripping every script. Send an eight-step drag of 4, 36 or 96 CSS pixels. Tap Play after 0, 90, 160 or 320 ms through either DevTools or Playwright. Record pointer, touch and click events. Repeat the long drag with a 550 ms observation period and touch-action manipulation. Move a native range from frame 298 by 2 to 32 CSS pixels with 12, 24 and 36 pixel thumbs. Test a separate control adapter using trusted primary pointer release for touch activation and direct range mapping for short touch movements.",
+  "finding":"Forty of 96 Play taps produced no click despite delivering trusted pointerdown, pointerup and touchend. Both layouts and both input methods agreed. After a 96-pixel drag the tap failed through 160 ms and succeeded at 320 ms. After 36 pixels it succeeded by 160 ms. All 4-pixel trials passed. Extending the observation or changing touch-action did not restore the missing clicks. All 72 native range trials from 2 through 12 pixels stayed at 298. At 16 pixels the range moved. The adapter recorded one action for each of 24 touch trials and eight keyboard activations. Four pixels reached frame 302 in portrait and eight pixels reached it in landscape.",
+  "limitation":"The emulated browser controls reproduced both symptoms without playback, but this does not establish the browser's internal cause or a physical-device threshold. The adapter only records actions. It has not been integrated with transport, accessibility tools or the movie. The movement and delay samples bound the tested cases rather than every device.",
+  "next":"Trial pointer-release activation for primary touch on Play only. Require a matching press, release inside the button and less than eight pixels of motion. Suppress a subsequent click only for the same pointer. Keep keyboard activation and native range semantics. Verify cancellation, assistive input and physical touch before integration.",
+  "sources":[
+    {"title":"Gesture recovery","url":"./gesture/result.json","note":"The missing landscape tap and short scrub motivated the isolated controls."},
+    {"title":"Reproduction guide","url":"./tapstudy/README.md","note":"Private browser procedure and numeric replay."}
+  ]
+}

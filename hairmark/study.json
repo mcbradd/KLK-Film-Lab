@@ -1,0 +1,36 @@
+{
+  "slug": "hairmark",
+  "title": "A dark mark through the hair",
+  "question": "Is the mark in the side view an opening in the mesh or a change in shading?",
+  "method": "Run the headcheck extraction and clay render in a private working folder. Run python -B measure.py there with NumPy, SciPy and Pillow. Find the connected dark opaque pixels around (233,202) in the 480 × 480 side views. Project the original Mid and shared triangles with the same orthographic camera and find each pixel center’s first hit. Weld positions at four decimal places in millimeters and trace the open edges around the mark. Compare the projected footprint of a virtual two-triangle closure and the angle between the two faces for each diagonal.",
+  "finding": "Both meshes have the same four-edge opening. At the center the nearest hit is on the opposite side at −110.92 mm along X. Four nearby rays hit the near side at +97.72 to +103.83 mm. Of 104 dark opaque pixels on the shared head, 99 first hit opposite-side hair. Mid had 102 of 107. The projected opening spans 167.7 square pixels and the virtual patch covers every marked pixel center. The smaller of the two diagonal bends is 30.2 degrees.",
+  "limitation": "The clay view excludes the separate strand layer. Pixel centers omit subpixel coverage and the threshold depends on the render. The two virtual triangles establish coverage without testing a repair, shading, animation or skin weights.",
+  "next": "Check whether the strand layer hides the opening in the posed film before considering a local closure.",
+  "sources": [
+    {
+      "title": "Matched clay views",
+      "url": "./headcheck/render.py",
+      "note": "Private camera and lighting setup."
+    },
+    {
+      "title": "Rest geometry",
+      "url": "./headcheck/extract.py",
+      "note": "Private source extraction."
+    },
+    {
+      "title": "Opening measurement",
+      "url": "./hairmark/measure.py",
+      "note": "Boundary and camera ray checks."
+    },
+    {
+      "title": "Measurements",
+      "url": "./hairmark/trace.json",
+      "note": "Per-model area and depth."
+    },
+    {
+      "title": "Replay",
+      "url": "./hairmark/test.mjs",
+      "note": "Numeric comparison."
+    }
+  ]
+}

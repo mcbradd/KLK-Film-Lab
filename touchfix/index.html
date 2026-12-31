@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Orbit and tap · KLK Film Lab</title>
+<style>
+*{box-sizing:border-box}
+body{margin:auto;padding:clamp(14px,4vw,42px);max-width:780px;background:#080e18;color:#edf4ff;font:16px/1.45 system-ui}
+a{color:#86e3ed}h1{margin:14px 0 4px;font-size:clamp(25px,5vw,36px)}
+p{color:#bfcee2;margin:6px 0 16px}
+canvas{display:block;border-radius:12px;width:100%;height:clamp(155px,38vh,390px);background:#101b2b;touch-action:none;cursor:grab}
+label{display:flex;align-items:center;gap:8px;min-height:44px}
+input[type=checkbox]{width:20px;height:20px;accent-color:#88eef1}
+#seek{margin:0;width:100%;height:44px;appearance:none;background:transparent;touch-action:none}
+#seek::-webkit-slider-runnable-track{background:#48607c;height:5px;border-radius:6px}
+#seek::-webkit-slider-thumb{appearance:none;background:#92eff4;width:12px;height:24px;margin-top:-10px;border-radius:6px}
+#seek::-moz-range-track{background:#48607c;height:5px}
+#seek::-moz-range-thumb{background:#92eff4;width:12px;height:24px;border:none}
+section{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:10px}
+button{border:0;background:#8debf3;color:#061521;padding:12px 14px;border-radius:8px;min-width:76px;font:700 16px system-ui}
+output{font:14px monospace}aside{color:#c7d4e7;font-size:14px}
+</style>
+<main>
+<a href="../appendix.html#touchfix">← Full viewer results</a>
+<h1>Orbit and tap</h1>
+<p>Drag the rings, then tap Play immediately. Try moving the slider from frame 298 to 302. Compare both modes on your phone.</p>
+<canvas id="rings" aria-label="Orbit diagram. Use arrow keys to turn." tabindex="0"></canvas>
+<input id="seek" aria-label="Film frame" type="range" min="0" max="360" value="298">
+<section><button id="play">Play</button><output id="status"></output></section>
+<label><input id="mode" type="checkbox" checked>Use revised touch controls</label>
+<aside>Switching modes resets the test. Each Play or Pause activation adds one to the count. This diagram uses the viewer’s touch code and a silent 24 fps clock.</aside>
+</main>
+<script>
+const canvas=document.querySelector('#rings'),ctx=canvas.getContext('2d'),slider=document.querySelector('#seek'),button=document.querySelector('#play'),mode=document.querySelector('#mode')
+let frame=298,yaw=0,count=0,start=null,drag=null
+mode.checked=location.search!=='?native'
+mode.onchange=()=>location.search=mode.checked?'?revised':'?native'
+function draw(){
+ const w=canvas.clientWidth,h=canvas.clientHeight,d=Math.min(devicePixelRatio,2)
+ canvas.width=w*d;canvas.height=h*d
+ ctx.scale(d,d);ctx.translate(w/2,h/2)
+ const r=Math.min(w,h)*.34,t=frame*Math.PI/180,a=yaw*Math.PI/180
+ const glow=ctx.createRadialGradient(0,0,0,0,0,r*1.6)
+ glow.addColorStop(0,'#254261');glow.addColorStop(1,'#101b2b')
+ ctx.fillStyle=glow;ctx.fillRect(-w/2,-h/2,w,h)
+ ctx.rotate(-.25)
+ for(let i=0;i<6;i++){
+  const k=a+i*Math.PI/6
+  ctx.beginPath();ctx.ellipse(0,0,Math.max(.1,r*Math.abs(Math.sin(k))),r,0,0,2*Math.PI)
+  ctx.strokeStyle=i?'#8ad5ff5c':'#8eefff';ctx.lineWidth=i?1:2;ctx.stroke()
+ }
+ ctx.beginPath();ctx.ellipse(0,0,r*1.27,r*.32,0,0,Math.PI*2);ctx.strokeStyle='#ffba75';ctx.stroke()
+ ctx.fillStyle='#ffbd7c';ctx.shadowColor='#ff9d5d';ctx.shadowBlur=16;ctx.beginPath();ctx.arc(r*1.27*Math.cos(t+a),r*.32*Math.sin(t+a),7,0,Math.PI*2);ctx.fill()
+ document.querySelector('#status').textContent='Frame '+frame+' · '+Math.round((yaw%360+360)%360)+'° · '+count+(count===1?' tap':' taps')
+ slider.value=frame
+}
+function update(){
+ if(start===null)return
+ frame=Math.min(360,Math.floor((performance.now()-start)*.024))
+ draw()
+ if(frame===360){start=null;button.textContent='Play'}else requestAnimationFrame(update)
+}
+button.onclick=()=>{
+ count++
+ if(start!==null){start=null;button.textContent='Play';draw();return}
+ if(frame===360)frame=0
+ start=performance.now()-frame/.024;button.textContent='Pause';update()
+}
+slider.oninput=()=>{start=null;button.textContent='Play';frame=slider.valueAsNumber;draw()}
+canvas.onpointerdown=e=>{canvas.setPointerCapture(e.pointerId);drag=[e.pointerId,e.clientX,yaw]}
+canvas.onpointermove=e=>{if(drag&&drag[0]===e.pointerId){yaw=drag[2]+(drag[1]-e.clientX)*360/canvas.clientWidth;draw()}}
+canvas.onlostpointercapture=()=>drag=null
+canvas.onkeydown=e=>{if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();yaw+=e.key==='ArrowLeft'?-5:5;draw()}}
+window.onresize=draw
+draw()
+if(mode.checked){const s=document.createElement('script');s.src='input.js';document.head.append(s)}
+</script>
+</html>

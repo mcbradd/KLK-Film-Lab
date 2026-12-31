@@ -1,0 +1,46 @@
+{
+  "slug": "haircap",
+  "title": "Closing a four-edge opening in the hair",
+  "question": "Which diagonal closes the visible opening while preserving the neighboring hair texture?",
+  "method": "Set FILM_ROOT to the folder containing the original Senketsu-09.html. Run python -B source.py in a private working directory to produce the B trial. Compare UV determinants on both triangulations and the adjacent faces. Run python -B browser.py with the original HTML path and python -B pixels.py with the generated private capture folder. Use Python with NumPy, Pillow and Playwright. In Chrome, temporarily append two triangles to the existing index buffer for each variant. Reuse vertex positions, normals, texture coordinates, material and skin weights. Compare eight poses at 1920 × 1080 in directed, profile and raised views. Count pixels changing more than two levels in any channel inside the projected opening box and outside it.",
+  "finding": "Both variants covered the angular pink opening in the raised view at 285. One triangle in A reversed UV orientation. B matched the adjacent UV orientation on both faces and had the smaller geometric bend. B changed 863 pixels in the raised view and 148 in the directed frame 49 view. No pixels changed by more than two levels outside the opening box across the 24 B comparisons. A had four outside changes. The B-only GLB retained the original validator report with zero errors and 17 warnings.",
+  "limitation": "The browser comparison changes indices in memory. The private export was validated separately. The test covers selected poses and angles and cannot establish visibility at every frame or artistic acceptance. The color differences include reflections and effects.",
+  "next": "Check B with the current head and neck corrections combined, including the neighboring hair motion and source editability.",
+  "sources": [
+    {
+      "title": "Visibility study",
+      "url": "./hairpose/result.json",
+      "note": "Exposure with the separate strands."
+    },
+    {
+      "title": "source.py",
+      "url": "./haircap/source.py",
+      "note": "Private B export and UV check"
+    },
+    {
+      "title": "browser.py",
+      "url": "./haircap/browser.py",
+      "note": "Temporary index comparison"
+    },
+    {
+      "title": "pixels.py",
+      "url": "./haircap/pixels.py",
+      "note": "Image analysis"
+    },
+    {
+      "title": "browser.json",
+      "url": "./haircap/browser.json",
+      "note": "Matched view differences"
+    },
+    {
+      "title": "build.json",
+      "url": "./haircap/build.json",
+      "note": "UV determinants and export hash"
+    },
+    {
+      "title": "test.mjs",
+      "url": "./haircap/test.mjs",
+      "note": "Numeric replay"
+    }
+  ]
+}

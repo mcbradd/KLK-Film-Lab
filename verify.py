@@ -143,6 +143,11 @@ with sync_playwright() as p:
    assert '300.37' in plot.inner_text()
    plot.get_by_label('Jaw frame').press('ArrowRight')
    assert '49.25' in plot.locator('output').inner_text()
+  if name=='#tapstudy':
+   plot=page.locator('#plot')
+   for distance,missed in [('96','24'),('36','16'),('4','0')]:
+    plot.get_by_label('Drag distance').select_option(distance)
+    assert plot.locator('output').inner_text().startswith(missed+' missed')
   if name=='#assembly':
    plot=page.locator('#plot')
    assert '113,864' in plot.inner_text()

@@ -1,0 +1,559 @@
+{
+  "views": [
+    {
+      "width": 390,
+      "sha": "21614ce92d12fd81ad60258d9a6abae2632fe9782b000b40de7455d3afe9328a",
+      "runs": [
+        {
+          "delay": 0,
+          "startYaw": 271.38461538461524,
+          "frame": 298,
+          "playing": false,
+          "yaw": 271.38461538461524,
+          "clicks": []
+        },
+        {
+          "delay": 90,
+          "startYaw": 271.38461538461524,
+          "frame": 298,
+          "playing": false,
+          "yaw": 271.38461538461524,
+          "clicks": []
+        },
+        {
+          "delay": 160,
+          "startYaw": 271.38461538461524,
+          "frame": 298,
+          "playing": false,
+          "yaw": 271.38461538461524,
+          "clicks": []
+        },
+        {
+          "delay": 320,
+          "startYaw": 271.38461538461524,
+          "frame": 311.1471999998568,
+          "playing": true,
+          "yaw": 271.38461538461524,
+          "clicks": [
+            true
+          ],
+          "pause": {
+            "frame": 311.95119999985684,
+            "playing": false,
+            "yaw": 271.38461538461524,
+            "clicks": [
+              true,
+              true
+            ]
+          }
+        }
+      ],
+      "seeks": [
+        {
+          "target": 302,
+          "frame": 298,
+          "playing": false,
+          "yaw": 0,
+          "clicks": []
+        },
+        {
+          "target": 294,
+          "frame": 298,
+          "playing": false,
+          "yaw": 0,
+          "clicks": []
+        },
+        {
+          "target": 280,
+          "frame": 280,
+          "playing": false,
+          "yaw": 0,
+          "clicks": []
+        },
+        {
+          "target": 0,
+          "frame": 0,
+          "playing": false,
+          "yaw": 0,
+          "clicks": []
+        },
+        {
+          "target": 360,
+          "frame": 360,
+          "playing": false,
+          "yaw": 0,
+          "clicks": []
+        }
+      ],
+      "controls": {
+        "cancel": {
+          "frame": 298,
+          "playing": false,
+          "yaw": 0,
+          "clicks": []
+        },
+        "outside": {
+          "frame": 298,
+          "playing": false,
+          "yaw": 0,
+          "clicks": []
+        },
+        "return": {
+          "frame": 298,
+          "playing": false,
+          "yaw": 0,
+          "clicks": []
+        },
+        "mouse": {
+          "frame": 303.35439999978524,
+          "playing": true,
+          "yaw": 0,
+          "clicks": [
+            true
+          ]
+        },
+        "keyboard": {
+          "frame": 303.0159999998568,
+          "playing": true,
+          "yaw": 0,
+          "clicks": [
+            true
+          ]
+        }
+      }
+    },
+    {
+      "width": 390,
+      "sha": "ca49ddaf7055a63bdc598b4eef566fc1ef565fe45953caebf4a1c259e6ecd8cc",
+      "runs": [
+        {
+          "delay": 0,
+          "startYaw": 271.38461538461524,
+          "frame": 311.1736000000714,
+          "playing": true,
+          "yaw": 271.38461538461524,
+          "clicks": [
+            false
+          ],
+          "pause": {
+            "frame": 311.9728000000714,
+            "playing": false,
+            "yaw": 271.38461538461524,
+            "clicks": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "delay": 90,
+          "startYaw": 271.38461538461524,
+          "frame": 311.18319999992826,
+          "playing": true,
+          "yaw": 271.38461538461524,
+          "clicks": [
+            false
+          ],
+          "pause": {
+            "frame": 311.98239999992825,
+            "playing": false,
+            "yaw": 271.38461538461524,
+            "clicks": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "delay": 160,
+          "startYaw": 271.38461538461524,
+          "frame": 311.18799999999993,
+          "playing": true,
+          "yaw": 271.38461538461524,
+          "clicks": [
+            false
+          ],
+          "pause": {
+            "frame": 311.98959999999994,
+            "playing": false,
+            "yaw": 271.38461538461524,
+            "clicks": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "delay": 320,
+          "startYaw": 271.38461538461524,
+          "frame": 311.17600000007144,
+          "playing": true,
+          "yaw": 271.38461538461524,
+          "clicks": [
+            false
+          ],
+          "pause": {
+            "frame": 311.9752000000714,
+            "playing": false,
+            "yaw": 271.38461538461524,
+            "clicks": [
+              false,
+              false
+            ]
+          }
+        }
+      ],
+      "seeks": [
+        {
+          "target": 302,
+          "frame": 302,
+          "playing": false,
+          "yaw": 0,
+          "clicks": []
+        },
+        {
+          "target": 294,
+          "frame": 294,
+          "playing": false,
+          "yaw": 0,
+          "clicks": []
+        },
+        {
+          "target": 280,
+          "frame": 280,
+          "playing": false,
+          "yaw": 0,
+          "clicks": []
+        },
+        {
+          "target": 0,
+          "frame": 0,
+          "playing": false,
+          "yaw": 0,
+          "clicks": []
+        },
+        {
+          "target": 360,
+          "frame": 360,
+          "playing": false,
+          "yaw": 0,
+          "clicks": []
+        }
+      ],
+      "controls": {
+        "cancel": {
+          "frame": 298,
+          "playing": false,
+          "yaw": 0,
+          "clicks": []
+        },
+        "outside": {
+          "frame": 298,
+          "playing": false,
+          "yaw": 0,
+          "clicks": []
+        },
+        "return": {
+          "frame": 298,
+          "playing": false,
+          "yaw": 0,
+          "clicks": []
+        },
+        "mouse": {
+          "frame": 303.2511999999285,
+          "playing": true,
+          "yaw": 0,
+          "clicks": [
+            true
+          ]
+        },
+        "keyboard": {
+          "frame": 302.9847999997854,
+          "playing": true,
+          "yaw": 0,
+          "clicks": [
+            true
+          ]
+        }
+      }
+    },
+    {
+      "width": 844,
+      "sha": "21614ce92d12fd81ad60258d9a6abae2632fe9782b000b40de7455d3afe9328a",
+      "runs": [
+        {
+          "delay": 0,
+          "startYaw": 310.12987012987014,
+          "frame": 298,
+          "playing": false,
+          "yaw": 310.12987012987014,
+          "clicks": []
+        },
+        {
+          "delay": 90,
+          "startYaw": 310.12987012987014,
+          "frame": 298,
+          "playing": false,
+          "yaw": 310.12987012987014,
+          "clicks": []
+        },
+        {
+          "delay": 160,
+          "startYaw": 310.12987012987014,
+          "frame": 298,
+          "playing": false,
+          "yaw": 310.12987012987014,
+          "clicks": []
+        },
+        {
+          "delay": 320,
+          "startYaw": 310.12987012987014,
+          "frame": 311.1448000002145,
+          "playing": true,
+          "yaw": 310.12987012987014,
+          "clicks": [
+            true
+          ],
+          "pause": {
+            "frame": 311.94640000021445,
+            "playing": false,
+            "yaw": 310.12987012987014,
+            "clicks": [
+              true,
+              true
+            ]
+          }
+        }
+      ],
+      "seeks": [
+        {
+          "target": 302,
+          "frame": 298,
+          "playing": false,
+          "yaw": 0,
+          "clicks": []
+        },
+        {
+          "target": 294,
+          "frame": 298,
+          "playing": false,
+          "yaw": 0,
+          "clicks": []
+        },
+        {
+          "target": 280,
+          "frame": 280,
+          "playing": false,
+          "yaw": 0,
+          "clicks": []
+        },
+        {
+          "target": 0,
+          "frame": 0,
+          "playing": false,
+          "yaw": 0,
+          "clicks": []
+        },
+        {
+          "target": 360,
+          "frame": 360,
+          "playing": false,
+          "yaw": 0,
+          "clicks": []
+        }
+      ],
+      "controls": {
+        "cancel": {
+          "frame": 298,
+          "playing": false,
+          "yaw": 0,
+          "clicks": []
+        },
+        "outside": {
+          "frame": 298,
+          "playing": false,
+          "yaw": 0,
+          "clicks": []
+        },
+        "return": {
+          "frame": 298,
+          "playing": false,
+          "yaw": 0,
+          "clicks": []
+        },
+        "mouse": {
+          "frame": 302.9776000002145,
+          "playing": true,
+          "yaw": 0,
+          "clicks": [
+            true
+          ]
+        },
+        "keyboard": {
+          "frame": 303.0904,
+          "playing": true,
+          "yaw": 0,
+          "clicks": [
+            true
+          ]
+        }
+      }
+    },
+    {
+      "width": 844,
+      "sha": "ca49ddaf7055a63bdc598b4eef566fc1ef565fe45953caebf4a1c259e6ecd8cc",
+      "runs": [
+        {
+          "delay": 0,
+          "startYaw": 310.12987012987014,
+          "frame": 311.1808000001429,
+          "playing": true,
+          "yaw": 310.12987012987014,
+          "clicks": [
+            false
+          ],
+          "pause": {
+            "frame": 311.98000000014287,
+            "playing": false,
+            "yaw": 310.12987012987014,
+            "clicks": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "delay": 90,
+          "startYaw": 310.12987012987014,
+          "frame": 311.16880000021445,
+          "playing": true,
+          "yaw": 310.12987012987014,
+          "clicks": [
+            false
+          ],
+          "pause": {
+            "frame": 311.97040000021445,
+            "playing": false,
+            "yaw": 310.12987012987014,
+            "clicks": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "delay": 160,
+          "startYaw": 310.12987012987014,
+          "frame": 311.1640000000713,
+          "playing": true,
+          "yaw": 310.12987012987014,
+          "clicks": [
+            false
+          ],
+          "pause": {
+            "frame": 311.96560000007133,
+            "playing": false,
+            "yaw": 310.12987012987014,
+            "clicks": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "delay": 320,
+          "startYaw": 310.12987012987014,
+          "frame": 311.1783999999999,
+          "playing": true,
+          "yaw": 310.12987012987014,
+          "clicks": [
+            false
+          ],
+          "pause": {
+            "frame": 311.9775999999999,
+            "playing": false,
+            "yaw": 310.12987012987014,
+            "clicks": [
+              false,
+              false
+            ]
+          }
+        }
+      ],
+      "seeks": [
+        {
+          "target": 302,
+          "frame": 302,
+          "playing": false,
+          "yaw": 0,
+          "clicks": []
+        },
+        {
+          "target": 294,
+          "frame": 294,
+          "playing": false,
+          "yaw": 0,
+          "clicks": []
+        },
+        {
+          "target": 280,
+          "frame": 280,
+          "playing": false,
+          "yaw": 0,
+          "clicks": []
+        },
+        {
+          "target": 0,
+          "frame": 0,
+          "playing": false,
+          "yaw": 0,
+          "clicks": []
+        },
+        {
+          "target": 360,
+          "frame": 360,
+          "playing": false,
+          "yaw": 0,
+          "clicks": []
+        }
+      ],
+      "controls": {
+        "cancel": {
+          "frame": 298,
+          "playing": false,
+          "yaw": 0,
+          "clicks": []
+        },
+        "outside": {
+          "frame": 298,
+          "playing": false,
+          "yaw": 0,
+          "clicks": []
+        },
+        "return": {
+          "frame": 298,
+          "playing": false,
+          "yaw": 0,
+          "clicks": []
+        },
+        "mouse": {
+          "frame": 302.982400000143,
+          "playing": true,
+          "yaw": 0,
+          "clicks": [
+            true
+          ]
+        },
+        "keyboard": {
+          "frame": 303.1024000002145,
+          "playing": true,
+          "yaw": 0,
+          "clicks": [
+            true
+          ]
+        }
+      }
+    }
+  ],
+  "chrome": "159.0.8154.113"
+}

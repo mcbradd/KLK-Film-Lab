@@ -2,6 +2,15 @@ const swapArea=d=>['Median reduction in held swap area · %',d.groups.filter(g=>
 const primeBars=(d,k='peakGapMS')=>[({peakGapMS:'Longest callback gap · ms',restoreMS:'Preparation through frame zero · ms',openingSamples:'Callbacks during contact',keyToFirstMS:'Play to first callback return · ms'})[k],d.trials.map(r=>[({'2':'F2','14':'F14',both:'Both',none:'None',off:'Hidden',peak:'Ring'})[r.prime]+' '+(r.profile+1),r[k]])]
 const ringLabels=['Wrist','By 6.2','By 8']
 export const plots={
+ hairfinal:d=>['Changed pixels in the opening box',d.samples.map(r=>[r.frame+' '+r.view,r.B.changed])],
+ recovery:d=>['Audio clock advance · ms',d.summary.map(v=>[v.size.join('×'),v.audioAdvance*1000])],
+ haircap:d=>['Changed pixels outside the opening box',[['Diagonal A',d.A.outside],['Diagonal B',d.B.outside]]],
+ hairpose:d=>['Visible opening · pixels',[['49 directed',d.directed49.browser.visible],['180 profile',d.profile180.visible],['285 raised',d.raised285.browser.visible]]],
+ hairmark:d=>['Rays reaching the far side · percent',Object.entries(d).map(([k,v])=>[k,v.farPct])],
+ touchqa:d=>['Yaw left after Reset · degrees',d.summary.map((v,i)=>[i?'Landscape':'Portrait',v.resetYaw])],
+ touchfix:d=>['Successful first taps out of four',d.views.map(v=>[v.width+(v.patched?' revised':' native'),v.play])],
+ tapstudy:d=>['Missed taps by drag and wait',d.tapGrid.map(([px,ms,ok,n])=>[px+'px '+ms+'ms',n-ok])],
+ gesture:d=>['Pointer captures released',d.checks.map(c=>[c.size.join('×'),c.released])],
  joinview:d=>['Mean brightness step',d.seam.map((r,i)=>[r.name+' '+['upper','lower','full'][i%3],r.mean])],
  joinplay:d=>['Longest callback interval · ms',d.runs.map(r=>[r.view,r.peak])],
  assembly:d=>['Peak callback interval · ms',d.runs.map((r,i)=>[r.name+' '+(i+1),r.peak])],
@@ -185,6 +194,26 @@ export const plots={
 export async function plot(id,host){
  host.replaceChildren()
  if(!plots[id])return
+ if(id==='tapstudy'){
+  const data=await (await fetch('tapstudy/result.json')).json()
+  if(host.dataset.study!==id)return
+  const panel=document.createElement('section')
+  panel.className='clearance'
+  panel.innerHTML=`<strong>How soon can you tap Play?</strong>
+   <label>Drag distance <select aria-label="Drag distance"><option>4</option><option>36</option><option selected>96</option></select> px</label>
+   <output></output><p>Each wait includes eight taps on isolated controls. The wait starts after release. <a href="./touchfix/">Try the revised controls</a></p>`
+  const select=panel.querySelector('select')
+  host.append(panel)
+  function draw(){
+   const rows=data.tapGrid.filter(r=>r[0]===+select.value)
+   panel.querySelector('output').textContent=rows.reduce((n,r)=>n+r[3]-r[2],0)+' missed taps out of 32'
+   while(host.lastChild!==panel)host.lastChild.remove()
+   bars(host,'Clicks received out of eight',rows.map(([px,ms,ok])=>[ms+' ms',ok]))
+  }
+  select.onchange=draw
+  draw()
+  return
+ }
  if(id==='assembly'){
   const data=await (await fetch('assembly/result.json')).json()
   if(host.dataset.study!==id)return

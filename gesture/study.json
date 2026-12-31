@@ -1,0 +1,16 @@
+{
+  "slug":"gesture",
+  "title":"Recovering a held orbit after a canceled pinch",
+  "question":"Can a mobile viewer recover from interrupted touch input, return to the directed camera at the same frame and resume from a new angle?",
+  "method":"Run the private joinplay review build in Chrome with mobile touch emulation at 390 by 844 and 844 by 390. Hold frame 298 in Fit. Use two diagonal drags across the yaw boundary, pinch with two contacts, lift one, move the remaining finger and cancel it. Verify a fresh drag, scrub through 280 to 302 and tap Reset. Compare the resulting camera against an independently sampled directed view at 302. Drag again and tap Play. Record whether the first tap starts playback and retry after 300 ms if necessary. Track trusted pointer events, capture release and button clicks.",
+  "finding":"Both views held frame 298 through the gesture sequence. Zoom reached 1.51 times. All six pointer captures per view were released. The next drag reached about 83 degrees in both cases. Reset held frame 302 and exactly matched the directed camera. Playback retained the new angle near 61 degrees. The first Play tap worked in portrait. In landscape it generated no click and required a retry. A preliminary short scrub from 298 to 302 stayed at 298 in both layouts. Moving through 280 first reached the intended frame.",
+  "limitation":"This is a single recorded run per viewport with Chrome touch emulation. The ignored tap could come from browser gesture suppression or the input harness. The short scrub was a preliminary observation outside the saved trace. No physical device, changing browser bars, audio synchronization or displayed frame latency was measured.",
+  "next":"Repeat with physical touch on a short landscape screen. Record the interval between the final drag and Play, including clicks that the browser suppresses.",
+  "sources":[
+    {"title":"Earlier paused drag test","url":"./drag/result.json","note":"The earlier desktop-sized test covered a single horizontal contact."},
+    {"title":"TruMo camera timeline","url":"https://github.com/Skizy/instruction-viewer/blob/3ce289c3f0f5e04fd269c00b09e0e565a0d4f23d/src/World/systems/Animator.ts#L532-L554","note":"The viewer samples the authored camera while scrubbing an animation stage."},
+    {"title":"Cloudimage camera reset","url":"https://github.com/scaleflex/cloudimage-3d-view/blob/6e487d04e4c540380423bb450a96f3085dc39a96/src/controls/camera-reset.ts#L8-L52","note":"The reset animates camera position and target to a fixed initial view."},
+    {"title":"EUreka3D-XR Web Animation Viewer","url":"https://github.com/EUreka3D-XR/WebAnimationViewer","note":"The project documents mobile layouts, orbit limits and playback controls."},
+    {"title":"Reproduction guide","url":"./gesture/README.md","note":"Private browser procedure and numeric replay."}
+  ]
+}

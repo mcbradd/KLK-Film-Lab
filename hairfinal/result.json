@@ -1,0 +1,61 @@
+{
+  "views": 24,
+  "outside": 0,
+  "peak": 245,
+  "samples": [
+    {
+      "frame": 49,
+      "view": "directed",
+      "B": {
+        "changed": 148,
+        "peak": 209,
+        "outside": 0
+      }
+    },
+    {
+      "frame": 49,
+      "view": "profile",
+      "B": {
+        "changed": 639,
+        "peak": 175,
+        "outside": 0
+      }
+    },
+    {
+      "frame": 49,
+      "view": "raised",
+      "B": {
+        "changed": 762,
+        "peak": 132,
+        "outside": 0
+      }
+    },
+    {
+      "frame": 285,
+      "view": "directed",
+      "B": {
+        "changed": 0,
+        "peak": 0,
+        "outside": 0
+      }
+    },
+    {
+      "frame": 285,
+      "view": "profile",
+      "B": {
+        "changed": 666,
+        "peak": 183,
+        "outside": 0
+      }
+    },
+    {
+      "frame": 285,
+      "view": "raised",
+      "B": {
+        "changed": 863,
+        "peak": 223,
+        "outside": 0
+      }
+    }
+  ]
+}
