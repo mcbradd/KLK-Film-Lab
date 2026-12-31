@@ -1,0 +1,20 @@
+{
+  "title": "Wing and mount contact with the animated actor",
+  "question": "Does the shorter wing stack stay clear of the actor during deployment and folding?",
+  "method": "Read the actor and wing GLBs embedded in revision 09. Run the film pose function with texture decoding, stage and blade placement replaced by geometry-only substitutes. Verify both mixer times at all 286 half-frame poses from 155 through 297.5. The actor uses frame plus one and the wings use the displayed frame at 24 fps. Check the viewer wing transforms against the independent sampler. Evaluate all 82,200 triangles of the four visible skinned meshes in the back socket frame. Test both directions of finite triangle edge crossings with the original wings, the shaped stack and all ten connector solids. Include every actor contact, including the collar interface.",
+  "finding": "Primary feather crossings fell from 191 poses to 77. The altered banks introduced nine new mesh-pair contacts across frames 232 through 234, 266 and 281 through 282. The unchanged gorget and clasp crossed the actor at 284 and 280 poses respectively. The connectors crossed the actor at 16 poses. The rails or left foot crossed the Mid shell at the reveal and collapse. The right foot, first arm or rail crossed the shared strands or portrait between 264.5 and 270.5. The maximum difference across wing transform matrix elements was 8.21e-8. The largest sampled actor coordinate round-trip error was 8.90e-16 m.",
+  "limitation": "Intersections at the collar may be intentional. A crossing count cannot establish whether a seam is visible. The test omits the blade, stage and effects. Finite edge tests can miss containment, coplanar overlap and contacts between samples. Summed crossing lengths count triangle segments across poses and do not measure penetration depth.",
+  "next": "Check the back socket against the Mid shell at 155 and 297.5. Test an alternate right foot position against the strands and portrait at 266.5 and 267 before repeating the full sweep.",
+  "sources": [
+    {
+      "title": "Connecting the wing banks to the collar",
+      "url": "./socket/result.json",
+      "note": "The shaped stack and ten connector solids supply the trial geometry."
+    },
+    {
+      "title": "Three.js r188 skinned vertex positions",
+      "url": "https://github.com/mrdoob/three.js/blob/r188/src/objects/SkinnedMesh.js",
+      "note": "The sampler evaluates skinned positions after the actor mixer updates."
+    }
+  ]
+}

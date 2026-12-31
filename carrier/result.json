@@ -1,0 +1,1035 @@
+{
+  "three": "188",
+  "meshes": 24,
+  "vertices": 23328,
+  "tracks": 14,
+  "gate": [
+    0,
+    0,
+    1,
+    1,
+    0,
+    0
+  ],
+  "build": "53543e8cf5484e31cb74a33ddc7596b513657af7cf9cf9ce14107d0e5b38794a",
+  "chrome": "159.0.8154.113",
+  "sha": "9adcc137432a289878c4494e4327843fec6515815ad55d86689afc6419173a48",
+  "bytes": 1185144,
+  "keys": {
+    "samples": 2289,
+    "peakSocketMM": 0.0005734622560051608,
+    "peakRotationDegrees": 0.00018981444705966938,
+    "peakVertexMM": 0.0027223643007499316,
+    "peakFrame": 294.9375
+  },
+  "between": {
+    "samples": 2287,
+    "peakSocketMM": 0.01614212137733393,
+    "peakRotationDegrees": 0.0019794266487850893,
+    "peakVertexMM": 0.03322187654750574,
+    "peakFrame": 293.40625
+  },
+  "frames": [
+    {
+      "samples": 32,
+      "peakSocketMM": 8.023172296849048e-05,
+      "peakRotationDegrees": 6.830189170012752e-06,
+      "peakVertexMM": 0.000568280243375197,
+      "peakFrame": 155.875
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.00011580426787594952,
+      "peakRotationDegrees": 8.706816964856284e-06,
+      "peakVertexMM": 0.0006933259215621494,
+      "peakFrame": 156.96875
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 7.03644252069221e-05,
+      "peakRotationDegrees": 6.830189170012752e-06,
+      "peakVertexMM": 0.0006763199002574952,
+      "peakFrame": 157
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 6.166326372792593e-05,
+      "peakRotationDegrees": 4.182619578303746e-06,
+      "peakVertexMM": 0.00036130577104577483,
+      "peakFrame": 158
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 6.594728053882962e-05,
+      "peakRotationDegrees": 4.517745487845101e-06,
+      "peakVertexMM": 0.0008646592165228265,
+      "peakFrame": 159.96875
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 6.774036259374513e-05,
+      "peakRotationDegrees": 4.182619578303746e-06,
+      "peakVertexMM": 0.0007825881359698124,
+      "peakFrame": 160
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 6.424021243009681e-05,
+      "peakRotationDegrees": 2.4148365394514667e-06,
+      "peakVertexMM": 0.0003154536746118509,
+      "peakFrame": 161
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 5.711360033115551e-05,
+      "peakRotationDegrees": 0,
+      "peakVertexMM": 0.0005900833237276261,
+      "peakFrame": 162.96875
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 5.942141262524527e-05,
+      "peakRotationDegrees": 1.7075472925031877e-06,
+      "peakVertexMM": 0.0005652548906312892,
+      "peakFrame": 163
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 6.156125318497578e-05,
+      "peakRotationDegrees": 2.4148365394514667e-06,
+      "peakVertexMM": 0.00019257981633546915,
+      "peakFrame": 164
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 6.289881288304715e-05,
+      "peakRotationDegrees": 2.4148365394514667e-06,
+      "peakVertexMM": 0.0002337477796256454,
+      "peakFrame": 165.96875
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 5.840187932410409e-05,
+      "peakRotationDegrees": 2.4148365394514667e-06,
+      "peakVertexMM": 0.00025761892060639785,
+      "peakFrame": 166.03125
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 8.75155132785753e-05,
+      "peakRotationDegrees": 5.122641877509564e-06,
+      "peakVertexMM": 0.00017936170643356196,
+      "peakFrame": 167.96875
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.00010031294904962014,
+      "peakRotationDegrees": 6.830189170012752e-06,
+      "peakVertexMM": 0.00018923412922443024,
+      "peakFrame": 168.8125
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 5.815367286861592e-05,
+      "peakRotationDegrees": 6.830189170012752e-06,
+      "peakVertexMM": 0.00015865741140274044,
+      "peakFrame": 169
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 5.9830645938455225e-05,
+      "peakRotationDegrees": 3.4150945850063755e-06,
+      "peakVertexMM": 7.993422512303193e-05,
+      "peakFrame": 170.4375
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 9.835137059009813e-05,
+      "peakRotationDegrees": 6.613302226726412e-06,
+      "peakVertexMM": 0.00021551681226932303,
+      "peakFrame": 171.96875
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.00013009388575455398,
+      "peakRotationDegrees": 9.80911239371096e-06,
+      "peakVertexMM": 0.00027589838705472167,
+      "peakFrame": 172.03125
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 9.238491077042638e-05,
+      "peakRotationDegrees": 8.87267600082659e-06,
+      "peakVertexMM": 0.00016819377818690117,
+      "peakFrame": 173.96875
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.00010038206789289457,
+      "peakRotationDegrees": 1.0933637455190003e-05,
+      "peakVertexMM": 0.00019789769819324464,
+      "peakFrame": 174.90625
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.00016615241410386654,
+      "peakRotationDegrees": 1.637821826586816e-05,
+      "peakVertexMM": 0.00027109862154408356,
+      "peakFrame": 175.09375
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.00018201633154364588,
+      "peakRotationDegrees": 1.7663006536443394e-05,
+      "peakVertexMM": 0.00022788020444276954,
+      "peakFrame": 176.90625
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.000125292605725751,
+      "peakRotationDegrees": 1.5926940848252767e-05,
+      "peakVertexMM": 0.00017484277168137088,
+      "peakFrame": 177.65625
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.00010196445480978832,
+      "peakRotationDegrees": 2.8623708520629015e-05,
+      "peakVertexMM": 0.0002660981959875816,
+      "peakFrame": 178.84375
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.00014440548034430254,
+      "peakRotationDegrees": 5.331814711926554e-05,
+      "peakVertexMM": 0.000584115090200888,
+      "peakFrame": 179.59375
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.00015276395762713494,
+      "peakRotationDegrees": 4.172149925892638e-05,
+      "peakVertexMM": 0.0005397147110067547,
+      "peakFrame": 180.90625
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 6.792173341860681e-05,
+      "peakRotationDegrees": 1.1066171232981564e-05,
+      "peakVertexMM": 0.00014641456491761945,
+      "peakFrame": 181
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 7.381655770574961e-05,
+      "peakRotationDegrees": 4.517745487845101e-06,
+      "peakVertexMM": 8.905180847090013e-05,
+      "peakFrame": 182.5
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 9.967076961858776e-05,
+      "peakRotationDegrees": 7.244509618354401e-06,
+      "peakVertexMM": 0.0001393372169158365,
+      "peakFrame": 183.96875
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.00010548763512295504,
+      "peakRotationDegrees": 8.706816964856284e-06,
+      "peakVertexMM": 0.00014449213359476155,
+      "peakFrame": 184.375
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.00013009844686588453,
+      "peakRotationDegrees": 8.87267600082659e-06,
+      "peakVertexMM": 0.00018146527640464221,
+      "peakFrame": 185.96875
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.00016530293160805942,
+      "peakRotationDegrees": 1.637821826586816e-05,
+      "peakVertexMM": 0.0002751441733494616,
+      "peakFrame": 186.03125
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.0003768285181054754,
+      "peakRotationDegrees": 4.762802131385511e-05,
+      "peakVertexMM": 0.0006051697902678666,
+      "peakFrame": 187.96875
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.0006014725822387956,
+      "peakRotationDegrees": 8.157001850864247e-05,
+      "peakVertexMM": 0.001020672796326989,
+      "peakFrame": 188.96875
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.0007657682446468622,
+      "peakRotationDegrees": 0.00011434193639479032,
+      "peakVertexMM": 0.0014502890761943258,
+      "peakFrame": 189.34375
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.0020964071354583774,
+      "peakRotationDegrees": 0.00039863824345517604,
+      "peakVertexMM": 0.005610380386178077,
+      "peakFrame": 190.84375
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.0032731586474205763,
+      "peakRotationDegrees": 0.0005270653896187881,
+      "peakVertexMM": 0.007880573134825083,
+      "peakFrame": 191.71875
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.003239906449958364,
+      "peakRotationDegrees": 0.00036217315568019804,
+      "peakVertexMM": 0.006236782677103198,
+      "peakFrame": 192.15625
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.0032869858103765797,
+      "peakRotationDegrees": 0.00038155563589299733,
+      "peakVertexMM": 0.006677274365965059,
+      "peakFrame": 193.84375
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.002633302283795563,
+      "peakRotationDegrees": 0.00032733730587923636,
+      "peakVertexMM": 0.00591148833058657,
+      "peakFrame": 194.78125
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.002615508422414341,
+      "peakRotationDegrees": 0.0004108984696819061,
+      "peakVertexMM": 0.006780652667488725,
+      "peakFrame": 195.03125
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.0022956782548917425,
+      "peakRotationDegrees": 0.000413406333134891,
+      "peakVertexMM": 0.006546332070263571,
+      "peakFrame": 196.96875
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.0005981901616469997,
+      "peakRotationDegrees": 9.883144480909275e-05,
+      "peakVertexMM": 0.0016748895795711963,
+      "peakFrame": 197.90625
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.0001375471722467747,
+      "peakRotationDegrees": 2.3536915126363644e-05,
+      "peakVertexMM": 0.0002860496542785224,
+      "peakFrame": 198
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.00014451571463731315,
+      "peakRotationDegrees": 2.0773209379101157e-05,
+      "peakVertexMM": 0.0003163477547476091,
+      "peakFrame": 199.125
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.00010119891920835284,
+      "peakRotationDegrees": 1.4983666681503321e-05,
+      "peakVertexMM": 0.0002396943985298743,
+      "peakFrame": 200.875
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 8.187210744206313e-05,
+      "peakRotationDegrees": 1.448901923670881e-05,
+      "peakVertexMM": 0.00022559904612035406,
+      "peakFrame": 201.9375
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 8.720380064053797e-05,
+      "peakRotationDegrees": 1.0526028440638418e-05,
+      "peakVertexMM": 0.0002640009070013619,
+      "peakFrame": 202.03125
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.00011852381327324561,
+      "peakRotationDegrees": 1.1326587362040637e-05,
+      "peakVertexMM": 0.0001959421303858914,
+      "peakFrame": 203.5
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.0003719124966400252,
+      "peakRotationDegrees": 4.799392698401182e-05,
+      "peakVertexMM": 0.000896631567682419,
+      "peakFrame": 204.09375
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.001064994939672761,
+      "peakRotationDegrees": 0.0001437689923914176,
+      "peakVertexMM": 0.002563591747067485,
+      "peakFrame": 205.96875
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.0014038551027787307,
+      "peakRotationDegrees": 0.00017706697329464223,
+      "peakVertexMM": 0.0032141171265620164,
+      "peakFrame": 206.34375
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.002980732143524601,
+      "peakRotationDegrees": 0.00027769045265644117,
+      "peakVertexMM": 0.0058987973015508025,
+      "peakFrame": 207.96875
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.005120757773776352,
+      "peakRotationDegrees": 0.0004230515185025103,
+      "peakVertexMM": 0.00975056302465842,
+      "peakFrame": 208.03125
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.004417771805977728,
+      "peakRotationDegrees": 0.0004442905491799083,
+      "peakVertexMM": 0.00874067621110325,
+      "peakFrame": 209.15625
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.00335121160743096,
+      "peakRotationDegrees": 0.0005640026380784533,
+      "peakVertexMM": 0.008575747903483671,
+      "peakFrame": 210.65625
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.0031256730993340885,
+      "peakRotationDegrees": 0.0007590042913312499,
+      "peakVertexMM": 0.010293391385034323,
+      "peakFrame": 211.84375
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.0017241001389926272,
+      "peakRotationDegrees": 0.0005080146904856168,
+      "peakVertexMM": 0.0060130359208794065,
+      "peakFrame": 212.96875
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.0013242885839689698,
+      "peakRotationDegrees": 0.0002505734745750942,
+      "peakVertexMM": 0.002116961907402087,
+      "peakFrame": 213.15625
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.0014656273480163433,
+      "peakRotationDegrees": 0.00019887612064292876,
+      "peakVertexMM": 0.0016104300584109917,
+      "peakFrame": 214.96875
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.0018344503576190488,
+      "peakRotationDegrees": 0.0001615505791854935,
+      "peakVertexMM": 0.0019508468326527232,
+      "peakFrame": 215.90625
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.00258697078097352,
+      "peakRotationDegrees": 0.0001803868347703705,
+      "peakVertexMM": 0.0027063068711669666,
+      "peakFrame": 216.28125
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.003198339972538812,
+      "peakRotationDegrees": 0.00019539295867262085,
+      "peakVertexMM": 0.003387081038624216,
+      "peakFrame": 217.84375
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.0031506179963444857,
+      "peakRotationDegrees": 0.00011612577070627078,
+      "peakVertexMM": 0.0035038594728836834,
+      "peakFrame": 218.59375
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.003808132651477832,
+      "peakRotationDegrees": 0.00027517483556252286,
+      "peakVertexMM": 0.006390853152941317,
+      "peakFrame": 219.09375
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.00403499556978492,
+      "peakRotationDegrees": 0.0004883615108696967,
+      "peakVertexMM": 0.008941352499613892,
+      "peakFrame": 220.96875
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.0018370112461920487,
+      "peakRotationDegrees": 0.00025641652716014803,
+      "peakVertexMM": 0.004487141675331759,
+      "peakFrame": 221.15625
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.0009321117691197568,
+      "peakRotationDegrees": 0.00017153840268266341,
+      "peakVertexMM": 0.0027267696115890524,
+      "peakFrame": 222.09375
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.0007630552890554695,
+      "peakRotationDegrees": 0.0001529565927811889,
+      "peakVertexMM": 0.0022985606279005066,
+      "peakFrame": 223.96875
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.00036912629708149287,
+      "peakRotationDegrees": 3.23984319405831e-05,
+      "peakVertexMM": 0.0005330651143901727,
+      "peakFrame": 224.78125
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.003095079444621703,
+      "peakRotationDegrees": 0.00014052813370391213,
+      "peakVertexMM": 0.004566067279689643,
+      "peakFrame": 225.90625
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.008223518829154076,
+      "peakRotationDegrees": 0.0003890735591930665,
+      "peakVertexMM": 0.011951478634808554,
+      "peakFrame": 226.84375
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.006104497523193251,
+      "peakRotationDegrees": 0.00044826287475325643,
+      "peakVertexMM": 0.0102892685929705,
+      "peakFrame": 227.96875
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.005017785599813251,
+      "peakRotationDegrees": 0.0005194902196914262,
+      "peakVertexMM": 0.010215240191131117,
+      "peakFrame": 228.90625
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.0044453437897559985,
+      "peakRotationDegrees": 0.0006723314325319121,
+      "peakVertexMM": 0.011363431589330522,
+      "peakFrame": 229.96875
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.0018459276422573884,
+      "peakRotationDegrees": 0.00031731448323811686,
+      "peakVertexMM": 0.005178742122741499,
+      "peakFrame": 230.90625
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.00026504569123851645,
+      "peakRotationDegrees": 5.691539710013464e-05,
+      "peakVertexMM": 0.000941136393319373,
+      "peakFrame": 231
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.00014808026585806983,
+      "peakRotationDegrees": 1.9839906680179257e-05,
+      "peakVertexMM": 0.00028142866197792025,
+      "peakFrame": 232
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.00013556527189821394,
+      "peakRotationDegrees": 1.9090959104164244e-05,
+      "peakVertexMM": 0.0003344794935094492,
+      "peakFrame": 233.53125
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.0012011186047105318,
+      "peakRotationDegrees": 0.0001729518674666287,
+      "peakVertexMM": 0.003002272792328912,
+      "peakFrame": 234.03125
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.0037594566313717626,
+      "peakRotationDegrees": 0.00048668992086671426,
+      "peakVertexMM": 0.008485132252584043,
+      "peakFrame": 235.40625
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.0021470360007373214,
+      "peakRotationDegrees": 0.0002620959945031014,
+      "peakVertexMM": 0.00445520953008061,
+      "peakFrame": 236.15625
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.0011318083169477157,
+      "peakRotationDegrees": 8.52235468079834e-05,
+      "peakVertexMM": 0.0013403474555825615,
+      "peakFrame": 237.15625
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.0013865689644246024,
+      "peakRotationDegrees": 9.310439779618218e-05,
+      "peakVertexMM": 0.0017991697614761972,
+      "peakFrame": 238.09375
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.0008239482474218818,
+      "peakRotationDegrees": 6.946591168626176e-05,
+      "peakVertexMM": 0.000983223290602383,
+      "peakFrame": 239.03125
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.0006298011719894259,
+      "peakRotationDegrees": 6.929781485988168e-05,
+      "peakVertexMM": 0.0013758781237059462,
+      "peakFrame": 240.84375
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.000863268176566848,
+      "peakRotationDegrees": 0.00012438166430006335,
+      "peakVertexMM": 0.0022608052310778854,
+      "peakFrame": 241.03125
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.0003456743453038728,
+      "peakRotationDegrees": 5.6889776843558465e-05,
+      "peakVertexMM": 0.0009825351597257267,
+      "peakFrame": 242.90625
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 8.905672820328762e-05,
+      "peakRotationDegrees": 2.091309789151876e-05,
+      "peakVertexMM": 0.00040547256605151494,
+      "peakFrame": 243.9375
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.00015647049870043674,
+      "peakRotationDegrees": 1.9913252241518878e-05,
+      "peakVertexMM": 0.0004767115057705456,
+      "peakFrame": 244
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.00018007927144257936,
+      "peakRotationDegrees": 2.2394272795855996e-05,
+      "peakVertexMM": 0.0003686172764079591,
+      "peakFrame": 245.6875
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.00014539312435284558,
+      "peakRotationDegrees": 2.206637408534853e-05,
+      "peakVertexMM": 0.00033849810362575317,
+      "peakFrame": 246.9375
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.00011812986090152474,
+      "peakRotationDegrees": 1.53679256325287e-05,
+      "peakVertexMM": 0.0002728105959216001,
+      "peakFrame": 247.03125
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.00012618693385783164,
+      "peakRotationDegrees": 1.7160637906838783e-05,
+      "peakVertexMM": 0.00030955729295878567,
+      "peakFrame": 248.03125
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 9.881068665694957e-05,
+      "peakRotationDegrees": 1.564992944122553e-05,
+      "peakVertexMM": 0.0002687030140717217,
+      "peakFrame": 249.96875
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 7.758876524672737e-05,
+      "peakRotationDegrees": 6.613302226726412e-06,
+      "peakVertexMM": 0.00023251249464452528,
+      "peakFrame": 250.03125
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 6.586479360271904e-05,
+      "peakRotationDegrees": 4.829673078902933e-06,
+      "peakVertexMM": 0.00014768347243477494,
+      "peakFrame": 251.625
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 6.869666547864094e-05,
+      "peakRotationDegrees": 7.443026089337883e-06,
+      "peakVertexMM": 0.00016979144263141126,
+      "peakFrame": 252.9375
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 7.15957644524857e-05,
+      "peakRotationDegrees": 9.195423586105977e-06,
+      "peakVertexMM": 0.00019352829836690634,
+      "peakFrame": 253
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 7.256332726331358e-05,
+      "peakRotationDegrees": 1.0386604689550568e-05,
+      "peakVertexMM": 0.00016051037589041858,
+      "peakFrame": 254.3125
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 7.633061553888941e-05,
+      "peakRotationDegrees": 1.0526028440638418e-05,
+      "peakVertexMM": 0.00024320481680160182,
+      "peakFrame": 255.9375
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 7.957931334904604e-05,
+      "peakRotationDegrees": 1.3226604453452831e-05,
+      "peakVertexMM": 0.000349780725829845,
+      "peakFrame": 256.03125
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.00012811660090155367,
+      "peakRotationDegrees": 2.206637408534853e-05,
+      "peakVertexMM": 0.0003745006349129172,
+      "peakFrame": 257.875
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.00014378662630183152,
+      "peakRotationDegrees": 2.2394272795855996e-05,
+      "peakVertexMM": 0.0004539580794974354,
+      "peakFrame": 258.9375
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.00033892846449746074,
+      "peakRotationDegrees": 3.3110570461814085e-05,
+      "peakVertexMM": 0.0005041671761106665,
+      "peakFrame": 259.125
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.0005909928755520011,
+      "peakRotationDegrees": 4.8145566941592164e-05,
+      "peakVertexMM": 0.0007590831698771063,
+      "peakFrame": 260.34375
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.0014503615534979723,
+      "peakRotationDegrees": 0.00012275353096227805,
+      "peakVertexMM": 0.0016928231728260536,
+      "peakFrame": 261.09375
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.0026530873569755643,
+      "peakRotationDegrees": 0.0002465558750013501,
+      "peakVertexMM": 0.0030100012467691025,
+      "peakFrame": 262.46875
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.0018931355725002143,
+      "peakRotationDegrees": 0.0001899065900005623,
+      "peakVertexMM": 0.0027143443118059322,
+      "peakFrame": 263.59375
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.0011222601972282517,
+      "peakRotationDegrees": 0.00013147005308575022,
+      "peakVertexMM": 0.0022520772854918926,
+      "peakFrame": 264.90625
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.0009163841009247281,
+      "peakRotationDegrees": 0.0001234049992516284,
+      "peakVertexMM": 0.0020878393582595338,
+      "peakFrame": 265.28125
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.0003351588508771914,
+      "peakRotationDegrees": 4.963649367082737e-05,
+      "peakVertexMM": 0.0007986245541290451,
+      "peakFrame": 266.21875
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.00011507157615886953,
+      "peakRotationDegrees": 2.2588727439225543e-05,
+      "peakVertexMM": 0.0002767671096238591,
+      "peakFrame": 267.84375
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 8.530977534956239e-05,
+      "peakRotationDegrees": 1.1581149199548747e-05,
+      "peakVertexMM": 0.0003335626867574744,
+      "peakFrame": 268
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 6.916700553763323e-05,
+      "peakRotationDegrees": 1.0933637455190003e-05,
+      "peakVertexMM": 0.00027844489879655084,
+      "peakFrame": 269.8125
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.00016373044942347788,
+      "peakRotationDegrees": 4.080287782440209e-05,
+      "peakVertexMM": 0.000760421588750468,
+      "peakFrame": 270.96875
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.0006123646956106627,
+      "peakRotationDegrees": 0.00011615087626719675,
+      "peakVertexMM": 0.001880012097181269,
+      "peakFrame": 271.09375
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.0007167261522628395,
+      "peakRotationDegrees": 0.00010169587445423441,
+      "peakVertexMM": 0.0015646010054474622,
+      "peakFrame": 272.96875
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.001125610779066132,
+      "peakRotationDegrees": 7.987233845596089e-05,
+      "peakVertexMM": 0.0018961645370275735,
+      "peakFrame": 273.90625
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.0014040372073068042,
+      "peakRotationDegrees": 7.869551775057403e-05,
+      "peakVertexMM": 0.002011352303968912,
+      "peakFrame": 274.84375
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.00036848740444609036,
+      "peakRotationDegrees": 3.6979340551547316e-05,
+      "peakVertexMM": 0.0006529510661208048,
+      "peakFrame": 275.03125
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.00018847003394726743,
+      "peakRotationDegrees": 3.4659424627763454e-05,
+      "peakVertexMM": 0.0005103303490629695,
+      "peakFrame": 276.8125
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.0007338044603885322,
+      "peakRotationDegrees": 7.407685749980355e-05,
+      "peakVertexMM": 0.0012369617857551705,
+      "peakFrame": 277.84375
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.00105113448062061,
+      "peakRotationDegrees": 0.00010229619263085548,
+      "peakVertexMM": 0.001978251001496598,
+      "peakFrame": 278.96875
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.0055090340737801,
+      "peakRotationDegrees": 0.0007629469584456201,
+      "peakVertexMM": 0.013214907154357495,
+      "peakFrame": 279.28125
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.012731803883437564,
+      "peakRotationDegrees": 0.0019794266487850893,
+      "peakVertexMM": 0.032811668222666096,
+      "peakFrame": 280.84375
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.008445541558999287,
+      "peakRotationDegrees": 0.0012838893551512084,
+      "peakVertexMM": 0.02217704619115613,
+      "peakFrame": 281.53125
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.0044686891877230945,
+      "peakRotationDegrees": 0.0005676612501952051,
+      "peakVertexMM": 0.010532886278635547,
+      "peakFrame": 282.03125
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.003257204916803074,
+      "peakRotationDegrees": 0.0004067619940331306,
+      "peakVertexMM": 0.007414093138420732,
+      "peakFrame": 283.03125
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.0007524782883389986,
+      "peakRotationDegrees": 9.650286271969156e-05,
+      "peakVertexMM": 0.0017342568501430746,
+      "peakFrame": 284.15625
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.00013929557562628733,
+      "peakRotationDegrees": 3.23984319405831e-05,
+      "peakVertexMM": 0.0004322207331287326,
+      "peakFrame": 285
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 9.435336148298247e-05,
+      "peakRotationDegrees": 8.00910673140078e-06,
+      "peakVertexMM": 0.0001574244425648165,
+      "peakFrame": 286
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 9.624532675745873e-05,
+      "peakRotationDegrees": 5.399738656763832e-06,
+      "peakVertexMM": 0.0001527120133600815,
+      "peakFrame": 287.875
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 8.45401706832373e-05,
+      "peakRotationDegrees": 4.182619578303746e-06,
+      "peakVertexMM": 0.00015490424042473462,
+      "peakFrame": 288.9375
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 9.237188339621188e-05,
+      "peakRotationDegrees": 9.659346157805868e-06,
+      "peakVertexMM": 0.0002762567252657726,
+      "peakFrame": 289.09375
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.0004091351602986999,
+      "peakRotationDegrees": 4.472339858182306e-05,
+      "peakVertexMM": 0.0007999427596131616,
+      "peakFrame": 290.78125
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.0007847372848593994,
+      "peakRotationDegrees": 9.405470574146722e-05,
+      "peakVertexMM": 0.0017361506317100101,
+      "peakFrame": 291.90625
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.00793572664097174,
+      "peakRotationDegrees": 0.0008984490132192191,
+      "peakVertexMM": 0.01683903818592697,
+      "peakFrame": 292.84375
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.01614212137733393,
+      "peakRotationDegrees": 0.001744276902152789,
+      "peakVertexMM": 0.03322187654750574,
+      "peakFrame": 293.40625
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.011726789912508959,
+      "peakRotationDegrees": 0.001231836499055139,
+      "peakVertexMM": 0.023447957945218534,
+      "peakFrame": 294.03125
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.00971491023570671,
+      "peakRotationDegrees": 0.0010116306254684697,
+      "peakVertexMM": 0.01697105798757342,
+      "peakFrame": 295.03125
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.008405054861478377,
+      "peakRotationDegrees": 0.0008368671685957475,
+      "peakVertexMM": 0.01385165901955677,
+      "peakFrame": 296.03125
+    },
+    {
+      "samples": 32,
+      "peakSocketMM": 0.004785671540091046,
+      "peakRotationDegrees": 0.00048630934899322905,
+      "peakVertexMM": 0.006549834163853897,
+      "peakFrame": 297.03125
+    }
+  ]
+}

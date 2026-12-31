@@ -10,7 +10,7 @@ globalThis.fetch=async url=>{
 }
 assert.deepEqual(paths.flatMap(p=>p.ids).sort(),Object.keys(plots).sort())
 for(const group of paths)assert.ok(group.ids.includes(group.lead))
-const same=['socket','morph','strength','filament','retry','spacing','layers','preference','hinge','subhair','mute','quathair','clearance','elbow','grip','studio','hair','hairfit','rig','blade','revision','mount','wings','gaze','ground','transport','clock','sync']
+const same=['threads','actor','decoded','prop','socket','morph','strength','filament','retry','spacing','layers','preference','hinge','subhair','mute','quathair','clearance','elbow','grip','studio','hair','hairfit','rig','blade','revision','mount','wings','gaze','ground','transport','clock','sync']
 const cases={}
 for(const [id,plot] of Object.entries(plots)){
  const directory=new URL(id+'/',root)
@@ -89,3 +89,13 @@ geometry.forEach(([frame,links],i)=>{
 })
 assert.equal(arms.length,1716)
 assert.deepEqual([Math.min(...arms),Math.max(...arms)].map(x=>+x.toFixed(4)),cases.socket.armLengthMM)
+assert.equal(cases.modules.wingOffsetFrames,1)
+assert.equal(cases.carrier.samples,4576)
+assert.ok(cases.carrier.peakVertexMM<.034)
+assert.ok(cases.prop.pairedPeakMM<.04&&cases.prop.variants[4].peakGripMM<.04)
+assert.equal(cases.prop.variants[3].withheld,2176)
+assert.equal(cases.actor.connectors.poses,16)
+assert.equal(cases.actor.changed.primaries.poses,77)
+assert.equal(cases.decoded.runs.filter(r=>r.revision==='r09'&&r.body===0).length,7)
+assert.equal(cases.threads.saved,3525024)
+assert.equal(cases.threads.passes.length,8)

@@ -1,0 +1,35 @@
+{
+  "title": "Wings on the actor clock",
+  "question": "Can a standalone wing export follow the viewer’s chest mount and deployment timing?",
+  "method": "Capture the revision 09 viewer’s chest pivot and all 24 wing mesh transforms every 1/32 frame from 155 through 297.96875. Shift the original 11 tracks by one frame to match the actor’s (f + 1)/24 seconds. Add a root with position and rotation keys every 1/16 frame, plus the last sample. Use stepped scale for the reveal and fold. Load the separate GLB in Chrome with Three.js r188 and compare every transformed vertex against the viewer at all 4,576 poses.",
+  "finding": "The mounted export retained 23,328 vertices and 14 tracks. Peak vertex displacement was 0.00272 mm at carrier keys and 0.03322 mm between them at frame 293.40625. The largest between-key socket errors were 0.01614 mm and 0.00198 degrees. The root was visible at 155 and 297.999 and collapsed at 154.999 and 298. The file added 74,396 bytes to the original prop.",
+  "limitation": "The carrier follows the recorded revision 09 performance. The viewer shows these wings only for Mid, while the standalone clip uses time alone. Zero scale collapses geometry outside the interval. The 09 player has no separate Final collar asset. At frame 298 the wing socket hides and the Final actor takes over. It measures transforms and vertex positions without testing visual contact, other importers or edited body motion.",
+  "next": "Check the assembled Mid actor and mounted wings through the handoff to Final. Rebuild the carrier after torso edits.",
+  "sources": [
+    {
+      "title": "Original prop and actor clocks",
+      "url": "./modules/result.json",
+      "note": "The revision 09 downloads establish the one-frame difference."
+    },
+    {
+      "title": "Viewer capture",
+      "url": "./carrier/capture.py",
+      "note": "A temporary observer reads the evaluated chest and mesh matrices."
+    },
+    {
+      "title": "Mounted export",
+      "url": "./carrier/build.py",
+      "note": "The build retains original wing geometry and adds a separate animated parent."
+    },
+    {
+      "title": "Independent playback",
+      "url": "./carrier/verify.py",
+      "note": "The comparison reads the new GLB through GLTFLoader and AnimationMixer."
+    },
+    {
+      "title": "Final handoff",
+      "url": "./carrier/collar-check.json",
+      "note": "The player supports an optional collar. The 09 package omits it. Four Final and shared meshes matched the download."
+    }
+  ]
+}

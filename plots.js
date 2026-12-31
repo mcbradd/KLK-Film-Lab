@@ -1,4 +1,10 @@
 export const plots={
+ modules:d=>['Downloaded GLBs · MB',Object.entries(d.files).map(([k,r])=>[k,r.bytes/1e6])],
+ prop:d=>['Peak grip error · mm',d.variants.map((r,i)=>[['Whole frame','Quarter','Eighth','Adaptive','Blender'][i],r.peakGripMM])],
+ actor:d=>['Poses with actor crossings',[['Original feathers',d.baseline.primaries.poses],['Revised feathers',d.changed.primaries.poses],['Connectors',d.connectors.poses]]],
+ carrier:d=>['Peak vertex error · mm',[['On keys',d.keys.peakVertexMM],['Between keys',d.between.peakVertexMM]]],
+ decoded:d=>['Strand and body pairs across 37 samples',d.runs.filter(r=>['authored','trial'].includes(r.name)).map(r=>[r.revision+' '+r.name,r.body])],
+ threads:d=>['GPU median · ms on changed frames',d.passes.map((r,i)=>[(r.mode?'Trial ':'Original ')+(i+1),r.medianMS])],
  socket:d=>['Maximum outline shift · mm',['Front','Diagonal','Profile'].map((k,i)=>[k,d.maxEdgeShiftMM[i]])],
  refit:d=>['Palm error at the catch · mm',['naive','aligned','fitted','contact'].map((k,i)=>[['By name','Rest axes','Wrist target','Grip target'][i],d.rows.find(r=>r.frame===15)[k].palm])],
  morph:d=>['Peak error between keys · mm',d.runs.map((r,i)=>[['Whole frame','Quarter','Eighth'][i],r.independentOffsetMM])],

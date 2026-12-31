@@ -1,0 +1,59 @@
+{
+  "three": "188",
+  "blender": "5.2.0 LTS",
+  "variants": [
+    {
+      "step": 1,
+      "keys": 69,
+      "bytes": 818848,
+      "engine": "Three.js",
+      "withheld": 2176,
+      "peakProbeMM": 179.823869,
+      "peakBetweenMM": 178.700177,
+      "peakGripMM": 27.945728
+    },
+    {
+      "step": 4,
+      "keys": 273,
+      "bytes": 827832,
+      "engine": "Three.js",
+      "withheld": 2176,
+      "peakProbeMM": 18.688258,
+      "peakBetweenMM": 16.387339,
+      "peakGripMM": 1.843858
+    },
+    {
+      "step": 8,
+      "keys": 545,
+      "bytes": 839800,
+      "engine": "Three.js",
+      "withheld": 2176,
+      "peakProbeMM": 0.470722,
+      "peakBetweenMM": 0.441457,
+      "peakGripMM": 0.470722
+    },
+    {
+      "step": "adaptive",
+      "keys": 746,
+      "bytes": 845356,
+      "engine": "Three.js",
+      "withheld": 2176,
+      "peakProbeMM": 0.039803,
+      "peakBetweenMM": 0.037351,
+      "peakGripMM": 0.039753
+    },
+    {
+      "step": "adaptive",
+      "keys": 746,
+      "bytes": 845356,
+      "engine": "Blender",
+      "withheld": 2176,
+      "peakProbeMM": 0.040383,
+      "peakBetweenMM": 0.037345,
+      "peakGripMM": 0.039798
+    }
+  ],
+  "pairedFrames": 3392,
+  "pairedPeakMM": 0.039753,
+  "seeks": 11
+}

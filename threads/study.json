@@ -1,0 +1,13 @@
+{
+ "title":"Skip dormant thread geometry",
+ "question":"Does removing inactive instances from the satin, fibre and vapor draws improve performance?",
+ "method":"Copy only active thread records in the original blend order when the six-bit activity mask changes. Alternate the original and compact paths in a private 09 viewer. Count submitted triangles at every whole frame. At 92 views compare a baseline, compact pass and baseline repeat using RGB readback. Measure eight GPU passes in Chrome 159 at 1280 × 720 on an RTX 4090. Each pass samples every second source frame during a full orbit.",
+ "finding":"Compaction saved 3,525,024 of 107,240,628 submitted triangles across the shot, peaking at 60,360 on one frame. It affected 108 frames. The largest RGB difference covered 101 pixels, versus 100 on a baseline repeat. Both peaked at 18 channel levels. The GPU timings varied more across runs than the change justified. Keep the current shader.",
+ "limitation":"The shader already rejects dormant lanes before fragment shading. The measurements count submitted geometry. They cannot establish a speedup. The timer covers the sampled render and the first pass ran substantially slower. Small pixel differences remain unresolved.",
+ "next":"Measure the cost of overlapping transparent vapor and core fragments during the densest shots, including a lower-end GPU.",
+ "sources":[
+ {"title":"Lane compaction","url":"./threads/compact.js","note":"The patch only targets the measured build. It restores the original records for control passes."},
+ {"title":"GPU measurement","url":"./threads/measure.js","note":"Each timing row gives frame, active mask and elapsed nanoseconds. Pixel rows include both the trial and control repeat."},
+ {"title":"Capture harness","url":"./threads/capture.py","note":"Pass the original viewer. Captures use a temporary copy and leave no images in the trace."}
+ ]
+}

@@ -1,0 +1,226 @@
+{
+  "build": "53543e8cf5484e31cb74a33ddc7596b513657af7cf9cf9ce14107d0e5b38794a",
+  "chrome": "159.0.8154.113",
+  "files": {
+    "Start": {
+      "bytes": 32677128,
+      "sha": "de5d20dc7fe80269e4e17d54a8b6de6214b934c6346b841a27a4fe87d0a3d440",
+      "meshes": 11,
+      "triangles": 95363,
+      "vertices": 55993,
+      "textures": 6,
+      "images": 6,
+      "imageBytes": 28089437,
+      "imageSizes": [
+        [
+          4096,
+          4096
+        ],
+        [
+          4096,
+          4096
+        ],
+        [
+          4096,
+          4096
+        ],
+        [
+          4096,
+          4096
+        ],
+        [
+          4096,
+          4096
+        ],
+        [
+          4096,
+          4096
+        ]
+      ],
+      "bones": 128,
+      "clips": 1,
+      "tracks": 384,
+      "denseTracks": 126,
+      "firstSeconds": 0.0416666679084301,
+      "lastSeconds": 15.041666984558105,
+      "maxWeightError": 1.7881393432617188e-07,
+      "unused": 0,
+      "peakMotionMM": 1035.033935546875
+    },
+    "Mid": {
+      "bytes": 16256556,
+      "sha": "26afb0d26d8877c1adf81ab05797469b619563fd6df7c0e4b170120579e45e7e",
+      "meshes": 4,
+      "triangles": 82200,
+      "vertices": 49936,
+      "textures": 6,
+      "images": 3,
+      "imageBytes": 12086332,
+      "imageSizes": [
+        [
+          4096,
+          4096
+        ],
+        [
+          4096,
+          4096
+        ],
+        [
+          4096,
+          4096
+        ]
+      ],
+      "bones": 128,
+      "clips": 1,
+      "tracks": 384,
+      "denseTracks": 126,
+      "firstSeconds": 0.0416666679084301,
+      "lastSeconds": 15.041666984558105,
+      "maxWeightError": 1.7881393432617188e-07,
+      "unused": 0,
+      "peakMotionMM": 1035.033935546875
+    },
+    "Final": {
+      "bytes": 31591916,
+      "sha": "442c51f8236cc3100e4f977876a983b4a14dbb9ae76e5f7526c5fca08011963c",
+      "meshes": 4,
+      "triangles": 82839,
+      "vertices": 49827,
+      "textures": 6,
+      "images": 6,
+      "imageBytes": 27423012,
+      "imageSizes": [
+        [
+          4096,
+          4096
+        ],
+        [
+          4096,
+          4096
+        ],
+        [
+          4096,
+          4096
+        ],
+        [
+          4096,
+          4096
+        ],
+        [
+          4096,
+          4096
+        ],
+        [
+          4096,
+          4096
+        ]
+      ],
+      "bones": 128,
+      "clips": 1,
+      "tracks": 384,
+      "denseTracks": 126,
+      "firstSeconds": 0.0416666679084301,
+      "lastSeconds": 15.041666984558105,
+      "maxWeightError": 1.7881393432617188e-07,
+      "unused": 0,
+      "peakMotionMM": 1035.033935546875
+    },
+    "Wings": {
+      "bytes": 1110748,
+      "sha": "a87c44bf13669a20513d525e5a77050a57a1d3110448f83a494c9f60fd5f89b8",
+      "meshes": 24,
+      "triangles": 30656,
+      "vertices": 23328,
+      "textures": 0,
+      "images": 0,
+      "imageBytes": 0,
+      "imageSizes": [],
+      "bones": 0,
+      "clips": 1,
+      "tracks": 11,
+      "denseTracks": 11,
+      "firstSeconds": 0.0,
+      "lastSeconds": 15.0,
+      "maxWeightError": 0,
+      "unused": 0,
+      "peakMotionMM": 166.25732421875
+    },
+    "Blade": {
+      "bytes": 814356,
+      "sha": "673e718ef48d631ffb26122d8d14ab09af8a758308ccd73f3aaf948e71e893ac",
+      "meshes": 3,
+      "triangles": 15316,
+      "vertices": 27249,
+      "textures": 0,
+      "images": 0,
+      "imageBytes": 0,
+      "imageSizes": [],
+      "bones": 0,
+      "clips": 0,
+      "tracks": 0,
+      "denseTracks": 0,
+      "firstSeconds": null,
+      "lastSeconds": null,
+      "maxWeightError": 0,
+      "unused": 0,
+      "peakMotionMM": 0.0
+    }
+  },
+  "errors": [],
+  "leadBytes": 48859092,
+  "blender": "5.2.0 LTS",
+  "lead": {
+    "meshes": 13,
+    "triangles": 114422,
+    "vertices": 68988,
+    "textures": 12,
+    "images": 9,
+    "imageBytes": 43426117,
+    "imageSizes": [
+      [
+        4096,
+        4096
+      ],
+      [
+        4096,
+        4096
+      ],
+      [
+        4096,
+        4096
+      ],
+      [
+        4096,
+        4096
+      ],
+      [
+        4096,
+        4096
+      ],
+      [
+        4096,
+        4096
+      ],
+      [
+        4096,
+        4096
+      ],
+      [
+        4096,
+        4096
+      ],
+      [
+        4096,
+        4096
+      ]
+    ],
+    "bones": 128,
+    "clips": 1,
+    "tracks": 384,
+    "denseTracks": 126,
+    "firstSeconds": 0.0416666679084301,
+    "lastSeconds": 15.041666984558105,
+    "maxWeightError": 1.7881393432617188e-07,
+    "unused": 2
+  }
+}

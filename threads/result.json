@@ -1,0 +1,67 @@
+{
+  "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4090 (0x00002684) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "w": 1280,
+  "h": 720,
+  "browser": "159.0.8154.113",
+  "source": "53543e8cf5484e31cb74a33ddc7596b513657af7cf9cf9ce14107d0e5b38794a",
+  "frames": 361,
+  "changed": 108,
+  "before": 107240628,
+  "saved": 3525024,
+  "peak": 60360,
+  "views": 92,
+  "peakPixels": 101,
+  "peakLevel": 18,
+  "repeatPixels": 100,
+  "repeatLevel": 18,
+  "passes": [
+    {
+      "mode": 0,
+      "count": 54,
+      "medianMS": 2.700288,
+      "p95MS": 5.861376
+    },
+    {
+      "mode": 1,
+      "count": 54,
+      "medianMS": 0.211968,
+      "p95MS": 3.386368
+    },
+    {
+      "mode": 1,
+      "count": 54,
+      "medianMS": 0.171008,
+      "p95MS": 1.907712
+    },
+    {
+      "mode": 0,
+      "count": 54,
+      "medianMS": 0.151552,
+      "p95MS": 0.610304
+    },
+    {
+      "mode": 1,
+      "count": 54,
+      "medianMS": 0.195584,
+      "p95MS": 3.951616
+    },
+    {
+      "mode": 0,
+      "count": 54,
+      "medianMS": 0.175104,
+      "p95MS": 2.934784
+    },
+    {
+      "mode": 0,
+      "count": 54,
+      "medianMS": 0.119808,
+      "p95MS": 3.743744
+    },
+    {
+      "mode": 1,
+      "count": 54,
+      "medianMS": 0.379904,
+      "p95MS": 2.567168
+    }
+  ]
+}

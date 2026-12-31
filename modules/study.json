@@ -1,0 +1,25 @@
+{
+  "title": "Five independent GLB downloads",
+  "question": "Does each revision 09 download preserve the requested asset and its dependencies?",
+  "method": "Use the Controls buttons in Chrome 159 and save the five real downloads. Trace scene nodes through meshes, materials, textures, images, skins and animation accessors. Decode every embedded image. Compare the selected mesh attributes, index buffers, texture payloads, joint order, inverse binds and animation tracks with the viewer. Import each file into a fresh Blender 5.2 scene at 24 fps. Compare all actor joint positions at frames 1, 15, 169, 298 and 361.",
+  "finding": "All five imports succeeded. The three actors retain one 128-joint skin and 384 tracks each. Their sampled joint positions agreed within 0.001 mm. Start, Mid and Final retain 11, 4 and 4 meshes and 6, 3 and 6 images respectively. Mid shares three images across six texture records. No unused resources remained in the downloads. The actor files are 33.1%, 66.7% and 35.3% smaller than the combined lead. Wings carries 11 tracks. Blade contains three static meshes.",
+  "limitation": "The viewer samples actor frame f+1 and wing frame f. The standalone clips start one frame apart. The blade file omits the viewer’s grip and fade. The import check measures transforms and dependencies without rendering, checking surface contact or testing a combined scene.",
+  "next": "Label the blade as a static prop and document the one-frame offset when assembling the separate clips. Verify the mounted blade against the viewer before supplying an animated version.",
+  "sources": [
+    {
+      "title": "Revision 09 download capture",
+      "url": "./modules/download.py",
+      "note": "The capture records the viewer hash and download checksums. The assets stay local."
+    },
+    {
+      "title": "GLB dependency checks",
+      "url": "./modules/analyze.py",
+      "note": "The audit records only derived metrics and checksums."
+    },
+    {
+      "title": "Independent Blender imports",
+      "url": "./modules/import.py",
+      "note": "The script excludes Blender’s generated bone display geometry."
+    }
+  ]
+}

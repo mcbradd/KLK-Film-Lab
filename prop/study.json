@@ -1,0 +1,15 @@
+{
+ "title":"A moving blade on the actor clock",
+ "question":"Can the exported prop keep its grip when the viewer is absent?",
+ "method":"Read the 09 player’s prop transform and four finger anchors at 64 samples per frame through frame 68. Add translation, rotation and scale to the static download. Set the animation time to (film frame + 1) / 24. Compare whole, quarter and eighth frame keys. For the adaptive version, bisect translation intervals when midpoint error exceeds 0.04 mm, stopping at 1/32 frame. Withhold every odd sample. Measure the origin, grip and a point one metre along local negative Y. Reopen in Blender and pair the prop with the actual Start download in Three.js.",
+ "finding":"Whole-frame keys missed the palm by up to 27.95 mm. Eighth-frame keys reduced that to 0.471 mm. Adaptive translation held the peak below 0.04 mm in both readers. The independent actor and prop stayed within 0.04 mm at 3,392 grip samples. Reverse seeks restored the expected visibility.",
+ "limitation":"The one-metre probe is a test lever. The grip is the mean of four joints. Finger pressure and mesh clearance are separate tests. The GLB switches off at frame 68. Its smooth fade from 64.5 needs the companion playback function. The independent geometry check skipped texture decoding.",
+ "next":"Check the assembled actor and blade against moving glove surfaces and the floor, especially at the frame 15 catch.",
+ "sources":[
+ {"title":"Transform capture","url":"./prop/observe.py","note":"Run with the 09 viewer path and an empty work folder."},
+ {"title":"GLB writer","url":"./prop/bake.py","note":"Run with the original Blade download and the same folder. The adaptive file retains eighth-frame rotations and scales."},
+ {"title":"Playback adapter","url":"./prop/couple.mjs","note":"The adapter takes Three.js, Start and the animated prop. Call its returned function with the source frame."},
+ {"title":"Independent assembly","url":"./prop/pair.mjs","note":"Pass the Start GLB and adaptive prop. The test includes a seek from the end back into the catch."},
+ {"title":"Khronos animation pointer","url":"https://github.com/KhronosGroup/glTF/tree/main/extensions/2.0/Khronos/KHR_animation_pointer","note":"Material animation can use an extension. This experiment leaves the fade in the adapter."}
+ ]
+}

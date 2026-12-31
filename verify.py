@@ -29,8 +29,8 @@ with sync_playwright() as p:
  assert page.locator('nav a').count()>=5
  page.locator('#area').select_option(value='')
  page.locator('#road summary').click()
- page.locator('#routes a[href="#socket"]').click()
- page.wait_for_selector('nav a[aria-current][href="#socket"]')
+ page.locator('#routes a[href="#actor"]').click()
+ page.wait_for_selector('nav a[aria-current][href="#actor"]')
  page.set_viewport_size({'width':390,'height':844})
  page.evaluate('window.scrollTo(0,0)')
  page.screenshot(path='phone-lab.png')
@@ -38,8 +38,8 @@ with sync_playwright() as p:
  page.wait_for_selector('nav a[aria-current][href="#cloth"]')
  page.locator('#area').select_option(value='')
  assert page.evaluate('document.documentElement.scrollWidth')<=390
- page.locator('#recent a[href="#strength"]').click()
- page.wait_for_selector('nav a[aria-current][href="#strength"]')
+ page.locator('#recent a[href="#prop"]').click()
+ page.wait_for_selector('nav a[aria-current][href="#prop"]')
  assert page.evaluate('document.documentElement.scrollWidth')<=390
  page.locator('#q').fill('cuff')
  assert page.locator('nav a').count()>0

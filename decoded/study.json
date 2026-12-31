@@ -1,0 +1,17 @@
+{
+  "title": "Shoulder clearance after the r09 pose change",
+  "question": "Does r09 still need the r08 strand correction, and does glTF sampling change full-wind contact?",
+  "method": "Compare the original r08 and r09 poses and the selective 6 mm lift in Blender 5.2. Sample 37 film times from 257.25 to 259.5 at sixteenth intervals. Evaluate the animated strands, active Mid body and shared portrait with Three r188 at Blender frame divided by 24. Play both available clips. Compare world positions and use Blender polygon overlap tests on the decoded vertices. Count pairs separately at each time. Test a standard weight track and tracks with quarter, eighth and sixteenth samples after removing repeated flat keys.",
+  "finding": "In r08 the lift cleared 116 body overlaps. Standard playback retained half the lift at 259.5, losing eight more portrait pairs than the compressed tracks. In r09 the groom moved up to 44.72 mm and the body up to 9.19 mm relative to the corrected r08 poses. The authored r09 groom already cleared the body. The lift changed no overlap pairs. All r09 decodes added three portrait pairs and lost four, including the unmodified export. Keep the authored r09 pose.",
+  "limitation": "The r09 correction was a temporary trial. The measured exports cover the selected meshes and rig at full wind. The overlap count includes intentional contacts. Sixteenth sampling tests stored key times and does not bound intermediate error.",
+  "next": "Inspect the four times with portrait pair changes in the final viewer before choosing a delivery tolerance.",
+  "sources": [
+    {"title":"r08 corrected export","url":"./decoded/wind_export.py","note":"Uses the selective correction in filament03."},
+    {"title":"r09 trial export","url":"./decoded/wind09_export.py","note":"Applies the same offsets in memory."},
+    {"title":"Authored r09 control","url":"./decoded/plain09_export.py","note":"Exports the active body, portrait and groom without a shape key."},
+    {"title":"Compressed weights","url":"./decoded/wind09_pack.py","note":"Retains flat segment endpoints and samples the active interval."},
+    {"title":"Three evaluation","url":"./decoded/wind09_eval.mjs","note":"Measures decoded world coordinates and peak position errors."},
+    {"title":"Contact test","url":"./decoded/wind09_contacts.py","note":"Uses the original polygon topology to evaluate the decoded positions."},
+    {"title":"Matched measurements","url":"./decoded/trace.json","note":"Each contact row lists body and portrait totals, additions and removals. Position errors are in millimeters."}
+  ]
+}

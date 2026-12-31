@@ -1,0 +1,108 @@
+{
+  "three": "188",
+  "actorSHA": "662b8fde07732f973ac4c61738236b0b315d3538bb939140f19531ae0f58b0d7",
+  "wingSHA": "a87c44bf13669a20513d525e5a77050a57a1d3110448f83a494c9f60fd5f89b8",
+  "sourceSHA": "1f77344cdb3205e4ee753cfb0f4432d9b614e74c7ce143d7d679cf5274773955",
+  "poses": 286,
+  "actorTriangles": 82200,
+  "maxTransform": 8.213042579363616e-8,
+  "maxSkinCheck": 8.899114524108741e-16,
+  "baseline": {
+    "gorget": {
+      "poses": 284,
+      "totalLengthMM": 421233.85
+    },
+    "clasp": {
+      "poses": 280,
+      "totalLengthMM": 95637.15
+    },
+    "primaries": {
+      "poses": 191,
+      "totalLengthMM": 162528.15
+    }
+  },
+  "changed": {
+    "gorget": {
+      "poses": 284,
+      "totalLengthMM": 421233.85
+    },
+    "clasp": {
+      "poses": 280,
+      "totalLengthMM": 95637.15
+    },
+    "primaries": {
+      "poses": 77,
+      "totalLengthMM": 40887.58
+    }
+  },
+  "connectors": {
+    "poses": 16,
+    "totalLengthMM": 229.94,
+    "frames": [
+      155,
+      155.5,
+      156,
+      264.5,
+      265.5,
+      266.5,
+      267,
+      267.5,
+      268,
+      268.5,
+      269,
+      269.5,
+      270,
+      270.5,
+      297,
+      297.5
+    ],
+    "pairs": [
+      "rail L / Mid_|_Tripo_1",
+      "rail R / Mid_|_Tripo_1",
+      "foot L / Mid_|_Tripo_1",
+      "foot R / Shared_|_Strands",
+      "arm 1 R / Shared_|_Strands",
+      "foot R / Shared_|_Tripo_portrait",
+      "rail R / Shared_|_Tripo_portrait",
+      "arm 1 R / Shared_|_Tripo_portrait"
+    ]
+  },
+  "newPairs": [
+    [
+      232,
+      "06 | Primaries 1 R / Mid_|_Tripo_1"
+    ],
+    [
+      232.5,
+      "06 | Primaries 1 R / Mid_|_Tripo_1"
+    ],
+    [
+      233,
+      "06 | Primaries 1 R / Mid_|_Tripo_1"
+    ],
+    [
+      233.5,
+      "06 | Primaries 1 R / Mid_|_Tripo_1"
+    ],
+    [
+      234,
+      "06 | Primaries 1 R / Mid_|_Tripo_1"
+    ],
+    [
+      266,
+      "06 | Primaries 1 R.001 / Shared_|_Tripo_portrait"
+    ],
+    [
+      281,
+      "06 | Primaries 1 L / Mid_|_Tripo_1"
+    ],
+    [
+      281.5,
+      "06 | Primaries 1 L / Mid_|_Tripo_1"
+    ],
+    [
+      282,
+      "06 | Primaries 1 L / Mid_|_Tripo_1"
+    ]
+  ]
+}
