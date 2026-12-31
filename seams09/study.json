@@ -1,0 +1,25 @@
+{
+  "title": "What shows through the transformation?",
+  "question": "How much of each costume swap do the existing effects hide?",
+  "method": "At frames 101 and 298, hold the previous pose and switch only the look. Compare the full render with a second pass that hides the stage draws and preserves lighting. Count pixels changing by at least 32 in any RGB channel at 960 × 540. Repeat one frame and one sixteenth of a frame before each cut at 12 headings and three elevations. Report the median percentage reduction across those 36 views. Keep the directed camera separate.",
+  "finding": "At one sixteenth of a frame the effects reduced the held swap by 7.19% at frame 101 and 1.96% at 298. In the moving scene a full frame apart, effects increased the changed area by 239% and 356%. Automatic and forced looks agreed at the measurement threshold.",
+  "limitation": "The late swap includes the wing and collar change. Pixels measure contrast, not audience attention. A moving burst can draw attention away from a cut while increasing the difference count. Repeated renders varied by up to three counted pixels.",
+  "next": "Test a short torso wrap and measure its overlap with the head and hands.",
+  "sources": [
+    {
+      "title": "Pixel counts",
+      "url": "./seams09/trace.json",
+      "note": "The directed camera precedes each orbit sweep."
+    },
+    {
+      "title": "Measurement code",
+      "url": "./seams09/sample.js",
+      "note": "Run only inside a disposable revision 09 viewer."
+    },
+    {
+      "title": "Chrome capture",
+      "url": "./seams09/capture.py",
+      "note": "The source hash fixes the original build. Keep frame captures in a separate workspace."
+    }
+  ]
+}

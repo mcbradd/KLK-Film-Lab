@@ -1,0 +1,25 @@
+{
+  "title": "Can ribbons hide the cut and leave the hands clear?",
+  "question": "Does a torso wrap improve the view during both changes?",
+  "method": "Add a tapered mesh aligned to hips and chest. Animate two intersecting ribbon patterns over twelve frames. Compare the original effects against a plain wrap and one that fades near three projected discs. Use a 108 mm head radius and 75 mm hand radii. Count maximum RGB changes of 32 or more at 960 × 540. Test the directed view and 36 orbit views at two intervals per cut.",
+  "finding": "The plain wrap changed up to 99.38% of a hand disc near frame 298 at the shorter interval. With the fade, zero pixels in the three discs crossed threshold. Median held swap area fell 38.49% at frame 101 and 44.59% at 298 across the orbit views one sixteenth of a frame before the cuts.",
+  "limitation": "Reject the current shape. The rear view reads as a solid skirt. A full frame across 298, the guarded pass increased the median moving difference by 5.88%. The discs are proxies and the fade depends on the camera. No timing or audience test yet.",
+  "next": "Separate the ribbons into open strands. Check the full twelve frames during a moving orbit for holes around the hands and head.",
+  "sources": [
+    {
+      "title": "Pixel counts",
+      "url": "./wrap/trace.json",
+      "note": "The directed camera precedes each orbit sweep."
+    },
+    {
+      "title": "Measurement code",
+      "url": "./wrap/sample.js",
+      "note": "Run only inside a disposable revision 09 viewer."
+    },
+    {
+      "title": "Chrome capture",
+      "url": "./wrap/capture.py",
+      "note": "The source hash fixes the original build. Keep frame captures in a separate workspace."
+    }
+  ]
+}

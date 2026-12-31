@@ -1,0 +1,47 @@
+{
+  "samples": 257,
+  "first": 32.84375,
+  "last": 33.09375,
+  "source": {
+    "minimumMM": -1.0610495805740356,
+    "frame": 33,
+    "samples": 17
+  },
+  "trial": {
+    "minimumMM": 0.2888706624507904,
+    "frame": 33,
+    "samples": 0
+  },
+  "wholeFrameHits": 1,
+  "trialWholeFrameHits": 0,
+  "maxShiftMM": 1.3501495850860226,
+  "rays": [
+    {
+      "frame": 32.875,
+      "totalDirections": 96,
+      "visibleDirections": 15,
+      "directed": 0,
+      "points": 30,
+      "segmentsMM": 0.5784229636192322,
+      "peakVisible": 21
+    },
+    {
+      "frame": 33,
+      "totalDirections": 96,
+      "visibleDirections": 14,
+      "directed": 0,
+      "points": 30,
+      "segmentsMM": 2.2564849853515625,
+      "peakVisible": 20
+    },
+    {
+      "frame": 33.0625,
+      "totalDirections": 96,
+      "visibleDirections": 12,
+      "directed": 0,
+      "points": 30,
+      "segmentsMM": 0.9157130122184753,
+      "peakVisible": 20
+    }
+  ]
+}

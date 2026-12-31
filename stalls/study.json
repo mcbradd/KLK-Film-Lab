@@ -1,0 +1,16 @@
+{
+  "title": "Where the first draws block",
+  "question": "Which WebGL calls hold the main thread when a new pose first appears?",
+  "method": "Use seven fresh Chrome profiles at 1920 × 1080. Draw the original poster and then frames 2, 66, 156 and 300 twice each. Time WebGL calls inside the actual renderer. Compare two unwrapped controls, two observed runs and single runs preparing material programs, visible textures or both. Hash each camera and visible mesh transform list to verify matching scenes. Separate CPU time inside calls from time waiting for asynchronous preparation.",
+  "finding": "The first frame-2 draw took 237.7 and 282.2 ms under observation. getProgramInfoLog accounted for 229.2 and 273.7 ms. Texture uploads took at most 0.1 ms there. At frame 300, texture uploads took 209.2 and 119.1 ms. Compiling first reduced frame 2 to 6.7 ms but left 145.3 ms at frame 300. Texture preparation alone reduced frame 300 to 17.4 ms. Preparing both left 11.2, 6.0, 55.0 and 3.4 ms across the four draws. The unwrapped frame-2 controls took 242.0 and 284.8 ms. Repeated draws took at most 2.3 ms.",
+  "limitation": "The times measure the browser thread. A status query can wait for earlier driver work. Removing a synchronous query can move the delay to a later call. Preparation costs are outside the reported draw times. The controls bracket the experiment but cannot isolate driver cache variation. The scene hash checks mesh transforms and camera matrices without comparing pixels.",
+  "next": "Defer shader diagnostics until the parallel compiler reports completion, preserving all error checks. Measure uniform and attribute queries separately and test whether the delay moves downstream.",
+  "sources": [
+    {"title":"Three.js first-use checks","url":"https://github.com/mrdoob/three.js/blob/r188/src/renderers/webgl/WebGLProgram.js#L815","note":"The renderer reads diagnostic logs before creating uniform and attribute tables."},
+    {"title":"Three.js texture initialization","url":"https://github.com/mrdoob/three.js/blob/r188/src/renderers/WebGLRenderer.js","note":"The texture trial calls initTexture on visible material textures."},
+    {"title":"Shader completion polling","url":"https://registry.khronos.org/webgl/extensions/KHR_parallel_shader_compile/","note":"A completion query can report readiness without a blocking status read."},
+    {"title":"First-use observer","url":"./stalls/observe.js","note":"Measures CPU time around WebGL methods in a private viewer copy."},
+    {"title":"Reproduction","url":"./stalls/measure.py","note":"Provide the revision 09 viewer and --run for GPU tests. The default path checks syntax."},
+    {"title":"Call measurements","url":"./stalls/trace.json","note":"Contains grouped durations, individual slow calls and scene hashes."}
+  ]
+}

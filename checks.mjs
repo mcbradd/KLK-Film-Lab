@@ -11,7 +11,7 @@ globalThis.fetch=async url=>{
 }
 assert.deepEqual(paths.flatMap(p=>p.ids).sort(),Object.keys(plots).sort())
 for(const group of paths)assert.ok(group.ids.includes(group.lead))
-const same=['half','midplay','resident','poster','guides','blocks','transfer09','arc','clocks','preload','neutral','gpu09','taper','sustain','prime','rates','framing','seat','sound09','threads','actor','decoded','prop','socket','morph','strength','filament','retry','spacing','layers','preference','hinge','subhair','mute','quathair','clearance','elbow','grip','studio','hair','hairfit','rig','blade','revision','mount','wings','gaze','ground','transport','clock','sync']
+const same=['route09', 'nape', 'scenebc', 'stalls', 'delayed', 'seams09', 'wrap','half','midplay','resident','poster','guides','blocks','transfer09','arc','clocks','preload','neutral','gpu09','taper','sustain','prime','rates','framing','seat','sound09','threads','actor','decoded','prop','socket','morph','strength','filament','retry','spacing','layers','preference','hinge','subhair','mute','quathair','clearance','elbow','grip','studio','hair','hairfit','rig','blade','revision','mount','wings','gaze','ground','transport','clock','sync']
 const cases={}
 for(const [id,plot] of Object.entries(plots)){
  const directory=new URL(id+'/',root)
@@ -31,6 +31,10 @@ for(const [id,plot] of Object.entries(plots)){
  if(same.includes(id))assert.deepEqual(actual,raw,id+' baseline')
  cases[id]=actual
 }
+assert.equal(cases.route09.alternate.frames.length+cases.route09.failures.length,0)
+assert.equal(cases.nape.trial.samples,0)
+assert.ok(cases.wrap.groups.filter(g=>g.guard).every(g=>g.maxRegionPercent.every(n=>n===0)))
+assert.ok(cases.seams09.groups.every(g=>g.match===0))
 assert.deepEqual(cases.spacing.sampledBracketMM,[71.435,71.436])
 assert.ok(cases.retry.latePause&&cases.retry.lateMute&&cases.retry.runs[1].firstClick)
 assert.equal(cases.take.comparisons,1568)

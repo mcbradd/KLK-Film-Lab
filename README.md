@@ -87,6 +87,10 @@ Use a private scratch checkout for extraction. The tests below read the same rev
 | --- | --- |
 | [Poster](poster/) | Run `node poster/state-test.mjs`, then `python poster/measure.py ORIGINAL_HTML --run` in a private copy. Pass the printed folder's result.json to `python poster/extract.py`. |
 | [Play during a draw](midplay/) | Run `python midplay/measure.py ORIGINAL_HTML --run` in a scratch copy. The test accepts a key event only if its timestamp falls inside a draw and the handler runs after the draw returns. |
+| [Costume cuts](seams09/) and [wrap](wrap/) | In a scratch checkout run `python DIR/capture.py ORIGINAL_HTML PRIVATE_DIRECTORY` for each study. Use separate directories outside the checkout for viewer copies and images. |
+| [In-scene BC7](scenebc/) | Set PRIVATE_WORK to an empty scratch directory, BC7_CAPTURE to the raw blocks from blocks/capture.py, ORIGINAL_HTML and LEAD_GLB to the revision 09 inputs. Run build.py then `measure.py --run` in a scratch checkout. Compare PRIVATE_WORK/result.json with scenebc/trace.json. |
+| [Startup](stalls/) and [deferred diagnostics](delayed/) | Run each check.mjs with Node to verify instrumentation before measuring the private viewer. |
+| [Wing](route09/) and [nape](nape/) | Inspect extract.mjs and measure.py for geometry inputs. Public workers use only the measured samples. |
 | [Rig transfer](transfer09/) | Set STUDIO_DIRECTORY to the folder with the pinned armor as 0.glb, uniform as 1.glb and corrected blend and GLB in revision2. Set LEAD_GLB and MESHOPT_LIBRARY to the matching Lead.glb and Blender 5.2 meshoptimizer library. Run `python transfer09/measure.py` then launch the matching blend with Blender in background mode using `--python transfer09/verify.py`. The measurement checks original file hashes, including the editable trial. A fresh Blender save will differ. |
 | [Hair guides](guides/) | Use the taper study environment and run `node guides/extract.mjs`. |
 | [Viewer allocations](resident/) | Run `python resident/measure.py ORIGINAL_HTML LEAD_GLB`. The observer tracks 2D WebGL texture calls during a fixed set of poses. |

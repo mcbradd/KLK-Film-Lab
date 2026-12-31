@@ -1,0 +1,17 @@
+{
+  "title": "Full-resolution BC7 versus half-size normals",
+  "question": "At similar texture storage, which normal maps preserve the original highlights in motion and close portraits?",
+  "method": "Set PRIVATE_WORK, ORIGINAL_HTML, LEAD_GLB and BC7_CAPTURE to local paths. Run build.py, then measure.py --run. In a private r09 copy, substitute Three r188 CompressedTexture only for exact normal-map image hashes. Verify 39 BC7 uploads against the captured block hashes. Compare original, half-size and BC7 at ten matched 1920 × 1080 views. For two portrait views, add half-frame samples on either side. Count pixels with a maximum RGB channel difference of at least 32 from the original. For transitions, compare each pair's signed RGB change against the original change.",
+  "finding": "Both trials saved about 192 MiB of nominal Lead storage. BC7 preserved more portrait detail. Across the two portraits, 1,919 pixels crossed the threshold with BC7 and 9,215 with half-size maps. Across four portrait transitions the counts were 6,991 and 27,556. The eight directed and orbital views favored half-size maps by 36 versus 4,497 pixels. Frame 156 illustrates the reversal with 13 changes at half size and 1,321 with BC7. At frame 300 the BC7 changes clustered in hair and collar highlights.",
+  "limitation": "The comparison uses one local Chrome run per variant and four short portrait transitions. Counts sum samples and do not identify unique pixels across time. The private copy embeds precomputed blocks alongside the original images, so this is not a delivery-size or startup test. Nominal WebGL storage excludes driver overhead.",
+  "next": "Keep the original source. Test each look's normal maps independently before selecting a compressed delivery variant.",
+  "sources": [
+    {"title":"Private copy builder","url":"./scenebc/build.py","note":"Uses verified BC7 mip blocks and leaves the source unchanged."},
+    {"title":"Browser comparison","url":"./scenebc/measure.py","note":"Checks source identity, camera state, full-resolution BC7 uploads and half-resolution control maps."},
+    {"title":"Upload observer","url":"./scenebc/probe.js","note":"Links compressed uploads to the original decoded image hashes."},
+    {"title":"Half-size control","url":"./scenebc/half.js","note":"Renormalizes averaged signed normal vectors."},
+    {"title":"Block manifest","url":"./scenebc/manifest.json","note":"Lists the 39 level hashes, dimensions and byte counts."},
+    {"title":"Numeric measurements","url":"./scenebc/trace.json","note":"Includes per-view and adjacent-pose differences, texture identifiers and storage estimates."},
+    {"title":"Comparison analysis","url":"./scenebc/test.mjs","note":"Aggregates portraits, other views and transitions separately."}
+  ]
+}

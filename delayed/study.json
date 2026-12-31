@@ -1,0 +1,17 @@
+{
+  "title": "Delay shader diagnostics",
+  "question": "Does waiting for parallel shader completion reduce the first draw stall while preserving error reporting?",
+  "method": "Compare four fresh Chrome profiles in control, delayed, delayed, control order at 1920 × 1080. Keep the original scene and draw the opening poster followed by frames 2, 66, 156 and 300 twice each. In the delayed copies poll COMPLETION_STATUS_KHR before checking both shaders and the program link. Retain the original error callback, diagnostic logs and shader cleanup. Time synchronous WebGL calls and compare camera and mesh-transform hashes. Confirm that all programs receive a result.",
+  "finding": "Both delayed profiles verified all 22 programs and both shaders per program without an error. At frame 2, program log reads fell from 208.6 and 306.4 ms to zero during the draw. Program parameter reads rose from 0.5 ms in both controls to 255.9 and 277.2 ms. The full first draw took 262.7 and 283.9 ms against controls of 218.3 and 314.0 ms. Deferring diagnostics moved the wait without a consistent reduction in draw time.",
+  "limitation": "The profile groups parameter reads by method. It cannot distinguish individual uniform and attribute queries or identify the exact driver work. The delayed check ran after submission and took up to 56.7 ms. The comparison uses one desktop and two runs per condition. It measures CPU time without pixel or input latency checks.",
+  "next": "Keep the original diagnostics. Test whether preparing complete program metadata before first use reduces the synchronous wait, and measure the resulting effect on Play latency.",
+  "sources": [
+    {"title":"Observed first-use stalls","url":"./stalls/result.json","note":"The previous test located long program log reads during the opening."},
+    {"title":"Program completion status","url":"https://registry.khronos.org/webgl/extensions/KHR_parallel_shader_compile/","note":"The extension provides a nonblocking readiness poll."},
+    {"title":"Three.js uniform discovery","url":"https://github.com/mrdoob/three.js/blob/r188/src/renderers/webgl/WebGLUniforms.js","note":"The renderer still queries active uniforms during first use."},
+    {"title":"Three.js program setup","url":"https://github.com/mrdoob/three.js/blob/r188/src/renderers/webgl/WebGLProgram.js","note":"The renderer also reads the active attribute count."},
+    {"title":"Deferred checks","url":"./delayed/diagnostics.js","note":"The temporary patch verifies compile and link status and runs the original diagnostic path."},
+    {"title":"Browser comparison","url":"./delayed/measure.py","note":"Supply the local revision 09 viewer and --run. The default path checks syntax only."},
+    {"title":"Measured calls","url":"./delayed/trace.json","note":"Includes per-frame totals and program checks for both delayed runs."}
+  ]
+}

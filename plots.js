@@ -1,4 +1,11 @@
 export const plots={
+ route09:d=>['Poses with connector crossings',[['Taper',d.original.frames.length],['Split',d.split.frames.length],['Shell',d.alternate.frames.length]]],
+ nape:d=>['Nearby samples with contact',[['Original',d.source.samples],['Adjusted',d.trial.samples]]],
+ scenebc:d=>['Portrait pixels changing by 32 or more',d.trials.map(t=>[t.name,t.portrait32])],
+ stalls:d=>['First observed run · wall time in ms',d.runs.find(r=>r.profiled).frames.map(f=>['Frame '+f.frame,f.wallMS])],
+ delayed:d=>['Frame 2 · wall time in ms',d.runs.map((r,i)=>[r.mode+' '+(i+1),r.frames[1].wallMS])],
+ seams09:d=>['Median reduction in swap area · %',d.groups.filter(g=>g.step<1).map(g=>['Frame '+g.f,g.held.medianReduction])],
+ wrap:d=>['Median reduction in swap area · %',d.groups.filter(g=>g.step<1).map(g=>[g.f+(g.guard?' protected':' plain'),g.held.medianReduction])],
  half:d=>['Pixels differing by at least 32 levels · 1080p',d.rows.map(r=>[r.mode+' '+r.frame,r.changed32])],
  midplay:d=>['Time from Play to first frame submission · ms',d.trials.flatMap((r,i)=>[['Queue '+(i+1),r.queueMS],['Handler '+(i+1),r.handlerToSubmitMS]])],
  resident:d=>['Actor texture storage · MiB',d.stages.filter(r=>['load','156','300','360','dispose'].includes(r.phase)).map(r=>[({load:'Poster',dispose:'Disposed'})[r.phase]||'Frame '+r.frame,r.leadBytes/2**20])],

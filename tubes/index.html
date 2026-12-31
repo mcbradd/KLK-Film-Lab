@@ -7,6 +7,7 @@
 body { margin:0; background:#080e18; color:#eef5ff; font:16px system-ui; }
 main { height:100dvh; display:grid; grid-template-rows:auto 1fr auto; }
 header,footer { padding:1rem; display:flex; align-items:center; justify-content:center; flex-wrap:wrap; gap:1rem; }
+a.play { background:#080e18; color:#b6efff; }
 h1 { font-size:1.2rem; margin:0 auto 0 0; }
 button { font:inherit; padding:.5rem .8rem; border-radius:.5rem; background:#182032; border:1px solid #49556c; color:inherit; cursor:pointer; }
 button[aria-pressed=true] { background:#75e9eb; color:#051019; }
@@ -16,7 +17,7 @@ footer { color:#acbcd3; font-size:.9rem; }
 </style>
 <main>
 <header>
-<a href="../#play/trails" style="color:#b6efff">Playground</a><h1>Helical trails</h1>
+<a href="../#play/trails" class="play">Playground</a><h1>Helical trails</h1>
 <button id="eight" aria-pressed="true">8 sides</button>
 <button id="twelve" aria-pressed="false">12 sides</button>
 <button id="reset">Reset view</button>

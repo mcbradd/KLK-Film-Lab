@@ -1,0 +1,14 @@
+{
+  "title": "One portrait tip at the right shoulder",
+  "question": "Do the six reported shoulder contacts represent a seam or a visible crossing during the opening?",
+  "method": "Run Blender 5.2 with --factory-startup -b Senketsu-09.blend --python-exit-code 1 -P measure.py. Evaluate the skinned portrait and active costume at 257 times from frames 31 to 35, one sixty-fourth frame apart. Measure signed tip distance to shoulder triangle 2843 and check triangle intersections. At three poses cast rays toward 30 points along the six crossing segments from 96 directions and the directed camera. Test a 1.35 mm tip displacement along the shoulder normal at frame 33. Convert it into rest space using the two skin weights. Recheck the affected triangles against the active body at all 361 whole frames.",
+  "finding": "Six pairs came from two coincident vertices on one portrait tip crossing one shoulder triangle. The tip was about 99 percent Head weighted. Its deepest crossing was 1.061 mm at frame 33. Contact occurred at 17 samples from 32.84375 through 33.09375. The directed camera saw none of the crossing points. At frame 33, 14 of 96 other directions exposed at least one point. The trial cleared every sampled contact with a minimum signed gap of 0.289 mm and no new whole-frame body contacts on the patch.",
+  "limitation": "The shoulder label comes from dominant skin weights. It cannot establish whether a modeled attachment was intended. The affected tip belongs to the portrait mesh and the tested surface is part of the costume. Rays test geometric exposure on a finite angular grid, without measuring material opacity, illumination or screen visibility. The trial changes only the two coincident vertices in memory. It does not check every possible subframe outside the opening interval.",
+  "next": "Inspect the patch from the exposed orbital angles before deciding whether the small adjustment improves the close view.",
+  "sources": [
+    {"title":"Geometry extraction","url":"./nape/geometry.py","note":"Checks the source hash, evaluates skinning and reproduces the dominant-weight labels."},
+    {"title":"Visibility and clearance trial","url":"./nape/measure.py","note":"Samples the original and temporary correction using CPU geometry only."},
+    {"title":"Measured contacts and rays","url":"./nape/trace.json","note":"Records signed distances, active-body intersections and occlusion counts."},
+    {"title":"Summary","url":"./nape/test.mjs","note":"Calculates the affected interval, clearance and exposed directions."}
+  ]
+}

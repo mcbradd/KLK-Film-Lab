@@ -1,0 +1,142 @@
+{
+  "sha": "53543e8cf5484e31cb74a33ddc7596b513657af7cf9cf9ce14107d0e5b38794a",
+  "chrome": "159.0.8154.113",
+  "size": [
+    960,
+    540
+  ],
+  "groups": [
+    {
+      "f": 101,
+      "step": 0.0625,
+      "held": {
+        "directed": [
+          34841,
+          31453
+        ],
+        "medianReduction": 7.19,
+        "min": 1.24,
+        "max": 33.64
+      },
+      "actual": {
+        "directed": [
+          37616,
+          39443
+        ],
+        "medianReduction": -7.34,
+        "min": -20.53,
+        "max": 11.82
+      },
+      "motion": {
+        "directed": [
+          6558,
+          10990
+        ],
+        "medianReduction": -356.31,
+        "min": -852.3,
+        "max": -115.07
+      },
+      "repeat": 0,
+      "match": 0
+    },
+    {
+      "f": 101,
+      "step": 1,
+      "held": {
+        "directed": [
+          34401,
+          30936
+        ],
+        "medianReduction": 7.97,
+        "min": 1.04,
+        "max": 33.08
+      },
+      "actual": {
+        "directed": [
+          44102,
+          99091
+        ],
+        "medianReduction": -239.29,
+        "min": -365.06,
+        "max": -110.19
+      },
+      "motion": {
+        "directed": [
+          32495,
+          88257
+        ],
+        "medianReduction": -682.77,
+        "min": -913.73,
+        "max": -365.17
+      },
+      "repeat": 3,
+      "match": 0
+    },
+    {
+      "f": 298,
+      "step": 0.0625,
+      "held": {
+        "directed": [
+          32312,
+          32649
+        ],
+        "medianReduction": 1.96,
+        "min": -0.9,
+        "max": 8.85
+      },
+      "actual": {
+        "directed": [
+          35507,
+          52876
+        ],
+        "medianReduction": -97.07,
+        "min": -155.3,
+        "max": -62.19
+      },
+      "motion": {
+        "directed": [
+          11042,
+          27492
+        ],
+        "medianReduction": -298.88,
+        "min": -505.71,
+        "max": -207.17
+      },
+      "repeat": 0,
+      "match": 0
+    },
+    {
+      "f": 298,
+      "step": 1,
+      "held": {
+        "directed": [
+          35265,
+          35578
+        ],
+        "medianReduction": 2.21,
+        "min": -1.74,
+        "max": 9.24
+      },
+      "actual": {
+        "directed": [
+          48636,
+          118829
+        ],
+        "medianReduction": -356.22,
+        "min": -513.62,
+        "max": -199.34
+      },
+      "motion": {
+        "directed": [
+          45713,
+          115944
+        ],
+        "medianReduction": -375.61,
+        "min": -542.76,
+        "max": -219.76
+      },
+      "repeat": 0,
+      "match": 0
+    }
+  ]
+}

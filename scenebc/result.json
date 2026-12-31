@@ -1,0 +1,296 @@
+{
+  "originalNormalBytes": 268435452,
+  "originalLeadBytes": 805306356,
+  "trials": [
+    {
+      "name": "half",
+      "normalBytes": 67108860,
+      "leadBytes": 603979764,
+      "savedBytes": 201326592,
+      "matchingCamera": true,
+      "uploads": 0,
+      "nonPortrait32": 36,
+      "portrait32": 9215,
+      "transition32": 27556,
+      "rows": [
+        {
+          "frame": 15,
+          "mode": "directed",
+          "p99": 1,
+          "peak": 20,
+          "changed32": 0,
+          "brightP99": 1,
+          "bright32": 0
+        },
+        {
+          "frame": 32,
+          "mode": "portrait",
+          "p99": 10,
+          "peak": 207,
+          "changed32": 4046,
+          "brightP99": 23,
+          "bright32": 707
+        },
+        {
+          "frame": 66,
+          "mode": "orbit",
+          "p99": 1,
+          "peak": 11,
+          "changed32": 0,
+          "brightP99": 1,
+          "bright32": 0
+        },
+        {
+          "frame": 112,
+          "mode": "directed",
+          "p99": 1,
+          "peak": 58,
+          "changed32": 8,
+          "brightP99": 2,
+          "bright32": 3
+        },
+        {
+          "frame": 156,
+          "mode": "directed",
+          "p99": 1,
+          "peak": 60,
+          "changed32": 13,
+          "brightP99": 4,
+          "bright32": 5
+        },
+        {
+          "frame": 210,
+          "mode": "orbit",
+          "p99": 0,
+          "peak": 29,
+          "changed32": 0,
+          "brightP99": 1,
+          "bright32": 0
+        },
+        {
+          "frame": 259,
+          "mode": "orbit",
+          "p99": 1,
+          "peak": 20,
+          "changed32": 0,
+          "brightP99": 2,
+          "bright32": 0
+        },
+        {
+          "frame": 286,
+          "mode": "directed",
+          "p99": 1,
+          "peak": 143,
+          "changed32": 12,
+          "brightP99": 3,
+          "bright32": 7
+        },
+        {
+          "frame": 300,
+          "mode": "portrait",
+          "p99": 12,
+          "peak": 229,
+          "changed32": 5169,
+          "brightP99": 33,
+          "bright32": 1088
+        },
+        {
+          "frame": 343,
+          "mode": "orbit",
+          "p99": 1,
+          "peak": 49,
+          "changed32": 3,
+          "brightP99": 3,
+          "bright32": 3
+        }
+      ],
+      "transition": [
+        {
+          "frames": [
+            31.5,
+            32
+          ],
+          "p99": 14,
+          "peak": 246,
+          "changed8": 42975,
+          "changed32": 7029
+        },
+        {
+          "frames": [
+            32,
+            32.5
+          ],
+          "p99": 13,
+          "peak": 250,
+          "changed8": 36479,
+          "changed32": 6050
+        },
+        {
+          "frames": [
+            299.5,
+            300
+          ],
+          "p99": 16,
+          "peak": 269,
+          "changed8": 49292,
+          "changed32": 7521
+        },
+        {
+          "frames": [
+            300,
+            300.5
+          ],
+          "p99": 15,
+          "peak": 317,
+          "changed8": 46382,
+          "changed32": 6956
+        }
+      ]
+    },
+    {
+      "name": "bc7",
+      "normalBytes": 67108944,
+      "leadBytes": 603979848,
+      "savedBytes": 201326508,
+      "matchingCamera": true,
+      "uploads": 39,
+      "nonPortrait32": 4497,
+      "portrait32": 1919,
+      "transition32": 6991,
+      "rows": [
+        {
+          "frame": 15,
+          "mode": "directed",
+          "p99": 2,
+          "peak": 135,
+          "changed32": 100,
+          "brightP99": 7,
+          "bright32": 30
+        },
+        {
+          "frame": 32,
+          "mode": "portrait",
+          "p99": 6,
+          "peak": 113,
+          "changed32": 457,
+          "brightP99": 14,
+          "bright32": 88
+        },
+        {
+          "frame": 66,
+          "mode": "orbit",
+          "p99": 2,
+          "peak": 47,
+          "changed32": 16,
+          "brightP99": 8,
+          "bright32": 16
+        },
+        {
+          "frame": 112,
+          "mode": "directed",
+          "p99": 5,
+          "peak": 162,
+          "changed32": 800,
+          "brightP99": 17,
+          "bright32": 337
+        },
+        {
+          "frame": 156,
+          "mode": "directed",
+          "p99": 7,
+          "peak": 207,
+          "changed32": 1321,
+          "brightP99": 23,
+          "bright32": 552
+        },
+        {
+          "frame": 210,
+          "mode": "orbit",
+          "p99": 2,
+          "peak": 118,
+          "changed32": 188,
+          "brightP99": 4,
+          "bright32": 36
+        },
+        {
+          "frame": 259,
+          "mode": "orbit",
+          "p99": 3,
+          "peak": 165,
+          "changed32": 501,
+          "brightP99": 15,
+          "bright32": 259
+        },
+        {
+          "frame": 286,
+          "mode": "directed",
+          "p99": 7,
+          "peak": 184,
+          "changed32": 1008,
+          "brightP99": 22,
+          "bright32": 443
+        },
+        {
+          "frame": 300,
+          "mode": "portrait",
+          "p99": 9,
+          "peak": 165,
+          "changed32": 1462,
+          "brightP99": 21,
+          "bright32": 416
+        },
+        {
+          "frame": 343,
+          "mode": "orbit",
+          "p99": 4,
+          "peak": 161,
+          "changed32": 563,
+          "brightP99": 24,
+          "bright32": 562
+        }
+      ],
+      "transition": [
+        {
+          "frames": [
+            31.5,
+            32
+          ],
+          "p99": 9,
+          "peak": 125,
+          "changed8": 27961,
+          "changed32": 991
+        },
+        {
+          "frames": [
+            32,
+            32.5
+          ],
+          "p99": 8,
+          "peak": 118,
+          "changed8": 23873,
+          "changed32": 961
+        },
+        {
+          "frames": [
+            299.5,
+            300
+          ],
+          "p99": 12,
+          "peak": 172,
+          "changed8": 45389,
+          "changed32": 2696
+        },
+        {
+          "frames": [
+            300,
+            300.5
+          ],
+          "p99": 12,
+          "peak": 192,
+          "changed8": 42567,
+          "changed32": 2343
+        }
+      ]
+    }
+  ]
+}

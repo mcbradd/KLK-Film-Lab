@@ -1,0 +1,321 @@
+{
+  "build": "53543e8cf5484e31cb74a33ddc7596b513657af7cf9cf9ce14107d0e5b38794a",
+  "chrome": "159.0.8154.113",
+  "runs": [
+    {
+      "mode": "control",
+      "profiled": false,
+      "readyMS": 2568.1,
+      "prepSubmitMS": 0,
+      "frames": [
+        {
+          "frame": 2,
+          "wallMS": 242,
+          "logMS": 0,
+          "uploadMS": 0,
+          "statusMS": 0,
+          "shaderMS": 0,
+          "buffersMS": 0
+        },
+        {
+          "frame": 66,
+          "wallMS": 156,
+          "logMS": 0,
+          "uploadMS": 0,
+          "statusMS": 0,
+          "shaderMS": 0,
+          "buffersMS": 0
+        },
+        {
+          "frame": 156,
+          "wallMS": 154.8,
+          "logMS": 0,
+          "uploadMS": 0,
+          "statusMS": 0,
+          "shaderMS": 0,
+          "buffersMS": 0
+        },
+        {
+          "frame": 300,
+          "wallMS": 185.1,
+          "logMS": 0,
+          "uploadMS": 0,
+          "statusMS": 0,
+          "shaderMS": 0,
+          "buffersMS": 0
+        }
+      ],
+      "repeatedPeakMS": 0.9
+    },
+    {
+      "mode": "observe",
+      "profiled": true,
+      "readyMS": 2416.5,
+      "prepSubmitMS": 0,
+      "frames": [
+        {
+          "frame": 2,
+          "wallMS": 237.7,
+          "logMS": 229.2,
+          "uploadMS": 0,
+          "statusMS": 230.9,
+          "shaderMS": 0.6,
+          "buffersMS": 0.4
+        },
+        {
+          "frame": 66,
+          "wallMS": 181.9,
+          "logMS": 175.6,
+          "uploadMS": 0,
+          "statusMS": 177,
+          "shaderMS": 0.3,
+          "buffersMS": 0.3
+        },
+        {
+          "frame": 156,
+          "wallMS": 173.6,
+          "logMS": 163.3,
+          "uploadMS": 0,
+          "statusMS": 165.6,
+          "shaderMS": 0.7,
+          "buffersMS": 1
+        },
+        {
+          "frame": 300,
+          "wallMS": 232.1,
+          "logMS": 18.4,
+          "uploadMS": 209.2,
+          "statusMS": 18.9,
+          "shaderMS": 0.1,
+          "buffersMS": 0.4
+        }
+      ],
+      "repeatedPeakMS": 2.3
+    },
+    {
+      "mode": "compile",
+      "profiled": true,
+      "readyMS": 2703.2,
+      "prepSubmitMS": 6.8,
+      "frames": [
+        {
+          "frame": 2,
+          "wallMS": 6.7,
+          "logMS": 2.9,
+          "uploadMS": 0,
+          "statusMS": 4,
+          "shaderMS": 0.2,
+          "buffersMS": 0.2
+        },
+        {
+          "frame": 66,
+          "wallMS": 5.4,
+          "logMS": 1.8,
+          "uploadMS": 0,
+          "statusMS": 2.7,
+          "shaderMS": 0,
+          "buffersMS": 0.3
+        },
+        {
+          "frame": 156,
+          "wallMS": 57.5,
+          "logMS": 50.5,
+          "uploadMS": 0,
+          "statusMS": 51.9,
+          "shaderMS": 0.3,
+          "buffersMS": 1
+        },
+        {
+          "frame": 300,
+          "wallMS": 145.3,
+          "logMS": 0.5,
+          "uploadMS": 141.9,
+          "statusMS": 0.7,
+          "shaderMS": 0,
+          "buffersMS": 0.2
+        }
+      ],
+      "repeatedPeakMS": 2
+    },
+    {
+      "mode": "texture",
+      "profiled": true,
+      "readyMS": 1943.1,
+      "prepSubmitMS": 122.2,
+      "frames": [
+        {
+          "frame": 2,
+          "wallMS": 122.1,
+          "logMS": 114.2,
+          "uploadMS": 0,
+          "statusMS": 116.2,
+          "shaderMS": 0.5,
+          "buffersMS": 0.2
+        },
+        {
+          "frame": 66,
+          "wallMS": 172.4,
+          "logMS": 167.1,
+          "uploadMS": 0,
+          "statusMS": 168.9,
+          "shaderMS": 0.2,
+          "buffersMS": 0.2
+        },
+        {
+          "frame": 156,
+          "wallMS": 138.6,
+          "logMS": 131.7,
+          "uploadMS": 0.1,
+          "statusMS": 133,
+          "shaderMS": 0.6,
+          "buffersMS": 0.7
+        },
+        {
+          "frame": 300,
+          "wallMS": 17.4,
+          "logMS": 15.6,
+          "uploadMS": 0,
+          "statusMS": 15.8,
+          "shaderMS": 0,
+          "buffersMS": 0
+        }
+      ],
+      "repeatedPeakMS": 1.4
+    },
+    {
+      "mode": "both",
+      "profiled": true,
+      "readyMS": 2366.1,
+      "prepSubmitMS": 222.8,
+      "frames": [
+        {
+          "frame": 2,
+          "wallMS": 11.2,
+          "logMS": 3.9,
+          "uploadMS": 0.1,
+          "statusMS": 5,
+          "shaderMS": 0.2,
+          "buffersMS": 0.5
+        },
+        {
+          "frame": 66,
+          "wallMS": 6,
+          "logMS": 2.4,
+          "uploadMS": 0.1,
+          "statusMS": 3.4,
+          "shaderMS": 0,
+          "buffersMS": 0.2
+        },
+        {
+          "frame": 156,
+          "wallMS": 55,
+          "logMS": 46.7,
+          "uploadMS": 0,
+          "statusMS": 48.5,
+          "shaderMS": 0.3,
+          "buffersMS": 0.6
+        },
+        {
+          "frame": 300,
+          "wallMS": 3.4,
+          "logMS": 0.7,
+          "uploadMS": 0,
+          "statusMS": 1,
+          "shaderMS": 0,
+          "buffersMS": 0.1
+        }
+      ],
+      "repeatedPeakMS": 2.1
+    },
+    {
+      "mode": "observe",
+      "profiled": true,
+      "readyMS": 1824.8,
+      "prepSubmitMS": 0,
+      "frames": [
+        {
+          "frame": 2,
+          "wallMS": 282.2,
+          "logMS": 273.7,
+          "uploadMS": 0.1,
+          "statusMS": 275.2,
+          "shaderMS": 0.5,
+          "buffersMS": 0.2
+        },
+        {
+          "frame": 66,
+          "wallMS": 155.3,
+          "logMS": 151.2,
+          "uploadMS": 0,
+          "statusMS": 152.2,
+          "shaderMS": 0.4,
+          "buffersMS": 0
+        },
+        {
+          "frame": 156,
+          "wallMS": 144.6,
+          "logMS": 137,
+          "uploadMS": 0.1,
+          "statusMS": 138.4,
+          "shaderMS": 0.7,
+          "buffersMS": 0.6
+        },
+        {
+          "frame": 300,
+          "wallMS": 139,
+          "logMS": 17.6,
+          "uploadMS": 119.1,
+          "statusMS": 17.9,
+          "shaderMS": 0.1,
+          "buffersMS": 0
+        }
+      ],
+      "repeatedPeakMS": 0.9
+    },
+    {
+      "mode": "control",
+      "profiled": false,
+      "readyMS": 1994.9,
+      "prepSubmitMS": 0,
+      "frames": [
+        {
+          "frame": 2,
+          "wallMS": 284.8,
+          "logMS": 0,
+          "uploadMS": 0,
+          "statusMS": 0,
+          "shaderMS": 0,
+          "buffersMS": 0
+        },
+        {
+          "frame": 66,
+          "wallMS": 170.2,
+          "logMS": 0,
+          "uploadMS": 0,
+          "statusMS": 0,
+          "shaderMS": 0,
+          "buffersMS": 0
+        },
+        {
+          "frame": 156,
+          "wallMS": 146.2,
+          "logMS": 0,
+          "uploadMS": 0,
+          "statusMS": 0,
+          "shaderMS": 0,
+          "buffersMS": 0
+        },
+        {
+          "frame": 300,
+          "wallMS": 194.7,
+          "logMS": 0,
+          "uploadMS": 0,
+          "statusMS": 0,
+          "shaderMS": 0,
+          "buffersMS": 0
+        }
+      ],
+      "repeatedPeakMS": 1.5
+    }
+  ]
+}

@@ -15,7 +15,7 @@ export const lessons = [
     why:['The white line turns inside the ring. The flat ribbon keeps facing you, even on pause.','The white disc shows the round end of the tube. Its edges stay fixed as you turn.'],
     tip:'For a fixed camera, a ribbon can suggest volume with very little geometry. Use a tube when the viewer can pause and walk around the effect.',
     test:'The ring marks a slice through the trail. Look for the core hiding the far side of the stream. The original study tests a larger set of spiral paths.',
-    studies:['trails','tubes','gpu09','clocks']
+    studies:['trails','tubes','gpu09','clocks','seams09','wrap']
   },{
     id:'scarf',title:'Cloth in wind',accent:'#f699a3',
     ask:'Play the breeze. Compare a gentle ripple with a gust and follow the trim from the fixed end to the tip.',
@@ -39,7 +39,7 @@ export const lessons = [
     why:['The flat face catches one broad reflection. Add the pattern to break it into smaller highlights.','The pattern looks raised, but the face is still flat. Turn the medal sideways to check.'],
     tip:'A normal map tells the light which direction each tiny patch seems to face. Use it for fine detail. Model the shapes that need to change the outline.',
     test:'Here the pattern is generated in the browser. The film experiment measures how image compression changes these lighting directions.',
-    studies:['texture','webp','resident','blocks','half']
+    studies:['texture','webp','resident','blocks','half','scenebc']
   },{
     id:'fold',file:'wings',title:'Wing hinges',accent:'#ffb47b',
     ask:'Pull the feather layers apart. Look beside the gold pin, then play the fold. What holds the wings on?',
@@ -47,7 +47,7 @@ export const lessons = [
     why:['The feather roots sit on the pin. From the side you can see how tightly the layers are packed.','There is space between the layers, but their roots now float behind the pin. Turn to a side view.'],
     tip:'Clearing an overlap can break an attachment. Check the roots throughout the fold. The front view alone can hide a large gap.',
     test:'This model exaggerates the offset. The measured mount held the feathers together, but its connectors hit the actor. Check the body as well as the hinge.',
-    studies:['layers','hinge','wings','spacing','socket','actor','carrier','seat','taper','arc','guides']
+    studies:['layers','hinge','wings','spacing','socket','actor','carrier','seat','taper','arc','guides','route09']
   },{
     id:'hair',title:'Hair clearance',accent:'#e6a5cc',
     ask:'Follow the highlighted lock past the shoulder. Can you lift it clear without moving the rest of the hair?',
@@ -55,7 +55,7 @@ export const lessons = [
     why:['Part of the strand sinks through the shoulder. Turn sideways to see where it disappears.','The gold lock lifts away from the shoulder. Scrub to check for a pink contact marker.'],
     tip:'Correct the smallest area that fixes the contact. Raising all the hair can introduce new collisions elsewhere. Check the full width of a strand between poses.',
     test:'The rounded shoulder stands in for the collision surface. This authored bend illustrates a local correction. The earlier film test needed a local lift. The newer hair passed its shoulder checks without one.',
-    studies:['filament','hair','hairfit','quathair','subhair','strength','morph','decoded']
+    studies:['filament','hair','hairfit','quathair','subhair','strength','morph','decoded','nape']
   },{
     id:'lens',title:'Lens choice',accent:'#ff9772',
     ask:'Zoom in on the gate. Watch where the mountain sits behind it as the edges of the shot fall away.',
@@ -63,7 +63,7 @@ export const lessons = [
     why:['The wide shot includes the edges of the island. The lens takes in a larger angle.','The gate fills more of the shot. The mountain stays lined up because the camera has not moved.'],
     tip:'A longer lens narrows the view from a fixed position. Move the camera instead and nearby objects shift against the background. Drag to try that second change.',
     test:'The miniature uses a 24 mm sensor height and an exaggerated zoom. The film experiment transfers a much smaller lens edit to specific frames.',
-    studies:['lens','edit','drag','orbit','playback','framing','portrait','turn','sustain','prime','preload','poster','midplay']
+    studies:['lens','edit','drag','orbit','playback','framing','portrait','turn','sustain','prime','preload','poster','midplay','stalls','delayed']
   },{
     id:'ground',title:'Landing marks',accent:'#8fcbff',initial:1,
     ask:'The player jumped past a step. At frame 240, switch to visited steps only. Which footprint disappears?',

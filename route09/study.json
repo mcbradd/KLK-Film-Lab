@@ -1,0 +1,26 @@
+{
+  "slug": "route09",
+  "title": "A different attachment point for the right wing foot",
+  "question": "Do the strands pass through a closed mount, and can moving the foot attachment clear the hair without changing the guides?",
+  "method": "Rebuild the revision 09 tapered mount and rear seat. At 17 eighth-frame poses from 265 through 267, treat the rail, foot, three arms and contacted shells as nodes. Count only measured connector and shell contacts as edges. Compare the original tapered foot to a split trial with a keyed strand displacement of +1, +2, -1 mm and midpoint bend of -6 mm along Y and Z. Then relocate the foot from the ruby seam to the right enamel shell at local coordinates -110, 106, -48.5 mm. Keep the original rail motion, foot taper and strand poses. Test both directions of finite triangle edge crossings at 829 poses, including the 685 original samples, the 1/64 sweep from 265 to 267 and the 1/128 sweep from 265.25 to 266.5. Verify the rail joints, attachments and seat.",
+  "finding": "The right mount had nine nodes and eight edges in one connected component with no cycle in all 17 graph samples. The nearest strand tip was 43.9476 mm from the foot axis. The crossing occurred between guide rings 9 and 10. The original foot crossed the actor at 27 poses. The split adjustment cleared those poses but introduced 28 later crossings. The fixed enamel attachment cleared all 829 samples and kept all eight rail joints, eight shell attachments and both seat contacts. Its foot length varied from 1.232 to 18.2792 mm. The largest local attachment radius was 1.3069 mm.",
+  "limitation": "The contact graph describes the connector assembly only. It does not establish the topology of all overlapping actor, collar and hair surfaces. Finite edge checks can miss containment, coplanar overlap and crossings between samples. This is a geometric fit with a changing foot length. It does not test a physical joint, visibility, the blade or stage effects. Existing actor and gorget crossings remain outside the connector clearance claim.",
+  "next": "Inspect the shortened foot and its enamel attachment during the reveal and collapse. Check arm and rail clearance between sampled poses before integrating this route.",
+  "sources": [
+    {
+      "title": "Kawaii Physics moving collision limits",
+      "url": "https://github.com/pafuhana1213/KawaiiPhysics/blob/7583612e23c148fac9cc4c146161559f6f70de0d/Plugins/KawaiiPhysics/Source/KawaiiPhysics/Private/AnimNode_KawaiiPhysics.cpp#L856-L867",
+      "note": "The source updates capsule and tapered capsule limits with the posed bones. This supports checking the full moving connector instead of a single tip position."
+    },
+    {
+      "title": "Blender cloth and hair collision geometry",
+      "url": "https://github.com/blender/blender/blob/main/source/blender/blenkernel/intern/cloth.cc#L64-L110",
+      "note": "The hair branch inserts edges into the spatial tree. The trial uses the complete strand surfaces and reports the tip distance separately."
+    },
+    {
+      "title": "Taper baseline",
+      "url": "./taper/result.json",
+      "note": "The same foot radius and rail motion provide the comparison."
+    }
+  ]
+}
