@@ -1,0 +1,117 @@
+{
+  "build": "c9fa79721c76e929517de66865814776801f5be014baaa51a87bc08a980ea2ab",
+  "rows": [
+    {
+      "view": [
+        170,
+        135,
+        0
+      ],
+      "samples": 1060,
+      "weak": [
+        668,
+        105,
+        147
+      ],
+      "interior": 11602,
+      "luma": [
+        24.89,
+        52.15,
+        51.21
+      ],
+      "detail": [
+        5.57,
+        5.62,
+        7.48
+      ],
+      "control": 26,
+      "restored": 0,
+      "frontDelta": null
+    },
+    {
+      "view": [
+        170,
+        180,
+        0
+      ],
+      "samples": 1264,
+      "weak": [
+        945,
+        242,
+        230
+      ],
+      "interior": 15291,
+      "luma": [
+        27.46,
+        41.42,
+        48.55
+      ],
+      "detail": [
+        6.04,
+        5.85,
+        9.45
+      ],
+      "control": 73,
+      "restored": 73,
+      "frontDelta": null
+    },
+    {
+      "view": [
+        175,
+        180,
+        15
+      ],
+      "samples": 1075,
+      "weak": [
+        853,
+        164,
+        195
+      ],
+      "interior": 12877,
+      "luma": [
+        23.77,
+        58.51,
+        60.05
+      ],
+      "detail": [
+        5.04,
+        5.6,
+        8.75
+      ],
+      "control": 11,
+      "restored": 12,
+      "frontDelta": null
+    },
+    {
+      "view": [
+        170,
+        0,
+        0
+      ],
+      "samples": 1023,
+      "weak": [
+        333,
+        333,
+        333
+      ],
+      "interior": 12195,
+      "luma": [
+        53.2,
+        53.2,
+        53.2
+      ],
+      "detail": [
+        10.26,
+        10.26,
+        10.26
+      ],
+      "control": 0,
+      "restored": 0,
+      "frontDelta": 0
+    }
+  ],
+  "errors": [],
+  "trial": "b205d5f8582dc81c34f740298401e82da0aba3f1b2d606c3c949dcd884d242ee",
+  "chrome": "159.0.8154.113",
+  "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4090 (0x00002684) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+}

@@ -1,0 +1,20 @@
+{
+  "title": "Whole-bank depth separation",
+  "question": "Can rigid offsets along the collar axis clear both the feather banks and the gorget while preserving the wing outline?",
+  "method": "Match the revision 07 viewer GLB. Check the 285.245 mm local bank extent, unit collar scale and 1.048 sweep scale at frame 169. Preserve the animated rotations. Translate banks 1 through 3 on each side along collar negative Z by 50, 110 and 170 mm or 50, 130 and 210 mm, compensating for animated parent scale. Reuse the matching hinge baseline for contact lengths. Test triangle edges against opposing faces in both directions at 286 half-frame poses from 155 through 297.5. Compare horizontal bounds of all bank vertices under orthographic projection at 0, 45 and 90 degrees around Y.",
+  "finding": "The original banks cross each other at 286 poses and the gorget at 283. Both offsets clear frames 156.5, 169 and 297.5. The narrower stack clears the gorget but retains bank crossings at 16 poses from 282.5 through 290. The wider stack clears both throughout the sample. Its front bounds match the original, but an edge moves 148.49 mm at 45 degrees and 210 mm in profile. The root displacement makes this unsuitable for the current mounts.",
+  "limitation": "Projection bounds miss internal gaps, perspective and occlusion. Edge tests can miss coplanar overlap, containment and crossings between samples. The test omits the actor and leaves the sweep mounts at their original positions.",
+  "next": "Use the wider stack as a clearance control. Test revised feather curvature and a connected hinge before accepting any depth displacement.",
+  "sources": [
+    {
+      "title": "Revision 07 hinge study",
+      "url": "./hinge/result.json",
+      "note": "The original sample provides the baseline contact counts and the earlier root-only trial."
+    },
+    {
+      "title": "Three.js r188 ray tests",
+      "url": "https://github.com/mrdoob/three.js/blob/r188/src/math/Ray.js",
+      "note": "The extractor restricts triangle hits to the finite length of each edge."
+    }
+  ]
+}

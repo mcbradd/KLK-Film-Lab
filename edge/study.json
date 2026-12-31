@@ -1,0 +1,35 @@
+{
+  "title": "Feather edges in the rear view",
+  "question": "Can a narrower highlight keep the feather channels visible as the camera rises behind the character?",
+  "method": "Run python FilmLab/edge/extract.py .dcc/Senketsu-07-lab.html --review locally. Compare the native finish, combined light and edge treatment in Chrome at 1280 × 720 with Fit and effects on. The edge shader welds coincident positions on each quill and measures vertex distance to the nearest sharp crease. It fades the copper accent from 1 to 7 mm and adds a softer, less saturated grazing light. Estimate the wing mask by hiding the wings with effects off. Count horizontal and vertical outline probes with less than 20 levels of luma contrast across three pixels on either side. At least five pixels inside the mask, average the absolute luma difference between adjacent pixels in both directions.",
+  "finding": "The fourth-power grazing trial left 937 of 945 weak rear probes. Adding a crease accent and softening the grazing response brought that count to 230. The combined light had 242. At 135° the count rose from 105 to 147 and at frame 175 with 15° pitch it rose from 164 to 195. The tilted view showed clearer copper rims and dark red channels. Mean adjacent-pixel contrast rose from 5.60 to 8.75 levels there, while mean luma rose from 58.51 to 60.05. Front metrics matched.",
+  "limitation": "The mask includes the collar and can pick up shadow changes. The contrast measure includes newly lit creases. It cannot isolate original surface detail. Repeat captures differed by up to 73 pixels. These held poses do not measure motion stability or startup cost.",
+  "next": "Inspect the moving fold for bright flashes and measure the setup cost of the crease calculation.",
+  "sources": [
+    {
+      "title": "Combined viewer",
+      "url": "./combined/build.py",
+      "note": "Builds the local review input with hair gains and the previous light."
+    },
+    {
+      "title": "Feather shader",
+      "url": "./edge/shader.py",
+      "note": "Writes a fresh stamped copy and verifies its revision."
+    },
+    {
+      "title": "Local capture",
+      "url": "./edge/extract.py",
+      "note": "The optional review flag prints private crops for inspection."
+    },
+    {
+      "title": "Matched measurements",
+      "url": "./edge/result.json",
+      "note": "Arrays follow native, combined and edge order. The control and restored fields count changed pixels when replaying the combined treatment."
+    },
+    {
+      "title": "City rim lighting in Three.js",
+      "url": "https://x.com/rayanabdulcader/status/2137812528369389954",
+      "note": "Related creator breakdown found on X. The post describes a cel shader with rim lighting. This experiment uses an independent implementation."
+    }
+  ]
+}

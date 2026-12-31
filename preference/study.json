@@ -1,0 +1,13 @@
+{
+  "title": "Effects retry and remembered mute",
+  "question": "Can a viewer recover from Chrome's autoplay denial with one click and keep a deliberate mute across reloads?",
+  "method": "Run python FilmLab/preference/measure.py Senketsu-07.html on Windows with Playwright and Chrome 159.0.8154.113. The harness creates a temporary profile and local copies on G:. It starts playback on klk-ready without input, requires a gesture for autoplay and records native play promises for 750 ms. It then clicks the sound button, mutes and reloads. The third run throws SecurityError on storage reads and writes.",
+  "finding": "The original kept showing Mute effects during rejection and needed two clicks to start the effects track. The candidate stopped after one denial, offered Retry effects and started the track on the first click. An explicit mute survived reload with zero playback requests. With blocked storage the controls still worked, and reload returned to Retry effects.",
+  "limitation": "One run per variant on local file URLs. Chrome output was muted. Media time and playback state establish transport behavior only. The storage failure was simulated.",
+  "next": "Check the same interaction on the deployed origin and test delayed promise rejection during a pause.",
+  "sources": [
+    {"title":"Chrome harness and temporary changes","url":"./preference/measure.py","note":"Uses the original film hash and observes native playback promises."},
+    {"title":"Recorded states and calls","url":"./preference/trace.json","note":"Page clock in milliseconds and media time in seconds."},
+    {"title":"Playback comparison","url":"./preference/test.mjs","note":"Counts denials and checks control states and recovery."}
+  ]
+}

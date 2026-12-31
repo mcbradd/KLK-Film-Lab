@@ -1,0 +1,241 @@
+{
+  "sha256": "a87c44bf13669a20513d525e5a77050a57a1d3110448f83a494c9f60fd5f89b8",
+  "three": "188",
+  "embeddedMatch": true,
+  "spanMM": 285.2453,
+  "scale169": 1.048,
+  "frames": 286,
+  "yawDegrees": [
+    0,
+    45,
+    90
+  ],
+  "original": {
+    "offsetsMM": [
+      0,
+      0,
+      0
+    ],
+    "bankContactFrames": 286,
+    "gorgetContactFrames": 283,
+    "claspContactFrames": 0,
+    "bankLengthMM": 2673859.35,
+    "gorgetLengthMM": 1637863.51,
+    "maxEdgeShiftMM": [
+      0,
+      0,
+      0
+    ],
+    "samples": [
+      {
+        "frame": 156.5,
+        "bankMM": 406.82,
+        "gorgetMM": 168.23,
+        "projectedBoundsMM": [
+          [
+            -66.07,
+            66.37
+          ],
+          [
+            -60.99,
+            37.38
+          ],
+          [
+            -20.27,
+            -11.42
+          ]
+        ]
+      },
+      {
+        "frame": 169,
+        "bankMM": 7555.65,
+        "gorgetMM": 5737.03,
+        "projectedBoundsMM": [
+          [
+            -501.7,
+            495.76
+          ],
+          [
+            -450.66,
+            272.4
+          ],
+          [
+            -171.66,
+            9.07
+          ]
+        ]
+      },
+      {
+        "frame": 297.5,
+        "bankMM": 1531.19,
+        "gorgetMM": 2111.4,
+        "projectedBoundsMM": [
+          [
+            -53.83,
+            54.54
+          ],
+          [
+            -63.22,
+            26.5
+          ],
+          [
+            -35.82,
+            -7.33
+          ]
+        ]
+      }
+    ]
+  },
+  "narrow": {
+    "offsetsMM": [
+      -50,
+      -110,
+      -170
+    ],
+    "bankContactFrames": 16,
+    "gorgetContactFrames": 0,
+    "claspContactFrames": 0,
+    "bankLengthMM": 6235.37,
+    "gorgetLengthMM": 0,
+    "maxEdgeShiftMM": [
+      0,
+      120.21,
+      170
+    ],
+    "samples": [
+      {
+        "frame": 156.5,
+        "bankMM": 0,
+        "gorgetMM": 0,
+        "projectedBoundsMM": [
+          [
+            -66.07,
+            66.37
+          ],
+          [
+            -181.19,
+            2.02
+          ],
+          [
+            -190.27,
+            -61.42
+          ]
+        ]
+      },
+      {
+        "frame": 169,
+        "bankMM": 0,
+        "gorgetMM": 0,
+        "projectedBoundsMM": [
+          [
+            -501.7,
+            495.76
+          ],
+          [
+            -551.76,
+            216.88
+          ],
+          [
+            -341.66,
+            -40.93
+          ]
+        ]
+      },
+      {
+        "frame": 297.5,
+        "bankMM": 0,
+        "gorgetMM": 0,
+        "projectedBoundsMM": [
+          [
+            -53.83,
+            54.54
+          ],
+          [
+            -183.43,
+            -8.86
+          ],
+          [
+            -205.82,
+            -57.33
+          ]
+        ]
+      }
+    ]
+  },
+  "wide": {
+    "offsetsMM": [
+      -50,
+      -130,
+      -210
+    ],
+    "bankContactFrames": 0,
+    "gorgetContactFrames": 0,
+    "claspContactFrames": 0,
+    "bankLengthMM": 0,
+    "gorgetLengthMM": 0,
+    "maxEdgeShiftMM": [
+      0,
+      148.49,
+      210
+    ],
+    "samples": [
+      {
+        "frame": 156.5,
+        "bankMM": 0,
+        "gorgetMM": 0,
+        "projectedBoundsMM": [
+          [
+            -66.07,
+            66.37
+          ],
+          [
+            -209.48,
+            2.02
+          ],
+          [
+            -230.27,
+            -61.42
+          ]
+        ]
+      },
+      {
+        "frame": 169,
+        "bankMM": 0,
+        "gorgetMM": 0,
+        "projectedBoundsMM": [
+          [
+            -501.7,
+            495.76
+          ],
+          [
+            -580.05,
+            216.88
+          ],
+          [
+            -381.66,
+            -40.93
+          ]
+        ]
+      },
+      {
+        "frame": 297.5,
+        "bankMM": 0,
+        "gorgetMM": 0,
+        "projectedBoundsMM": [
+          [
+            -53.83,
+            54.54
+          ],
+          [
+            -211.72,
+            -8.86
+          ],
+          [
+            -245.82,
+            -57.33
+          ]
+        ]
+      }
+    ]
+  }
+}

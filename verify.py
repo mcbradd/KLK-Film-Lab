@@ -29,8 +29,8 @@ with sync_playwright() as p:
  assert page.locator('nav a').count()>=5
  page.locator('#area').select_option(value='')
  page.locator('#road summary').click()
- page.locator('#routes a[href="#turnlight"]').click()
- page.wait_for_selector('nav a[aria-current][href="#turnlight"]')
+ page.locator('#routes a[href="#edge"]').click()
+ page.wait_for_selector('nav a[aria-current][href="#edge"]')
  page.set_viewport_size({'width':390,'height':844})
  page.evaluate('window.scrollTo(0,0)')
  page.screenshot(path='phone-lab.png')

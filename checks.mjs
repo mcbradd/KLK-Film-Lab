@@ -10,7 +10,7 @@ globalThis.fetch=async url=>{
 }
 assert.deepEqual(paths.flatMap(p=>p.ids).sort(),Object.keys(plots).sort())
 for(const group of paths)assert.ok(group.ids.includes(group.lead))
-const same=['hinge','subhair','mute','quathair','clearance','elbow','grip','studio','hair','hairfit','rig','blade','revision','mount','wings','gaze','ground','transport','clock','sync']
+const same=['layers','preference','hinge','subhair','mute','quathair','clearance','elbow','grip','studio','hair','hairfit','rig','blade','revision','mount','wings','gaze','ground','transport','clock','sync']
 const cases={}
 for(const [id,plot] of Object.entries(plots)){
  const directory=new URL(id+'/',root)
@@ -30,6 +30,12 @@ for(const [id,plot] of Object.entries(plots)){
  if(same.includes(id))assert.deepEqual(actual,raw,id+' baseline')
  cases[id]=actual
 }
+assert.equal(cases.edge.measures[3].frontDelta,0)
+assert.ok(cases.edge.measures[2].detailGain>3)
+assert.equal(cases.layers.wide.bankContactFrames,0)
+assert.equal(cases.layers.wide.gorgetContactFrames,0)
+assert.equal(cases.layers.narrow.bankContactFrames,16)
+assert.equal(cases.sweep.passes.length,4)
 assert.equal(cases.hinge.original.outside40mm,286)
 assert.ok(cases.hinge.original.maxPivotRadiusMM>400&&cases.hinge.original.maxPivotRadiusMM<500)
 assert.equal(cases.wings.filter.cutoffMetres,.04)
@@ -53,3 +59,7 @@ assert.equal(cases.strip.results[1].framesOver,0)
 assert.equal(cases.cache.resumeErrorMm,0)
 assert.equal(cases.trails.tube8.maxOrbitDriftMm,0)
 console.log(Object.keys(cases).length,'studies executed,',same.length,'complete JSON comparisons')
+const [baseAudio,retryAudio,noStorage]=cases.preference.runs
+assert.ok(baseAudio.deniedInWindow>1&&retryAudio.deniedInWindow===1)
+assert.ok(retryAudio.firstClick&&retryAudio.mutedAfterReload&&!retryAudio.reloadCalls)
+assert.ok(noStorage.storageErrors&&noStorage.unmuted)

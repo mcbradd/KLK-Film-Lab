@@ -1,4 +1,8 @@
 export const plots={
+ edge:d=>['Interior contrast · raised rear view',['Native','Warm','Copper'].map((k,i)=>[k,d.rows[2].detail[i]])],
+ layers:d=>['Poses with bank crossings',['original','narrow','wide'].map(k=>[k,d[k].bankContactFrames])],
+ preference:d=>['Autoplay denials before interaction',d.runs.map(r=>[r.variant,r.deniedInWindow])],
+ sweep:d=>plots.combined(d),
  hinge:d=>['Visible rear segment midpoints · frame 169',['original','stagger'].map(k=>[k,d[k].rearViews.find(r=>r.frame===169).visible[0]])],
  combined:d=>['95th percentile interval · ms',d.runs.map(({trace,candidate},i)=>{
   const times=trace.slice(1).map((r,j)=>r[0]-trace[j][0]).sort((a,b)=>a-b)
