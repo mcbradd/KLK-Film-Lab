@@ -1,0 +1,15 @@
+{
+  "title": "Half-resolution normal maps in the r09 viewer",
+  "question": "What storage can be saved by reducing the three normal maps, and where does the change affect highlights?",
+  "method": "Run python measure.py --run from DCC with the pinned r09 HTML and Lead.glb. In Chrome 159 on the RTX 4090, identify three decoded normal bitmaps by source image hash. Average each 2 × 2 block as a signed RGB vector and normalize it before upload. Keep the linear normal convention and axis signs. Record each map's WebGL allocation including mip levels. Compare ten matched 1920 × 1080 views by the maximum absolute RGB channel difference per pixel. Measure the brightest five percent of the original image by weighted RGB luminance separately.",
+  "finding": "Changing only the three normal maps from 4096 to 2048 reduced nominal Lead storage from 768 to 576 MiB. Eight directed and orbital views had a 99th percentile difference of at most one RGB level. Portraits showed larger changes in hair and collar reflections. At frame 32, 4,046 pixels changed by at least 32 levels. At frame 300, 5,169 did, with a peak difference of 229. The bright-region 99th percentile reached 33 levels at frame 300.",
+  "limitation": "These are nominal texture allocations, not physical VRAM measurements. The original images were still decoded at full size, so the trial saves no transfer bytes. The bright region includes stage effects and is not a specular-only mask. This test covers held frames and does not establish temporal stability.",
+  "next": "Keep the full-resolution source and compare a full-resolution compressed normal map at the same portrait angles. Check motion in the hair and collar highlights before committing to a smaller delivery format.",
+  "sources": [
+    {"title":"Matched capture harness","url":"./half/measure.py","note":"Checks both input hashes, records ten poses and stores private image comparisons locally."},
+    {"title":"Normal reduction","url":"./half/half.js","note":"Averages signed normal vectors, normalizes the result and preserves channel axes."},
+    {"title":"WebGL observer","url":"./half/probe.js","note":"Tracks image identity, mip levels and uploads."},
+    {"title":"Numeric evidence","url":"./half/trace.json","note":"Contains camera state, map fingerprints, storage measurements and pixel statistics."},
+    {"title":"Comparison","url":"./half/test.mjs","note":"Computes storage savings and extracts per-view differences."}
+  ]
+}

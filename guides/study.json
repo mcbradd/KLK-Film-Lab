@@ -1,0 +1,21 @@
+{
+  "slug": "guides",
+  "title": "Moving the strands around the right wing mount",
+  "question": "Can three nearby guides clear the tapered foot without creating other contacts?",
+  "method": "Rebuild the revision 09 actor and rear seat with the original tapered connector. Identify the 197 connected strand components by their first vertex index. Move components 138, 139 and 140 along socket negative X by up to 4 mm after skinning. Apply the same displacement to all three vertices of each ring. Ease the displacement along the last 75 percent of the strand and hold the full value after 85 percent of its length. Ramp in from 264 to 265.25, hold to 266 and ease out by 267.5. Test 789 poses including the 1/64 and interleaved 1/128 samples. Compare swept triangle edge crossings against the actor, other strands, wings, seat and connectors. Measure adjacent ring center distances and total guide length.",
+  "finding": "The unchanged taper crossed the strands at 27 poses. Moving the guides cleared all 27 without losing any mount or seat contacts. The maximum sampled offset speed was 0.1137 m/s. The largest segment length increase was 1.1699 percent and the largest total guide length increase was 0.1179 percent. The adjustment introduced new contact pairs at 131 poses involving the right gorget relief, ruby seam and strands 138 and 140. Summed contact length for the three guides fell from 183293.3776 to 180796.1318 mm. The new contacts prevent acceptance.",
+  "limitation": "The test changes skinned vertex positions and does not author new bone tracks. Ring weights use normalized ring index. The contact tests omit containment, coplanar overlap and crossings between samples. Segment lengths add over time and do not measure penetration depth. Contact pairs refer to a guide and an opposing part at one pose. Existing contacts can shift on the same part.",
+  "next": "Inspect the contact region near the ruby seam and test a guide path that goes around the outer edge of the gorget. Preserve the original root and compare the revised guide against the other strands.",
+  "sources": [
+    {
+      "title": "Taper baseline",
+      "url": "./taper/result.json",
+      "note": "The original foot and rail motion remain fixed."
+    },
+    {
+      "title": "Curved foot control",
+      "url": "./arc/result.json",
+      "note": "The same sample schedule exposed three contacts between the previous key poses."
+    }
+  ]
+}

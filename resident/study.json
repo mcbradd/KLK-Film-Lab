@@ -1,0 +1,14 @@
+{
+  "title": "Which maps stay allocated across the three looks?",
+  "question": "How much texture storage does the r09 viewer request, and which normal maps remain allocated after the look changes?",
+  "method": "Run python measure.py with the r09 HTML path followed by the matching Lead.glb path. Chrome 159 on the RTX 4090 ran at 1280 × 720. Match SHA-256 hashes of image blobs passed to createImageBitmap with the nine GLB image payloads. Associate each bitmap upload with a WebGL texture identity. Count storage once per mip level from texStorage2D and texImage2D. Record deletion and renderer counts at the initial ready pose, frames 0, 15, 66, 156, 300 and 360, and after disposal.",
+  "finding": "All nine image hashes matched once each. Start and Mid allocated six maps on load. Final added three by frame 300. All nine persisted through 360. Each 4096 × 4096 map used 13 levels. The Lead maps requested 536,870,904 bytes initially and 805,306,356 bytes at the end, about 512 and 768 MiB. The three normal maps accounted for about 256 MiB. Disposal deleted all nine and the renderer count fell from 14 to zero. Two 1 × 1 internal placeholders had no explicit deletion. Chrome exposed BPTC and did not expose ASTC.",
+  "limitation": "These are nominal WebGL storage estimates, not measured physical GPU residency. Allocation totals exclude driver padding, staging buffers and other resource types. The test sampled selected poses and one teardown. It cannot prove that repeated playback never leaks. The two placeholders are outside the renderer texture count.",
+  "next": "Compare a BC7 normal-map trial at identical held angles before changing the delivery format. Verify the final highlight motion and first-use upload time.",
+  "sources": [
+    {"title":"Pinned browser harness","url":"./resident/measure.py","note":"Checks the source hashes and drives the original film."},
+    {"title":"Texture observer","url":"./resident/probe.js","note":"Records bitmap fingerprints, allocation sizes, mip levels and deletion calls."},
+    {"title":"Observed allocations","url":"./resident/trace.json","note":"Contains only numeric metadata and hashes. The support flags are BPTC followed by ASTC."},
+    {"title":"Storage calculation","url":"./resident/test.mjs","note":"Counts live storage by texture identity and separates Lead maps from other allocations."}
+  ]
+}

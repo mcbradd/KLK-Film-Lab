@@ -79,4 +79,19 @@ Keep generated GLBs, HTML copies and Blender files in a private scratch director
 - For the clock comparison, run `python clocks/measure.py --original ORIGINAL_HTML --inspection INSPECTION_HTML --output SCRATCH/trace.json --run` with the NVIDIA command line tools available. See [clock test settings](clocks/README.md). The observer reads device clocks without adjusting them.
 - Run `node arc/extract.mjs` with the same inputs as the taper study to check the curved connector.
 
+### Playback, rig motion and texture checks
+
+Use a private scratch checkout for extraction. The tests below read the same revision 09 inputs as earlier studies. All web workers can run from the published measurements alone.
+
+| Study | Reproduction |
+| --- | --- |
+| [Poster](poster/) | Run `node poster/state-test.mjs`, then `python poster/measure.py ORIGINAL_HTML --run` in a private copy. Pass the printed folder's result.json to `python poster/extract.py`. |
+| [Play during a draw](midplay/) | Run `python midplay/measure.py ORIGINAL_HTML --run` in a scratch copy. The test accepts a key event only if its timestamp falls inside a draw and the handler runs after the draw returns. |
+| [Rig transfer](transfer09/) | Set STUDIO_DIRECTORY to the folder with the pinned armor as 0.glb, uniform as 1.glb and corrected blend and GLB in revision2. Set LEAD_GLB and MESHOPT_LIBRARY to the matching Lead.glb and Blender 5.2 meshoptimizer library. Run `python transfer09/measure.py` then launch the matching blend with Blender in background mode using `--python transfer09/verify.py`. The measurement checks original file hashes, including the editable trial. A fresh Blender save will differ. |
+| [Hair guides](guides/) | Use the taper study environment and run `node guides/extract.mjs`. |
+| [Viewer allocations](resident/) | Run `python resident/measure.py ORIGINAL_HTML LEAD_GLB`. The observer tracks 2D WebGL texture calls during a fixed set of poses. |
+| [BC7](blocks/) | Run `python blocks/capture.py LEAD_GLB KTX_EXE SCRATCH/capture` with KTX 4.4.2, NumPy and Pillow 13. Extract the Three.js 0.188.0 npm package under SCRATCH/package. Run `python blocks/browser.py SCRATCH` with Playwright and Chrome on a BC7-capable desktop. |
+
+From DCC run `python PATH_TO_LAB/half/measure.py --run` in a private copy of the study. Keep all generated comparison images private.
+
 Use **Analyze data** in the scratch site's appendix to recalculate the results. For fresh timing measurements compare the new values with the published baseline. Exact clock times will vary. The repository checks intentionally verify the committed traces.

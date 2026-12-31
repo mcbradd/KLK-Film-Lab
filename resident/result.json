@@ -1,0 +1,189 @@
+{
+  "matched": 9,
+  "uniqueSources": 9,
+  "bptc": true,
+  "astc": false,
+  "maps": [
+    {
+      "id": 8,
+      "look": "Mid",
+      "role": "color",
+      "first": "load",
+      "deleted": "dispose",
+      "width": 4096,
+      "height": 4096,
+      "levels": 13,
+      "bytes": 89478484
+    },
+    {
+      "id": 9,
+      "look": "Mid",
+      "role": "normal",
+      "first": "load",
+      "deleted": "dispose",
+      "width": 4096,
+      "height": 4096,
+      "levels": 13,
+      "bytes": 89478484
+    },
+    {
+      "id": 10,
+      "look": "Mid",
+      "role": "packed",
+      "first": "load",
+      "deleted": "dispose",
+      "width": 4096,
+      "height": 4096,
+      "levels": 13,
+      "bytes": 89478484
+    },
+    {
+      "id": 11,
+      "look": "Start",
+      "role": "color",
+      "first": "load",
+      "deleted": "dispose",
+      "width": 4096,
+      "height": 4096,
+      "levels": 13,
+      "bytes": 89478484
+    },
+    {
+      "id": 12,
+      "look": "Start",
+      "role": "normal",
+      "first": "load",
+      "deleted": "dispose",
+      "width": 4096,
+      "height": 4096,
+      "levels": 13,
+      "bytes": 89478484
+    },
+    {
+      "id": 13,
+      "look": "Start",
+      "role": "packed",
+      "first": "load",
+      "deleted": "dispose",
+      "width": 4096,
+      "height": 4096,
+      "levels": 13,
+      "bytes": 89478484
+    },
+    {
+      "id": 14,
+      "look": "Final",
+      "role": "color",
+      "first": "300",
+      "deleted": "dispose",
+      "width": 4096,
+      "height": 4096,
+      "levels": 13,
+      "bytes": 89478484
+    },
+    {
+      "id": 15,
+      "look": "Final",
+      "role": "normal",
+      "first": "300",
+      "deleted": "dispose",
+      "width": 4096,
+      "height": 4096,
+      "levels": 13,
+      "bytes": 89478484
+    },
+    {
+      "id": 16,
+      "look": "Final",
+      "role": "packed",
+      "first": "300",
+      "deleted": "dispose",
+      "width": 4096,
+      "height": 4096,
+      "levels": 13,
+      "bytes": 89478484
+    }
+  ],
+  "stages": [
+    {
+      "phase": "load",
+      "frame": 0,
+      "textures": 11,
+      "lead": 6,
+      "leadBytes": 536870904,
+      "normalBytes": 178956968,
+      "allocations": 13,
+      "nominalBytes": 566257664
+    },
+    {
+      "phase": "0",
+      "frame": 0,
+      "textures": 11,
+      "lead": 6,
+      "leadBytes": 536870904,
+      "normalBytes": 178956968,
+      "allocations": 13,
+      "nominalBytes": 566257664
+    },
+    {
+      "phase": "15",
+      "frame": 15,
+      "textures": 11,
+      "lead": 6,
+      "leadBytes": 536870904,
+      "normalBytes": 178956968,
+      "allocations": 13,
+      "nominalBytes": 566257664
+    },
+    {
+      "phase": "66",
+      "frame": 66,
+      "textures": 11,
+      "lead": 6,
+      "leadBytes": 536870904,
+      "normalBytes": 178956968,
+      "allocations": 13,
+      "nominalBytes": 566257664
+    },
+    {
+      "phase": "156",
+      "frame": 156,
+      "textures": 11,
+      "lead": 6,
+      "leadBytes": 536870904,
+      "normalBytes": 178956968,
+      "allocations": 13,
+      "nominalBytes": 566257664
+    },
+    {
+      "phase": "300",
+      "frame": 300,
+      "textures": 14,
+      "lead": 9,
+      "leadBytes": 805306356,
+      "normalBytes": 268435452,
+      "allocations": 16,
+      "nominalBytes": 834693116
+    },
+    {
+      "phase": "360",
+      "frame": 360,
+      "textures": 14,
+      "lead": 9,
+      "leadBytes": 805306356,
+      "normalBytes": 268435452,
+      "allocations": 16,
+      "nominalBytes": 834693116
+    },
+    {
+      "phase": "dispose",
+      "frame": 360,
+      "textures": 0,
+      "lead": 0,
+      "leadBytes": 0,
+      "normalBytes": 0,
+      "allocations": 2,
+      "nominalBytes": 8
+    }
+  ]
+}

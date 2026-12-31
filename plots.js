@@ -1,4 +1,11 @@
 export const plots={
+ half:d=>['Pixels differing by at least 32 levels · 1080p',d.rows.map(r=>[r.mode+' '+r.frame,r.changed32])],
+ midplay:d=>['Time from Play to first frame submission · ms',d.trials.flatMap((r,i)=>[['Queue '+(i+1),r.queueMS],['Handler '+(i+1),r.handlerToSubmitMS]])],
+ resident:d=>['Actor texture storage · MiB',d.stages.filter(r=>['load','156','300','360','dispose'].includes(r.phase)).map(r=>[({load:'Poster',dispose:'Disposed'})[r.phase]||'Frame '+r.frame,r.leadBytes/2**20])],
+ poster:(d,k='peakGapMS')=>[({peakGapMS:'Longest playback gap · ms',overBudget:'Gaps longer than one film frame',prepMS:'Preparation after poster · ms',readyMS:'Time to poster · ms',peakPrimeMS:'Longest preparation draw · ms'})[k],d.runs.map((r,i)=>[[ 'Original A','Prepared A','Interrupted','Prepared B','Original B'][i],r[k]])],
+ transfer09:d=>['Maximum seam gap · mm',d.modes.map((r,i)=>[['Original','Nearest','Alternate'][i],r.seamMM.peak])],
+ guides:d=>['Poses with crossings · 789 tested',[['Foot before',d.connectorBefore.length],['Foot after',d.connectorAfter.length],['New contacts',d.addedFrames.length]]],
+ blocks:(d,k='memory')=>k==='memory'?['Full mip chains · MiB',[['RGBA8',d.rgbaBytes/2**20],['BC7',d.bc7Bytes/2**20]]]:k==='download'?['File size · MB',[['JPEG',d.jpeg/1e6],['KTX2',d.ktx2/1e6]]]:['99th percentile normal error · degrees',d.maps.map(r=>['Image '+r.image,r.angle.p99])],
  arc:d=>['Poses with crossings · curved connector',[['Original grid ('+d.requestedPoses+')',d.requestedHits.length],['Extra probes ('+d.intermediatePoses+')',d.intermediateHits.length]]],
  clocks:d=>['Median GPU time with effects · monitored sessions · ms',[false,true].map(w=>{
   const sorted=d.runs.filter(r=>r.monitored&&r.warm===w).flatMap(r=>r.groups.map(g=>g.onMS)).sort((a,b)=>a-b)
@@ -83,7 +90,7 @@ export async function plot(id,host){
  if(!plots[id])return
  const data=await (await fetch(id+'/result.json')).json()
  if(host.dataset.study!==id)return
- if(id==='gpu09'){
+ if(['gpu09','poster','blocks'].includes(id)){
   const controls=document.createElement('form')
   controls.className='timing'
   controls.onsubmit=e=>e.preventDefault()
@@ -96,15 +103,19 @@ export async function plot(id,host){
    controls.append(field)
    return select
   }
-  const view=menu('Camera and frame',data.forward[0].groups.map(({point:p},i)=>[i,(p.fit?'Full body':'Directed')+' · '+p.frame]),'3')
-  const effects=menu('Effects',[['on','On'],['off','Off']],'on')
+  const metrics={
+   poster:[['peakGapMS','Playback gap'],['overBudget','Late frames'],['readyMS','Poster ready'],['prepMS','Preparation time'],['peakPrimeMS','Longest draw']],
+   blocks:[['memory','GPU storage'],['download','Download'],['error','Normal error']]
+  }[id]
+  const view=metrics?menu('Compare',metrics,metrics[0][0]):menu('Camera and frame',data.forward[0].groups.map(({point:p},i)=>[i,(p.fit?'Full body':'Directed')+' · '+p.frame]),'3')
+  const effects=metrics?null:menu('Effects',[['on','On'],['off','Off']],'on')
   host.append(controls)
   const refresh=()=>{
    while(host.lastChild!==controls)host.lastChild.remove()
-   bars(host,...plots[id](data,+view.value,effects.value))
+   bars(host,...(metrics?plots[id](data,view.value):plots[id](data,+view.value,effects.value)))
    const summary=document.createElement('small')
    summary.setAttribute('role','status')
-   summary.textContent='The first two rows show the original viewer opening first. The last two reverse the order.'
+   summary.textContent=id==='poster'?'The interrupted run started after one of four poses. A and B are separate runs.':id==='blocks'?'GPU storage includes every mip level. Download compares the packaged maps before embedding.':'The first two rows show the original viewer opening first. The last two reverse the order.'
    host.append(summary)
   }
   controls.onchange=refresh

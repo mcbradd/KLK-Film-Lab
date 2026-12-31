@@ -11,7 +11,7 @@ globalThis.fetch=async url=>{
 }
 assert.deepEqual(paths.flatMap(p=>p.ids).sort(),Object.keys(plots).sort())
 for(const group of paths)assert.ok(group.ids.includes(group.lead))
-const same=['arc','clocks','preload','neutral','gpu09','taper','sustain','prime','rates','framing','seat','sound09','threads','actor','decoded','prop','socket','morph','strength','filament','retry','spacing','layers','preference','hinge','subhair','mute','quathair','clearance','elbow','grip','studio','hair','hairfit','rig','blade','revision','mount','wings','gaze','ground','transport','clock','sync']
+const same=['half','midplay','resident','poster','guides','blocks','transfer09','arc','clocks','preload','neutral','gpu09','taper','sustain','prime','rates','framing','seat','sound09','threads','actor','decoded','prop','socket','morph','strength','filament','retry','spacing','layers','preference','hinge','subhair','mute','quathair','clearance','elbow','grip','studio','hair','hairfit','rig','blade','revision','mount','wings','gaze','ground','transport','clock','sync']
 const cases={}
 for(const [id,plot] of Object.entries(plots)){
  const directory=new URL(id+'/',root)
@@ -159,3 +159,20 @@ for(const dir of ['gpu09','clocks']){
  const hash=createHash('sha256').update(fs.readFileSync(new URL(dir+'/profile.js',root))).digest('hex')
  assert.equal(hash,(dir==='gpu09'?data[0]:data).scriptSha256)
 }
+assert.deepEqual(cases.poster.runs.map(r=>r.overBudget),[5,0,4,0,5])
+assert.deepEqual(cases.poster.runs[2].primed,[2])
+assert.ok(cases.poster.runs.filter(r=>!r.interrupted).every(r=>r.posterParity.changed===0))
+assert.equal(cases.transfer09.samples,5761)
+assert.ok(cases.transfer09.modes[1].seamMM.peak<0.001&&cases.transfer09.blendCheckMM<0.001)
+assert.deepEqual([cases.guides.connectorBefore.length,cases.guides.connectorAfter.length,cases.guides.addedFrames.length,cases.guides.failures.length],[27,0,131,0])
+assert.deepEqual([cases.blocks.identicalLevels,cases.blocks.pixels,cases.blocks.differentPixels],[39,638976,0])
+assert.ok(cases.blocks.ktx2>4*cases.blocks.jpeg&&cases.blocks.bc7Bytes<cases.blocks.rgbaBytes*.251)
+assert.deepEqual(cases.resident.stages.map(r=>r.lead),[6,6,6,6,6,9,9,0])
+assert.equal(cases.resident.uniqueSources,9)
+assert.equal(cases.resident.stages.at(-2).normalBytes,cases.blocks.rgbaBytes)
+assert.ok(cases.resident.maps.every(r=>r.deleted==='dispose'&&r.levels===13))
+assert.equal(cases.midplay.confirmed,2)
+assert.ok(cases.midplay.trials.every(t=>t.firstFrame===0&&t.queueMS>350&&t.handlerToSubmitMS<4))
+assert.equal(cases.half.originalNormalBytes,cases.blocks.rgbaBytes)
+assert.ok(cases.half.matchingCameras&&cases.half.savedBytes===192*2**20)
+assert.deepEqual(cases.half.rows.filter(r=>[32,300].includes(r.frame)).map(r=>r.changed32),[4046,5169])

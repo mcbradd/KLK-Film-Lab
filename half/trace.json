@@ -1,0 +1,1010 @@
+{
+  "filmHash": "53543e8cf5484e31cb74a33ddc7596b513657af7cf9cf9ce14107d0e5b38794a",
+  "leadHash": "662b8fde07732f973ac4c61738236b0b315d3538bb939140f19531ae0f58b0d7",
+  "views": [
+    [
+      15,
+      0,
+      0,
+      "directed"
+    ],
+    [
+      32,
+      30,
+      0,
+      "portrait"
+    ],
+    [
+      66,
+      90,
+      8,
+      "orbit"
+    ],
+    [
+      112,
+      0,
+      0,
+      "directed"
+    ],
+    [
+      156,
+      0,
+      0,
+      "directed"
+    ],
+    [
+      210,
+      180,
+      12,
+      "orbit"
+    ],
+    [
+      259,
+      270,
+      -10,
+      "orbit"
+    ],
+    [
+      286,
+      0,
+      0,
+      "directed"
+    ],
+    [
+      300,
+      22,
+      0,
+      "portrait"
+    ],
+    [
+      343,
+      118,
+      8,
+      "orbit"
+    ]
+  ],
+  "original": {
+    "poses": [
+      {
+        "frame": 15,
+        "camera": {
+          "position": [
+            0.020038,
+            0.756295,
+            3.626466
+          ],
+          "quaternion": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "fov": 28,
+          "target": [
+            0.020038,
+            0.756295,
+            0
+          ],
+          "aspect": 1.7777777777777777
+        },
+        "fit": false,
+        "portrait": false,
+        "error": 0,
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "frame": 32,
+        "camera": {
+          "position": [
+            0.7331877118133239,
+            0.9490482536555074,
+            -0.4145455005907553
+          ],
+          "quaternion": [
+            0.13218355230981943,
+            0.8645169796132767,
+            -0.1551483125984298,
+            0.45942017974502924
+          ],
+          "fov": 27,
+          "target": [
+            0.1832434995416942,
+            1.2335424708172467,
+            -0.02784105850184853
+          ],
+          "aspect": 1.7777777777777777
+        },
+        "fit": false,
+        "portrait": true,
+        "error": 0,
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "frame": 66,
+        "camera": {
+          "position": [
+            4.889632949911675,
+            1.4183017165990814,
+            0.06638700000000088
+          ],
+          "quaternion": [
+            -0.04932527561613236,
+            0.7053843046066396,
+            0.049325275616132355,
+            0.7053843046066397
+          ],
+          "fov": 28,
+          "target": [
+            0.114304,
+            0.747173,
+            0.066387
+          ],
+          "aspect": 1.7777777777777777
+        },
+        "fit": true,
+        "portrait": false,
+        "error": 0,
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "frame": 112,
+        "camera": {
+          "position": [
+            -0.027939,
+            1.150964157942649,
+            2.827316
+          ],
+          "quaternion": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "fov": 28,
+          "target": [
+            -0.027939,
+            1.150964157942649,
+            0
+          ],
+          "aspect": 1.7777777777777777
+        },
+        "fit": false,
+        "portrait": false,
+        "error": 0,
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "frame": 156,
+        "camera": {
+          "position": [
+            0,
+            1.086686426728035,
+            1.949538
+          ],
+          "quaternion": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "fov": 28,
+          "target": [
+            0,
+            1.086686426728035,
+            0
+          ],
+          "aspect": 1.7777777777777777
+        },
+        "fit": false,
+        "portrait": false,
+        "error": 0,
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "frame": 210,
+        "camera": {
+          "position": [
+            0.042209000000000586,
+            1.8514187735973757,
+            -4.763982126656324
+          ],
+          "quaternion": [
+            -6.400522398026177e-18,
+            0.9945218953682735,
+            0.1045284632676535,
+            6.089690279223576e-17
+          ],
+          "fov": 28,
+          "target": [
+            0.042209,
+            0.838097,
+            0.003322
+          ],
+          "aspect": 1.7777777777777777
+        },
+        "fit": true,
+        "portrait": false,
+        "error": 0,
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "frame": 259,
+        "camera": {
+          "position": [
+            -4.736080749198841,
+            -0.09049115832506538,
+            0.009469999999999125
+          ],
+          "quaternion": [
+            -0.06162841671621935,
+            0.7044160264027588,
+            -0.061628416716219374,
+            -0.7044160264027587
+          ],
+          "fov": 28,
+          "target": [
+            0.04679,
+            0.752858,
+            0.00947
+          ],
+          "aspect": 1.7777777777777777
+        },
+        "fit": true,
+        "portrait": false,
+        "error": 0,
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "frame": 286,
+        "camera": {
+          "position": [
+            0.008307,
+            0.828139,
+            2.26995
+          ],
+          "quaternion": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "fov": 28,
+          "target": [
+            0.008307,
+            0.828139,
+            0
+          ],
+          "aspect": 1.7777777777777777
+        },
+        "fit": false,
+        "portrait": false,
+        "error": 0,
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "frame": 300,
+        "camera": {
+          "position": [
+            0.15509292221700244,
+            0.9293312345995808,
+            0.5814926695347211
+          ],
+          "quaternion": [
+            0.36561458563840193,
+            0.15643855247150898,
+            -0.0693774127350309,
+            0.914898753235172
+          ],
+          "fov": 27,
+          "target": [
+            -0.016839316341131214,
+            1.4335550909090384,
+            0.08237987753023325
+          ],
+          "aspect": 1.7777777777777777
+        },
+        "fit": false,
+        "portrait": true,
+        "error": 0,
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "frame": 343,
+        "camera": {
+          "position": [
+            4.141286699280269,
+            1.593992532091388,
+            -2.2096530956093328
+          ],
+          "quaternion": [
+            -0.03592723994968805,
+            0.8550792842386798,
+            0.05979296830574966,
+            0.5137834680452964
+          ],
+          "fov": 28,
+          "target": [
+            -0.000391,
+            0.934752,
+            -0.007484
+          ],
+          "aspect": 1.7777777777777777
+        },
+        "fit": true,
+        "portrait": false,
+        "error": 0,
+        "width": 1920,
+        "height": 1080
+      }
+    ],
+    "maps": [
+      {
+        "id": 4,
+        "sha": "550e620f62ee1933a8a6ef4b874b92560156c84a10c1393bfaa12867adb1fa78",
+        "side": 4096,
+        "levels": 13,
+        "first": "load",
+        "bytes": 89478484,
+        "resizeMS": null
+      },
+      {
+        "id": 3,
+        "sha": "1fc6a69b7aa5b42e7db6bf7624b23d9a5181fc36e37f8b5ece0ffe65c14751f0",
+        "side": 4096,
+        "levels": 13,
+        "first": "load",
+        "bytes": 89478484,
+        "resizeMS": null
+      },
+      {
+        "id": 5,
+        "sha": "5fa9259fddbdd98c34dd7150f91e7d411640db86a4255f5a63eb2f17b6266500",
+        "side": 4096,
+        "levels": 13,
+        "first": "load",
+        "bytes": 89478484,
+        "resizeMS": null
+      },
+      {
+        "id": 7,
+        "sha": "324104f957fb5af0744f7c59daf74f731be2f7485d8db2803323f48f5c792116",
+        "side": 4096,
+        "levels": 13,
+        "first": "load",
+        "bytes": 89478484,
+        "resizeMS": null
+      },
+      {
+        "id": 6,
+        "sha": "ae2b5a9c006e5d299538560e305f6675e24d51567e103a1726f5b7233add4df0",
+        "side": 4096,
+        "levels": 13,
+        "first": "load",
+        "bytes": 89478484,
+        "resizeMS": null
+      },
+      {
+        "id": 8,
+        "sha": "c1a0a8c4c0dedeaa4f3db5ac0a63ea80295b1f98e404cdaeafa0779e8aa5bd97",
+        "side": 4096,
+        "levels": 13,
+        "first": "load",
+        "bytes": 89478484,
+        "resizeMS": null
+      },
+      {
+        "id": 1,
+        "sha": "ec7f36003f28c6ed6e20d654349d08d34816acf38a94e7e65339b0231ea11bff",
+        "side": 4096,
+        "levels": 13,
+        "first": "300",
+        "bytes": 89478484,
+        "resizeMS": null
+      },
+      {
+        "id": 0,
+        "sha": "5bc37e6f85f935362fbab82ff53f6cb91bc9889a4ad8f628b811205cbc55706f",
+        "side": 4096,
+        "levels": 13,
+        "first": "300",
+        "bytes": 89478484,
+        "resizeMS": null
+      },
+      {
+        "id": 2,
+        "sha": "8041f52a27cd96957eda57231b597e439f9e3ed2c6d83ef0a5b54784ccc1f225",
+        "side": 4096,
+        "levels": 13,
+        "first": "300",
+        "bytes": 89478484,
+        "resizeMS": null
+      }
+    ],
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4090 (0x00002684) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "browser": "159.0.8154.113",
+    "normalBytes": 268435452,
+    "leadBytes": 805306356
+  },
+  "trial": {
+    "poses": [
+      {
+        "frame": 15,
+        "camera": {
+          "position": [
+            0.020038,
+            0.756295,
+            3.626466
+          ],
+          "quaternion": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "fov": 28,
+          "target": [
+            0.020038,
+            0.756295,
+            0
+          ],
+          "aspect": 1.7777777777777777
+        },
+        "fit": false,
+        "portrait": false,
+        "error": 0,
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "frame": 32,
+        "camera": {
+          "position": [
+            0.7331877118133239,
+            0.9490482536555074,
+            -0.4145455005907553
+          ],
+          "quaternion": [
+            0.13218355230981943,
+            0.8645169796132767,
+            -0.1551483125984298,
+            0.45942017974502924
+          ],
+          "fov": 27,
+          "target": [
+            0.1832434995416942,
+            1.2335424708172467,
+            -0.02784105850184853
+          ],
+          "aspect": 1.7777777777777777
+        },
+        "fit": false,
+        "portrait": true,
+        "error": 0,
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "frame": 66,
+        "camera": {
+          "position": [
+            4.889632949911675,
+            1.4183017165990814,
+            0.06638700000000088
+          ],
+          "quaternion": [
+            -0.04932527561613236,
+            0.7053843046066396,
+            0.049325275616132355,
+            0.7053843046066397
+          ],
+          "fov": 28,
+          "target": [
+            0.114304,
+            0.747173,
+            0.066387
+          ],
+          "aspect": 1.7777777777777777
+        },
+        "fit": true,
+        "portrait": false,
+        "error": 0,
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "frame": 112,
+        "camera": {
+          "position": [
+            -0.027939,
+            1.150964157942649,
+            2.827316
+          ],
+          "quaternion": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "fov": 28,
+          "target": [
+            -0.027939,
+            1.150964157942649,
+            0
+          ],
+          "aspect": 1.7777777777777777
+        },
+        "fit": false,
+        "portrait": false,
+        "error": 0,
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "frame": 156,
+        "camera": {
+          "position": [
+            0,
+            1.086686426728035,
+            1.949538
+          ],
+          "quaternion": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "fov": 28,
+          "target": [
+            0,
+            1.086686426728035,
+            0
+          ],
+          "aspect": 1.7777777777777777
+        },
+        "fit": false,
+        "portrait": false,
+        "error": 0,
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "frame": 210,
+        "camera": {
+          "position": [
+            0.042209000000000586,
+            1.8514187735973757,
+            -4.763982126656324
+          ],
+          "quaternion": [
+            -6.400522398026177e-18,
+            0.9945218953682735,
+            0.1045284632676535,
+            6.089690279223576e-17
+          ],
+          "fov": 28,
+          "target": [
+            0.042209,
+            0.838097,
+            0.003322
+          ],
+          "aspect": 1.7777777777777777
+        },
+        "fit": true,
+        "portrait": false,
+        "error": 0,
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "frame": 259,
+        "camera": {
+          "position": [
+            -4.736080749198841,
+            -0.09049115832506538,
+            0.009469999999999125
+          ],
+          "quaternion": [
+            -0.06162841671621935,
+            0.7044160264027588,
+            -0.061628416716219374,
+            -0.7044160264027587
+          ],
+          "fov": 28,
+          "target": [
+            0.04679,
+            0.752858,
+            0.00947
+          ],
+          "aspect": 1.7777777777777777
+        },
+        "fit": true,
+        "portrait": false,
+        "error": 0,
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "frame": 286,
+        "camera": {
+          "position": [
+            0.008307,
+            0.828139,
+            2.26995
+          ],
+          "quaternion": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "fov": 28,
+          "target": [
+            0.008307,
+            0.828139,
+            0
+          ],
+          "aspect": 1.7777777777777777
+        },
+        "fit": false,
+        "portrait": false,
+        "error": 0,
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "frame": 300,
+        "camera": {
+          "position": [
+            0.15509292221700244,
+            0.9293312345995808,
+            0.5814926695347211
+          ],
+          "quaternion": [
+            0.36561458563840193,
+            0.15643855247150898,
+            -0.0693774127350309,
+            0.914898753235172
+          ],
+          "fov": 27,
+          "target": [
+            -0.016839316341131214,
+            1.4335550909090384,
+            0.08237987753023325
+          ],
+          "aspect": 1.7777777777777777
+        },
+        "fit": false,
+        "portrait": true,
+        "error": 0,
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "frame": 343,
+        "camera": {
+          "position": [
+            4.141286699280269,
+            1.593992532091388,
+            -2.2096530956093328
+          ],
+          "quaternion": [
+            -0.03592723994968805,
+            0.8550792842386798,
+            0.05979296830574966,
+            0.5137834680452964
+          ],
+          "fov": 28,
+          "target": [
+            -0.000391,
+            0.934752,
+            -0.007484
+          ],
+          "aspect": 1.7777777777777777
+        },
+        "fit": true,
+        "portrait": false,
+        "error": 0,
+        "width": 1920,
+        "height": 1080
+      }
+    ],
+    "maps": [
+      {
+        "id": 4,
+        "sha": "550e620f62ee1933a8a6ef4b874b92560156c84a10c1393bfaa12867adb1fa78",
+        "side": 4096,
+        "levels": 13,
+        "first": "load",
+        "bytes": 89478484,
+        "resizeMS": null
+      },
+      {
+        "id": 3,
+        "sha": "1fc6a69b7aa5b42e7db6bf7624b23d9a5181fc36e37f8b5ece0ffe65c14751f0",
+        "side": 2048,
+        "levels": 12,
+        "first": "load",
+        "bytes": 22369620,
+        "resizeMS": 165.5
+      },
+      {
+        "id": 5,
+        "sha": "5fa9259fddbdd98c34dd7150f91e7d411640db86a4255f5a63eb2f17b6266500",
+        "side": 4096,
+        "levels": 13,
+        "first": "load",
+        "bytes": 89478484,
+        "resizeMS": null
+      },
+      {
+        "id": 7,
+        "sha": "324104f957fb5af0744f7c59daf74f731be2f7485d8db2803323f48f5c792116",
+        "side": 4096,
+        "levels": 13,
+        "first": "load",
+        "bytes": 89478484,
+        "resizeMS": null
+      },
+      {
+        "id": 6,
+        "sha": "ae2b5a9c006e5d299538560e305f6675e24d51567e103a1726f5b7233add4df0",
+        "side": 2048,
+        "levels": 12,
+        "first": "load",
+        "bytes": 22369620,
+        "resizeMS": 309.8999999985099
+      },
+      {
+        "id": 8,
+        "sha": "c1a0a8c4c0dedeaa4f3db5ac0a63ea80295b1f98e404cdaeafa0779e8aa5bd97",
+        "side": 4096,
+        "levels": 13,
+        "first": "load",
+        "bytes": 89478484,
+        "resizeMS": null
+      },
+      {
+        "id": 1,
+        "sha": "ec7f36003f28c6ed6e20d654349d08d34816acf38a94e7e65339b0231ea11bff",
+        "side": 4096,
+        "levels": 13,
+        "first": "300",
+        "bytes": 89478484,
+        "resizeMS": null
+      },
+      {
+        "id": 0,
+        "sha": "5bc37e6f85f935362fbab82ff53f6cb91bc9889a4ad8f628b811205cbc55706f",
+        "side": 2048,
+        "levels": 12,
+        "first": "300",
+        "bytes": 22369620,
+        "resizeMS": 151
+      },
+      {
+        "id": 2,
+        "sha": "8041f52a27cd96957eda57231b597e439f9e3ed2c6d83ef0a5b54784ccc1f225",
+        "side": 4096,
+        "levels": 13,
+        "first": "300",
+        "bytes": 89478484,
+        "resizeMS": null
+      }
+    ],
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4090 (0x00002684) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "browser": "159.0.8154.113",
+    "normalBytes": 67108860,
+    "leadBytes": 603979764
+  },
+  "rows": [
+    {
+      "full": {
+        "p99": 1.0,
+        "peak": 20,
+        "changed8": 25,
+        "changed32": 0,
+        "mean": 0.021182002314814815
+      },
+      "bright": {
+        "p99": 1.0,
+        "peak": 20,
+        "changed8": 7,
+        "changed32": 0,
+        "mean": 0.13184748359494697
+      },
+      "brightPixels": 103779,
+      "brightCut": 120.23740000000001,
+      "frame": 15,
+      "mode": "directed"
+    },
+    {
+      "full": {
+        "p99": 10.0,
+        "peak": 207,
+        "changed8": 27406,
+        "changed32": 4046,
+        "mean": 0.509708236882716
+      },
+      "bright": {
+        "p99": 23.0,
+        "peak": 177,
+        "changed8": 3879,
+        "changed32": 707,
+        "mean": 1.4841705320205596
+      },
+      "brightPixels": 103699,
+      "brightCut": 137.7572,
+      "frame": 32,
+      "mode": "portrait"
+    },
+    {
+      "full": {
+        "p99": 1.0,
+        "peak": 11,
+        "changed8": 6,
+        "changed32": 0,
+        "mean": 0.011114969135802469
+      },
+      "bright": {
+        "p99": 1.0,
+        "peak": 11,
+        "changed8": 6,
+        "changed32": 0,
+        "mean": 0.13801849762269866
+      },
+      "brightPixels": 103689,
+      "brightCut": 51.0478,
+      "frame": 66,
+      "mode": "orbit"
+    },
+    {
+      "full": {
+        "p99": 1.0,
+        "peak": 58,
+        "changed8": 249,
+        "changed32": 8,
+        "mean": 0.04308159722222222
+      },
+      "bright": {
+        "p99": 2.0,
+        "peak": 37,
+        "changed8": 101,
+        "changed32": 3,
+        "mean": 0.2003834075101632
+      },
+      "brightPixels": 103806,
+      "brightCut": 129.6862,
+      "frame": 112,
+      "mode": "directed"
+    },
+    {
+      "full": {
+        "p99": 1.0,
+        "peak": 60,
+        "changed8": 673,
+        "changed32": 13,
+        "mean": 0.0833179012345679
+      },
+      "bright": {
+        "p99": 4.0,
+        "peak": 60,
+        "changed8": 266,
+        "changed32": 5,
+        "mean": 0.4149402006172839
+      },
+      "brightPixels": 103680,
+      "brightCut": 132.67900999999998,
+      "frame": 156,
+      "mode": "directed"
+    },
+    {
+      "full": {
+        "p99": 0.0,
+        "peak": 29,
+        "changed8": 54,
+        "changed32": 0,
+        "mean": 0.011322820216049382
+      },
+      "bright": {
+        "p99": 1.0,
+        "peak": 19,
+        "changed8": 14,
+        "changed32": 0,
+        "mean": 0.03427722695883646
+      },
+      "brightPixels": 103684,
+      "brightCut": 118.3632,
+      "frame": 210,
+      "mode": "orbit"
+    },
+    {
+      "full": {
+        "p99": 1.0,
+        "peak": 20,
+        "changed8": 88,
+        "changed32": 0,
+        "mean": 0.01675877700617284
+      },
+      "bright": {
+        "p99": 2.0,
+        "peak": 20,
+        "changed8": 43,
+        "changed32": 0,
+        "mean": 0.11690779320987654
+      },
+      "brightPixels": 103680,
+      "brightCut": 94.50860999999996,
+      "frame": 259,
+      "mode": "orbit"
+    },
+    {
+      "full": {
+        "p99": 1.0,
+        "peak": 143,
+        "changed8": 554,
+        "changed32": 12,
+        "mean": 0.0693947723765432
+      },
+      "bright": {
+        "p99": 3.0,
+        "peak": 143,
+        "changed8": 186,
+        "changed32": 7,
+        "mean": 0.37280092592592595
+      },
+      "brightPixels": 103680,
+      "brightCut": 117.92203999999985,
+      "frame": 286,
+      "mode": "directed"
+    },
+    {
+      "full": {
+        "p99": 12.0,
+        "peak": 229,
+        "changed8": 36758,
+        "changed32": 5169,
+        "mean": 0.6707320601851852
+      },
+      "bright": {
+        "p99": 33.0,
+        "peak": 229,
+        "changed8": 5023,
+        "changed32": 1088,
+        "mean": 2.052555434457615
+      },
+      "brightPixels": 103681,
+      "brightCut": 141.069,
+      "frame": 300,
+      "mode": "portrait"
+    },
+    {
+      "full": {
+        "p99": 1.0,
+        "peak": 49,
+        "changed8": 180,
+        "changed32": 3,
+        "mean": 0.022081404320987656
+      },
+      "bright": {
+        "p99": 3.0,
+        "peak": 49,
+        "changed8": 180,
+        "changed32": 3,
+        "mean": 0.4164971119446882
+      },
+      "brightPixels": 103703,
+      "brightCut": 17.8336,
+      "frame": 343,
+      "mode": "orbit"
+    }
+  ]
+}

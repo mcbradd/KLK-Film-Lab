@@ -30,6 +30,11 @@ with sync_playwright() as p:
   print(name,len(value),flush=True)
   page.wait_for_selector('#plot>div',timeout=5000)
   assert json.loads(value)
+  if name in ('#poster','#blocks'):
+   chart=page.locator('#plot')
+   chart.get_by_label('Compare').select_option('overBudget' if name=='#poster' else 'download')
+   values=chart.locator('div>span:last-child').all_inner_texts()
+   assert values==(['5','0','4','0','5'] if name=='#poster' else ['12.17','53.74']),values
   if name=='#gpu09':
    chart=page.locator('#plot')
    assert [x.inner_text() for x in chart.locator('div>span:last-child').all()]==['0.337','0.877','0.305','0.877']
@@ -48,8 +53,8 @@ with sync_playwright() as p:
  assert page.locator('nav a').count()>=5
  page.locator('#area').select_option(value='')
  page.locator('#road summary').click()
- page.locator('#routes a[href="#seat"]').click()
- page.wait_for_selector('nav a[aria-current][href="#seat"]')
+ page.locator('#routes a[href="#guides"]').click()
+ page.wait_for_selector('nav a[aria-current][href="#guides"]')
  page.set_viewport_size({'width':390,'height':844})
  page.evaluate('window.scrollTo(0,0)')
  page.screenshot(path='phone-lab.png')

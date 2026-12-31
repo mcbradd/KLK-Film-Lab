@@ -1,0 +1,16 @@
+{
+  "title": "Eight repaired vertices under the r09 motion",
+  "question": "Does the nearest-weight repair keep the uniform seam together through the actual head and neck motion?",
+  "method": "Set STUDIO_DIRECTORY to the folder containing 0.glb, 1.glb and revision2, LEAD_GLB to the r09 Lead.glb, and MESHOPT_LIBRARY to the Blender 5.2 meshoptimizer shared library. Run python measure.py with NumPy and SciPy, then open the corrected blend with Blender 5.2 in background mode and run verify.py. The viewer samples the Lead clip one frame ahead. Sample the timeline every sixteenth frame from 0 through 360 at 24 fps. Interpolate rotations by spherical interpolation. Convert the shared joints through the Lead parent rest axes, retain Studio joint pivots and transfer hip travel. Compare the original, corrected and alternate donor weights at six seams, 14 incident edges and two neighboring edges.",
+  "finding": "Across 5,761 samples the largest seam gap fell from 537.91 mm at frame 20 to 0.000125 mm. Maximum edge length change fell from 532.06 mm to 1.196 mm at frame 285. The corrected edges still reached 1.257 times rest length. Every tied nearest donor had matching weights. Two vertices used donors 3.751 mm away. Allowing an extra 0.5 mm and choosing the largest weight difference reopened a 1.019 mm seam. Blender evaluation of the editable correction agreed with the decoded trial within 0.00030 mm at seven poses.",
+  "limitation": "The study transfers joint motion onto the Studio rig at imported scale. The source head and neck each reached about 30.6 degrees of local rotation. The transfer preserves the Studio rest lengths and omits Lead-only joints. It does not reproduce the complete film character or test hair and collar contact. The Blender check covers 17 local vertices and seven poses. Samples cannot bound motion between them.",
+  "next": "Retain the exact nearest donors and inspect the changed edges against the collar at frame 285 before adopting the candidate.",
+  "sources": [
+    {"title":"Pinned input decoder","url":"./transfer09/inputs.py","note":"Checks the original Studio geometry, corrected export, blend and Lead hashes."},
+    {"title":"Motion and donor comparison","url":"./transfer09/measure.py","note":"Evaluates the transferred joint motion and stores local scalar metrics."},
+    {"title":"Editable rig verification","url":"./transfer09/verify.py","note":"Applies sampled transforms in memory to the original and corrected meshes without saving animation."},
+    {"title":"Per-pose measurements","url":"./transfer09/trace.json","note":"Each row contains the largest seam gap, incident edge change, neighboring edge change and maximum and minimum length ratios."},
+    {"title":"Blender checks","url":"./transfer09/verification.json","note":"Maximum position differences in millimeters for seven selected poses."},
+    {"title":"Peak analysis","url":"./transfer09/test.mjs","note":"Calculates extrema from the recorded scalar rows."}
+  ]
+}

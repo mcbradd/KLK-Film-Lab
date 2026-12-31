@@ -1,0 +1,106 @@
+{
+  "build": "53543e8cf5484e31cb74a33ddc7596b513657af7cf9cf9ce14107d0e5b38794a",
+  "chrome": "159.0.8154.113",
+  "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4090 (0x00002684) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "resolution": [
+    1920,
+    1080
+  ],
+  "runs": [
+    {
+      "mode": "baseline",
+      "interrupted": false,
+      "readyMS": 2069.6,
+      "prepMS": 0,
+      "primed": [],
+      "peakGapMS": 183.4,
+      "overBudget": 5,
+      "peakStep": 4.4,
+      "peakSubmitMS": 186.6,
+      "peakPrimeMS": 0,
+      "posterParity": {
+        "peak": 0,
+        "changed": 0,
+        "over8": 0
+      }
+    },
+    {
+      "mode": "idle",
+      "interrupted": false,
+      "readyMS": 2078.5,
+      "prepMS": 1000.5,
+      "primed": [
+        2,
+        66,
+        156,
+        300
+      ],
+      "peakGapMS": 17.4,
+      "overBudget": 0,
+      "peakStep": 0.42,
+      "peakSubmitMS": 1.4,
+      "peakPrimeMS": 237.9,
+      "posterParity": {
+        "peak": 0,
+        "changed": 0,
+        "over8": 0
+      }
+    },
+    {
+      "mode": "idle",
+      "interrupted": true,
+      "readyMS": 1713.8,
+      "prepMS": 280.9,
+      "primed": [
+        2
+      ],
+      "peakGapMS": 116.8,
+      "overBudget": 4,
+      "peakStep": 2.8,
+      "peakSubmitMS": 122.8,
+      "peakPrimeMS": 101.5,
+      "posterParity": null,
+      "inputDelayMS": 0.3,
+      "pressToRenderMS": 10.6
+    },
+    {
+      "mode": "idle",
+      "interrupted": false,
+      "readyMS": 1533.2,
+      "prepMS": 798.1,
+      "primed": [
+        2,
+        66,
+        156,
+        300
+      ],
+      "peakGapMS": 17.5,
+      "overBudget": 0,
+      "peakStep": 0.42,
+      "peakSubmitMS": 1.1,
+      "peakPrimeMS": 180.6,
+      "posterParity": {
+        "peak": 0,
+        "changed": 0,
+        "over8": 0
+      }
+    },
+    {
+      "mode": "baseline",
+      "interrupted": false,
+      "readyMS": 1751.1,
+      "prepMS": 0,
+      "primed": [],
+      "peakGapMS": 133.6,
+      "overBudget": 5,
+      "peakStep": 3.21,
+      "peakSubmitMS": 123.2,
+      "peakPrimeMS": 0,
+      "posterParity": {
+        "peak": 0,
+        "changed": 0,
+        "over8": 0
+      }
+    }
+  ]
+}

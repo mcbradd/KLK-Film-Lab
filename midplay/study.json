@@ -1,0 +1,15 @@
+{
+  "title": "Play during an idle draw",
+  "question": "How long does a Play command wait if it arrives while the viewer is preparing its next pose?",
+  "method": "Use two fresh Chrome profiles at 1920 × 1080. Send a console notification just before the first idle render at frame 2. An external Playwright process responds with Space through Chrome DevTools Protocol without supplying an event timestamp. Record the trusted keydown timestamp, the synchronous render interval, the capture listener entry and the first playback submission on the page clock. Require the key timestamp to fall strictly inside the render and the listener to run after its return. Check cancellation, the opening pose and playback through frame 360.",
+  "finding": "Both key events landed inside the render. The 365.4 and 392.8 ms draws still had 353.7 and 390.5 ms left at those instants. Input waited 354 and 391 ms for the listener, then frame zero was submitted 3.3 ms later in both cases. Total delays were 357.3 and 394.3 ms. One press cancelled the three remaining draws in each run. Playback reached frame 360 without reversing, but peak callback gaps reached 150.1 and 166.6 ms.",
+  "limitation": "The test targets the first idle draw on one desktop. The notification and browser instrumentation may affect scheduling. The key events came from a browser automation protocol. The measured interval ends at submission and excludes physical keyboard and display latency. It measures elapsed time inside a synchronous render call without identifying the underlying driver work.",
+  "next": "Keep the original startup while testing ways to shorten individual submissions. Repeat the same interruption during each prime and compare against a clock-only control.",
+  "sources": [
+    {"title":"Earlier poster interruption","url":"./poster/result.json","note":"The first study pressed Space after a draw. The present test checks the event timestamp inside the draw."},
+    {"title":"External keyboard harness","url":"./midplay/measure.py","note":"Run from DCC with the revision 09 viewer and --run. Without that flag it checks the private copy for syntax errors."},
+    {"title":"Draw and input observer","url":"./midplay/observer.js","note":"Records the submission interval and the trusted browser event before the normal viewer handles Play."},
+    {"title":"Timing measurements","url":"./midplay/trace.json","note":"Each row includes the browser event and draw timestamps and playback callbacks."},
+    {"title":"Chrome input protocol","url":"https://chromedevtools.github.io/devtools-protocol/tot/Input/#method-dispatchKeyEvent","note":"The external harness sends keydown and keyup without an explicit timestamp."}
+  ]
+}

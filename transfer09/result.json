@@ -1,0 +1,69 @@
+{
+  "samples": 5761,
+  "incident": 14,
+  "neighbors": 2,
+  "donorCount": 8,
+  "coincident": 6,
+  "tieWeightError": 0,
+  "donorDistanceMM": 3.750561387196517,
+  "ambiguousMM": 1.019252573656102,
+  "nearestVsTrialMM": 0.00014362693834444451,
+  "unaffectedMM": 0.00014362693834444451,
+  "headDegrees": 30.632841444275588,
+  "neckDegrees": 30.641601973200412,
+  "blendCheckMM": 0.00029988008435812756,
+  "sourceCheckMM": 0.00023856405387200958,
+  "modes": [
+    {
+      "id": "original",
+      "seamMM": {
+        "peak": 537.910685577,
+        "frame": 20
+      },
+      "edgeMM": {
+        "peak": 532.060945924,
+        "frame": 20
+      },
+      "neighborMM": {
+        "peak": 3.85e-7,
+        "frame": 0
+      },
+      "stretch": 153.402017215,
+      "minRatio": 1.00000004
+    },
+    {
+      "id": "corrected",
+      "seamMM": {
+        "peak": 0.000124727,
+        "frame": 295.8125
+      },
+      "edgeMM": {
+        "peak": 1.196159175,
+        "frame": 285
+      },
+      "neighborMM": {
+        "peak": 3.85e-7,
+        "frame": 0
+      },
+      "stretch": 1.256801885,
+      "minRatio": 0.766044254
+    },
+    {
+      "id": "alternative",
+      "seamMM": {
+        "peak": 1.019252574,
+        "frame": 0
+      },
+      "edgeMM": {
+        "peak": 1.351711286,
+        "frame": 0
+      },
+      "neighborMM": {
+        "peak": 3.85e-7,
+        "frame": 0
+      },
+      "stretch": 1.298513954,
+      "minRatio": 0.722340714
+    }
+  ]
+}

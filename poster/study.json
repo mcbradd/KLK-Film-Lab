@@ -1,0 +1,15 @@
+{
+  "title": "Prepare the first play behind the poster",
+  "question": "Can the viewer show its opening pose immediately and prepare later scenes without losing an early Play command?",
+  "method": "Run five fresh Chrome profiles at 1920 × 1080 on the RTX 4090. Compare the original startup, two idle preparations and one interruption. After the ready event copy the original poster to a noninteractive canvas. Draw frames 2, 66, 156 and 300 in separate idle tasks with a GPU fence between draws. Restore frame zero before removing the cover. Cancel pending work on input. Reset the playback clock on the first callback. Compare poster screenshots and measure submission times, callback gaps and source frame increments. Send one Space press after the first idle draw in the interruption trial.",
+  "finding": "The two original passes had five gaps each above 41.67 ms, peaking at 183.4 and 133.6 ms. Both completed idle passes had zero, with peaks of 17.4 and 17.5 ms. The poster screenshots matched exactly before and after preparation. Ready times were 2.07 and 1.75 seconds for the original and 2.08 and 1.53 seconds for the idle trials. Preparation took another 1.00 and 0.80 seconds. One early Space press cancelled the remaining three draws and submitted frame zero in 10.6 ms from the event timestamp. The interrupted play retained four long gaps, peaking at 116.8 ms.",
+  "limitation": "The idle runs each included a single draw lasting at least 180 ms on the main thread. The input arrived after a submission, so the test misses a key queued during that work. The 10.6 ms interval ends at render submission. It excludes display latency. The two screenshots cannot detect every transient artifact. The trial also resets the first callback clock and uses one desktop.",
+  "next": "The mid-draw test found a 354–391 ms queue delay for Space. Check pointer interruption and shorten the individual draws before adopting this approach.",
+  "sources": [
+    {"title":"Four-pose preload control","url":"./preload/result.json","note":"Preparing before readiness increased startup time in the earlier study."},
+    {"title":"Poster preparation observer","url":"./poster/observer.js","note":"Runs on a temporary copy of revision 09 with the normal poster and controls."},
+    {"title":"Browser measurement","url":"./poster/measure.py","note":"Supply the local viewer with --run. Without that flag the script checks syntax only."},
+    {"title":"Callback trace","url":"./poster/trace.json","note":"Contains callback times, film frames and submission durations. No images are included."},
+    {"title":"Browser idle tasks","url":"https://developer.mozilla.org/en-US/docs/Web/API/Window/requestIdleCallback","note":"Idle scheduling supplies a deadline. It cannot interrupt a synchronous draw."}
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "title": "Three 4K normal maps on the GPU",
+  "question": "Can block compression save texture memory without increasing the download or changing the normals?",
+  "method": "Extract the three distinct 4096 × 4096 normal images from Lead.glb. Decode the JPEGs with Pillow 13.0 and supply linear data to Khronos KTX 4.4.2. Use UASTC quality 2, Zstandard level 9 and 13 mip levels. Transcode each level to BC7. Compare normalized tangent-space vectors at all 50,331,648 base texels. Independently load the files in Three.js r188 and Chrome on an RTX 4090. Hash the transcoded blocks and compare a 128 × 128 grid of WebGL reads per level with Pillow BC7 decoding.",
+  "finding": "The complete BC7 chains took 64 MiB of block data compared with 256 MiB for the equivalent RGBA8 chains. The packaged maps grew from 12.17 to 53.74 MB. The worst map’s 99th-percentile normal error was 5.31°. Across the three maps, 491,724 texels exceeded 5°. Chrome selected BC7. All 39 compressed levels matched the command-line transcode byte for byte. All 638,976 sampled reads agreed with the independent decoder.",
+  "limitation": "The memory comparison counts texel storage. It excludes driver overhead, source images, transcode buffers and temporary allocations. File sizes exclude embedding and HTTP compression. The test compares the decoded JPEGs with a second lossy encoding. It does not measure moving highlights or visibility. The lower levels reuse some sample locations. The loading times include loopback transfer and worker initialization on the first map.",
+  "next": "Keep the original maps for delivery. The viewer allocation study found all three maps resident by frame 300. Try reducing only the normal maps to 2K and measure the image difference. Compare moving specular highlights and test an ASTC device separately.",
+  "sources": [
+    {"title":"KTX encoder release","url":"https://github.com/KhronosGroup/KTX-Software/releases/tag/v4.4.2","note":"Used the Windows x64 command-line tools. The original image data stays outside the public lab."},
+    {"title":"Three.js KTX2Loader","url":"https://github.com/mrdoob/three.js/blob/r188/examples/jsm/loaders/KTX2Loader.js#L763-L810","note":"The UASTC path prefers ASTC, then BPTC. This Chrome session exposed BPTC without ASTC."},
+    {"title":"Chronograph Watch sample","url":"https://github.com/KhronosGroup/glTF-Sample-Assets/blob/main/Models/ChronographWatch/README.md","note":"Khronos describes choosing UASTC for its normal map. We tested the technique with the film’s own maps."},
+    {"title":"Native Sponza texture benchmark","url":"https://x.com/SaschaWillems2/status/1443985824442458127","note":"This X lead tests a native transcode. Browser workers and assets differ."},
+    {"title":"WebGL texture demonstration","url":"https://x.com/arnputz/status/1289144559931400194","note":"This X lead prompted a check of the actual output format and mip levels."},
+    {"title":"Encoding and normal angles","url":"./blocks/capture.py","note":"Creates private encoded copies and records counts, file sizes and angular summaries."},
+    {"title":"Per-map results","url":"./blocks/trace.json","note":"Each mip entry contains the number of transcoded bytes."},
+    {"title":"WebGL verification","url":"./blocks/browser.py","note":"A local test page uploads the compressed chain and reads individual texels at each level."},
+    {"title":"Chrome measurements","url":"./blocks/browser.json","note":"Includes the extension flags, per-level byte comparisons and GPU sampling discrepancies."}
+  ]
+}

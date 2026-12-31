@@ -1,0 +1,31 @@
+{
+  "build": "53543e8cf5484e31cb74a33ddc7596b513657af7cf9cf9ce14107d0e5b38794a",
+  "chrome": "159.0.8154.113",
+  "resolution": [
+    1920,
+    1080
+  ],
+  "confirmed": 2,
+  "trials": [
+    {
+      "confirmed": true,
+      "drawMS": 365.4,
+      "remainingDrawMS": 353.7,
+      "queueMS": 354,
+      "handlerToSubmitMS": 3.3,
+      "totalMS": 357.3,
+      "firstFrame": 0,
+      "peakGapMS": 150.1
+    },
+    {
+      "confirmed": true,
+      "drawMS": 392.8,
+      "remainingDrawMS": 390.5,
+      "queueMS": 391,
+      "handlerToSubmitMS": 3.3,
+      "totalMS": 394.3,
+      "firstFrame": 0,
+      "peakGapMS": 166.6
+    }
+  ]
+}
