@@ -1,0 +1,25 @@
+{
+  "title": "Wind interpolation between frames",
+  "question": "How closely does the reopened take follow the browser during the fast rise in scarf strength?",
+  "method": "Replay the nine-key edit from the take study. Read local quaternions after blending on a private copy of the 08 viewer. Compare rotations relative to bind and rest at 65 quarter-frame samples from 154 through 170. Evaluate the reopened Blender pose and F-curves for all 56 wind bones at player frame plus one. Simulate half-frame and quarter-frame spacing from the original curves with the observed player gains.",
+  "finding": "The largest difference was 0.074514 degrees at frame 166.5 on Cloth.Tie.1.4. Scarf, pleat and hair gains were 84.82, 77.86 and 51.96 percent. The browser weights interpolated motion. Blender interpolates the weighted keys. The whole-frame peak was 0.000055 degrees. Simulated half-frame spacing reduced the peak to 0.018639 degrees and quarter-frame spacing to 0.000131 degrees.",
+  "limitation": "The 3,640 comparisons cover a single 16-frame interval at 24 fps. The finer simulations use the same sampled instants as the comparison, so the quarter-frame result misses errors between those keys. These are local rotation differences. Screen displacement, playback cost and export size remain unmeasured.",
+  "next": "Keep the current bake for whole-frame playback. For subframe delivery, test the finer keys at independent eighth-frame times and measure scarf tip displacement.",
+  "sources": [
+    {
+      "title": "Nine-key gust edit",
+      "url": "./take/result.json",
+      "note": "The same browser edit and reopened Blender take supply the input."
+    },
+    {
+      "title": "Fractional sampling",
+      "url": "./fraction/measure.py",
+      "note": "Run with the private take path as the argument. The viewer observer records the evaluated local rotations."
+    },
+    {
+      "title": "Interpolation control",
+      "url": "./fraction/control.py",
+      "note": "The control applies the player gains to original F-curves and interpolates the resulting rotations in memory."
+    }
+  ]
+}

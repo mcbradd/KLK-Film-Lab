@@ -1,0 +1,48 @@
+{
+  "runs": [
+    {
+      "variant": "original",
+      "deniedInWindow": 34,
+      "frames": 36,
+      "beforeGesture": false,
+      "label": "Mute effects (M)",
+      "firstClick": false,
+      "recovered": true,
+      "muted": true,
+      "mutedAfterReload": false,
+      "reloadCalls": 173,
+      "afterReloadClick": false,
+      "storageErrors": 0
+    },
+    {
+      "variant": "review",
+      "deniedInWindow": 1,
+      "frames": 25,
+      "beforeGesture": false,
+      "label": "Retry effects (M)",
+      "firstClick": true,
+      "recovered": true,
+      "muted": true,
+      "mutedAfterReload": true,
+      "reloadCalls": 0,
+      "afterReloadClick": true,
+      "storageErrors": 0
+    },
+    {
+      "variant": "blockedStorage",
+      "deniedInWindow": 1,
+      "frames": 25,
+      "beforeGesture": false,
+      "label": "Retry effects (M)",
+      "firstClick": true,
+      "recovered": true,
+      "muted": true,
+      "mutedAfterReload": false,
+      "reloadCalls": 1,
+      "afterReloadClick": true,
+      "storageErrors": 2
+    }
+  ],
+  "latePause": true,
+  "lateMute": true
+}

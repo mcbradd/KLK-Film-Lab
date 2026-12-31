@@ -1,0 +1,9 @@
+{
+ "title":"Hair clearance across gust strengths",
+ "question":"Does the tip lift survive a change to the director’s wind mix?",
+ "method":"Reopen the selective 08 copy for each of 13 hair strengths. Bake each constant gain into the 24 hair bones with the source kit’s apply_mix function. Keep the original scarf and pleat strength. Compare the muted and active correction at 37 instants from 257.25 through 259.5. Multiply the lift by zero up to 50% strength, ramp linearly to full at 75% and hold above that.",
+ "finding":"The uncorrected tip touched the body in 80 of 481 samples. The first affected strength tested was 75%. At full wind the tip touched in 19 of 37 poses. The weighted lift cleared every sampled body contact without adding head pairs.",
+ "limitation":"These are constant wind strengths over one short interval. The script applies the weight in memory. The editable take contains the full-strength shape key. Changing gains during a shot and looping the gust over a held pose remain separate tests.",
+ "next":"Drive the key from animated strength in a browser review copy. Test an abrupt strength change through frame 259 and the held-pose wind preview.",
+ "sources":[{"title":"Wind and contact measurements","url":"./strength/trace.json","note":"Rows contain source frame, original and revised body counts, added body and head pairs, and removed head pairs."},{"title":"Direct comparison","url":"./strength/extract.py","note":"Use Blender 5.2 with the selective copy open and the revision 08 source kit available."},{"title":"Selective copy builder","url":"./filament/extract.py","note":"Build without the wide option."}]
+}

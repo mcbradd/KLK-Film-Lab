@@ -1,4 +1,10 @@
 export const plots={
+ strength:d=>['Poses with body contact across 13 strengths',[['Original',d.before],['Weighted lift',d.after]]],
+ fraction:d=>['Peak error · millidegrees',[['Original',d.peakDegrees.quarterSamples*1000],['Half frame',d.peakDegrees.halfBake*1000],['Quarter frame',d.peakDegrees.quarterBake*1000]]],
+ filament:d=>['Affected poses near frame 259',[['Original',d.single.affectedBefore],['Selective lift',d.single.affectedAfter]]],
+ spacing:d=>['Poses with crossings',d.full.map(r=>[r.spacing+' mm',r.contacts])],
+ retry:d=>['Playback denials in 750 ms',d.runs.map(r=>[r.variant,r.deniedInWindow])],
+ take:d=>['Peak local rotation error · millionths of a degree',d.curves.map(r=>[r.channel,Math.max(...r.peakDegrees)*1e6])],
  edge:d=>['Interior contrast · raised rear view',['Native','Warm','Copper'].map((k,i)=>[k,d.rows[2].detail[i]])],
  layers:d=>['Poses with bank crossings',['original','narrow','wide'].map(k=>[k,d[k].bankContactFrames])],
  preference:d=>['Autoplay denials before interaction',d.runs.map(r=>[r.variant,r.deniedInWindow])],

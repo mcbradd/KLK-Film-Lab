@@ -1,0 +1,13 @@
+{
+  "title": "Effects recovery in 08",
+  "question": "Can the viewer recover from a denied start, remember mute and ignore an earlier rejection after a pause or mute?",
+  "method": "Run python FilmLab/retry/measure.py Senketsu-08.html with Playwright and Chrome 159.0.8154.113. The harness uses temporary files on G:/KLK-FilmLab and starts playback on klk-ready under a gesture requirement. Compare the first 750 ms, click the sound control, mute and reload. The review copy tracks the current play promise and clears it on pause or mute. Two additional runs delay delivery of the first native rejection until after pause and keyboard resume or after mute.",
+  "finding": "The original issued 34 denied requests in 750 ms and needed two clicks to start the effects track. The review copy made one request and recovered on the first click. Muting survived reload with zero play calls. When storage threw SecurityError the controls still worked and reload offered Retry effects. A late rejection left resumed playback advancing and preserved the muted state in the separate mute trial.",
+  "limitation": "One run per condition with local files and muted browser output. The rejection was native. The delivery delay and storage failures were simulated. Playback state and media time establish transport behavior.",
+  "next": "Repeat on the hosted viewer and check keyboard retry after switching tabs.",
+  "sources": [
+    {"title":"Chrome harness and review patch","url":"./retry/measure.py","note":"Checks the 08 hash and applies the changes to temporary copies."},
+    {"title":"Recorded observations","url":"./retry/trace.json","note":"Contains calls within the first 750 ms, reload totals and control states."},
+    {"title":"Recovery checks","url":"./retry/test.mjs","note":"Compares rejection counts, gesture recovery, persisted mute and delayed failures."}
+  ]
+}

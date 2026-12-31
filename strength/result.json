@@ -1,0 +1,114 @@
+{
+  "sha256": "dde3e8dde3d156f6ff139ec665136b5d19c1fa777b3f591440d9caade4f37df2",
+  "blender": "5.2.0 LTS",
+  "series": [
+    {
+      "gain": 0,
+      "before": 0,
+      "after": 0,
+      "newBody": 0,
+      "newHead": 0,
+      "fewerHeadPairs": 0
+    },
+    {
+      "gain": 0.25,
+      "before": 0,
+      "after": 0,
+      "newBody": 0,
+      "newHead": 0,
+      "fewerHeadPairs": 0
+    },
+    {
+      "gain": 0.5,
+      "before": 0,
+      "after": 0,
+      "newBody": 0,
+      "newHead": 0,
+      "fewerHeadPairs": 0
+    },
+    {
+      "gain": 0.55,
+      "before": 0,
+      "after": 0,
+      "newBody": 0,
+      "newHead": 0,
+      "fewerHeadPairs": 0
+    },
+    {
+      "gain": 0.6,
+      "before": 0,
+      "after": 0,
+      "newBody": 0,
+      "newHead": 0,
+      "fewerHeadPairs": 0
+    },
+    {
+      "gain": 0.65,
+      "before": 0,
+      "after": 0,
+      "newBody": 0,
+      "newHead": 0,
+      "fewerHeadPairs": 0
+    },
+    {
+      "gain": 0.7,
+      "before": 0,
+      "after": 0,
+      "newBody": 0,
+      "newHead": 0,
+      "fewerHeadPairs": 0
+    },
+    {
+      "gain": 0.75,
+      "before": 6,
+      "after": 0,
+      "newBody": 0,
+      "newHead": 0,
+      "fewerHeadPairs": 0
+    },
+    {
+      "gain": 0.8,
+      "before": 10,
+      "after": 0,
+      "newBody": 0,
+      "newHead": 0,
+      "fewerHeadPairs": 0
+    },
+    {
+      "gain": 0.85,
+      "before": 13,
+      "after": 0,
+      "newBody": 0,
+      "newHead": 0,
+      "fewerHeadPairs": 0
+    },
+    {
+      "gain": 0.9,
+      "before": 15,
+      "after": 0,
+      "newBody": 0,
+      "newHead": 0,
+      "fewerHeadPairs": 0
+    },
+    {
+      "gain": 0.95,
+      "before": 17,
+      "after": 0,
+      "newBody": 0,
+      "newHead": 0,
+      "fewerHeadPairs": 13
+    },
+    {
+      "gain": 1,
+      "before": 19,
+      "after": 0,
+      "newBody": 0,
+      "newHead": 0,
+      "fewerHeadPairs": 19
+    }
+  ],
+  "poses": 481,
+  "before": 80,
+  "after": 0,
+  "newHead": 0
+}

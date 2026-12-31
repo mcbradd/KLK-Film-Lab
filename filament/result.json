@@ -1,0 +1,22 @@
+{
+  "master": "e4e9e01b0a4eb33ee2b75d185328cfb694d861a2681555664cb58636e9a06b1b",
+  "samples": 194,
+  "wide": {
+    "at74": 0,
+    "at259": 0,
+    "affectedBefore": 19,
+    "affectedAfter": 0,
+    "newBodySamples": 24,
+    "newHeadSamples": 35,
+    "removedHeadSamples": 37
+  },
+  "single": {
+    "at74": 18,
+    "at259": 0,
+    "affectedBefore": 19,
+    "affectedAfter": 0,
+    "newBodySamples": 0,
+    "newHeadSamples": 0,
+    "removedHeadSamples": 19
+  }
+}

@@ -1,7 +1,7 @@
 import {paths} from './paths.js'
 import {plot} from './plots.js'
 const $=s=>document.querySelector(s)
-const studies={playback:'Film capture',rig:'Film data',contact:'Simulation',cloth:'Simulation',trails:'Geometry',sync:'Simulation',transport:'Browser trace',orbit:'Film capture',gaze:'Film data',wings:'Film data',strip:'Simulation',texture:'Film data',webp:'Browser trace',cache:'Simulation',ground:'Simulation',grip:'Film data',elbow:'Film data',clock:'Browser trace',tubes:'GPU capture',hair:'Film data',blade:'Film data',wind:'Browser trace · 07',revision:'Film data · 06 vs 07',mount:'Film data · 07',hairfit:'Film data',studio:'MCP retrieval',drag:'Browser trace · 07',contrast:'Browser trace · 07',rim:'Browser trace · 07',edit:'Blender · 07',lens:'Browser trace · 07',clearance:'Film data · 07',delivery:'Browser trace · 07',quathair:'Film data · 07',turnlight:'Browser trace · 07',subhair:'Film data · 07',mute:'Browser trace · 07',combined:'Browser trace · 07',hinge:'Film data · 07',edge:'Browser trace · 07',layers:'Film data · 07',preference:'Browser trace · 07',sweep:'Browser trace · 07'}
+const studies={playback:'Film capture',rig:'Film data',contact:'Simulation',cloth:'Simulation',trails:'Geometry',sync:'Simulation',transport:'Browser trace',orbit:'Film capture',gaze:'Film data',wings:'Film data',strip:'Simulation',texture:'Film data',webp:'Browser trace',cache:'Simulation',ground:'Simulation',grip:'Film data',elbow:'Film data',clock:'Browser trace',tubes:'GPU capture',hair:'Film data',blade:'Film data',wind:'Browser trace · 07',revision:'Film data · 06 vs 07',mount:'Film data · 07',hairfit:'Film data',studio:'MCP retrieval',drag:'Browser trace · 07',contrast:'Browser trace · 07',rim:'Browser trace · 07',edit:'Blender · 07',lens:'Browser trace · 07',clearance:'Film data · 07',delivery:'Browser trace · 07',quathair:'Film data · 07',turnlight:'Browser trace · 07',subhair:'Film data · 07',mute:'Browser trace · 07',combined:'Browser trace · 07',hinge:'Film data · 07',edge:'Browser trace · 07',layers:'Film data · 07',preference:'Browser trace · 07',sweep:'Browser trace · 07',spacing:'Film data · 08',take:'Browser + Blender · 08',retry:'Browser trace · 08',filament:'Blender · 08',fraction:'Browser + Blender · 08',strength:'Blender · 08'}
 const load=async url=>{const r=await fetch(url);if(!r.ok)throw Error(url);return r.json()}
 const entries=await Promise.allSettled(Object.keys(studies).map(async id=>({id,...await load(id+'/study.json')})))
 const all=entries.filter(e=>e.status==='fulfilled').map(e=>e.value)
@@ -51,7 +51,7 @@ function nav(){
  const list=selected?selected.ids.map(id=>byId.get(id)).filter(Boolean):all
  list.forEach(s=>{
  const i=all.indexOf(s)
- if(!JSON.stringify(s).toLowerCase().includes($('#q').value.trim().toLowerCase()))return
+ if(!(studies[s.id]+' '+JSON.stringify(s)).toLowerCase().includes($('#q').value.trim().toLowerCase()))return
  const a=add(box,'a','');a.href='#'+s.id;add(a,'small',String(i+1).padStart(2,'0'));add(a,'span',s.title)
  if(s.id===active)a.setAttribute('aria-current','page')
  a.onclick=()=>{if(innerWidth<741||$('#study').getBoundingClientRect().top<0)setTimeout(()=>$('#study').scrollIntoView(),50)}
@@ -87,6 +87,11 @@ function show(){
  function finish(text){worker.terminate();if(active===s.id){out.textContent=text;btn.disabled=false}}
  worker.onmessage=e=>finish(JSON.stringify(e.data,(k,v)=>Array.isArray(v)&&v.length>50?{count:v.length,firstThree:v.slice(0,3),note:'Full baseline in Recorded data'}:v,2));worker.onerror=e=>finish('Error: '+e.message);worker.postMessage(s.id)
  }
+}
+$('#recent').onclick=e=>{
+ if(!e.target.closest('a'))return
+ $('#q').value='';$('#area').value='';nav()
+ setTimeout(()=>$('#study').scrollIntoView(),50)
 }
 $('#q').oninput=nav;window.onhashchange=show;show()
 $('#road').onclick=e=>{if(e.target.closest('a'))requestAnimationFrame(()=>{$('#road').open=false;$('#study').scrollIntoView()})}

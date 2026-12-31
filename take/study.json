@@ -1,0 +1,20 @@
+{
+  "title": "A keyed gust from Chrome to Blender",
+  "question": "Does a saved wind edit reproduce the player’s three strength curves in a reopened Blender take?",
+  "method": "Set nine keys in the 08 viewer with Chrome 159, including a scarf rise from 15 to 100 percent across frames 155 to 169. Download the mix and sample player gains in reverse order. Import with dcc.py wind into a new file. In a separate Blender 5.2 session read the original and reopened quaternion curves at player frame plus one. Independently interpolate from rest to the original rotation using each observed gain. Measure angular differences across 56 bones.",
+  "finding": "Player gains matched the exported envelope at all 28 samples. Across 1,568 bone comparisons the largest rotation errors were 5.149 millionths of a degree at nine keys, 4.415 between keys at 14 frames and 5.032 across five held frames outside the key range. The master hash and rest curves matched before and after.",
+  "limitation": "This checks integer-frame local rotations against the player’s strength values. It leaves fractional-frame interpolation, final skin deformation and rendered appearance open.",
+  "next": "Compare the same gust at half frames around the fast rise and inspect the scarf tip in both views.",
+  "sources": [
+    {
+      "title": "Browser export and import procedure",
+      "url": "./take/measure.py",
+      "note": "The capture uses the viewer controls and a real browser download."
+    },
+    {
+      "title": "Independent curve comparison",
+      "url": "./take/curves.py",
+      "note": "The script reads the saved F-curves directly and accounts for equivalent quaternion signs."
+    }
+  ]
+}

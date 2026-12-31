@@ -38,6 +38,9 @@ with sync_playwright() as p:
  page.wait_for_selector('nav a[aria-current][href="#cloth"]')
  page.locator('#area').select_option(value='')
  assert page.evaluate('document.documentElement.scrollWidth')<=390
+ page.locator('#recent a[href="#strength"]').click()
+ page.wait_for_selector('nav a[aria-current][href="#strength"]')
+ assert page.evaluate('document.documentElement.scrollWidth')<=390
  page.locator('#q').fill('cuff')
  assert page.locator('nav a').count()>0
  page.locator('#seek').press('End')

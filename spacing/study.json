@@ -1,0 +1,20 @@
+{
+  "title": "Wing bank spacing during the fold",
+  "question": "How closely can the three displaced banks approach each other during the fold?",
+  "method": "Match revision 08 viewer bytes to the local wing GLB and check the revision 07 baseline hash. Hold the first bank 50 mm behind its sweep and space the other two along collar negative Z. Test both directions of triangle edge crossings on each side at 16 half-frame poses from 282.5 through 290. Bisect the 70 to 80 mm interval to 0.001 mm. Verify the passing endpoint, 70 mm and 72 mm on all 286 poses from 155 through 297.5. Compare horizontal bounds against the original banks at yaw angles of 0, 45 and 90 degrees.",
+  "finding": "At 70 mm left banks 2 and 3 crossed at eight poses from 284 through 287.5. At 71.435 mm they crossed at frame 285. At 71.436 and 72 mm all 286 poses cleared the bank, gorget and clasp checks. The 72 mm stack displaced the roots by 50, 122 and 194 mm. Its largest edge shift measured 0 mm from the front, 137.179 mm at 45 degrees and 194 mm in profile.",
+  "limitation": "The bracket applies to these sampled poses and offsets. Edge tests can miss containment, coplanar overlap and crossings between samples. Bounds omit internal gaps and occlusion. The actor is absent and the displaced roots lack a connecting mount.",
+  "next": "Use 72 mm as a clearance control for a shorter connected mount and test the fold between sampled poses.",
+  "sources": [
+    {
+      "title": "Whole-bank depth separation",
+      "url": "./layers/result.json",
+      "note": "The 60 mm stack identifies the fold interval and the unshifted sample supplies the original bounds."
+    },
+    {
+      "title": "Three.js r188 ray tests",
+      "url": "https://github.com/mrdoob/three.js/blob/r188/src/math/Ray.js",
+      "note": "The extractor limits each hit to the length of its edge."
+    }
+  ]
+}

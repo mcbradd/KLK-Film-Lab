@@ -10,7 +10,7 @@ globalThis.fetch=async url=>{
 }
 assert.deepEqual(paths.flatMap(p=>p.ids).sort(),Object.keys(plots).sort())
 for(const group of paths)assert.ok(group.ids.includes(group.lead))
-const same=['layers','preference','hinge','subhair','mute','quathair','clearance','elbow','grip','studio','hair','hairfit','rig','blade','revision','mount','wings','gaze','ground','transport','clock','sync']
+const same=['strength','filament','retry','spacing','layers','preference','hinge','subhair','mute','quathair','clearance','elbow','grip','studio','hair','hairfit','rig','blade','revision','mount','wings','gaze','ground','transport','clock','sync']
 const cases={}
 for(const [id,plot] of Object.entries(plots)){
  const directory=new URL(id+'/',root)
@@ -30,6 +30,10 @@ for(const [id,plot] of Object.entries(plots)){
  if(same.includes(id))assert.deepEqual(actual,raw,id+' baseline')
  cases[id]=actual
 }
+assert.deepEqual(cases.spacing.sampledBracketMM,[71.435,71.436])
+assert.ok(cases.retry.latePause&&cases.retry.lateMute&&cases.retry.runs[1].firstClick)
+assert.equal(cases.take.comparisons,1568)
+assert.ok(cases.take.channels.every(c=>Math.max(c.keyMicrodegrees,c.betweenMicrodegrees,c.heldMicrodegrees)<6))
 assert.equal(cases.edge.measures[3].frontDelta,0)
 assert.ok(cases.edge.measures[2].detailGain>3)
 assert.equal(cases.layers.wide.bankContactFrames,0)
@@ -63,3 +67,8 @@ const [baseAudio,retryAudio,noStorage]=cases.preference.runs
 assert.ok(baseAudio.deniedInWindow>1&&retryAudio.deniedInWindow===1)
 assert.ok(retryAudio.firstClick&&retryAudio.mutedAfterReload&&!retryAudio.reloadCalls)
 assert.ok(noStorage.storageErrors&&noStorage.unmuted)
+assert.equal(cases.filament.single.affectedAfter+cases.filament.single.newHeadSamples+cases.filament.single.newBodySamples,0)
+assert.equal(cases.filament.single.affectedBefore,19)
+assert.deepEqual([cases.strength.poses,cases.strength.before,cases.strength.after,cases.strength.newHead],[481,80,0,0])
+assert.equal(cases.fraction.comparisons,3640)
+assert.equal(cases.fraction.peakFrame,166.5)

@@ -1,0 +1,14 @@
+{
+ "title":"Four hair tips at the shoulder",
+ "question":"Can the new strands clear the raised arm without pushing into the shared head?",
+ "method":"Open the 08 Blender master at full wind. Save and reopen two new copies. Sample frames 71–77 and 256–262 at sixteenth-frame intervals. Compare each strand polygon against the active body and the portrait in world space. Track newly overlapping polygon pairs against the same pose in the master. The broad edit moves three tips at 74 and one at 259. The selective edit lifts only the last tip by 6 mm along local Z, fading over nine rings.",
+ "finding":"The broad edit cleared both target frames but introduced body pairs at 24 samples and head pairs at 35. The selective lift cleared all 19 affected poses near 259 with no new body or head pairs in either window. It leaves 18 body pairs at frame 74. Keep the single correction for export tests.",
+ "limitation":"A polygon overlap can be intentional. Fewer contacts do not establish a clean silhouette or exclude a gap. The checks cover full wind in Blender. They do not test self-contact, other gust strengths or delivery through the browser.",
+ "next":"Export the weighted shape to glTF and compare the evaluated hair tip at fractional frames. Check against lower gust strengths before adoption.",
+ "sources":[
+ {"title":"Editable Blender trial","url":"./filament/extract.py","note":"Run Blender 5.2 with --factory-startup -b Senketsu-08.blend -P FilmLab/filament/extract.py -- fresh.blend. Append --wide with a different path for the broad trial."},
+ {"title":"Single lift","url":"./filament/trace.json","note":"Rows give frame, baseline and edited body pairs, added body pairs, added head pairs and removed head pairs."},
+ {"title":"Broad edit","url":"./filament/wide.json","note":"Same frames and column order. Targets give source frame, exclusive vertex ends and local millimetre offsets."},
+ {"title":"Khronos morph target tutorial","url":"https://github.com/KhronosGroup/glTF-Tutorials/blob/main/gltfTutorial/gltfTutorial_018_MorphTargets.md","note":"The next export check needs both vertex displacements and time-varying weights."}
+ ]
+}

@@ -1,0 +1,329 @@
+{
+  "sha256": "a87c44bf13669a20513d525e5a77050a57a1d3110448f83a494c9f60fd5f89b8",
+  "three": "188",
+  "embeddedMatch": true,
+  "spanMM": 285.2453,
+  "scale169": 1.048,
+  "foldInterval": [
+    282.5,
+    290
+  ],
+  "sampledBracketMM": [
+    71.435,
+    71.436
+  ],
+  "fold": [
+    {
+      "spacing": 60,
+      "offsets": [
+        -50,
+        -110,
+        -170
+      ],
+      "poses": 16,
+      "contacts": 16,
+      "frames": [
+        282.5,
+        283,
+        283.5,
+        284,
+        284.5,
+        285,
+        285.5,
+        286,
+        286.5,
+        287,
+        287.5,
+        288,
+        288.5,
+        289,
+        289.5,
+        290
+      ],
+      "pairs": [
+        "05 | Bank 2 L / 05 | Bank 3 L",
+        "05 | Bank 2 R / 05 | Bank 3 R"
+      ],
+      "lengthMM": 6235.3668
+    },
+    {
+      "spacing": 70,
+      "offsets": [
+        -50,
+        -120,
+        -190
+      ],
+      "poses": 16,
+      "contacts": 8,
+      "frames": [
+        284,
+        284.5,
+        285,
+        285.5,
+        286,
+        286.5,
+        287,
+        287.5
+      ],
+      "pairs": [
+        "05 | Bank 2 L / 05 | Bank 3 L"
+      ],
+      "lengthMM": 426.8684
+    },
+    {
+      "spacing": 75,
+      "offsets": [
+        -50,
+        -125,
+        -200
+      ],
+      "poses": 16,
+      "contacts": 0,
+      "frames": [],
+      "pairs": [],
+      "lengthMM": 0
+    },
+    {
+      "spacing": 72.5,
+      "offsets": [
+        -50,
+        -122.5,
+        -195
+      ],
+      "poses": 16,
+      "contacts": 0,
+      "frames": [],
+      "pairs": [],
+      "lengthMM": 0
+    },
+    {
+      "spacing": 71.25,
+      "offsets": [
+        -50,
+        -121.25,
+        -192.5
+      ],
+      "poses": 16,
+      "contacts": 4,
+      "frames": [
+        284.5,
+        285,
+        285.5,
+        286
+      ],
+      "pairs": [
+        "05 | Bank 2 L / 05 | Bank 3 L"
+      ],
+      "lengthMM": 54.2223
+    },
+    {
+      "spacing": 71.875,
+      "offsets": [
+        -50,
+        -121.875,
+        -193.75
+      ],
+      "poses": 16,
+      "contacts": 0,
+      "frames": [],
+      "pairs": [],
+      "lengthMM": 0
+    },
+    {
+      "spacing": 71.563,
+      "offsets": [
+        -50,
+        -121.563,
+        -193.126
+      ],
+      "poses": 16,
+      "contacts": 0,
+      "frames": [],
+      "pairs": [],
+      "lengthMM": 0
+    },
+    {
+      "spacing": 71.406,
+      "offsets": [
+        -50,
+        -121.406,
+        -192.812
+      ],
+      "poses": 16,
+      "contacts": 1,
+      "frames": [
+        285
+      ],
+      "pairs": [
+        "05 | Bank 2 L / 05 | Bank 3 L"
+      ],
+      "lengthMM": 3.2394
+    },
+    {
+      "spacing": 71.484,
+      "offsets": [
+        -50,
+        -121.484,
+        -192.968
+      ],
+      "poses": 16,
+      "contacts": 0,
+      "frames": [],
+      "pairs": [],
+      "lengthMM": 0
+    },
+    {
+      "spacing": 71.445,
+      "offsets": [
+        -50,
+        -121.445,
+        -192.89
+      ],
+      "poses": 16,
+      "contacts": 0,
+      "frames": [],
+      "pairs": [],
+      "lengthMM": 0
+    },
+    {
+      "spacing": 71.425,
+      "offsets": [
+        -50,
+        -121.425,
+        -192.85
+      ],
+      "poses": 16,
+      "contacts": 1,
+      "frames": [
+        285
+      ],
+      "pairs": [
+        "05 | Bank 2 L / 05 | Bank 3 L"
+      ],
+      "lengthMM": 1.1542
+    },
+    {
+      "spacing": 71.435,
+      "offsets": [
+        -50,
+        -121.435,
+        -192.87
+      ],
+      "poses": 16,
+      "contacts": 1,
+      "frames": [
+        285
+      ],
+      "pairs": [
+        "05 | Bank 2 L / 05 | Bank 3 L"
+      ],
+      "lengthMM": 0.0567
+    },
+    {
+      "spacing": 71.44,
+      "offsets": [
+        -50,
+        -121.44,
+        -192.88
+      ],
+      "poses": 16,
+      "contacts": 0,
+      "frames": [],
+      "pairs": [],
+      "lengthMM": 0
+    },
+    {
+      "spacing": 71.438,
+      "offsets": [
+        -50,
+        -121.438,
+        -192.876
+      ],
+      "poses": 16,
+      "contacts": 0,
+      "frames": [],
+      "pairs": [],
+      "lengthMM": 0
+    },
+    {
+      "spacing": 71.436,
+      "offsets": [
+        -50,
+        -121.436,
+        -192.872
+      ],
+      "poses": 16,
+      "contacts": 0,
+      "frames": [],
+      "pairs": [],
+      "lengthMM": 0
+    }
+  ],
+  "full": [
+    {
+      "spacing": 71.436,
+      "offsets": [
+        -50,
+        -121.436,
+        -192.872
+      ],
+      "poses": 286,
+      "contacts": 0,
+      "frames": [],
+      "pairs": [],
+      "lengthMM": 0,
+      "maxEdgeShiftMM": [
+        0,
+        136.381,
+        192.872
+      ]
+    },
+    {
+      "spacing": 70,
+      "offsets": [
+        -50,
+        -120,
+        -190
+      ],
+      "poses": 286,
+      "contacts": 8,
+      "frames": [
+        284,
+        284.5,
+        285,
+        285.5,
+        286,
+        286.5,
+        287,
+        287.5
+      ],
+      "pairs": [
+        "05 | Bank 2 L / 05 | Bank 3 L"
+      ],
+      "lengthMM": 426.8684,
+      "maxEdgeShiftMM": [
+        0,
+        134.35,
+        190
+      ]
+    },
+    {
+      "spacing": 72,
+      "offsets": [
+        -50,
+        -122,
+        -194
+      ],
+      "poses": 286,
+      "contacts": 0,
+      "frames": [],
+      "pairs": [],
+      "lengthMM": 0,
+      "maxEdgeShiftMM": [
+        0,
+        137.179,
+        194
+      ]
+    }
+  ]
+}
