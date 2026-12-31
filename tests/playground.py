@@ -91,6 +91,22 @@ with sync_playwright() as pw:
             p.locator('#off').click()
             p.locator('#value').press('ArrowRight')
             assert p.locator('#on').get_attribute('aria-pressed')=='true'
+        if name=='grip':
+            # Same slider value, both sides of the moving reach boundary.
+            change(p,'#value',.9)
+            for t,separated in [(.1,True),(.5,True),(.7,False),(.5,True),(.1,True)]:
+                change(p,'#time',t)
+                delay(p)
+                feedback=p.locator('#why').inner_text()
+                assert ('Out of reach' in feedback)==separated,(t,feedback)
+                assert ('pink lines' in feedback)==separated,(t,feedback)
+                if t==.1:p.screenshot(path=folder/'reach.png')
+            change(p,'#value',.6)
+            change(p,'#time',.4)
+            p.locator('#play').click()
+            for phrase in ['The pads meet','Out of reach']:
+                p.wait_for_function("text=>document.querySelector('#why').textContent.includes(text)",arg=phrase,timeout=7600)
+            p.locator('#reset').click()
         print(name,'ok',flush=True)
     p.locator('#expand').click()
     p.locator('#larger').click()
@@ -100,6 +116,8 @@ with sync_playwright() as pw:
     ready(p,'light')
     p.locator('#reset').click()
     p.locator('#value').press('End')
+    delay(p)
+    p.screenshot(path=folder/'bright.png')
     p.locator('#deep').click()
     p.locator('#evidence').click()
     p.wait_for_selector('nav a[href="#edge"][aria-current]')
@@ -159,6 +177,9 @@ with sync_playwright() as pw:
             m.locator('#off').tap()
             second=watch(m,'#on')
             assert abs(box['y']-second['y'])<4,(w,h,name,box,second)
+            if name=='light' and h<=568:
+                feedback=watch(m,'#why')
+                assert feedback['y']+feedback['height']<=h,(w,h,feedback)
             if w==390:m.screenshot(path=folder/(name+'-phone.png'))
         print('touch viewport',w,h,'ok',flush=True)
     m.close()

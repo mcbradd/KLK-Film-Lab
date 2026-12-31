@@ -98,6 +98,9 @@ export function create({root,id}){
         '#include <opaque_fragment>',`
         float grazing=pow(1.-clamp(abs(dot(normal,normalize(vViewPosition))),0.,1.),2.2);
         outgoingLight+=accent*vec3(1.,.24,.044)*grazing*1.4;
+        // The last fifth broadens the grazing band into the recessed channels.
+        float spill = smoothstep(.8,1.,accent);
+        outgoingLight+=spill*vec3(3.5,1.12,.35)*pow(grazing,.32);
         #include <opaque_fragment>`)
     }
   }

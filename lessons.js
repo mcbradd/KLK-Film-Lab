@@ -2,17 +2,17 @@
 export const lessons = [
   {
     id:'light',file:'wings', title:'Rim lighting', accent:'#ffb47b',
-    ask:'Turn the wings, then switch off the light. Can you still tell where one feather ends and the next begins?',
+    ask:'Turn the wings, then switch off the light. Which feathers blend together?',
     modes:['Light off','Light on'], range:'Light strength', initial:.78,
-    why:['The dark feathers blend together. Raise the light to trace their edges.','A thin copper line separates the feathers. Try turning the wings to see the back.'],
+    why:['Raise the light to separate the dark feathers.','Copper edges separate the feathers. Check the back, too.'],
     tip:'Light the edges that explain the shape. Too much light can wash out the smaller grooves. Here a copper strip follows each bevel, while light skims the surfaces that turn away from you.',
     test:'In the film tests, a copper edge made some rear details clearer but weakened parts of the diagonal outline. Check more than the hero angle.',
     studies:['edge','rim','contrast','turnlight','sweep','combined']
   },{
     id:'trails',title:'Energy trails', accent:'#64e1e9',
-    ask:'Turn the camera around a frozen trail. Watch the cut through the gold ring as you switch shapes.',
+    ask:'Turn the frozen trail. Watch the white shape inside the gold ring as you switch from tube to ribbon.',
     modes:['Flat ribbon','Round tube'],initial:1,
-    why:['The ribbon turns to face you. Its edge slides around the ring even while time stands still.','The tube stays round. Its surface stays in the same place as you move around it.'],
+    why:['The white line turns inside the ring. The flat ribbon keeps facing you, even on pause.','The white disc shows the round end of the tube. Its edges stay fixed as you turn.'],
     tip:'For a fixed camera, a ribbon can suggest volume with very little geometry. Use a tube when the viewer can pause and walk around the effect.',
     test:'The ring marks a slice through the trail. Look for the core hiding the far side of the stream. The original study tests a larger set of spiral paths.',
     studies:['trails','tubes']

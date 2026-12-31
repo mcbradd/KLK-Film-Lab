@@ -113,9 +113,9 @@ export function create({root}) {
     mesh(finger,new T.BoxGeometry(.13,.07,.86),silver,offset,.51)
     mesh(coupling,new T.BoxGeometry(.12,.075,.86),brass,offset,sign*.425)
     for(const z of [-.39,.39]){
-      const pad=mesh(finger,new T.SphereGeometry(.071,16,12),ice,offset,contact,z)
-      const socket=mesh(coupling,new T.SphereGeometry(.073,16,12),red,offset,sign*contact,z)
-      const line=mesh(root,new T.CylinderGeometry(.017,.017,1,8),red)
+      const pad=mesh(finger,new T.SphereGeometry(.089,16,12),ice,offset,contact,z)
+      const socket=mesh(coupling,new T.SphereGeometry(.091,16,12),red,offset,sign*contact,z)
+      const line=mesh(root,new T.CylinderGeometry(.024,.024,1,8),red)
       contacts.push({pad,socket,line})
     }
   }
@@ -133,11 +133,12 @@ export function create({root}) {
       coupling.position.copy(pose.wrist)
       coupling.rotation.z=pose.tilt
       root.updateMatrixWorld()
-      let gap=0
+      let maxGap=0
       for(const {pad,socket,line} of contacts){
         pad.getWorldPosition(a)
         socket.getWorldPosition(b)
-        gap=a.distanceTo(b)
+        const gap=a.distanceTo(b)
+        maxGap=Math.max(gap,maxGap)
         const touching=gap<1e-6
         socket.material=touching ? ice : red
         line.visible=!touching
@@ -145,7 +146,7 @@ export function create({root}) {
         line.scale.y=gap
         line.quaternion.setFromUnitVectors(vertical,b.sub(a).normalize())
       }
-      return {...solved,gap}
+      return {...solved,gap:maxGap}
     }
   }
 }

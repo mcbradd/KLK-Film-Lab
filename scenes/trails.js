@@ -110,15 +110,23 @@ function stream(root,hot){
   if(!hot){
     // The outer broken circle and its diamond are fixed to the rail.
     for(let i=0;i<12;i++){
-      const dash=mesh(section,new T.TorusGeometry(.31,.012,6,6,.34),gold)
+      const dash=mesh(section,new T.TorusGeometry(.46,.022,6,6,.34),gold)
       dash.rotation.z=i*tau/12
     }
-    mesh(section,new T.OctahedronGeometry(.078),gold).position.x=.31
+    mesh(section,new T.OctahedronGeometry(.098),gold).position.x=.46
+  }
+  // The main section is an enlarged witness just in front of the trail.
+  // Its dark backing separates the cross-section from the luminous stream.
+  if(!hot){
+    const backing=mesh(section,new T.CircleGeometry(.423,48),light(0x102138))
+    backing.position.z=.024
   }
   const cap=mesh(section,new T.CylinderGeometry(.18,.18,.024,16),white)
   cap.rotation.x=Math.PI/2
+  cap.position.z=hot?0:.045
   const cut=mesh(section,new T.BoxGeometry(.36,.035,.024),white)
   if(!hot){
+    cut.position.z=.045
     for(const sign of [-1,1]){
       const tip=mesh(cut,new T.OctahedronGeometry(.039),white)
       tip.position.x=sign*.18
@@ -167,9 +175,9 @@ function stream(root,hot){
     section.position.copy(center)
     section.quaternion.setFromRotationMatrix(matrix.makeBasis(radial,normal,tangent))
     cap.visible=!facing
-    cap.scale.setScalar(width/.18)
+    cap.scale.setScalar(hot?width/.18:1.64)
     cut.visible=facing
-    cut.scale.setScalar(width/.18)
+    cut.scale.setScalar(hot?width/.18:1.86)
     cut.rotation.z=Math.atan2(side.dot(normal),side.dot(radial))
     for(const render of draw)render(samples,facing,phase)
     for(let i=0;i<sparks.count;i++){

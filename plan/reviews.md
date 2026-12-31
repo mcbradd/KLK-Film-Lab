@@ -67,3 +67,28 @@ Specified one lighting state variable, orbit-first sequence, reset scopes and an
 
 ### Decisions for implementation
 Hold the camera and all unrelated settings fixed. A lens changes the field of view by design. Include near and far objects. Test zero and near-zero target lengths and symmetric seeks. Restore an informative camera without losing settings. Place dynamic explanations after controls and check for movement. All three requested inspection of the running version.
+
+## Live review 1 · 6f2e04f
+### Cinematic art and VFX • approve site and value
+- Strength • All nine comparisons worked in Chrome. Even at 320 × 568 the feather boundaries merged without light and returned with it. Stable 12-step orbit. The moth, loose roots and shoulder collision were easy to read.
+- Weakness • Cross-section and jaw markers are small on a phone. The upper light range is subtle.
+- Opportunity • Enlarge the diagnostic ring and make contact failure conspicuous.
+- Threat • Bright back reflections and trail glare compete with the lesson at some angles.
+
+### Technical animation and rigging • reject site and value pending correction
+- Strength • Matched scarf frames at 45% in both directions, stable ribbon and restored footprints. Roots and pad contact are visible.
+- Weakness • At 90% target distance and 10% or 50% progress the arm is fully extended with pink gaps. The explanation still describes tracking contact.
+- Opportunity • Use actual pad error at every frame and test intermediate distances in motion and reverse.
+- Threat • A beginner could mistake a reach limit for a successful grip.
+
+### Player experience and accessibility • approve site and value
+- Strength • Restored the edges at 66% by touch and 60% by keyboard, held at 50%. The two reset actions, all comparisons, focus, reduced motion, touch scroll and evidence return worked.
+- Weakness • Smallest screens put the hint below the fold. Trail inspection and near-maximum light were subtle.
+- Opportunity • Prioritize the first repair hint and boost the diagnostic contrast.
+- Threat • A viewer can follow labels without inspecting geometry.
+
+## Corrective sprint
+1. Return the solved contact gap from the displayed pose. Test reach at 90% distance at 10% and 50% progress, at the limit and across the threshold in both directions. Describe copied and tracked poses differently. Use the same direct feedback for the hair witness. Make contact markers easier to pick out. Keep gaps faithful to the actual reach.
+2. Enlarge the trail section and strengthen the distinction between a line and a disc. Raise the response near the top of the lighting range while preserving the opening view and exposure.
+3. Shorten the opening prompt and repair hint and tighten short-screen spacing. Check portrait and landscape at the smallest sizes. Keep camera and comparison controls together.
+4. Refresh held renders, rerun all checks and publish. Require all three independent votes again on the revised public site.

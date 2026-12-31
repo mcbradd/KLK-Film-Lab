@@ -223,3 +223,20 @@ footer svg{width:16px}
 [data-scene=ground] #position{display:block}
 @media(max-width:380px),(max-height:540px){[data-scene=ground] #position{font-size:12px}}
 .loading #transport,.loading #tools{pointer-events:none}
+
+@media(max-width:540px) and (max-height:665px){
+ .mast{min-height:50px}
+ .intro{padding-top:12px}
+ #ask{margin-top:6px}
+ #viewer{height:clamp(218px,40svh,250px)}
+ #tuning{margin-top:10px}
+ #result{min-height:62px}
+}
+@media(min-width:541px) and (max-height:365px) and (orientation:landscape){
+ [data-scene=light] .intro{padding-top:8px}
+ [data-scene=light] #ask{margin:4px 0 6px;line-height:1.16}
+ [data-scene=light] #tuning{margin-top:5px}
+ [data-scene=light] #value{height:32px}
+ [data-scene=light] #result{padding-top:0}
+}
+input[type=range]:focus-visible{outline-offset:-2px;border-radius:7px}

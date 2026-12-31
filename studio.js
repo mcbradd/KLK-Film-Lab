@@ -80,9 +80,10 @@ export function createStudio(canvas){
     camera.position.setFromSphericalCoords(dist,Math.PI/2-pitch,yaw)
     camera.lookAt(0,0,0)
     camera.updateMatrixWorld()
-    current.update({...state,camera})
+    const observation=current.update({...state,camera})
     camera.updateProjectionMatrix()
     renderer.render(scene,camera)
+    return observation
   }
   resize()
   return {set,draw,resize,renderer}

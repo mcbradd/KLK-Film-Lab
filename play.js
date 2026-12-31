@@ -85,7 +85,7 @@ function draw(now){
     previousTime=now
     render()
   }
-  try{studio.draw(state)}catch(error){fallback(error);return}
+  try{explainPose(studio.draw(state))}catch(error){fallback(error);return}
   scroll.value=Math.round(state.t*+scroll.max)
   paintRange(scroll)
   const pos=lesson.id==='ground'?'F '+scroll.value:Math.round(state.t*100)+'%'
@@ -93,6 +93,35 @@ function draw(now){
   scroll.setAttribute('aria-valuetext',lesson.id==='ground'?'Frame '+scroll.value:pos)
 }
 function render(){if(!pending)pending=requestAnimationFrame(draw)}
+function explain(text){
+  const status=$('#why')
+  if(status.textContent!==text)status.textContent=text
+}
+// Use the same witnesses as the geometry. The boundary moves with time.
+// Announce transitions between states only, never a stream of frame values.
+function explainPose(observation){
+  if(lesson.id==='grip'){
+    const separated=observation.gap>1e-6
+    if(!isOn()){
+      explain(separated?'The copied bend misses the part. Pink lines connect the separated pads.':'This copied pose happens to fit. Play the motion to see the pads slip.')
+    }else{
+      explain(separated?'Out of reach. The elbow is straight and pink lines show the gap. Move the part closer.':'The pads meet. The solver adjusts the elbow to keep contact. Move the part farther away.')
+    }
+  }
+  if(lesson.id==='hair'){
+    explain(observation<0?'The pink ring marks contact with the shoulder. Lift the gold strand to clear it.':'The gold lock clears the shoulder here. Scrub to check for a pink contact ring.')
+  }
+  if(lesson.id==='ground'){
+    const frame=Math.round(state.t*360)
+    if(frame<231||frame>=267){
+      explain('The skipped step is outside its visible lifetime. Jump to frame 240 to compare both methods.')
+    }else if(!isOn()){
+      explain('The player skipped the right step. The visited list cannot draw its missing print.')
+    }else{
+      explain('The clock restores the right print. It fades out at frame 267, even if the player rewinds.')
+    }
+  }
+}
 function controls(){
   const on=isOn()
   $('#on').setAttribute('aria-pressed',on)
@@ -108,13 +137,11 @@ function controls(){
     light:'A faint line catches the edges. Raise the light to separate the darker feathers.',
     fold:'The layers are sliding away from the pin. Check the join from the side.',
     lens:'The frame is getting tighter. Watch the mountain as you increase the focal length.',
-    hair:'The lock is lifting. Check the tip against the shoulder before assuming it is clear.',
     scarf:'The cloth barely ripples. Raise the wind to see the wave travel.',
     surface:'The pattern catches a little light. Raise the relief to bring it out.'
   }[lesson.id]||why
-  if(lesson.id==='grip'&&on&&v===100)why='The arm is fully extended. The pink lines mark the gap it cannot close.'
-  if(lesson.id==='light'&&v>=96)why='The brightest edges now compete with the fine grooves. Try a gentler light.'
-  if($('#why').textContent!==why)$('#why').textContent=why
+  if(lesson.id==='light'&&v>=94)why='Bright edges wash out the grooves. Ease the light back.'
+  if(failed||!['grip','hair','ground'].includes(lesson.id))explain(why)
   if(failed)pic.src='stills/'+lesson.id+(on?'-on':'-off')+'.webp'
   render()
 }
@@ -250,7 +277,7 @@ async function open(id){
     studio.resize()
     zoom(state.zoom||1)
     controls()
-    studio.draw(state)
+    explainPose(studio.draw(state))
     $('#work').className='ready'
   }catch(error){if(token===n)fallback(error)}
 }
