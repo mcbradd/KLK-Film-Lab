@@ -1,0 +1,34 @@
+[
+  {
+    "file": "Tripo-Final.glb",
+    "clips": 0,
+    "count": 65,
+    "duplicates": 0,
+    "missing": [],
+    "indexMismatch": 64
+  },
+  {
+    "file": "Tripo-Mid.glb",
+    "clips": 0,
+    "count": 65,
+    "duplicates": 0,
+    "missing": [],
+    "indexMismatch": 64
+  },
+  {
+    "file": "Tripo-Start.glb",
+    "clips": 0,
+    "count": 65,
+    "duplicates": 0,
+    "missing": [],
+    "indexMismatch": 64
+  },
+  {
+    "file": "Lead.glb",
+    "clips": 1,
+    "count": 126,
+    "duplicates": 0,
+    "missing": [],
+    "indexMismatch": 0
+  }
+]

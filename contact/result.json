@@ -1,0 +1,35 @@
+{
+  "frames": 240,
+  "copiedAngles": {
+    "meanMm": 32.28914990960886,
+    "peakMm": 39.538373790124396,
+    "peakAboveReachLimitMm": 39.538373790124396,
+    "unreachable": 0,
+    "maxBoneErrorMm": 8.526512829121202e-14,
+    "medianMicroseconds": 0.1041833333333333
+  },
+  "fixedWorldOffset": {
+    "meanMm": 30.670744132111146,
+    "peakMm": 47.8963178785502,
+    "peakAboveReachLimitMm": 47.8963178785502,
+    "unreachable": 0,
+    "maxBoneErrorMm": 5.684341886080802e-14,
+    "medianMicroseconds": 0.2778124999999996
+  },
+  "rotatingGrip": {
+    "meanMm": 5.5206921520619626e-14,
+    "peakMm": 1.8474111129762605e-13,
+    "peakAboveReachLimitMm": 1.8474111129762605e-13,
+    "unreachable": 0,
+    "maxBoneErrorMm": 5.684341886080802e-14,
+    "medianMicroseconds": 0.24415
+  },
+  "overreach": {
+    "meanMm": 15.430227767855637,
+    "peakMm": 59.89970873437604,
+    "peakAboveReachLimitMm": 2.3437142008433856e-13,
+    "unreachable": 97,
+    "maxBoneErrorMm": 8.526512829121202e-14,
+    "medianMicroseconds": 0.2708249999999997
+  }
+}

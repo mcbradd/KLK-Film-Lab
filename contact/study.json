@@ -1,0 +1,35 @@
+{
+  "title": "Retargeting a moving cuff grip",
+  "question": "Can a shorter right arm keep its grip on a rotating left cuff?",
+  "method": "Node 24.16.0 evaluated 240 synthetic planar poses. The source arm measures 310 and 265 mm. The target measures 280 and 240 mm. Compare copied joint angles, two-link IK with a fixed world offset and IK with a 75 mm hand-local offset rotated with the cuff. Reconstruct the wrist and measure the grip gap. Repeat the rotating solve with the cuff displaced 170 mm. Cost is the median of nine batches of 100 passes after three warmups, including forward reconstruction and measurement.",
+  "finding": "Peak drift was 39.54 mm with copied angles and 47.90 mm with a fixed offset. The rotating grip held to within 0.000001 mm at 0.244 microseconds per pose. The displaced cuff exceeded reach on 97 frames. The maximum gap of 59.90 mm matched the reach deficit.",
+  "limitation": "The hand orientation is prescribed. The test excludes finger deformation, 3D pole alignment, collisions, shoulder movement and rendering. Timings apply to this Node run. The implementation uses original math and synthetic inputs without external assets, weights or code.",
+  "next": "Attach a grip marker to the left cuff and solve the right wrist from the rotated hand offset. Inspect finger penetration, elbow continuity and grip separation during scrubbing and reverse playback. Adjust shoulder staging where reach fails.",
+  "sources": [
+    {
+      "title": "The Orange Duck, Simple Two Joint IK",
+      "url": "https://www.theorangeduck.com/page/simple-two-joint",
+      "note": "Creator demonstration of analytic joint angles and reach clamping. Used as a conceptual reference."
+    },
+    {
+      "title": "Ozz Animation two-bone job",
+      "url": "https://raw.githubusercontent.com/guillaumeblanc/ozz-animation/master/include/ozz/animation/runtime/ik_two_bone_job.h",
+      "note": "The upstream header documents model-space targets, pole alignment flips and reach reporting. Source inspection only."
+    },
+    {
+      "title": "Ozz Animation license",
+      "url": "https://raw.githubusercontent.com/guillaumeblanc/ozz-animation/master/LICENSE.md",
+      "note": "MIT code license requires retaining the notice on redistribution. No sample assets or pretrained models used."
+    },
+    {
+      "title": "Digital Production, Tutorial Tuesday",
+      "url": "https://digitalproduction.com/2022/04/12/blenderndes-bildungsangebot-tutorial-tuesday/",
+      "note": "The indexed article embeds a Quaternius IK tutorial and identifies the post through its Twitter embed parameters."
+    },
+    {
+      "title": "Quaternius IK lead",
+      "url": "https://x.com/quaternius/status/1474151238585442306",
+      "note": "Direct X searches yielded no relevant status. The embedded post was inaccessible directly and dcc.py post returned known false. Secondary lead only."
+    }
+  ]
+}

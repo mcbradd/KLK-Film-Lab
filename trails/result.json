@@ -1,0 +1,34 @@
+{
+  "runtime": "v24.16.0",
+  "trails": 16,
+  "sections": 96,
+  "radiusMm": 40,
+  "orbitStepDegrees": 1,
+  "ribbon": {
+    "vertices": 3072,
+    "triangles": 3040,
+    "positionBytes": 36864,
+    "maxOrbitDriftMm": 80.00021458230394,
+    "maxEdgeMidpointRadiusErrorMm": 40,
+    "medianCpuBuildMs": 0.023492500000000048,
+    "p95CpuBuildMs": 0.027224999999999965
+  },
+  "tube8": {
+    "vertices": 12288,
+    "triangles": 24320,
+    "positionBytes": 147456,
+    "maxOrbitDriftMm": 0,
+    "maxEdgeMidpointRadiusErrorMm": 3.0448896243895422,
+    "medianCpuBuildMs": 0.25638999999999895,
+    "p95CpuBuildMs": 0.2620350000000002
+  },
+  "tube12": {
+    "vertices": 18432,
+    "triangles": 36480,
+    "positionBytes": 221184,
+    "maxOrbitDriftMm": 0,
+    "maxEdgeMidpointRadiusErrorMm": 1.3630536418675412,
+    "medianCpuBuildMs": 0.3802350000000018,
+    "p95CpuBuildMs": 0.3865850000000023
+  }
+}

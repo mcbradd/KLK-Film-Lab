@@ -1,0 +1,14 @@
+{
+  "title": "Swept contact for scarf, skirt and hair guides",
+  "question": "Can a moving guide cross a thin obstacle between frames even when the end position is clear?",
+  "method": "Seed 42 generates 4,096 paths per radius in a circular cross-section. Points start outside an 8 or 60 mm radius and travel up to 100 mm relative to the obstacle. Closest distance along each segment gives the contact reference. Compare the endpoint, four equally spaced samples and a quadratic first-contact solve. Node 24.16.0 timings are medians of 21 batches of 524,288 queries after five warmups. Detection depth is overlap at the first reported hit.",
+  "finding": "Of 529 thin contacts, endpoint sampling missed 461 and four samples missed 135. Both missed only paths with clear endpoints. On 156 wide contacts they missed six and zero respectively. Swept detection found all 685 with no false hits and less than 0.000001 mm overlap at detection. Median times were 3.82, 12.90 and 11.37 ns per query respectively.",
+  "limitation": "These are synthetic single-point queries in a plane. The contact rate depends on the sampled paths. The test excludes initial overlap, response, bending, rotation, fabric thickness and self-contact. Timings exclude integration, rendering and cache work. No external solver or weights were run.",
+  "next": "Try swept contact on a pinned strip crossing a moving shoulder proxy. Measure peak extension and residual overlap after constraint iterations, then check edge crossings and self-contact during a turn before selecting a bake or runtime method.",
+  "sources": [
+    {"title": "Ravi Parikh on X", "url": "https://x.com/ravisparikh/status/2137637143711531039", "note": "Search returned no accessible post. The local post lookup confirmed the indexed lead only."},
+    {"title": "Physika benchmark methodology", "url": "https://github.com/voyager-so/physika/blob/main/docs/benchmarks.md", "note": "The developer reports 58 clean results across 61 scenes. The criterion permits shallow body intersections. These are publisher results on different CPU and GPU paths."},
+    {"title": "Physika cloth workflow", "url": "https://github.com/voyager-so/physika/blob/main/docs/cloth.md", "note": "The creator documents Blender baking and collision between sheets. This is a candidate for offline comparison."},
+    {"title": "Physika project and licensing", "url": "https://github.com/voyager-so/physika", "note": "The project lists MIT or Apache-2.0 for the engine and Python package, GPL-3.0-or-later for the Blender add-on and MIT for example scripts. This trial uses original code and inputs."}
+  ]
+}

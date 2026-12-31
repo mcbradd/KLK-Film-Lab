@@ -1,0 +1,35 @@
+{
+  "title": "Effects clock after scrubbing and stalled rendering",
+  "question": "Can the scene stay aligned to effects after a delayed seek without repeatedly restarting the seek?",
+  "method": "Inspected Senketsu-06.html SHA256 A64607AD457FE4EADA6966E177760885F6CC85E5C562A52E72448B29168154E6. In aw, Pn and cd, r06 advances the 24 fps scene from animation timestamps and seeks the unmuted track when paused or more than 125 ms out. Compare this with one seek on release and a scene following media time. Node 24.16.0 ran 240 deterministic three-second cases at 60 callbacks per second across all five speeds, with or without a scrub to frame 180 at one second, 0, 60 or 180 ms seek delay, optional 250 and 333 ms callback gaps and optional 200 ms media stall. Measure continuous film-time error at callbacks when media can play.",
+  "finding": "At normal speed with callback gaps and a 60 ms seek, r06 stayed 60 ms ahead across 97 audible callbacks. With a 180 ms seek it issued 13 seeks and never resumed within the two seconds after release. The media clock resumed by the first callback at 183.333 ms and stayed aligned, finishing 180 ms behind wall time. All media-clock cases had zero modeled drift by construction. The 333 ms render gap still skipped up to eight frames at normal speed.",
+  "limitation": "The model assumes immediate target readback, a stationary media clock while seeking and a restarted delay on each replacement seek. A browser may coalesce seeks. Audible means the simulated track can advance. No decoder, output latency, display presentation, privacy rounding or real sound was measured. Original simulation with synthetic timestamps only. No upstream code, weights or assets imported.",
+  "next": "Measure seeking, seeked, playing, media time and presented scene frame on a local viewer copy during repeated scrubs at every speed. Check an actual transient against display output. Try a single seek on release with a media clock while audible and rebase the animation clock on mute. Check rejected playback and stalled media before adopting it.",
+  "sources": [
+    {
+      "title": "HTMLMediaElement currentTime",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/HTMLMediaElement/currentTime",
+      "note": "Assigning media time seeks. Browser timing precision can be reduced."
+    },
+    {
+      "title": "Video.js 8.23.4 HTML5 transport",
+      "url": "https://raw.githubusercontent.com/videojs/video.js/v8.23.4/src/js/tech/html5.js",
+      "note": "The transport sets the media element time and exposes seeking and seeked. Source inspection only."
+    },
+    {
+      "title": "Video.js 8.23.4 license",
+      "url": "https://raw.githubusercontent.com/videojs/video.js/v8.23.4/LICENSE",
+      "note": "Apache 2.0 code license. No sample media or model dependencies."
+    },
+    {
+      "title": "David Walsh Web Audio discussion",
+      "url": "https://davidwalsh.name/web-audio-api--",
+      "note": "A comment references a demo post. Direct X searches for audio timing yielded no relevant status."
+    },
+    {
+      "title": "Web Audio demo lead",
+      "url": "https://x.com/davidwalshblog/status/717830437314297856",
+      "note": "dcc.py post returned known false. No timing claim drawn from this lead."
+    }
+  ]
+}

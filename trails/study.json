@@ -1,0 +1,35 @@
+{
+  "title": "World-space trails during a held orbit",
+  "question": "How much does a trail edge move during a full camera orbit, and what does a fixed cross section cost?",
+  "method": "On 2026-12-30, sampled 16 synthetic helices with 96 sections and a 40 mm radius. Compared a view-aligned strip with 8- and 12-sided tubes at one-degree steps. Measured maximum vertex displacement from the initial pose and radial error at cross-section edge midpoints. Timed position generation in Node after four warmup batches, using 21 batches of 40 builds.",
+  "finding": "The strip moved 80 mm at its edges. Both tubes stayed fixed. Eight sides kept midpoint error to 3.05 mm with 24,320 triangles and a 0.26 ms median rebuild. Twelve sides reduced error to 1.37 mm at 36,480 triangles and 0.38 ms. A held tube can reuse its positions across camera moves.",
+  "limitation": "Analytic frames and orthographic views simplify the test. The strip models view dependence without reproducing the upstream shader. CPU timings omit rendering, upload, sorting and frame construction. Triangle counts assume open ends. Direct X searches returned no matching posts. A linked demo could not be opened and its ID was absent from the local index.",
+  "next": "Try eight sides for the moving core. Compare the reference view and a rear orbit during a pause and reverse scrub. Inspect attachment, depth occlusion and transparent overlap, then measure GPU frame time before increasing detail.",
+  "sources": [
+    {
+      "title": "Three.quarks WebGL trail shader",
+      "url": "https://github.com/Alchemist0823/three.quarks/blob/9d0445c5949c7da570f412ad7007efecd0357886/packages/three.quarks/src/shaders/trail_vert.glsl.ts",
+      "note": "The shader projects adjacent samples before computing the lateral offset. Edge orientation depends on the camera."
+    },
+    {
+      "title": "Three.quarks trail buffers",
+      "url": "https://github.com/Alchemist0823/three.quarks/blob/9d0445c5949c7da570f412ad7007efecd0357886/packages/three.quarks/src/BaseTrailBatch.ts",
+      "note": "The batch stores a pair of vertices per history point and supports world-space input."
+    },
+    {
+      "title": "Quarks examples",
+      "url": "https://demo.quarks.art/",
+      "note": "The creator’s examples page links to a vanilla Three.js demo. The demo was not benchmarked."
+    },
+    {
+      "title": "Three.quarks license",
+      "url": "https://github.com/Alchemist0823/three.quarks/blob/9d0445c5949c7da570f412ad7007efecd0357886/LICENSE",
+      "note": "MIT code license with notice retention. No external code or assets were imported."
+    },
+    {
+      "title": "Particle system demo lead",
+      "url": "https://x.com/DLKFZWilliam2/status/2055832005515063713",
+      "note": "A third-party index described this as a particle demo. Direct access failed and dcc.py post returned known false. No technical claims rely on it."
+    }
+  ]
+}

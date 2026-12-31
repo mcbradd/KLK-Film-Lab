@@ -1,0 +1,72 @@
+{
+  "runtime": "v24.16.0",
+  "seed": 42,
+  "results": {
+    "endpoint": {
+      "medianNsPerQuery": 3.8223266601562322,
+      "checksum": -12905984,
+      "thin": {
+        "cases": 4096,
+        "contacts": 529,
+        "missed": 461,
+        "falseHits": 0,
+        "missedWithClearEndpoint": 461,
+        "maxMissDepthMm": 7.979564220625851,
+        "maxDetectedDepthMm": 7.0272649652635035
+      },
+      "wide": {
+        "cases": 4096,
+        "contacts": 156,
+        "missed": 6,
+        "falseHits": 0,
+        "missedWithClearEndpoint": 6,
+        "maxMissDepthMm": 7.173382442493214,
+        "maxDetectedDepthMm": 55.41853848655132
+      }
+    },
+    "fourSamples": {
+      "medianNsPerQuery": 12.899589538574235,
+      "checksum": -12279488,
+      "thin": {
+        "cases": 4096,
+        "contacts": 529,
+        "missed": 135,
+        "falseHits": 0,
+        "missedWithClearEndpoint": 135,
+        "maxMissDepthMm": 7.6850985140900825,
+        "maxDetectedDepthMm": 7.3225190136041105
+      },
+      "wide": {
+        "cases": 4096,
+        "contacts": 156,
+        "missed": 0,
+        "falseHits": 0,
+        "missedWithClearEndpoint": 0,
+        "maxMissDepthMm": 0,
+        "maxDetectedDepthMm": 19.793373848570774
+      }
+    },
+    "swept": {
+      "medianNsPerQuery": 11.368942260742186,
+      "checksum": -12122049.880724428,
+      "thin": {
+        "cases": 4096,
+        "contacts": 529,
+        "missed": 0,
+        "falseHits": 0,
+        "missedWithClearEndpoint": 0,
+        "maxMissDepthMm": 0,
+        "maxDetectedDepthMm": 1.865174681370263e-14
+      },
+      "wide": {
+        "cases": 4096,
+        "contacts": 156,
+        "missed": 0,
+        "falseHits": 0,
+        "missedWithClearEndpoint": 0,
+        "maxMissDepthMm": 0,
+        "maxDetectedDepthMm": 2.842170943040401e-14
+      }
+    }
+  }
+}
