@@ -1,0 +1,427 @@
+{
+  "build": "a64607ad457fe4eada6966e177760885f6cc85e5c562a52e72448b29168154e6",
+  "browser": "159.0.8154.113",
+  "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4090 (0x00002684) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "runs": [
+    {
+      "speed": 0.25,
+      "stalled": false,
+      "assignments": 1,
+      "seeked": 1,
+      "playing": 1,
+      "waiting": 1,
+      "firstSeekedMs": 0.6,
+      "maxSeekedMs": 0.6,
+      "firstActiveMs": 18.7,
+      "samples": 114,
+      "held": 1,
+      "finalFrame": 191.998,
+      "peakDriftMs": 43.124,
+      "p95DriftMs": 43.109,
+      "overOneFrame": 104,
+      "maxFrameDifference": 2,
+      "maxGapMs": 105.4,
+      "medianGapMs": 17.5,
+      "p95GapMs": 18,
+      "maxSkipped": 0,
+      "model": [
+        {
+          "delayMs": 0,
+          "seeks": 1,
+          "peakDriftMs": 0,
+          "active": 180
+        },
+        {
+          "delayMs": 60,
+          "seeks": 1,
+          "peakDriftMs": 15,
+          "active": 176
+        },
+        {
+          "delayMs": 180,
+          "seeks": 1,
+          "peakDriftMs": 45,
+          "active": 169
+        }
+      ]
+    },
+    {
+      "speed": 0.25,
+      "stalled": true,
+      "assignments": 1,
+      "seeked": 1,
+      "playing": 1,
+      "waiting": 1,
+      "firstSeekedMs": 2.1,
+      "maxSeekedMs": 2.1,
+      "firstActiveMs": 334.8,
+      "samples": 115,
+      "held": 1,
+      "finalFrame": 193.984,
+      "peakDriftMs": 119.544,
+      "p95DriftMs": 119.522,
+      "overOneFrame": 115,
+      "maxFrameDifference": 3,
+      "maxGapMs": 315.6,
+      "medianGapMs": 17.5,
+      "p95GapMs": 18.1,
+      "maxSkipped": 0,
+      "model": [
+        {
+          "delayMs": 0,
+          "seeks": 1,
+          "peakDriftMs": 0,
+          "active": 146
+        },
+        {
+          "delayMs": 60,
+          "seeks": 1,
+          "peakDriftMs": 15,
+          "active": 142
+        },
+        {
+          "delayMs": 180,
+          "seeks": 1,
+          "peakDriftMs": 45,
+          "active": 135
+        }
+      ]
+    },
+    {
+      "speed": 0.5,
+      "stalled": false,
+      "assignments": 1,
+      "seeked": 1,
+      "playing": 1,
+      "waiting": 1,
+      "firstSeekedMs": 0.5,
+      "maxSeekedMs": 0.5,
+      "firstActiveMs": 20.3,
+      "samples": 113,
+      "held": 1,
+      "finalFrame": 203.804,
+      "peakDriftMs": 59.981,
+      "p95DriftMs": 59.961,
+      "overOneFrame": 108,
+      "maxFrameDifference": 2,
+      "maxGapMs": 35.1,
+      "medianGapMs": 17.5,
+      "p95GapMs": 18.1,
+      "maxSkipped": 0,
+      "model": [
+        {
+          "delayMs": 0,
+          "seeks": 1,
+          "peakDriftMs": 0,
+          "active": 180
+        },
+        {
+          "delayMs": 60,
+          "seeks": 1,
+          "peakDriftMs": 30,
+          "active": 176
+        },
+        {
+          "delayMs": 180,
+          "seeks": 1,
+          "peakDriftMs": 90,
+          "active": 169
+        }
+      ]
+    },
+    {
+      "speed": 0.5,
+      "stalled": true,
+      "assignments": 2,
+      "seeked": 2,
+      "playing": 2,
+      "waiting": 2,
+      "firstSeekedMs": 2.1,
+      "maxSeekedMs": 2.1,
+      "firstActiveMs": 341.7,
+      "samples": 114,
+      "held": 2,
+      "finalFrame": 207.917,
+      "peakDriftMs": 59.638,
+      "p95DriftMs": 59.605,
+      "overOneFrame": 109,
+      "maxFrameDifference": 2,
+      "maxGapMs": 314.7,
+      "medianGapMs": 17.5,
+      "p95GapMs": 18.1,
+      "maxSkipped": 2,
+      "model": [
+        {
+          "delayMs": 0,
+          "seeks": 1,
+          "peakDriftMs": 0,
+          "active": 146
+        },
+        {
+          "delayMs": 60,
+          "seeks": 1,
+          "peakDriftMs": 30,
+          "active": 142
+        },
+        {
+          "delayMs": 180,
+          "seeks": 1,
+          "peakDriftMs": 90,
+          "active": 135
+        }
+      ]
+    },
+    {
+      "speed": 1,
+      "stalled": false,
+      "assignments": 1,
+      "seeked": 1,
+      "playing": 1,
+      "waiting": 1,
+      "firstSeekedMs": 0.6,
+      "maxSeekedMs": 0.6,
+      "firstActiveMs": 32.8,
+      "samples": 113,
+      "held": 1,
+      "finalFrame": 227.947,
+      "peakDriftMs": 54.027,
+      "p95DriftMs": 53.97,
+      "overOneFrame": 110,
+      "maxFrameDifference": 2,
+      "maxGapMs": 35.2,
+      "medianGapMs": 17.6,
+      "p95GapMs": 18.1,
+      "maxSkipped": 0,
+      "model": [
+        {
+          "delayMs": 0,
+          "seeks": 1,
+          "peakDriftMs": 0,
+          "active": 180
+        },
+        {
+          "delayMs": 60,
+          "seeks": 1,
+          "peakDriftMs": 60,
+          "active": 176
+        },
+        {
+          "delayMs": 180,
+          "seeks": 16,
+          "peakDriftMs": 0,
+          "active": 59
+        }
+      ]
+    },
+    {
+      "speed": 1,
+      "stalled": true,
+      "assignments": 2,
+      "seeked": 2,
+      "playing": 2,
+      "waiting": 2,
+      "firstSeekedMs": 3.2,
+      "maxSeekedMs": 3.2,
+      "firstActiveMs": 345.5,
+      "samples": 114,
+      "held": 2,
+      "finalFrame": 235.889,
+      "peakDriftMs": 75.309,
+      "p95DriftMs": 75.234,
+      "overOneFrame": 112,
+      "maxFrameDifference": 2,
+      "maxGapMs": 315.9,
+      "medianGapMs": 17.6,
+      "p95GapMs": 18.2,
+      "maxSkipped": 6,
+      "model": [
+        {
+          "delayMs": 0,
+          "seeks": 1,
+          "peakDriftMs": 0,
+          "active": 146
+        },
+        {
+          "delayMs": 60,
+          "seeks": 1,
+          "peakDriftMs": 60,
+          "active": 142
+        },
+        {
+          "delayMs": 180,
+          "seeks": 13,
+          "peakDriftMs": 0,
+          "active": 45
+        }
+      ]
+    },
+    {
+      "speed": 1.5,
+      "stalled": false,
+      "assignments": 1,
+      "seeked": 1,
+      "playing": 1,
+      "waiting": 1,
+      "firstSeekedMs": 0.6,
+      "maxSeekedMs": 0.6,
+      "firstActiveMs": 33.7,
+      "samples": 113,
+      "held": 1,
+      "finalFrame": 251.878,
+      "peakDriftMs": 123.998,
+      "p95DriftMs": 122.427,
+      "overOneFrame": 112,
+      "maxFrameDifference": 3,
+      "maxGapMs": 35.2,
+      "medianGapMs": 17.6,
+      "p95GapMs": 18.1,
+      "maxSkipped": 0,
+      "model": [
+        {
+          "delayMs": 0,
+          "seeks": 1,
+          "peakDriftMs": 0,
+          "active": 180
+        },
+        {
+          "delayMs": 60,
+          "seeks": 1,
+          "peakDriftMs": 90,
+          "active": 176
+        },
+        {
+          "delayMs": 180,
+          "seeks": 21,
+          "peakDriftMs": 0,
+          "active": 59
+        }
+      ]
+    },
+    {
+      "speed": 1.5,
+      "stalled": true,
+      "assignments": 3,
+      "seeked": 3,
+      "playing": 3,
+      "waiting": 3,
+      "firstSeekedMs": 1.6,
+      "maxSeekedMs": 1.6,
+      "firstActiveMs": 339.9,
+      "samples": 114,
+      "held": 3,
+      "finalFrame": 263.902,
+      "peakDriftMs": 111.3,
+      "p95DriftMs": 109.48,
+      "overOneFrame": 111,
+      "maxFrameDifference": 3,
+      "maxGapMs": 314.5,
+      "medianGapMs": 17.5,
+      "p95GapMs": 18.1,
+      "maxSkipped": 10,
+      "model": [
+        {
+          "delayMs": 0,
+          "seeks": 1,
+          "peakDriftMs": 0,
+          "active": 146
+        },
+        {
+          "delayMs": 60,
+          "seeks": 1,
+          "peakDriftMs": 90,
+          "active": 142
+        },
+        {
+          "delayMs": 180,
+          "seeks": 18,
+          "peakDriftMs": 0,
+          "active": 45
+        }
+      ]
+    },
+    {
+      "speed": 2,
+      "stalled": false,
+      "assignments": 23,
+      "seeked": 23,
+      "playing": 23,
+      "waiting": 23,
+      "firstSeekedMs": 0.5,
+      "maxSeekedMs": 2,
+      "firstActiveMs": 29.7,
+      "samples": 91,
+      "held": 23,
+      "finalFrame": 275.53,
+      "peakDriftMs": 124.38,
+      "p95DriftMs": 120.47,
+      "overOneFrame": 68,
+      "maxFrameDifference": 3,
+      "maxGapMs": 35.1,
+      "medianGapMs": 17.5,
+      "p95GapMs": 18,
+      "maxSkipped": 0,
+      "model": [
+        {
+          "delayMs": 0,
+          "seeks": 1,
+          "peakDriftMs": 0,
+          "active": 180
+        },
+        {
+          "delayMs": 60,
+          "seeks": 1,
+          "peakDriftMs": 120,
+          "active": 176
+        },
+        {
+          "delayMs": 180,
+          "seeks": 31,
+          "peakDriftMs": 0,
+          "active": 59
+        }
+      ]
+    },
+    {
+      "speed": 2,
+      "stalled": true,
+      "assignments": 25,
+      "seeked": 25,
+      "playing": 25,
+      "waiting": 25,
+      "firstSeekedMs": 2.1,
+      "maxSeekedMs": 2.1,
+      "firstActiveMs": 345.5,
+      "samples": 91,
+      "held": 25,
+      "finalFrame": 291.37,
+      "peakDriftMs": 124.579,
+      "p95DriftMs": 118.28,
+      "overOneFrame": 67,
+      "maxFrameDifference": 3,
+      "maxGapMs": 314.2,
+      "medianGapMs": 17.5,
+      "p95GapMs": 18.1,
+      "maxSkipped": 14,
+      "model": [
+        {
+          "delayMs": 0,
+          "seeks": 1,
+          "peakDriftMs": 0,
+          "active": 146
+        },
+        {
+          "delayMs": 60,
+          "seeks": 1,
+          "peakDriftMs": 120,
+          "active": 142
+        },
+        {
+          "delayMs": 180,
+          "seeks": 26,
+          "peakDriftMs": 0,
+          "active": 45
+        }
+      ]
+    }
+  ]
+}

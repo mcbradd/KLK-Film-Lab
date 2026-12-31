@@ -1,0 +1,25 @@
+{
+  "sha256": "7cbf9fa56b160e9d2d6db5af0505e09fa8d61e2a46d00fd2e80e51877bc398cc",
+  "frames": 361,
+  "pairsPerFrame": 170,
+  "full": [
+    63,
+    102,
+    302
+  ],
+  "maxChangeBelowHalf": 0,
+  "baseline": {
+    "interiorCrossings": 1230,
+    "worstOverlapMm": 0.469937,
+    "crossedSamples": 2674,
+    "fullBlinkMaxAbsGapMm": 0.469937,
+    "fullBlinkMeanAbsGapMm": 0.366189
+  },
+  "fitted": {
+    "interiorCrossings": 0,
+    "worstOverlapMm": 0.121593,
+    "crossedSamples": 1444,
+    "fullBlinkMaxAbsGapMm": 0,
+    "fullBlinkMeanAbsGapMm": 0
+  }
+}

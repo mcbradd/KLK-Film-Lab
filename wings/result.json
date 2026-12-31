@@ -1,0 +1,142 @@
+{
+  "sha256": "a87c44bf13669a20513d525e5a77050a57a1d3110448f83a494c9f60fd5f89b8",
+  "embeddedMatch": true,
+  "three": "185",
+  "outside40mm": {
+    "samples": 286,
+    "anyCrossing": 0,
+    "pairs": {}
+  },
+  "frames": {
+    "samples": 143,
+    "anyCrossing": 143,
+    "pairs": {
+      "05 | Bank 1 L / 05 | Bank 2 L": {
+        "count": 143,
+        "first": 155,
+        "last": 297
+      },
+      "05 | Bank 1 L / 05 | Bank 3 L": {
+        "count": 11,
+        "first": 155,
+        "last": 297
+      },
+      "05 | Bank 2 L / 05 | Bank 3 L": {
+        "count": 143,
+        "first": 155,
+        "last": 297
+      },
+      "05 | Bank 1 R / 05 | Bank 2 R": {
+        "count": 143,
+        "first": 155,
+        "last": 297
+      },
+      "05 | Bank 1 R / 05 | Bank 3 R": {
+        "count": 11,
+        "first": 155,
+        "last": 297
+      },
+      "05 | Bank 2 R / 05 | Bank 3 R": {
+        "count": 143,
+        "first": 155,
+        "last": 297
+      },
+      "05 | Bank 1 L / 02 | Gorget L": {
+        "count": 141,
+        "first": 157,
+        "last": 297
+      },
+      "05 | Bank 2 L / 02 | Gorget L": {
+        "count": 141,
+        "first": 157,
+        "last": 297
+      },
+      "05 | Bank 3 L / 02 | Gorget L": {
+        "count": 10,
+        "first": 157,
+        "last": 297
+      },
+      "05 | Bank 1 R / 02 | Gorget R": {
+        "count": 141,
+        "first": 157,
+        "last": 297
+      },
+      "05 | Bank 2 R / 02 | Gorget R": {
+        "count": 141,
+        "first": 157,
+        "last": 297
+      },
+      "05 | Bank 3 R / 02 | Gorget R": {
+        "count": 10,
+        "first": 157,
+        "last": 297
+      }
+    }
+  },
+  "halfSteps": {
+    "samples": 143,
+    "anyCrossing": 143,
+    "pairs": {
+      "05 | Bank 1 L / 05 | Bank 2 L": {
+        "count": 143,
+        "first": 155.5,
+        "last": 297.5
+      },
+      "05 | Bank 1 L / 05 | Bank 3 L": {
+        "count": 12,
+        "first": 155.5,
+        "last": 297.5
+      },
+      "05 | Bank 2 L / 05 | Bank 3 L": {
+        "count": 143,
+        "first": 155.5,
+        "last": 297.5
+      },
+      "05 | Bank 1 R / 05 | Bank 2 R": {
+        "count": 143,
+        "first": 155.5,
+        "last": 297.5
+      },
+      "05 | Bank 1 R / 05 | Bank 3 R": {
+        "count": 12,
+        "first": 155.5,
+        "last": 297.5
+      },
+      "05 | Bank 2 R / 05 | Bank 3 R": {
+        "count": 143,
+        "first": 155.5,
+        "last": 297.5
+      },
+      "05 | Bank 1 L / 02 | Gorget L": {
+        "count": 142,
+        "first": 156.5,
+        "last": 297.5
+      },
+      "05 | Bank 2 L / 02 | Gorget L": {
+        "count": 142,
+        "first": 156.5,
+        "last": 297.5
+      },
+      "05 | Bank 3 L / 02 | Gorget L": {
+        "count": 12,
+        "first": 156.5,
+        "last": 297.5
+      },
+      "05 | Bank 1 R / 02 | Gorget R": {
+        "count": 142,
+        "first": 156.5,
+        "last": 297.5
+      },
+      "05 | Bank 2 R / 02 | Gorget R": {
+        "count": 142,
+        "first": 156.5,
+        "last": 297.5
+      },
+      "05 | Bank 3 R / 02 | Gorget R": {
+        "count": 12,
+        "first": 156.5,
+        "last": 297.5
+      }
+    }
+  }
+}

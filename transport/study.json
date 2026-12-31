@@ -1,0 +1,13 @@
+{
+  "title": "Effects timing after a real browser seek",
+  "question": "How close are the scene and effects clocks after a scrub, and what changes when rendering stalls?",
+  "method": "Run python FilmLab/transport/measure.py Senketsu-06.html with Playwright and Chrome. Headless Chrome 159.0.8154.113 muted browser output while the film kept effects enabled. On an RTX 4090 at 1280 × 720, run one pass per speed from 0.25× to 2× with and without blocking the main thread for 250 ms before the drag and 333 ms immediately after release. Dispatch slider input at frames 48, 120, 80, 208 and 180, then observe two seconds. Record currentTime assignments, media events and scene state after each animation callback. Compare the continuous scene clock with media time on ready, unpaused callbacks outside seeks. Compare the slider frame with the floored media frame. The browser test reanalyzes the frozen trace against the matching r06 simulation cases without a media stall.",
+  "finding": "At 1× without a forced stall, seeked arrived 0.6 ms after assignment. Drift peaked at 54.0 ms and exceeded one frame on 110 of 113 active callbacks. The zero-delay model predicted zero drift. With stalls, the first active callback came 345.5 ms after release, six frames were skipped and peak drift reached 75.3 ms. At 2× the player issued 23 seeks without stalls and 25 with stalls, versus one each in the zero-delay model. The displayed frame differed from the media frame by up to three frames.",
+  "limitation": "One run per condition. The blocked release delays the first seek and leaves less observation time. The model places its callback gaps elsewhere and assumes immediate clock advance after seek completion. Event dispatch timing includes scheduling. The slider reports the scene frame submitted by the player. Physical display timing, sound output and decoder stalls remain unmeasured.",
+  "next": "Repeat each rate and compare a single release seek followed by media-clock playback against the current transport. Measure the first advancing media timestamp and check a visible cue against audible output on an authorized device.",
+  "sources": [
+    {"title":"Chrome capture harness","url":"./transport/measure.py","note":"Uses the unchanged local film. The trace records its SHA256 and renderer."},
+    {"title":"Frozen browser events","url":"./transport/trace.json","note":"Event times are milliseconds from the start of observation. Media time is in seconds. Render values are animation timestamps."},
+    {"title":"Clock simulation","url":"./sync/test.mjs","note":"The modeled seek counts include the release seek and any later corrections."}
+  ]
+}

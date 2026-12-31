@@ -1,0 +1,80 @@
+{
+  "sha256": "7cbf9fa56b160e9d2d6db5af0505e09fa8d61e2a46d00fd2e80e51877bc398cc",
+  "pillow": "13.0.0",
+  "webp": "1.6.0",
+  "numpy": "2.4.6",
+  "images": [
+    {
+      "role": "normal",
+      "pixels": 16777216,
+      "original": 4529872,
+      "lossless": 20277484,
+      "hybrid": 2572812,
+      "p99": 12,
+      "p99Degrees": 5.41
+    },
+    {
+      "role": "color",
+      "pixels": 16777216,
+      "original": 1326688,
+      "lossless": 8652296,
+      "hybrid": 1455612,
+      "p99": 6
+    },
+    {
+      "role": "material",
+      "pixels": 16777216,
+      "original": 9480120,
+      "lossless": 7965744,
+      "hybrid": 7965744
+    },
+    {
+      "role": "normal",
+      "pixels": 16777216,
+      "original": 3935966,
+      "lossless": 17663428,
+      "hybrid": 2243460,
+      "p99": 11,
+      "p99Degrees": 5.06
+    },
+    {
+      "role": "color",
+      "pixels": 16777216,
+      "original": 1308485,
+      "lossless": 8366114,
+      "hybrid": 1403384,
+      "p99": 6
+    },
+    {
+      "role": "material",
+      "pixels": 16777216,
+      "original": 6841881,
+      "lossless": 5140322,
+      "hybrid": 5140322
+    },
+    {
+      "role": "normal",
+      "pixels": 16777216,
+      "original": 3700381,
+      "lossless": 17148914,
+      "hybrid": 2081948,
+      "p99": 10,
+      "p99Degrees": 4.81
+    },
+    {
+      "role": "color",
+      "pixels": 16777216,
+      "original": 1038045,
+      "lossless": 5875496,
+      "hybrid": 1082646,
+      "p99": 6
+    },
+    {
+      "role": "material",
+      "pixels": 16777216,
+      "original": 11264679,
+      "lossless": 9883196,
+      "hybrid": 9883196
+    }
+  ]
+}

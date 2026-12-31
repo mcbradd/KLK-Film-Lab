@@ -1,13 +1,14 @@
 const $=s=>document.querySelector(s)
-const studies={playback:'Film capture',rig:'Film data',contact:'Simulation',cloth:'Simulation',trails:'Geometry',sync:'Simulation'}
+const studies={playback:'Film capture',rig:'Film data',contact:'Simulation',cloth:'Simulation',trails:'Geometry',sync:'Simulation',transport:'Browser trace',orbit:'Film capture',gaze:'Film data',wings:'Film data',strip:'Simulation',texture:'Film data',webp:'Browser trace'}
 const load=async url=>{const r=await fetch(url);if(!r.ok)throw Error(url);return r.json()}
 const all=await Promise.all(Object.keys(studies).map(async id=>({id,...await load(id+'/study.json')})))
 const rows=(await load('playback/result.json')).runs[0].rows
 const seek=$('#seek'), c=$('canvas'),ctx=c.getContext('2d')
+const byFrame=Array.from({length:361},(_,n)=>rows.reduce((a,b)=>Math.abs(b[0]-n)<Math.abs(a[0]-n)?b:a))
 function draw(){
  const w=c.clientWidth,h=c.clientHeight,f=+seek.value
  c.width=w*2;c.height=h*2;ctx.scale(2,2)
- const at=n=>rows.reduce((a,b)=>Math.abs(b[0]-n)<Math.abs(a[0]-n)?b:a)
+ const at=n=>byFrame[n]
  const max=Math.max(...rows.map(r=>r[3]))
  for(let i=0;i<=360;i+=2){
   const x=i*(w-2)/360,y=h-at(i)[3]/max*(h-8)
@@ -23,7 +24,7 @@ function nav(){
  const box=$('nav');box.replaceChildren()
  all.forEach((s,i)=>{
  if(!JSON.stringify(s).toLowerCase().includes($('#q').value.trim().toLowerCase()))return
- const a=add(box,'a','');a.href='#'+s.id;add(a,'small','0'+(i+1));add(a,'span',s.title)
+ const a=add(box,'a','');a.href='#'+s.id;add(a,'small',String(i+1).padStart(2,'0'));add(a,'span',s.title)
  if(s.id===active)a.setAttribute('aria-current','page')
  a.onclick=()=>{if(innerWidth<741)setTimeout(()=>$('#study').scrollIntoView(),50)}
  })
@@ -38,7 +39,7 @@ function show(){
  const body=$('#body'),refs=$('#refs');body.replaceChildren();refs.replaceChildren()
  for(const [key,title] of Object.entries({method:'Experiment',limitation:'Limits',next:'Next test'})){add(body,'h3',title);add(body,'p',s[key])}
  for(const x of s.sources){const p=add(refs,'p','');add(p,'a',x.title+' ↗').href=x.url;p.append(' '+x.note)}
- const btn=$('button'),out=$('pre');out.hidden=true;btn.disabled=false;btn.textContent=s.id==='playback'?'Analyze trace':'Run test'
+ const btn=$('button'),out=$('pre');out.hidden=true;btn.disabled=false;btn.textContent=['Simulation','Geometry'].includes(studies[s.id])?'Run test':'Analyze data'
  btn.onclick=async()=>{
  btn.disabled=true;out.hidden=false;out.textContent='Running…'
  const worker=new Worker('runner.js',{type:'module'})

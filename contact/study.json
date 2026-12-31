@@ -7,6 +7,11 @@
   "next": "Attach a grip marker to the left cuff and solve the right wrist from the rotated hand offset. Inspect finger penetration, elbow continuity and grip separation during scrubbing and reverse playback. Adjust shoulder staging where reach fails.",
   "sources": [
     {
+      "title": "Hands 2.0 by Max",
+      "url": "https://x.com/maxt3chno/status/2108637918927417660",
+      "note": "The creator asks for object contact checks across poses. The search excerpt supplies no numerical measurements."
+    },
+    {
       "title": "The Orange Duck, Simple Two Joint IK",
       "url": "https://www.theorangeduck.com/page/simple-two-joint",
       "note": "Creator demonstration of analytic joint angles and reach clamping. Used as a conceptual reference."

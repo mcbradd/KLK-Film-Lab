@@ -1,0 +1,13 @@
+{
+  "title": "Pinned tie guide against a moving shoulder",
+  "question": "How much overlap survives when only vertices respond to a moving circle, and what extension does segment contact introduce?",
+  "method": "Use the four scaled Cloth.Tie.0 rest lengths from Senketsu-06.blend, measured in Blender 5.2.0. Straighten the guide in a plane, pin its first point and compare four links with sixteen. A circle of radius 60 or 8 mm follows a synthetic ellipse for 120 frames at 60 Hz. Four substeps per frame use damped Verlet motion, gravity and conservative advancement to within 0.001 mm of contact. Apply a normal correction then eight passes of length and contact projection. Each sample records the maximum positive link extension and remaining segment and vertex penetration across the four solved substeps. Frame counts use a 0.1 mm threshold.",
+  "finding": "At 60 mm radius the four-link vertex solve left up to 17.845 mm of segment overlap in 86 frames above threshold. Segment response reduced the peak to 0.000021 mm and peak extension from 0.281% to 0.262%. At 8 mm radius the coarse segment solve exceeded threshold once, at frame 25 with 0.102 mm. Subdivision reduced that peak to 0.000806 mm while increasing peak extension from 0.339% to 3.431%. The sixteen-link vertex solve still left 7.746 mm of overlap. All vertex measurements were clear.",
+  "limitation": "The straight guide uses an earlier rig's dimensions and an invented motion. Equal point masses and a fixed iteration count change the effective stiffness with subdivision. The plane excludes width, bending, friction and self-contact. The sweep checks predicted motion before projection. Residuals describe solved positions only. This original implementation uses no external solver or assets.",
+  "next": "Replay the actual wrist and shoulder motion with a ribbon mesh. Compare the frame 25 failure against additional projection passes and check self-contact during the turn.",
+  "sources": [
+    {"title": "Physika cloth workflow", "url": "https://github.com/voyager-so/physika/blob/main/docs/cloth.md", "note": "The creator documents adaptive stepping and Blender collision setup. The fixed-step strip isolates contact response."},
+    {"title": "Physika benchmark methodology", "url": "https://github.com/voyager-so/physika/blob/main/docs/benchmarks.md", "note": "The developer reports 58 clean scenes out of 61. Its criterion allows some body penetration, so these counts are independent."},
+    {"title": "Physika licensing", "url": "https://github.com/voyager-so/physika", "note": "The project lists MIT or Apache-2.0 for the engine and Python package, GPL-3.0-or-later for the Blender add-on and MIT for example scripts."}
+  ]
+}

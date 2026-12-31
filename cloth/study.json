@@ -6,9 +6,25 @@
   "limitation": "These are synthetic single-point queries in a plane. The contact rate depends on the sampled paths. The test excludes initial overlap, response, bending, rotation, fabric thickness and self-contact. Timings exclude integration, rendering and cache work. No external solver or weights were run.",
   "next": "Try swept contact on a pinned strip crossing a moving shoulder proxy. Measure peak extension and residual overlap after constraint iterations, then check edge crossings and self-contact during a turn before selecting a bake or runtime method.",
   "sources": [
-    {"title": "Ravi Parikh on X", "url": "https://x.com/ravisparikh/status/2137637143711531039", "note": "Search returned no accessible post. The local post lookup confirmed the indexed lead only."},
-    {"title": "Physika benchmark methodology", "url": "https://github.com/voyager-so/physika/blob/main/docs/benchmarks.md", "note": "The developer reports 58 clean results across 61 scenes. The criterion permits shallow body intersections. These are publisher results on different CPU and GPU paths."},
-    {"title": "Physika cloth workflow", "url": "https://github.com/voyager-so/physika/blob/main/docs/cloth.md", "note": "The creator documents Blender baking and collision between sheets. This is a candidate for offline comparison."},
-    {"title": "Physika project and licensing", "url": "https://github.com/voyager-so/physika", "note": "The project lists MIT or Apache-2.0 for the engine and Python package, GPL-3.0-or-later for the Blender add-on and MIT for example scripts. This trial uses original code and inputs."}
+    {
+      "title": "Ravi Parikh on X",
+      "url": "https://x.com/ravisparikh/status/2137637143711531039",
+      "note": "Read in X search on 30 December. The author announces Physika soft bodies and cloth. The performance claims remain independent of this experiment."
+    },
+    {
+      "title": "Physika benchmark methodology",
+      "url": "https://github.com/voyager-so/physika/blob/main/docs/benchmarks.md",
+      "note": "The developer reports 58 clean results across 61 scenes. The criterion permits shallow body intersections. These are publisher results on different CPU and GPU paths."
+    },
+    {
+      "title": "Physika cloth workflow",
+      "url": "https://github.com/voyager-so/physika/blob/main/docs/cloth.md",
+      "note": "The creator documents Blender baking and collision between sheets. This is a candidate for offline comparison."
+    },
+    {
+      "title": "Physika project and licensing",
+      "url": "https://github.com/voyager-so/physika",
+      "note": "The project lists MIT or Apache-2.0 for the engine and Python package, GPL-3.0-or-later for the Blender add-on and MIT for example scripts. This trial uses original code and inputs."
+    }
   ]
 }

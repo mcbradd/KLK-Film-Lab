@@ -1,0 +1,25 @@
+{
+  "title": "Playback through a full turn",
+  "question": "How does the automatic 360° turn affect callback timing at 1920 × 1080?",
+  "method": "Run six full passes in muted headless Chrome on the RTX 4090. Use fixed yaw, two turns, two fixed passes and a final turn. Keep the original camera choreography, automatic looks and effects. Sample the film clock, yaw and camera position on each animation callback. Unwrap yaw across zero and count gaps over one 24 fps frame (41.67 ms). Pause near frame 110, hold for 300 ms, seek to frame 180 and resume at 90° yaw.",
+  "limitation": "The first sample follows playback onset. The observed sweep excludes that initial interval. Callback timestamps include browser scheduling and concurrent desktop work. They cannot establish display presentation, isolated GPU time, visual quality or actual drag latency. The fixed yaw condition still includes the film’s camera motion.",
+  "next": "Repeat with manual pointer input and inspect the most widely separated views around the wing transition.",
+  "sources": [
+    {
+      "title": "Capture harness",
+      "url": "./orbit/measure.py",
+      "note": "Run with Python Playwright and the matching standalone film as the first argument."
+    },
+    {
+      "title": "Six callback traces",
+      "url": "./orbit/result.json",
+      "note": "Includes renderer, browser version, film hash and transport samples."
+    },
+    {
+      "title": "Browser analysis",
+      "url": "./orbit/test.mjs",
+      "note": "Uses nearest-rank percentiles and sums signed yaw changes across the wrap."
+    }
+  ],
+  "finding": "All six passes reached frame 360. The three turns covered 360.86° to 360.98° with a maximum step of 0.44°. Both conditions had p95 intervals of 18.0 to 18.1 ms. Only the first fixed pass exceeded 41.67 ms, four times with a peak of 105.2 ms. The clock held at frame 110.32 for 313.6 ms, sought to 180 and resumed to 187.59 at the same 90° yaw."
+}

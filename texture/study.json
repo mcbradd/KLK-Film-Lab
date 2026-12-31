@@ -1,0 +1,15 @@
+{
+  "title": "Surface detail at full resolution",
+  "question": "Can the r06 lead load faster without changing the direction of reflected light?",
+  "method": "Read all nine 4096² maps from Lead.glb. Round-trip RGB through lossless WebP and verify exact equality. For a second pass use quality 90 lossy WebP for color and normals while keeping packed material maps lossless. Compare the 99th percentile of the largest channel error per pixel and the angle between normalized tangent vectors.",
+  "finding": "The original maps total 43.43 MB. All-lossless WebP grew to 100.97 MB. The mixed pass reached 33.83 MB but the worst normal map had a 5.41° error at the 99th percentile. Keeping the six JPEGs and converting only the three PNG material maps saves 4.60 MB with identical decoded pixels.",
+  "limitation": "CPU image comparisons include unused atlas space. The 576 MiB RGBA8 estimate excludes mipmaps and staging buffers. Neither transfer time nor browser shading was measured.",
+  "next": "Test material-only WebP in the actual loader without duplicate fallbacks. Compare moving highlights at the same camera and frame. For GPU memory, test KTX2 UASTC separately.",
+  "sources": [
+    {"title":"WebP compression techniques","url":"https://developers.google.com/speed/webp/docs/compression","note":"Google describes the two encoding paths."},
+    {"title":"libwebp","url":"https://github.com/webmproject/libwebp","note":"Codec source under BSD-3-Clause with separate patent terms."},
+    {"title":"EXT_texture_webp","url":"https://github.com/KhronosGroup/glTF/tree/main/extensions/2.0/Vendor/EXT_texture_webp","note":"The extension permits optional fallback images."},
+    {"title":"Basis Universal","url":"https://github.com/BinomialLLC/basis_universal","note":"Apache-2.0 codec project documenting UASTC. This alternative remains untested."}
+  ]
+}
+

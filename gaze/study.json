@@ -1,0 +1,25 @@
+{
+  "title": "Eyelid contact in the r06 portrait",
+  "question": "Can the upper and lower lids meet at each blink without crossing inside the eye opening?",
+  "method": "Extract 85 paired edge samples per eye from the r06 Lead.glb gaze mesh. Apply the exported lid weights and vertical translations in head space across 361 frames at 24 fps. Count vertical overlaps above 0.001 mm. For pairs with a positive rest gap, blend the exported gap toward the rest gap multiplied by the remaining open fraction. Use smoothstep from 50% to 75% of peak lower lid travel. Treat travel within 0.1% of peak as full closure.",
+  "finding": "The export crossed at 1,230 interior samples across 61,370 paired measurements. The correction eliminated those crossings and reduced the maximum absolute interior gap at frames 63, 102 and 302 from 0.470 mm to zero. Below half closure the gap stayed identical. The 1,444 samples with existing corner overlap retained their original motion.",
+  "limitation": "This measures vertical separation in the bind frame. It excludes depth, skin collision, iris visibility and perceived gaze. The correction prescribes a target gap and has yet to be applied to a rig. The browser test uses frozen scalar measurements without the model.",
+  "next": "Drive paired lid edges toward a common curved seam and inspect the contact in frontal and oblique views. Check the corner overlap, lashes and iris at each full blink and during reopening.",
+  "sources": [
+    {
+      "title": "Pariah Character Rig by martyrigz",
+      "url": "https://www.therookies.co/projects/12657",
+      "note": "The indexed creator description discusses paired eyelid curves and a Smart Blink control. Direct access failed. Used as a concept lead."
+    },
+    {
+      "title": "Blender Rigify eye rig",
+      "url": "https://raw.githubusercontent.com/blender/blender/main/scripts/addons_core/rigify/rigs/face/skin_eye.py",
+      "note": "The upstream source describes two eyelid chains connected at the ends. Its SPDX header specifies GPL-2.0-or-later. No code, assets or models imported."
+    },
+    {
+      "title": "Kana Fuyuko on custom blink timing",
+      "url": "https://x.com/Kana_Fuyuko/status/1952245259959754892",
+      "note": "The indexed post mentions an idle blink tutorial. Direct access failed and dcc.py post returned known false. Timing lead only."
+    }
+  ]
+}
