@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Life Fiber · KLK Film Lab</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0d080d;color:#fff5f4;font:15px/1.5 system-ui,sans-serif}main{max-width:1680px;margin:auto;padding:0 3vw}header,nav,section{display:flex;align-items:center;gap:14px;flex-wrap:wrap}header{justify-content:space-between;padding:14px 0}h1{font-size:clamp(21px,2vw,32px);margin:0;letter-spacing:-.04em}small{color:#ff9ead;letter-spacing:.15em;font-size:11px;font-weight:700}button,a{color:inherit;font:inherit}button{cursor:pointer;padding:8px 14px;border:1px solid #71424c;background:none;border-radius:22px}button[aria-pressed=true]{background:#ffe7e8;color:#220915}iframe,video{display:block;width:100%;height:clamp(380px,53vw,79dvh);border:0;background:#10060c;border-radius:8px}p{color:#cbbbc3;margin:10px 0}section{justify-content:space-between;font-size:14px}a{text-underline-offset:4px}footer{border-top:1px solid #452831;margin:12px 0;padding:12px 0;font-size:13px}nav{gap:8px}button:focus-visible,a:focus-visible{outline:3px solid #ff768d} @media(max-width:680px){header{gap:6px}nav{font-size:13px}main{padding:0 2vw}iframe,video{height:60dvh}section{gap:2px}}@media(max-height:500px){iframe,video{height:97dvh}}
+</style>
+<main>
+<header><div><small>KLK FILM LAB &nbsp; / &nbsp; MOTION STUDY</small><h1>Life Fiber</h1></div>
+<nav aria-label="Review mode"><button id="live" aria-pressed="true">Interactive 3D</button><button id="movie" aria-pressed="false">1080p video</button></nav></header>
+<div id="stage"></div>
+<section><p id="help"></p><a id="direct" href="scene.html">Open scene in its own tab</a></section>
+<footer><small>WORK IN PROGRESS &nbsp; / &nbsp; 361 FRAMES &nbsp; / &nbsp; 24 FPS</small>
+<p>Review the cuff pull, the blade transfer and the satin breaking into fibers. The grip briefly separates during the transfer. The airborne poses and facial acting are still in development. Fine fibers may vary slightly between redraws.</p>
+<p>Silent fan study. For devices without WebGL 2, choose the video. <a href="../">Film Lab</a> · <a href="three-license.txt">Three.js license</a></p></footer>
+</main>
+<script>
+const by=id=>document.getElementById(id)
+function show(video){
+ by('live').ariaPressed=String(!video);by('movie').ariaPressed=String(video)
+ by('stage').innerHTML=video?'<video src="preview.mp4" controls playsinline preload="metadata"></video>':'<iframe src="scene.html" title="Interactive Life Fiber transformation" allowfullscreen></iframe>'
+ by('help').textContent=video?'Use the video controls to play or scrub.':'Press Play. Drag to orbit, scroll to zoom or scrub to hold a pose.'
+ by('direct').href=video?'preview.mp4':'scene.html'
+ by('direct').textContent=video?'Open video file':'Open full-page scene'
+}
+by('movie').onclick=()=>show(true);by('live').onclick=()=>show(false);show(location.hash==='#video')
+</script></html>
