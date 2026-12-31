@@ -1,0 +1,162 @@
+[
+  {
+    "yaw": 0,
+    "radius": 24,
+    "frames": 9,
+    "stats": {
+      "silhouettePx2": {
+        "median": 0,
+        "maximum": 0
+      },
+      "swappedPx2": {
+        "median": 0,
+        "maximum": 0
+      },
+      "visiblePx2": {
+        "median": 95,
+        "maximum": 96.8125
+      },
+      "maxPixelCoverage": {
+        "median": 0,
+        "maximum": 0
+      },
+      "halfPixels": {
+        "median": 0,
+        "maximum": 0
+      },
+      "p95": {
+        "median": 3.0712633433458545,
+        "maximum": 3.360420713493969
+      }
+    },
+    "fineFrame33": {
+      "radius": 24,
+      "silhouettePx2": 0,
+      "swappedPx2": 0,
+      "visiblePx2": 94.46875,
+      "maxPixelCoverage": 0,
+      "halfPixels": 0,
+      "p95": 2.9867253827112843
+    }
+  },
+  {
+    "yaw": 0,
+    "radius": 44,
+    "frames": 9,
+    "stats": {
+      "silhouettePx2": {
+        "median": 0,
+        "maximum": 0
+      },
+      "swappedPx2": {
+        "median": 0,
+        "maximum": 0
+      },
+      "visiblePx2": {
+        "median": 332.75,
+        "maximum": 338.125
+      },
+      "maxPixelCoverage": {
+        "median": 0,
+        "maximum": 0
+      },
+      "halfPixels": {
+        "median": 0,
+        "maximum": 0
+      },
+      "p95": {
+        "median": 1.9224175477332281,
+        "maximum": 1.9804725944371275
+      }
+    },
+    "fineFrame33": {
+      "radius": 44,
+      "silhouettePx2": 0,
+      "swappedPx2": 0,
+      "visiblePx2": 332.546875,
+      "maxPixelCoverage": 0,
+      "halfPixels": 0,
+      "p95": 1.8982334099802354
+    }
+  },
+  {
+    "yaw": 150,
+    "radius": 24,
+    "frames": 9,
+    "stats": {
+      "silhouettePx2": {
+        "median": 3.125,
+        "maximum": 4.3125
+      },
+      "swappedPx2": {
+        "median": 3.5,
+        "maximum": 4.3125
+      },
+      "visiblePx2": {
+        "median": 18.0625,
+        "maximum": 24.3125
+      },
+      "maxPixelCoverage": {
+        "median": 0.6875,
+        "maximum": 0.8125
+      },
+      "halfPixels": {
+        "median": 2,
+        "maximum": 2
+      },
+      "p95": {
+        "median": 8.070945706098941,
+        "maximum": 12.567286584063131
+      }
+    },
+    "fineFrame33": {
+      "radius": 24,
+      "silhouettePx2": 2.703125,
+      "swappedPx2": 3.40625,
+      "visiblePx2": 18.078125,
+      "maxPixelCoverage": 0.5,
+      "halfPixels": 1,
+      "p95": 12.234793094279505
+    }
+  },
+  {
+    "yaw": 150,
+    "radius": 44,
+    "frames": 9,
+    "stats": {
+      "silhouettePx2": {
+        "median": 3.5625,
+        "maximum": 5.25
+      },
+      "swappedPx2": {
+        "median": 4.125,
+        "maximum": 5.25
+      },
+      "visiblePx2": {
+        "median": 18.0625,
+        "maximum": 24.3125
+      },
+      "maxPixelCoverage": {
+        "median": 0.6875,
+        "maximum": 0.8125
+      },
+      "halfPixels": {
+        "median": 2,
+        "maximum": 2
+      },
+      "p95": {
+        "median": 9.37805462990226,
+        "maximum": 16.193277125253875
+      }
+    },
+    "fineFrame33": {
+      "radius": 44,
+      "silhouettePx2": 3.171875,
+      "swappedPx2": 3.875,
+      "visiblePx2": 18.078125,
+      "maxPixelCoverage": 0.515625,
+      "halfPixels": 1,
+      "p95": 13.124025852236954
+    }
+  }
+]

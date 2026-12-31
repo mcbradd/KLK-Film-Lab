@@ -1,0 +1,35 @@
+{
+  "title": "A slower turn at the waist",
+  "question": "Can open strands concentrated at the waist reduce the jump across each cut?",
+  "method": "Tighten nine helices vertically and widen the strips. Slow phase motion to 1.5% of the revised rate within one frame of each cut. Fade from 1.15 to 1.89 radii near the head and hands. Count pixels changing by 32 levels or more in any RGB channel at 960 × 540 across 36 orbit views and the separate directed camera.",
+  "finding": "One sixteenth of a frame before the cuts the median held swap area fell 19.04% at frame 101 and 25.51% at 298. No pixel in a protected disc reached threshold. Across a full moving frame, the area fell 1.78% at 101 and grew 4.24% at 298.",
+  "limitation": "The earlier fade starting at 1.04 radii left two pixels above threshold in a hand disc at frame 298, yaw 330 and pitch -30. Render variation could contribute. Multiple settings changed at once and the waist still looks layered.",
+  "next": "Compare phase rates alone on identical geometry during a twelve-frame orbit.",
+  "sources": [
+    {
+      "title": "Pixel counts",
+      "url": "./waist/trace.json",
+      "note": "The directed camera precedes each orbit sweep."
+    },
+    {
+      "title": "Measurement code",
+      "url": "./waist/sample.js",
+      "note": "Run only inside a disposable revision 09 viewer."
+    },
+    {
+      "title": "Chrome capture",
+      "url": "./waist/capture.py",
+      "note": "The source hash fixes the original build. Keep frame captures in a separate workspace."
+    },
+    {
+      "title": "Guarded wrap baseline",
+      "url": "./wrap/result.json",
+      "note": "The same sample grid on a continuous surface."
+    },
+    {
+      "title": "Open strips",
+      "url": "./filaments/result.json",
+      "note": "Original helical strips on the same poses."
+    }
+  ]
+}

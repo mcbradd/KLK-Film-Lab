@@ -1,0 +1,16 @@
+{
+  "title": "Shoulder silhouette through the brief crossing",
+  "question": "How much does each falloff change the outline as the camera moves through frame 33?",
+  "method": "Set MOTION_JSON to the revision 09 camera source. Run Blender 5.2 with --factory-startup -b Senketsu-09.blend --python-exit-code 1 -P measure.py. Sample nine times from 32.8 to 33.2. Interpolate the authored camera position, target and field of view. Compare the directed view with a 150-degree orbit about the target. Project the evaluated geometry into a 128-pixel square around the tip at 1920 × 1080. Test four samples per pixel axis and repeat frame 33 with eight. Count changed foreground coverage and compare interpolated normals where the same portrait triangle remains visible.",
+  "finding": "Neither falloff changed the directed silhouette at any sampled time. At yaw 150 degrees the largest changed area was 4.31 square pixels for the 24 mm trial and 5.25 for 44 mm. Both changed at most two pixels by half their coverage or more. At frame 33 the finer test gave 2.70 and 3.17 square pixels. The median directed normal difference at the 95th percentile was 3.07 degrees for the shorter falloff and 1.92 for the wider one. At yaw 150 degrees the corresponding values were 8.07 and 9.38 degrees.",
+  "limitation": "The CPU test treats surfaces as opaque and double-sided. It evaluates a local crop and excludes materials, lighting, effects and display filtering. The same-triangle normal comparison includes changes in the sampled location. The brief sequence does not establish perceived flicker or behavior at other angles.",
+  "next": "Prioritize the 24 mm trial for the orbital outline. Inspect the directed highlights before committing to the adjustment.",
+  "sources": [
+    {"title":"Camera and projection test","url":"./perspective/measure.py","note":"Checks the supplied motion hash and records only measurement values."},
+    {"title":"Evaluated geometry","url":"./perspective/geometry.py","note":"Pins the master and extracts CPU skinning results."},
+    {"title":"Surface paths","url":"./perspective/topology.py","note":"Measures distance along mesh edges while linking coincident vertices."},
+    {"title":"Temporary falloffs","url":"./perspective/adjust.py","note":"Converts the 1.35 mm adjustment through the local skinning matrices."},
+    {"title":"Numeric evidence","url":"./perspective/trace.json","note":"Includes per-pose coverage and normal statistics without camera poses or mesh data."},
+    {"title":"Study worker","url":"./perspective/test.mjs","note":"Calculates medians and maxima at each viewing angle."}
+  ]
+}

@@ -1,0 +1,292 @@
+{
+  "sha": "53543e8cf5484e31cb74a33ddc7596b513657af7cf9cf9ce14107d0e5b38794a",
+  "chrome": "159.0.8154.113",
+  "size": [
+    960,
+    540
+  ],
+  "cuts": [
+    {
+      "cut": 101,
+      "modes": [
+        {
+          "name": "Original",
+          "directed": {
+            "cutPixels": 78311,
+            "peak": 0,
+            "sum": 0,
+            "peakFrame": 95.5,
+            "area": 0
+          },
+          "medianCut": 97550,
+          "medianPeak": 0,
+          "medianSum": 0,
+          "worstPeak": 0,
+          "peakFrames": [
+            95.5,
+            95.5,
+            95.5,
+            95.5,
+            95.5,
+            95.5,
+            95.5,
+            95.5,
+            95.5,
+            95.5,
+            95.5,
+            95.5,
+            95.5,
+            95.5,
+            95.5,
+            95.5,
+            95.5,
+            95.5
+          ]
+        },
+        {
+          "name": "Linear",
+          "directed": {
+            "cutPixels": 77969,
+            "peak": 18723,
+            "sum": 251277,
+            "peakFrame": 101,
+            "area": 24532
+          },
+          "medianCut": 97803.5,
+          "medianPeak": 11999,
+          "medianSum": 162617,
+          "worstPeak": 14006,
+          "peakFrames": [
+            101,
+            101,
+            101,
+            101,
+            101,
+            101,
+            101,
+            101,
+            101,
+            101,
+            101,
+            101,
+            101,
+            101,
+            101,
+            101,
+            101,
+            101
+          ]
+        },
+        {
+          "name": "Eased",
+          "directed": {
+            "cutPixels": 76751,
+            "peak": 16816,
+            "sum": 243028,
+            "peakFrame": 101,
+            "area": 24530
+          },
+          "medianCut": 96667.5,
+          "medianPeak": 11142.5,
+          "medianSum": 160468,
+          "worstPeak": 12449,
+          "peakFrames": [
+            101,
+            101,
+            101,
+            103.5,
+            101,
+            98.5,
+            101,
+            101,
+            101,
+            101,
+            101,
+            101,
+            101,
+            101,
+            101,
+            101,
+            101,
+            101
+          ]
+        },
+        {
+          "name": "Slow",
+          "directed": {
+            "cutPixels": 76929,
+            "peak": 17133,
+            "sum": 213523,
+            "peakFrame": 101,
+            "area": 24530
+          },
+          "medianCut": 96677.5,
+          "medianPeak": 11264,
+          "medianSum": 147172.5,
+          "worstPeak": 12588,
+          "peakFrames": [
+            101,
+            101,
+            101,
+            101,
+            101,
+            101,
+            101,
+            101,
+            101,
+            101,
+            101,
+            101,
+            101,
+            101,
+            101,
+            101,
+            101,
+            101
+          ]
+        }
+      ]
+    },
+    {
+      "cut": 298,
+      "modes": [
+        {
+          "name": "Original",
+          "directed": {
+            "cutPixels": 95276,
+            "peak": 0,
+            "sum": 0,
+            "peakFrame": 292.5,
+            "area": 0
+          },
+          "medianCut": 180639.5,
+          "medianPeak": 0,
+          "medianSum": 0,
+          "worstPeak": 0,
+          "peakFrames": [
+            292.5,
+            292.5,
+            292.5,
+            292.5,
+            292.5,
+            292.5,
+            292.5,
+            292.5,
+            292.5,
+            292.5,
+            292.5,
+            292.5,
+            292.5,
+            292.5,
+            292.5,
+            292.5,
+            292.5,
+            292.5
+          ]
+        },
+        {
+          "name": "Linear",
+          "directed": {
+            "cutPixels": 102189,
+            "peak": 41804,
+            "sum": 484440,
+            "peakFrame": 295.5,
+            "area": 38295
+          },
+          "medianCut": 179255.5,
+          "medianPeak": 17228.5,
+          "medianSum": 229984.5,
+          "worstPeak": 18983,
+          "peakFrames": [
+            296,
+            296,
+            296,
+            296,
+            297,
+            296,
+            296,
+            296,
+            296,
+            298,
+            298,
+            298,
+            297,
+            298,
+            297,
+            296,
+            296,
+            296
+          ]
+        },
+        {
+          "name": "Eased",
+          "directed": {
+            "cutPixels": 102241,
+            "peak": 42807,
+            "sum": 487155,
+            "peakFrame": 296,
+            "area": 38295
+          },
+          "medianCut": 179140,
+          "medianPeak": 17296,
+          "medianSum": 232379,
+          "worstPeak": 18946,
+          "peakFrames": [
+            296,
+            296,
+            296,
+            297,
+            297,
+            296.5,
+            296,
+            296,
+            296,
+            296,
+            298,
+            296,
+            297,
+            298,
+            297,
+            296,
+            296,
+            296
+          ]
+        },
+        {
+          "name": "Slow",
+          "directed": {
+            "cutPixels": 101674,
+            "peak": 43878,
+            "sum": 474474,
+            "peakFrame": 296,
+            "area": 38295
+          },
+          "medianCut": 179275,
+          "medianPeak": 17414,
+          "medianSum": 226263.5,
+          "worstPeak": 19475,
+          "peakFrames": [
+            296,
+            296,
+            296,
+            295.5,
+            297,
+            296,
+            296,
+            296,
+            295.5,
+            296,
+            298,
+            296,
+            297,
+            298,
+            297,
+            296,
+            296,
+            296
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,306 @@
+{
+  "sha": "53543e8cf5484e31cb74a33ddc7596b513657af7cf9cf9ce14107d0e5b38794a",
+  "chrome": "159.0.8154.113",
+  "size": [
+    960,
+    540
+  ],
+  "groups": [
+    {
+      "f": 101,
+      "step": 0.0625,
+      "guard": false,
+      "held": {
+        "directed": [
+          31453,
+          24519
+        ],
+        "medianReduction": 19.37,
+        "min": 10.98,
+        "max": 30.58
+      },
+      "actual": {
+        "directed": [
+          39444,
+          33734
+        ],
+        "medianReduction": 16.8,
+        "min": 9.66,
+        "max": 26.35
+      },
+      "motion": {
+        "directed": [
+          10990,
+          11670
+        ],
+        "medianReduction": 4.65,
+        "min": 1.79,
+        "max": 8.47
+      },
+      "maxRegionPercent": [
+        70.657,
+        62.286,
+        62.828
+      ]
+    },
+    {
+      "f": 101,
+      "step": 0.0625,
+      "guard": true,
+      "held": {
+        "directed": [
+          31453,
+          24519
+        ],
+        "medianReduction": 19.04,
+        "min": 10.98,
+        "max": 30.53
+      },
+      "actual": {
+        "directed": [
+          39443,
+          33734
+        ],
+        "medianReduction": 16.49,
+        "min": 9.66,
+        "max": 26.31
+      },
+      "motion": {
+        "directed": [
+          10990,
+          11670
+        ],
+        "medianReduction": 4.48,
+        "min": 1.83,
+        "max": 7.54
+      },
+      "maxRegionPercent": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "f": 101,
+      "step": 1,
+      "guard": false,
+      "held": {
+        "directed": [
+          30936,
+          24358
+        ],
+        "medianReduction": 18.79,
+        "min": 11.06,
+        "max": 30.14
+      },
+      "actual": {
+        "directed": [
+          99092,
+          97874
+        ],
+        "medianReduction": 2.23,
+        "min": -0.38,
+        "max": 6.38
+      },
+      "motion": {
+        "directed": [
+          88259,
+          90641
+        ],
+        "medianReduction": -2.26,
+        "min": -4.88,
+        "max": 1.48
+      },
+      "maxRegionPercent": [
+        70.657,
+        67.806,
+        65.072
+      ]
+    },
+    {
+      "f": 101,
+      "step": 1,
+      "guard": true,
+      "held": {
+        "directed": [
+          30936,
+          24358
+        ],
+        "medianReduction": 18.68,
+        "min": 11.06,
+        "max": 30.04
+      },
+      "actual": {
+        "directed": [
+          99091,
+          97875
+        ],
+        "medianReduction": 1.78,
+        "min": -1.31,
+        "max": 6.38
+      },
+      "motion": {
+        "directed": [
+          88256,
+          90642
+        ],
+        "medianReduction": -2.37,
+        "min": -5.56,
+        "max": 1.47
+      },
+      "maxRegionPercent": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "f": 298,
+      "step": 0.0625,
+      "guard": false,
+      "held": {
+        "directed": [
+          32649,
+          21309
+        ],
+        "medianReduction": 29.13,
+        "min": 17.92,
+        "max": 38.98
+      },
+      "actual": {
+        "directed": [
+          52876,
+          47468
+        ],
+        "medianReduction": 8.21,
+        "min": 3.25,
+        "max": 14.72
+      },
+      "motion": {
+        "directed": [
+          27492,
+          32250
+        ],
+        "medianReduction": -2.73,
+        "min": -13.66,
+        "max": 3.71
+      },
+      "maxRegionPercent": [
+        56.585,
+        94.567,
+        88.023
+      ]
+    },
+    {
+      "f": 298,
+      "step": 0.0625,
+      "guard": true,
+      "held": {
+        "directed": [
+          32649,
+          22500
+        ],
+        "medianReduction": 25.51,
+        "min": 12.51,
+        "max": 35.34
+      },
+      "actual": {
+        "directed": [
+          52876,
+          48586
+        ],
+        "medianReduction": 6.45,
+        "min": 1.85,
+        "max": 12.91
+      },
+      "motion": {
+        "directed": [
+          27492,
+          32710
+        ],
+        "medianReduction": -3.79,
+        "min": -13.64,
+        "max": 1.22
+      },
+      "maxRegionPercent": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "f": 298,
+      "step": 1,
+      "guard": false,
+      "held": {
+        "directed": [
+          35578,
+          24168
+        ],
+        "medianReduction": 29.8,
+        "min": 16.54,
+        "max": 39.31
+      },
+      "actual": {
+        "directed": [
+          118829,
+          129304
+        ],
+        "medianReduction": -3.36,
+        "min": -6.44,
+        "max": -0.57
+      },
+      "motion": {
+        "directed": [
+          115944,
+          128983
+        ],
+        "medianReduction": -4.03,
+        "min": -7.61,
+        "max": -1.35
+      },
+      "maxRegionPercent": [
+        56.585,
+        94.567,
+        89.593
+      ]
+    },
+    {
+      "f": 298,
+      "step": 1,
+      "guard": true,
+      "held": {
+        "directed": [
+          35578,
+          24827
+        ],
+        "medianReduction": 24.79,
+        "min": 10.92,
+        "max": 36.25
+      },
+      "actual": {
+        "directed": [
+          118829,
+          129931
+        ],
+        "medianReduction": -4.24,
+        "min": -7.55,
+        "max": -1.29
+      },
+      "motion": {
+        "directed": [
+          115944,
+          129582
+        ],
+        "medianReduction": -5.03,
+        "min": -8.02,
+        "max": -1.88
+      },
+      "maxRegionPercent": [
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}

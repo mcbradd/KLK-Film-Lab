@@ -1,0 +1,45 @@
+{
+  "actorSHA": "662b8fde07732f973ac4c61738236b0b315d3538bb939140f19531ae0f58b0d7",
+  "wingSHA": "a87c44bf13669a20513d525e5a77050a57a1d3110448f83a494c9f60fd5f89b8",
+  "sourceSHA": "1f77344cdb3205e4ee753cfb0f4432d9b614e74c7ce143d7d679cf5274773955",
+  "three": "188",
+  "maxTransform": 8.213042579363616e-8,
+  "maxSkinCheck": 8.899114524108741e-16,
+  "conservativeRetentionMM": [
+    0.009398,
+    0.001558
+  ],
+  "poses": 830,
+  "criticalFrame": 270.375,
+  "criticalAngleDeg": 12.189346,
+  "maxAngleDeg": 34.118314,
+  "apertureHalfAnglesDeg": [
+    61.745198,
+    68.178969
+  ],
+  "minShaftAngleMarginDeg": [
+    7.881686,
+    7.881686
+  ],
+  "ballCavityLowerBoundMM": [
+    0.040727,
+    0.025649
+  ],
+  "retentionRadiusMarginMM": [
+    0.02817,
+    0.037445
+  ],
+  "attachmentPairs": [
+    "enamel socket / 02 | Gorget R.001",
+    "rail socket / rail R",
+    "enamel ball / 02 | Gorget R.001",
+    "rail ball / rail R",
+    "pin R / 02 | Gorget R.001",
+    "sleeve R / rail R",
+    "enamel ball / pin R",
+    "rail ball / sleeve R"
+  ],
+  "failureFrames": [],
+  "unintended": [],
+  "baseline": []
+}

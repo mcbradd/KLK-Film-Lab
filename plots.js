@@ -1,4 +1,10 @@
+const swapArea=d=>['Median reduction in held swap area · %',d.groups.filter(g=>g.step<1).map(g=>[g.f+(g.guard?' protected':' plain'),g.held.medianReduction])]
 export const plots={
+ filaments:swapArea,waist:swapArea,
+ perspective:d=>['Peak outline change at 150° · square pixels',d.filter(r=>r.yaw===150).map(r=>[r.radius+' mm',r.stats.silhouettePx2.maximum])],
+ housing:d=>['Conservative retention margin · micrometers',d.conservativeRetentionMM.map((v,i)=>[i?'Rail':'Enamel',v*1000])],
+ offscreen:(d,k='firstSubmitMS')=>[({firstSubmitMS:'Play to frame zero submission',queueMS:'Play to event handler',hudMS:'Play to second callback',peakGapMS:'Longest host callback gap',peakSubmitGapMS:'Longest submission gap'})[k]+' · ms',d.trials.map((r,i)=>['Run '+(i+1),r[k]])],
+ tempo:(d,k='medianSum')=>[({medianSum:'Median sum of pixel changes over 24 intervals',medianPeak:'Median peak · pixels',worstPeak:'Largest orbit peak · pixels',directed:'Directed peak · pixels',medianCut:'Median motion across cut · pixels'})[k],d.cuts.flatMap(c=>c.modes.slice(k==='medianCut'?0:1).map(m=>[c.cut+' '+m.name,k==='directed'?m.directed.peak:m[k]]))],
  pivot:d=>['Poses outside pivot range · collar',d.collar.tests.map((t,i)=>[(i?'Tilt ':'Normal ')+Number(t.halfAngleDeg.toFixed(3))+'°',t.misses])],
  profile:d=>['Peak change in projected outline · mm²',d.trials.map(t=>[t.radius+' mm',t.standard.silhouettePeakMM2])],
  sleeve:d=>['Local dimensions · mm',[['Travel',d.localStrokeMM],['Min overlap',d.overlapLocalMM[0]],['Max overlap',d.overlapLocalMM[1]],['Bore gap',d.minBoreGapLocalMM]]],
@@ -101,7 +107,7 @@ export async function plot(id,host){
  if(!plots[id])return
  const data=await (await fetch(id+'/result.json')).json()
  if(host.dataset.study!==id)return
- if(['gpu09','poster','blocks'].includes(id)){
+ if(['gpu09','poster','blocks','tempo','offscreen'].includes(id)){
   const controls=document.createElement('form')
   controls.className='timing'
   controls.onsubmit=e=>e.preventDefault()
@@ -115,6 +121,8 @@ export async function plot(id,host){
    return select
   }
   const metrics={
+   tempo:[['medianSum','Total change'],['medianPeak','Typical peak'],['worstPeak','Largest peak'],['directed','Directed camera'],['medianCut','At the cut']],
+   offscreen:[['firstSubmitMS','Frame zero'],['queueMS','Input queue'],['hudMS','Second callback'],['peakGapMS','Host gap'],['peakSubmitGapMS','Submission gap']],
    poster:[['peakGapMS','Playback gap'],['overBudget','Late frames'],['readyMS','Poster ready'],['prepMS','Preparation time'],['peakPrimeMS','Longest draw']],
    blocks:[['memory','GPU storage'],['download','Download'],['error','Normal error']]
   }[id]
@@ -126,7 +134,7 @@ export async function plot(id,host){
    bars(host,...(metrics?plots[id](data,view.value):plots[id](data,+view.value,effects.value)))
    const summary=document.createElement('small')
    summary.setAttribute('role','status')
-   summary.textContent=id==='poster'?'The interrupted run started after one of four poses. A and B are separate runs.':id==='blocks'?'GPU storage includes every mip level. Download compares the packaged maps before embedding.':'The first two rows show the original viewer opening first. The last two reverse the order.'
+   summary.textContent=id==='tempo'?(view.value==='medianCut'?'These counts include all motion across the last half frame.':'Changes are measured relative to the same scene without the extra strips.'):id==='offscreen'?'Callbacks and submitted frames do not establish when the display changed.':id==='poster'?'The interrupted run started after one of four poses. A and B are separate runs.':id==='blocks'?'GPU storage includes every mip level. Download compares the packaged maps before embedding.':'The first two rows show the original viewer opening first. The last two reverse the order.'
    host.append(summary)
   }
   controls.onchange=refresh

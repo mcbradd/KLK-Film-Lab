@@ -1,0 +1,30 @@
+{
+  "title": "Ribbon speed through a moving orbit",
+  "question": "Does slowing the strands near each transformation reduce distracting motion through the whole turn?",
+  "method": "Hold all nine strips, color and fades constant. Compare original effects alone, linear phase, the eased waist trial and a constant 18% rate. For each cut, move through 60° on 18 orbit paths at three elevations, plus a separate directed pass. Render 25 half-frame samples over twelve frames at 960 × 540. For each pixel subtract the original signed color change from the trial change. Count residuals reaching 32 in any RGB channel. Sum over 24 intervals or select the peak per path, then take the median across orbits.",
+  "finding": "The constant slow rate gave the smallest median sum at both cuts. Relative to linear motion it reduced the count by 9.5% at 101 and 1.6% at 298. At the second cut it also produced the largest single orbit spike, 19,475 pixels. In the directed camera the slow pass peaked at 43,878 pixels near frame 296, compared with 41,804 for linear motion.",
+  "limitation": "Extra pixel changes include the way the ribbons obscure existing motion. A lower count does not establish perceived continuity. The three camera elevations have different turn directions. Half-frame readbacks do not measure real-time performance. Each sum can count the same pixel more than once.",
+  "next": "Keep the slower option for the first cut. Try fading the strands earlier near 296 and review the interaction with the bright burst before choosing a second timing.",
+  "sources": [
+    {
+      "title": "Sampled motion",
+      "url": "./tempo/trace.json",
+      "note": "38 paths with 25 samples each. Mode order is original, linear, eased and slow."
+    },
+    {
+      "title": "Ribbon shader and measurement",
+      "url": "./tempo/sample.js",
+      "note": "Each mode uses the same pose and camera."
+    },
+    {
+      "title": "Capture harness",
+      "url": "./tempo/capture.py",
+      "note": "A hash pins the local viewer. Screenshots stay outside this repository."
+    },
+    {
+      "title": "Waist baseline",
+      "url": "./waist/result.json",
+      "note": "Compare with held wardrobe changes at the same revision."
+    }
+  ]
+}

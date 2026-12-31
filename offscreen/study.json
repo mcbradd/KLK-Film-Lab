@@ -1,0 +1,16 @@
+{
+  "title": "Play during a worker draw",
+  "question": "Can the viewer accept Play during shader warmup and still start at frame zero?",
+  "method": "Three fresh headless Chrome profiles at 1920 × 1080. Run python measure.py PATH_TO_VIEWER --run --repeats 3 with Node, Python Playwright and Chrome. The harness checks the viewer hash and makes a private copy. One worker owns the transferred canvas and original renderer. A poster covers warmup. Chrome DevTools sends Space from outside the page when the worker signals its frame 2 draw. The trusted event timestamp falls inside every draw. Play cancels the remaining warmup poses. The worker submits frame zero before the host starts the clock. Only the newest waiting pose is kept. The trace records callback pairs of animation timestamp and frame, and submission rows of sequence, phase, frame, draw start, draw end and triangles. Draw and input times use a common clock in milliseconds relative to keydown.",
+  "finding": "All three handlers ran 0.4 ms after keydown. The separate main-thread test measured 354 and 391 ms. Frame zero still took 271.5–302.8 ms to submit because the worker had to finish its current draw. Each run reached frame 360 in order. The longest interval between playback submissions was 111.8–139.4 ms across runs, exceeding the longest host callback gaps of 17.2–50 ms.",
+  "limitation": "The first animation callback read Pause after 7–13 ms. The following callback arrived after 23.5–203.8 ms. These are opportunities to update the HUD. Neither callback nor renderer return establishes when a pixel appeared. The trials used muted headless Chrome and directed playback. They cover one interruption per run. The prototype omits capture, production fallback and synchronous renderer access. The main-thread comparison used separate sessions.",
+  "next": "Measure the first visible Pause and frame zero in a headed browser. Repeat with orbit, scrubbing and audio, then test recovery after a worker error.",
+  "sources": [
+    {"title":"Private viewer harness","url":"./offscreen/measure.py","note":"Builds the test copy and sends trusted input."},
+    {"title":"Host bridge","url":"./offscreen/host.js","note":"Tracks the HUD and gates playback on the first submission."},
+    {"title":"Worker renderer","url":"./offscreen/worker.js","note":"Runs the film renderer and records draw intervals."},
+    {"title":"Timing traces","url":"./offscreen/trace.json","note":"Three isolated runs for the replay calculation."},
+    {"title":"Main-thread comparison","url":"./midplay/result.json","note":"Two earlier interruptions on the same viewer build."},
+    {"title":"React Three Offscreen canvas","url":"https://github.com/pmndrs/react-three-offscreen/blob/076a8f63b864f0f075c3bdf9520481096d8d5184/src/Canvas.tsx","note":"MIT reference for canvas transfer, event forwarding and error fallback. This experiment uses its own bridge."}
+  ]
+}

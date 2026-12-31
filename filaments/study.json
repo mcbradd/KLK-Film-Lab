@@ -1,0 +1,30 @@
+{
+  "title": "Opening the ribbon wrap",
+  "question": "Can separate strips preserve the open silhouette while masking the two changes?",
+  "method": "Replace the tapered mesh with nine independent helical ribbons, each with 128 segments. Anchor them to the same chest and hip positions and reuse the projected fades near the head and hands. Compare the original effects and the strips in the directed camera and 36 orbit views at each cut. Count pixels changing by at least 32 RGB levels in any channel at 960 × 540.",
+  "finding": "The rear view shows open space between the strands. At one sixteenth of a frame, the median held swap area fell 13.10% at 101 and 16.04% at 298. The guarded pass retained zero threshold crossings in the three protected discs. At a whole frame, median pixel changes increased 10.18% and 6.29% in the moving scene.",
+  "limitation": "The open pattern reveals substantially more of the swap than the previous wrap. The front strips cross the chest and thighs and can look like extra costume straps. The discs approximate facial and hand regions. This test measures image differences and makes no claim about perceived continuity or performance.",
+  "next": "Slow the ribbons near the cut and concentrate them around the changing waist. Compare a moving orbit and the two held poses.",
+  "sources": [
+    {
+      "title": "Pixel counts",
+      "url": "./filaments/trace.json",
+      "note": "The directed camera precedes each orbit sweep."
+    },
+    {
+      "title": "Measurement code",
+      "url": "./filaments/sample.js",
+      "note": "Run only inside a disposable revision 09 viewer."
+    },
+    {
+      "title": "Chrome capture",
+      "url": "./filaments/capture.py",
+      "note": "The source hash fixes the original build. Keep frame captures in a separate workspace."
+    },
+    {
+      "title": "Guarded wrap baseline",
+      "url": "./wrap/result.json",
+      "note": "The same sample grid on a continuous surface."
+    }
+  ]
+}

@@ -30,6 +30,14 @@ with sync_playwright() as p:
   print(name,len(value),flush=True)
   page.wait_for_selector('#plot>div',timeout=5000)
   assert json.loads(value)
+  if name in ('#tempo','#offscreen'):
+   chart=page.locator('#plot')
+   chart.get_by_label('Compare').select_option('worstPeak' if name=='#tempo' else 'queueMS')
+   values=chart.locator('div>span:last-child').all_inner_texts()
+   assert values==(['14,006','12,449','12,588','18,983','18,946','19,475'] if name=='#tempo' else ['0.4']*3),values
+   page.set_viewport_size({'width':320,'height':640})
+   assert chart.evaluate('e=>e.scrollWidth<=e.clientWidth')
+   page.set_viewport_size({'width':1440,'height':900})
   if name=='#sleeve':
    joint=page.locator('#joint')
    joint.locator('output').wait_for()

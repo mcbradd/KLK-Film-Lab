@@ -11,7 +11,7 @@ globalThis.fetch=async url=>{
 }
 assert.deepEqual(paths.flatMap(p=>p.ids).sort(),Object.keys(plots).sort())
 for(const group of paths)assert.ok(group.ids.includes(group.lead))
-const same=['pivot','profile','falloff','sleeve','route09', 'nape', 'scenebc', 'stalls', 'delayed', 'seams09', 'wrap','half','midplay','resident','poster','guides','blocks','transfer09','arc','clocks','preload','neutral','gpu09','taper','sustain','prime','rates','framing','seat','sound09','threads','actor','decoded','prop','socket','morph','strength','filament','retry','spacing','layers','preference','hinge','subhair','mute','quathair','clearance','elbow','grip','studio','hair','hairfit','rig','blade','revision','mount','wings','gaze','ground','transport','clock','sync']
+const same=['tempo', 'offscreen', 'housing', 'perspective', 'waist', 'filaments','pivot','profile','falloff','sleeve','route09', 'nape', 'scenebc', 'stalls', 'delayed', 'seams09', 'wrap','half','midplay','resident','poster','guides','blocks','transfer09','arc','clocks','preload','neutral','gpu09','taper','sustain','prime','rates','framing','seat','sound09','threads','actor','decoded','prop','socket','morph','strength','filament','retry','spacing','layers','preference','hinge','subhair','mute','quathair','clearance','elbow','grip','studio','hair','hairfit','rig','blade','revision','mount','wings','gaze','ground','transport','clock','sync']
 const cases={}
 for(const [id,plot] of Object.entries(plots)){
  const directory=new URL(id+'/',root)
@@ -36,6 +36,11 @@ for(const k of ['standard','fine']){
  const [a,b]=cases.profile.trials.map(t=>t[k])
  assert.ok(a.silhouettePeakMM2<b.silhouettePeakMM2&&a.peakFaceDegrees>b.peakFaceDegrees)
 }
+assert.equal(cases.housing.unintended.length+cases.housing.failureFrames.length,0)
+assert.ok(cases.offscreen.trials.every(t=>t.confirmed&&t.endFrame===360&&t.peakSubmitGapMS>t.peakGapMS))
+assert.ok(cases.tempo.cuts.every(c=>c.modes[3].medianSum<c.modes[1].medianSum))
+assert.ok(cases.perspective.every(t=>t.frames===9))
+for(const d of [cases.filaments,cases.waist])assert.ok(d.groups.filter(g=>g.guard).every(g=>g.maxRegionPercent.every(n=>n===0)))
 const {rows:poses}=(await import('./sleeve/samples.mjs')).default
 assert.ok(poses.every(r=>Math.abs(r[3]-(19-r[2]))<1e-9))
 assert.equal(poses.filter(r=>r[2]>=18).length,109)

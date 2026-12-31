@@ -1,0 +1,64 @@
+{
+  "build": "53543e8cf5484e31cb74a33ddc7596b513657af7cf9cf9ce14107d0e5b38794a",
+  "chrome": "159.0.8154.113",
+  "resolution": [
+    1920,
+    1080
+  ],
+  "trials": [
+    {
+      "confirmed": true,
+      "queueMS": 0.4,
+      "firstRAFms": 9.2,
+      "hudMS": 194.4,
+      "drawMS": 293.9,
+      "remainingMS": 285.2,
+      "firstSubmitMS": 286.6,
+      "ackMS": 286.8,
+      "firstFrame": 0,
+      "endFrame": 360,
+      "peakGapMS": 50,
+      "peakSubmitGapMS": 129.9,
+      "submittedOverBudget": 6,
+      "callbacks": 902,
+      "submissions": 891,
+      "coalesced": 12
+    },
+    {
+      "confirmed": true,
+      "queueMS": 0.4,
+      "firstRAFms": 7,
+      "hudMS": 23.5,
+      "drawMS": 277.6,
+      "remainingMS": 270.2,
+      "firstSubmitMS": 271.5,
+      "ackMS": 271.5,
+      "firstFrame": 0,
+      "endFrame": 360,
+      "peakGapMS": 33.4,
+      "peakSubmitGapMS": 139.4,
+      "submittedOverBudget": 5,
+      "callbacks": 903,
+      "submissions": 891,
+      "coalesced": 13
+    },
+    {
+      "confirmed": true,
+      "queueMS": 0.4,
+      "firstRAFms": 13,
+      "hudMS": 203.8,
+      "drawMS": 309.2,
+      "remainingMS": 301.5,
+      "firstSubmitMS": 302.8,
+      "ackMS": 303.1,
+      "firstFrame": 0,
+      "endFrame": 360,
+      "peakGapMS": 17.2,
+      "peakSubmitGapMS": 111.8,
+      "submittedOverBudget": 5,
+      "callbacks": 903,
+      "submissions": 892,
+      "coalesced": 12
+    }
+  ]
+}

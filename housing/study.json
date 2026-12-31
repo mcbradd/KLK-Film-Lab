@@ -1,0 +1,21 @@
+{
+  "slug": "housing",
+  "title": "Socket housings for the angled sleeve",
+  "question": "Can a ball and socket at each end of the right sleeve retain the intended motion without colliding with the hair or wing?",
+  "method": "Rebuild the tilted sleeve at the original 829 poses and add frame 270.375, the peak rotation rate. Use the optimized axis at the enamel and its reverse at the rail. Build two spherical shells with 16 sides, an inner and outer wall and a flared opening. The enamel socket uses radii 0.74 and 0.82 mm with a 0.68 mm ball. The rail socket uses radii 1.36 and 1.48 mm with a 1.30 mm ball. Scale both with the collar. Test all new parts against the actor, wing, mount, seat and each other. Require the same shell and rail attachments, with each ball overlapping its own shaft. Allow mounting contacts only within 1.5 mm of their attachment point. Compare the original tilted sleeve without housings.",
+  "finding": "The first wider enamel socket crossed the strands at three poses near 272.3125. The narrower housing matched the baseline with zero unintended crossings and no lost contacts at all 830 poses. The smallest shaft angle margin was 7.88 degrees. Conservative local radius clearance inside the sockets was 0.0407 mm at the enamel and 0.0256 mm at the rail. Allowing for the polygonal ball shape, the retention margins were only 0.0094 and 0.0016 mm respectively.",
+  "limitation": "The balls and housing are geometric proxies. Their mounting faces overlap deliberately. A narrow mouth and radial clearance do not prove physical retention under load. The test does not simulate friction, assembly, tolerances or the effect of shaft twist. Edge crossings can miss containment, coplanar overlap and contacts between sampled times.",
+  "next": "Inspect the enamel socket near frame 272.3125 and the rail during the fast turn. Check a mechanically retained bearing with fabrication tolerances before using the geometry as a physical joint.",
+  "sources": [
+    {
+      "title": "Joint cone fit",
+      "url": "./pivot/result.json",
+      "note": "The bisector of the extreme directions establishes the tilted socket axis."
+    },
+    {
+      "title": "Sliding sleeve",
+      "url": "./sleeve/result.json",
+      "note": "The pin and bore geometry provide the comparison without the housings."
+    }
+  ]
+}
