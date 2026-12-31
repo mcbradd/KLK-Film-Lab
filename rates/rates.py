@@ -1,4 +1,4 @@
-"""Run python G:/KLK-FilmLab/audio09/measure.py in DCC."""
+"""Run build_review.py then rates.py from the DCC directory in a disposable copy."""
 import json, hashlib, wave, sys
 from pathlib import Path
 from tempfile import TemporaryDirectory
