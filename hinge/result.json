@@ -1,0 +1,85 @@
+{
+  "sha256": "a87c44bf13669a20513d525e5a77050a57a1d3110448f83a494c9f60fd5f89b8",
+  "embeddedMatch": true,
+  "three": "188",
+  "original": {
+    "samples": 286,
+    "bankContactFrames": 286,
+    "gorgetContactFrames": 283,
+    "inside40mm": 286,
+    "outside40mm": 286,
+    "maxPivotRadiusMM": 451.05295,
+    "segments": 3055542,
+    "segmentsOnStraddlingFaces": 923390,
+    "summedLengthMM": 4311722.86,
+    "rearViews": [
+      {
+        "frame": 156.5,
+        "tested": 9194,
+        "visible": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "frame": 169,
+        "tested": 9117,
+        "visible": [
+          208,
+          244,
+          251
+        ]
+      },
+      {
+        "frame": 297.5,
+        "tested": 24399,
+        "visible": [
+          155,
+          275,
+          270
+        ]
+      }
+    ]
+  },
+  "stagger": {
+    "samples": 286,
+    "bankContactFrames": 286,
+    "gorgetContactFrames": 283,
+    "inside40mm": 286,
+    "outside40mm": 286,
+    "maxPivotRadiusMM": 451.05295,
+    "segments": 3515264,
+    "segmentsOnStraddlingFaces": 809016,
+    "summedLengthMM": 4416342.6,
+    "rearViews": [
+      {
+        "frame": 156.5,
+        "tested": 10841,
+        "visible": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "frame": 169,
+        "tested": 10702,
+        "visible": [
+          342,
+          334,
+          336
+        ]
+      },
+      {
+        "frame": 297.5,
+        "tested": 26769,
+        "visible": [
+          155,
+          275,
+          270
+        ]
+      }
+    ]
+  }
+}

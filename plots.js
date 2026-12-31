@@ -1,4 +1,11 @@
 export const plots={
+ hinge:d=>['Visible rear segment midpoints · frame 169',['original','stagger'].map(k=>[k,d[k].rearViews.find(r=>r.frame===169).visible[0]])],
+ combined:d=>['95th percentile interval · ms',d.runs.map(({trace,candidate},i)=>{
+  const times=trace.slice(1).map((r,j)=>r[0]-trace[j][0]).sort((a,b)=>a-b)
+  return [(candidate?'Trial ':'Original ')+(i+1),times[Math.ceil(.95*times.length)-1]]
+ })],
+ subhair:d=>['New contacts at quarter-frame sampling',[['Strict',d.strict.added],['Corrected',d.corrected.added]]],
+ mute:d=>['Rejected play calls in 650 ms',d.runs.map(r=>[r.variant,r.denied])],
  delivery:d=>['Standalone build · MB',[['Original',d.packs[0].sourceBytes/1e6],...d.packs.map(p=>['Method '+p.method,p.candidateBytes/1e6])]],
  quathair:d=>['New hair contacts · pair-frames',[['Old strict',d.oldStrict.introduced],['Fitted',d.fitted.introduced],['Strict',d.strict.introduced]]],
  turnlight:d=>['Weak wing samples · 135°',['Original','Broad rim','Revised'].map((n,i)=>[n,d.rows.find(r=>r.yaw===135).weak[i]])],

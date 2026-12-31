@@ -4,6 +4,8 @@
 
 Investigate a 361-frame, 24 fps WebGL transformation shot with three looks and a freely moving camera. Each study includes a decision, its limitations, a next test and links to evidence. The film master is unchanged. Production approval remains open.
 
+Choose a department in the search panel to move through related studies in test order. Open Recommendations by department for the current advice and the experiment behind it.
+
 ## Reproduce a study
 
 Serve the checkout with `python -m http.server 8105 --bind 127.0.0.1` and open [the local lab](http://127.0.0.1:8105/). The browser runs each module in a worker. Run test computes a simulation on this device. Analyze data reuses captured traces or derived samples. Recorded data opens the baseline. CPU microbenchmarks, browser callback intervals and GPU timer queries measure different things.
@@ -28,3 +30,5 @@ Run `node checks.mjs` with Node 24 to execute the study modules, check local sou
 For a smaller revision 07 review copy, run `python delivery/pack07.py ORIGINAL.html NEW.html` in the repository with NumPy and Pillow. The method 4 build is 68,529,115 bytes. See [cross-engine captures](https://mcbradd.github.io/KLK-Film-Lab/#delivery) for the exact comparison and limits.
 
 The [wing study](https://mcbradd.github.io/KLK-Film-Lab/#wings) now uses 0.040 metres. The previous 40-metre cutoff excluded the whole sample. Discard the earlier outer-clearance finding.
+
+To test three changes together, first create the method 4 build above. Then run `python combined/build.py NEW.html TRIAL.html` and `python combined/measure.py ORIGINAL.html TRIAL.html`. This copy adds the warmer rear wing highlight and quarter-frame-tested hair curve. It leaves the original player intact. The [comparison](https://mcbradd.github.io/KLK-Film-Lab/#combined) flags the raised rear view for further work.

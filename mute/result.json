@@ -1,0 +1,34 @@
+{
+  "runs": [
+    {
+      "variant": "original",
+      "denied": 32,
+      "blockedSeeks": 32,
+      "framesDuringDenial": 16,
+      "blockedLabel": "Mute effects (M)",
+      "blockedPressed": "true",
+      "autoRecovered": true,
+      "playingAfterClick": false,
+      "mutedResume": true,
+      "unmuted": true,
+      "abortRecovered": true,
+      "pausedAtEnd": true,
+      "mutedAfterReload": false
+    },
+    {
+      "variant": "retry",
+      "denied": 1,
+      "blockedSeeks": 1,
+      "framesDuringDenial": 15,
+      "blockedLabel": "Retry effects (M)",
+      "blockedPressed": "false",
+      "autoRecovered": false,
+      "playingAfterClick": true,
+      "mutedResume": true,
+      "unmuted": true,
+      "abortRecovered": true,
+      "pausedAtEnd": true,
+      "mutedAfterReload": false
+    }
+  ]
+}

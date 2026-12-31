@@ -10,12 +10,13 @@ globalThis.fetch=async url=>{
 }
 assert.deepEqual(paths.flatMap(p=>p.ids).sort(),Object.keys(plots).sort())
 for(const group of paths)assert.ok(group.ids.includes(group.lead))
-const same=['quathair','clearance','elbow','grip','studio','hair','hairfit','rig','blade','revision','mount','wings','gaze','ground','transport','clock','sync']
+const same=['hinge','subhair','mute','quathair','clearance','elbow','grip','studio','hair','hairfit','rig','blade','revision','mount','wings','gaze','ground','transport','clock','sync']
 const cases={}
 for(const [id,plot] of Object.entries(plots)){
  const directory=new URL(id+'/',root)
  const study=json(new URL('study.json',directory))
  for(const key of ['title','question','method','finding','limitation','next'])assert.ok(study[key]?.trim(),id+' '+key)
+ assert.ok(!/[ÂÃ�]/.test(JSON.stringify(study)),id+' text encoding')
  for(const ref of study.sources){
   assert.ok(ref.title&&ref.note&&ref.url)
   if(ref.url.startsWith('./'))assert.ok(fs.existsSync(new URL(ref.url,root)),ref.url)
@@ -29,11 +30,17 @@ for(const [id,plot] of Object.entries(plots)){
  if(same.includes(id))assert.deepEqual(actual,raw,id+' baseline')
  cases[id]=actual
 }
+assert.equal(cases.hinge.original.outside40mm,286)
+assert.ok(cases.hinge.original.maxPivotRadiusMM>400&&cases.hinge.original.maxPivotRadiusMM<500)
 assert.equal(cases.wings.filter.cutoffMetres,.04)
 assert.equal(cases.wings.filter.retained,21012)
 assert.equal(cases.wings.outside40mm.anyCrossing,286)
+assert.equal(cases.combined.passes.length,4)
+assert.ok(cases.combined.passes.filter(p=>p.candidate).every(p=>p.hairPixels>0&&p.tiltedPixels>0&&p.postFoldPixels===0))
 assert.equal(cases.delivery.savedBytes,16965376)
 assert.equal(cases.quathair.strict.introduced,0)
+assert.equal(cases.subhair.corrected.added,0)
+assert.equal(cases.mute.runs[1].denied,1)
 assert.equal(cases.turnlight.worse,0)
 assert.ok(cases.orbit.transport.retainedYaw&&cases.orbit.transport.resumed)
 assert.equal(cases.wind.channels.restored.peakChannelDelta,0)

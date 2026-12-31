@@ -1,0 +1,13 @@
+{
+  "title": "Hair clearance between revision 07 keys",
+  "question": "Does the strict gain curve introduce new crossings between frames, and which reductions can survive fractional playback?",
+  "method": "Blender 5.2 reads the embedded film GLB and samples 1,441 poses from frame 0 through 360 at quarter-frame intervals. At mixer time (frame + 1) / 24, interpolate local rotations by shortest-arc slerp, then blend each hair joint from bind to animated rotation with the linearly interpolated gain. Skin in head space and count hair against head triangle pairs, excluding welded neighbors and pairs present at zero gain. Compare each pose to full gain at the same time. Restore full gain throughout each contiguous reduction containing any new pair. Every corrected interval then uses one of the two tested trajectories.",
+  "finding": "Full gain produced 6,570 pair-samples. The strict curve reduced that to 6,012 but introduced 48 new pair-samples at 20 fractional times. Restoring 48 keys to full gain yielded 6,447 pair-samples with zero new pairs across all tested poses. The corrected curve retained 99.36% of summed maximum vertex travel, the 21.21 mm peak and the five percentage point per frame limit.",
+  "limitation": "The test excludes mixed boundary triangles and hair against hair. It measures intersections at discrete times and cannot establish continuous clearance, penetration depth or screen visibility.",
+  "next": "Use curves.json strict with linear interpolation. Inspect the hair silhouette in movement and check the remaining crossings at the closest camera distances.",
+  "sources": [
+    {"title":"Revision 07 extractor","url":"./subhair/extract.py","note":"Embedded film GLB and local hair joint gain behavior."},
+    {"title":"Integer-frame gain curve","url":"./quathair/curves.json","note":"Original strict keys used for the quarter-frame comparison."},
+    {"title":"Quarter-frame gain curve","url":"./subhair/curves.json","note":"Run extract.py in Blender 5.2 to regenerate this curve and the sample table."}
+  ]
+}

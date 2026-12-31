@@ -1,0 +1,126 @@
+{
+  "sha256": "f7f14bedd53090d404f8224aba33f4b5297c7f8c119fadb71f6f7d5db43b4f38",
+  "hairTriangles": 6022,
+  "headTriangles": 8028,
+  "movingVertices": 5039,
+  "fps": 24,
+  "samples": 1441,
+  "fractionalSamples": 1080,
+  "full": {
+    "pairs": 6570,
+    "intraFramePairs": 4911,
+    "integerPairs": 1659,
+    "added": 0,
+    "failures": [],
+    "peak": 31,
+    "peakTravelMM": 21.2057,
+    "retainedPercent": 100
+  },
+  "strict": {
+    "pairs": 6012,
+    "intraFramePairs": 4532,
+    "integerPairs": 1480,
+    "added": 48,
+    "failures": [
+      [
+        6.5,
+        1
+      ],
+      [
+        7.25,
+        1
+      ],
+      [
+        7.5,
+        1
+      ],
+      [
+        7.75,
+        1
+      ],
+      [
+        36.5,
+        2
+      ],
+      [
+        36.75,
+        8
+      ],
+      [
+        45.25,
+        3
+      ],
+      [
+        45.5,
+        4
+      ],
+      [
+        45.75,
+        1
+      ],
+      [
+        67.75,
+        1
+      ],
+      [
+        74.5,
+        2
+      ],
+      [
+        200.5,
+        3
+      ],
+      [
+        200.75,
+        1
+      ],
+      [
+        201.75,
+        3
+      ],
+      [
+        239.25,
+        1
+      ],
+      [
+        274.5,
+        1
+      ],
+      [
+        295.25,
+        1
+      ],
+      [
+        303.5,
+        1
+      ],
+      [
+        304.5,
+        4
+      ],
+      [
+        304.75,
+        4
+      ],
+      [
+        309.75,
+        4
+      ]
+    ],
+    "peak": 31,
+    "peakTravelMM": 21.2057,
+    "retainedPercent": 97.54
+  },
+  "corrected": {
+    "pairs": 6447,
+    "intraFramePairs": 4831,
+    "integerPairs": 1616,
+    "added": 0,
+    "failures": [],
+    "peak": 31,
+    "peakTravelMM": 21.2057,
+    "retainedPercent": 99.36
+  },
+  "changedKeys": 48,
+  "maxGainChangePercent": 5
+}

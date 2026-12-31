@@ -1,0 +1,13 @@
+{
+  "title": "Recovering effects after playback denial",
+  "question": "Can the 07 viewer keep the scene moving, stop repeated effects requests and let the viewer retry with one click?",
+  "method": "Run python FilmLab/mute/measure.py Senketsu-07.html with Python Playwright and Chrome. Compare the original and a temporary copy in headless Chrome 159.0.8154.113 at 1280 × 720 on an RTX 4090 with browser output muted. Reject effects play promises with NotAllowedError for 650 ms, then allow native playback for 400 ms before clicking the sound button. The copy stops automatic requests on denial and changes the button to Retry effects. Test mute across pause and resume, unmute, a single injected AbortError on restart and a reload after muting.",
+  "finding": "The original issued 32 rejected calls and 32 seeks, kept the Mute effects label and resumed automatically when the denial ended. The copy issued one rejected call and one seek, showed Retry effects and resumed on the first click. The scene advanced 16 and 15 frames respectively during denial. Both kept effects muted through pause and resume, recovered from the single abort and reset mute on reload.",
+  "limitation": "One pass per version. The harness injects promise failures before native playback. It measures media state and button attributes with muted browser output. Actual autoplay policy, audible output and delayed rejection races remain untested. The temporary copy also guards playback while the document is hidden.",
+  "next": "Check a real browser denial and a late rejection after pause or mute. Test saving explicit mute choices across reloads independently of the retry state.",
+  "sources": [
+    {"title":"Chrome capture and temporary patch","url":"./mute/measure.py","note":"The script checks the standalone 07 file hash and creates both viewers locally."},
+    {"title":"Recorded events and control states","url":"./mute/trace.json","note":"Times are milliseconds on the page clock. Media positions are seconds. Each run includes the viewer hash."},
+    {"title":"Trace analysis","url":"./mute/test.mjs","note":"Counts rejected calls and seek events and checks playback, mute and recovery at each step."}
+  ]
+}
