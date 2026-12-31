@@ -1,0 +1,13 @@
+{
+  "title": "Two pose-space elbow corrections",
+  "question": "Which correction preserves the elbow fold while staying within the displacement budget?",
+  "method": "Use a private copy of the original viewer. Restore the seven original vertices before each pose. Apply each supplied affine displacement around skinned vertex 6028, then invert the local skin map to write the correction. Fade with smoothstep from frames 298 to 300. Capture the original, protected, revised and repeated original at frames 298, 298.5, 299 and 300 in the directed view and an elbow close-up. Compare RGB channels at 1920 × 1080. Scan 513 poses and reverse or repeat 11 scrubs for each correction.",
+  "finding": "The revised candidate reached 2.4499869 mm and passed the strict 2.45 mm budget. Protected reached 2.8000083 mm, slightly above 2.80 mm. At frame 298, 262 protected and 206 revised pixels changed by more than ten levels in the directed view. The close-up showed a small dark facet in the protected fold. The revised fold looked smoother. Both candidates matched the original exactly at frame 300.",
+  "limitation": "The maximum world-space reconstruction error was 0.0000562 mm. The analysis records strict limits separately from the 0.0002 mm numerical tolerance. Repeated baseline images differed by up to three pixels, with no channel change above eight levels. Held frames do not establish continuous playback quality. The estimates cover only the tested camera positions.",
+  "next": "Evaluate the revised correction during continuous playback and at grazing angles around the elbow.",
+  "sources": [
+    {"title":"Private viewer harness","url":"./affview/compare.py","note":"Run with the original viewer path and a directory containing the authorized protected.npy and revised.npy coefficient files. Requires Python Playwright, NumPy and Chrome."},
+    {"title":"Image analysis","url":"./affview/analyze.py","note":"Pass the private run directory. Requires Pillow and NumPy."},
+    {"title":"Numerical measurements","url":"./affview/trace.json","note":"Pose displacements, scrub checks and image differences only. The original media and candidate files remain private."}
+  ]
+}

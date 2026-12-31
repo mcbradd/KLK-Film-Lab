@@ -1,0 +1,60 @@
+{
+  "protected": {
+    "count": 513,
+    "atSwitch": [
+      55.06977984962825,
+      48.734003543185345,
+      79.92503333074889,
+      74.57934728253173
+    ],
+    "nextFrame": [
+      52.07761504858796,
+      51.02264875332467,
+      89.17186648866753,
+      88.79791428647447
+    ],
+    "peakMM": 2.800000000012071,
+    "endMM": 0,
+    "newPairs": 0,
+    "removedPairs": 0,
+    "maxAddedLengthMM": 0,
+    "largestOriginalMM": 12.306006191951042,
+    "largestRevisedMM": 12.306006191951042,
+    "minCosine": 0.9614222990528041,
+    "areaMin": 0.8234078792074374,
+    "areaMax": 1.8860627102859593,
+    "peakP95Rise": 0,
+    "mostEdgeRise": 0.010017947957045692,
+    "newOpposed": 0,
+    "handMM": 0
+  },
+  "revised": {
+    "count": 513,
+    "atSwitch": [
+      55.06977984962825,
+      52.716235204323695,
+      79.92503333074889,
+      77.4900930503123
+    ],
+    "nextFrame": [
+      52.07761504858796,
+      51.48741801276948,
+      89.17186648866753,
+      89.00724220416745
+    ],
+    "peakMM": 2.4500000364365646,
+    "endMM": 0,
+    "newPairs": 0,
+    "removedPairs": 0,
+    "maxAddedLengthMM": 0,
+    "largestOriginalMM": 12.306006191951042,
+    "largestRevisedMM": 12.306006191951042,
+    "minCosine": 0.9884134016669516,
+    "areaMin": 0.8437749762578027,
+    "areaMax": 1.4200004785085365,
+    "peakP95Rise": 0,
+    "mostEdgeRise": 0.01007836762219938,
+    "newOpposed": 0,
+    "handMM": 0
+  }
+}

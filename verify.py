@@ -56,6 +56,31 @@ with sync_playwright() as p:
    assert box.evaluate('e=>e.scrollWidth<=e.clientWidth')
    box.screenshot(path='private-clock.png')
    page.set_viewport_size({'width':1440,'height':900})
+  if name in ('#arcfix','#wearvis','#finalarm','#deptharm','#affview','#bakearm','#bakeview','#offarm'):
+   plot=page.locator('#plot')
+   compare=plot.get_by_label('Compare')
+   page.set_viewport_size({'width':320,'height':640})
+   for key in compare.locator('option').evaluate_all('opts=>opts.map(o=>o.value)'):
+    compare.select_option(key)
+    assert plot.evaluate('e=>e.scrollWidth<=e.clientWidth && !/NaN|undefined/.test(e.innerText)'),(name,key)
+   if name=='#arcfix':
+    compare.select_option('strain')
+    values=plot.locator(':scope>div>span:last-child')
+    assert values.all_inner_texts()==['55.07','48.73','52.72']
+    plot.screenshot(path='private-arc.png')
+    seek=plot.get_by_label('Fold sample')
+    seek.press('ArrowRight')
+    assert '298.00390625' in plot.locator('output').inner_text()
+    compare.select_option('move')
+    seek.press('End')
+    assert values.all_inner_texts()==['0','0','0']
+   if name=='#bakearm':
+    compare.select_option('new')
+    assert plot.locator('div>span:last-child').all_inner_texts()==['0','0','0','0','1','1']
+   page.set_viewport_size({'width':1440,'height':900})
+  if name=='#guardarm':
+   assert '297.99999' in page.locator('#plot').inner_text()
+   assert '2.2' in page.locator('#plot').inner_text()
   if name=='#worn':
    plot=page.locator('#plot')
    values=plot.locator('div>span:last-child')

@@ -1,0 +1,35 @@
+{
+  "frame": 299,
+  "vertices": 6443,
+  "changed": 7,
+  "packedBytes": 112,
+  "wireBytes": 480,
+  "samples": [
+    {
+      "method": "original",
+      "worldMM": 1.0976585488463835,
+      "surfaceNdc": 0.0012849296354437271,
+      "shadowNdc": 0.00040811759963378403
+    },
+    {
+      "method": "patched",
+      "worldMM": 0.00015475739646785933,
+      "surfaceNdc": 2.185107068017485e-7,
+      "shadowNdc": 7.470945750049839e-8
+    }
+  ],
+  "pixels": {
+    "width": 1280,
+    "height": 720,
+    "pixels": 199,
+    "peak": 185,
+    "over2": 66,
+    "bbox": [
+      722,
+      297,
+      744,
+      323
+    ]
+  },
+  "worldReduction": 7092.76954703971
+}

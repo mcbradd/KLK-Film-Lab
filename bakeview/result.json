@@ -1,0 +1,197 @@
+{
+  "actorSHA": "a3d77d389c0258449c106af9b85fc82fcbcf572a6b3337f62dde4015b23e11d7",
+  "originalSHA": "662b8fde07732f973ac4c61738236b0b315d3538bb939140f19531ae0f58b0d7",
+  "chrome": "159.0.8154.113",
+  "resolution": [
+    1920,
+    1080
+  ],
+  "maxMM": 2.4499708,
+  "samples": 513,
+  "scrubs": 14,
+  "endKeyChecks": 4,
+  "captures": [
+    {
+      "view": "directed",
+      "frame": 298,
+      "changed": 788,
+      "gt10": 206,
+      "revisedChanged": 5,
+      "revisedGT10": 0,
+      "revisedPeak": 1
+    },
+    {
+      "view": "directed",
+      "frame": 298.5,
+      "changed": 670,
+      "gt10": 141,
+      "revisedChanged": 0,
+      "revisedGT10": 0,
+      "revisedPeak": 0
+    },
+    {
+      "view": "directed",
+      "frame": 299,
+      "changed": 486,
+      "gt10": 57,
+      "revisedChanged": 15,
+      "revisedGT10": 0,
+      "revisedPeak": 1
+    },
+    {
+      "view": "directed",
+      "frame": 300,
+      "changed": 0,
+      "gt10": 0,
+      "revisedChanged": 0,
+      "revisedGT10": 0,
+      "revisedPeak": 0
+    },
+    {
+      "view": "tight",
+      "frame": 298,
+      "changed": 74355,
+      "gt10": 21164,
+      "revisedChanged": 3786,
+      "revisedGT10": 2,
+      "revisedPeak": 47
+    },
+    {
+      "view": "tight",
+      "frame": 298.5,
+      "changed": 63119,
+      "gt10": 15788,
+      "revisedChanged": 500,
+      "revisedGT10": 0,
+      "revisedPeak": 1
+    },
+    {
+      "view": "tight",
+      "frame": 299,
+      "changed": 48129,
+      "gt10": 6133,
+      "revisedChanged": 1925,
+      "revisedGT10": 0,
+      "revisedPeak": 3
+    },
+    {
+      "view": "tight",
+      "frame": 300,
+      "changed": 0,
+      "gt10": 0,
+      "revisedChanged": 0,
+      "revisedGT10": 0,
+      "revisedPeak": 0
+    },
+    {
+      "view": "orbit",
+      "frame": 298,
+      "changed": 899,
+      "gt10": 184,
+      "revisedChanged": null,
+      "revisedGT10": null,
+      "revisedPeak": null
+    },
+    {
+      "view": "orbit",
+      "frame": 298.5,
+      "changed": 755,
+      "gt10": 122,
+      "revisedChanged": null,
+      "revisedGT10": null,
+      "revisedPeak": null
+    },
+    {
+      "view": "orbit",
+      "frame": 299,
+      "changed": 555,
+      "gt10": 56,
+      "revisedChanged": null,
+      "revisedGT10": null,
+      "revisedPeak": null
+    },
+    {
+      "view": "orbit",
+      "frame": 300,
+      "changed": 0,
+      "gt10": 0,
+      "revisedChanged": null,
+      "revisedGT10": null,
+      "revisedPeak": null
+    }
+  ],
+  "trials": [
+    {
+      "pair": 1,
+      "name": "original",
+      "callbacks": 21,
+      "gpuSamples": 20,
+      "peakGapMS": 16.9,
+      "late": 0,
+      "cpuMedianMS": 0.6,
+      "gpuMedianMS": 0.24576,
+      "gpuPeakMS": 0.27341,
+      "heldMedianMS": 0.2
+    },
+    {
+      "pair": 1,
+      "name": "baked",
+      "callbacks": 21,
+      "gpuSamples": 20,
+      "peakGapMS": 16.8,
+      "late": 0,
+      "cpuMedianMS": 0.5,
+      "gpuMedianMS": 0.24115,
+      "gpuPeakMS": 0.2816,
+      "heldMedianMS": 0.2
+    },
+    {
+      "pair": 2,
+      "name": "baked",
+      "callbacks": 21,
+      "gpuSamples": 20,
+      "peakGapMS": 16.9,
+      "late": 0,
+      "cpuMedianMS": 0.6,
+      "gpuMedianMS": 0.24115,
+      "gpuPeakMS": 0.43008,
+      "heldMedianMS": 0.2
+    },
+    {
+      "pair": 2,
+      "name": "original",
+      "callbacks": 21,
+      "gpuSamples": 20,
+      "peakGapMS": 16.8,
+      "late": 0,
+      "cpuMedianMS": 0.5,
+      "gpuMedianMS": 0.24422,
+      "gpuPeakMS": 0.29082,
+      "heldMedianMS": 0.15
+    },
+    {
+      "pair": 3,
+      "name": "original",
+      "callbacks": 21,
+      "gpuSamples": 20,
+      "peakGapMS": 16.8,
+      "late": 0,
+      "cpuMedianMS": 0.5,
+      "gpuMedianMS": 0.23962,
+      "gpuPeakMS": 0.27443,
+      "heldMedianMS": 0.2
+    },
+    {
+      "pair": 3,
+      "name": "baked",
+      "callbacks": 21,
+      "gpuSamples": 20,
+      "peakGapMS": 16.7,
+      "late": 0,
+      "cpuMedianMS": 0.6,
+      "gpuMedianMS": 0.24678,
+      "gpuPeakMS": 0.27341,
+      "heldMedianMS": 0.15
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "title": "Elbow exposure in the finished costumes",
+  "question": "Which strained edges and opposed faces can the directed camera or an orbit view see?",
+  "method": "Evaluate the original film module with Three.js r188, using the actual active costume and directed camera. Verify the actor clock at frame plus one and deployed wings at frame. Select the same left elbow patch as the worn study. Test edges with at least 50 percent absolute length change at their quarter points and midpoint. Test four subtriangle centers per face whose posed normal opposes its rotation-blended reference. Trace the directed camera rays and 384 distributed orthographic directions against the visible opaque double-sided character geometry. Compare body-only blockers with the shared head and deployed wings included. Weight severe edges by rest length and opposed faces by posed area.",
+  "finding": "The directed view sees 38.41 percent of severe edge length at Mid 291, 82.15 percent at Final 298 and 75.06 percent at Final 299. All three samples of edge 6026–6028 are visible at 298 with 79.93 percent strain. At 299 that edge reaches 89.17 percent but is hidden. None of the opposed faces is visible in the directed view. At 291 four opposed faces occupy narrow openings that average 0.56 percent exposure across directions. At 299 the head covers the remaining sightlines to both opposed faces in the 384-direction test. A finer search around two body-clear directions found one exposed face sample in one of 226 rays. It found no exposed sample of the worst edge.",
+  "limitation": "This is a geometric line-of-sight test. It excludes transparent effects and does not estimate visual contrast or pixel footprint. A zero count means no exposure in the tested sample. The additional cone searches target narrow openings rather than estimating whole-sphere proportions.",
+  "next": "Prioritize the visible Final bend on 6026–6028 and its neighboring edges. Recheck adjacent poses and the camera path after changing weights.",
+  "sources": [
+    {"title":"Private input runner","url":"./wearvis/run.py","note":"Pass the original film root, local studies vendor root and a new output directory. Requires Node, Python, NumPy and SciPy."},
+    {"title":"Pose extraction","url":"./wearvis/pose.mjs","note":"Evaluates the film and exports temporary private geometry from all active opaque meshes."},
+    {"title":"Visibility checks","url":"./wearvis/wear.py","note":"Ray tests, brute-force cross-checks and narrow-angle checks."},
+    {"title":"Derived measurements","url":"./wearvis/metrics.json","note":"The four cone columns count worst-edge samples and opposed-face samples, each with body-only and complete blockers."},
+    {"title":"Original worn-pose measurements","url":"./worn/result.json","note":"Reference for edge strain, opposed count and minimum cosine."}
+  ]
+}

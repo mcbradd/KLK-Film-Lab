@@ -31,7 +31,7 @@ export const lessons = [
     why:['The arm keeps the old bend. The lines show how far its pads slip away from the part.','The solver bends the elbow to meet the part. Push it too far and the arm runs out of reach.'],
     tip:'Inverse kinematics works backward from the point you want to touch. Solve for the wrist, allow for the length of the hand and check the fingertips.',
     test:'This arm bends in one plane with a chosen elbow direction. It cannot stretch. Real hands also need finger poses, shoulder motion and collision checks.',
-    studies:['contact','refit','grip','pull','ignition','glow','handoff','elbow','clearance','mount','blade','revision','rig','prop','neutral','transfer09','rigfit','neck','reopen','topology','bend','exposed','pose','skin09','worn','shared']
+    studies:['contact','refit','grip','pull','ignition','glow','handoff','elbow','clearance','mount','blade','revision','rig','prop','neutral','transfer09','rigfit','neck','reopen','topology','bend','exposed','pose','skin09','worn','wearvis','finalarm','deptharm','arcfix','affview','bakearm','bakeview','guardarm','offarm','shared']
   },{
     id:'surface',title:'Surface detail',accent:'#7fdcbd',
     ask:'Play the moving light and switch off the moth pattern. Does the outline of the medal change?',

@@ -1,0 +1,36 @@
+{
+  "slug": "deptharm",
+  "title": "How far the Final elbow crosses itself",
+  "question": "Do fewer triangle crossings mean less overlap after the six-weight adjustment?",
+  "method": "Use the Final elbow extraction script to generate data.json and poses.bin in a private working directory. Run python -B depth.py from that directory with NumPy installed. Replay the supplied trace directly with test.mjs. Compare the original with the full six-weight transfer at 497 poses from frame 298 to 360. Test 81 triangles with a rest vertex within 45 mm of the elbow against all 9,849 body triangles. Exclude shared vertices welded at five decimal places in millimeters. Intersect each triangle with the other plane and measure the common interval along their intersection line. Sum lengths once per pair per pose. Count pairs present in at least 400 poses as persistent. The depth proxy takes the smallest of the four maximum distances above and below the two opposing planes.",
+  "finding": "Only 228 of 7,565 baseline crossing samples measured under 0.1 mm. Nine persistent pairs contributed 59.3% of total length. The trial reduced median summed length per pose from 58.91 to 46.55 mm and the longest segment from 22.68 to 13.07 mm. Length increased in 94 poses, including two new crossings totaling 9.10 mm at frame 298. The largest increase was 24.52 mm at frame 298.875. The maximum depth proxy fell from 8.96 to 5.73 mm, while samples at or above 5 mm rose from 361 to 1,016.",
+  "limitation": "The plane distance proxy describes local straddling. It cannot establish physical penetration depth, separation from the nearest surface or visibility. Segment length depends on triangulation. The test excludes coplanar contacts, shared vertices, separate costume parts and changes between samples.",
+  "next": "Check whether a pose-dependent adjustment can preserve the clean start while reducing the persistent crossings later.",
+  "sources": [
+    {
+      "title": "Final elbow extraction",
+      "url": "./finalarm/extract.mjs",
+      "note": "Private geometry and pose inputs"
+    },
+    {
+      "title": "Six-weight transfer",
+      "url": "./finalarm/measure.py",
+      "note": "Original transfer direction and amplitude"
+    },
+    {
+      "title": "Segment measurement",
+      "url": "./deptharm/depth.py",
+      "note": "Plane intersections and local distance proxy"
+    },
+    {
+      "title": "Pose trace",
+      "url": "./deptharm/trace.json",
+      "note": "Lengths and counts by pose"
+    },
+    {
+      "title": "Summary replay",
+      "url": "./deptharm/test.mjs",
+      "note": "Numeric comparison"
+    }
+  ]
+}

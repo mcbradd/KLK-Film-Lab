@@ -1,0 +1,152 @@
+{
+  "directions": 384,
+  "frames": [
+    {
+      "frame": 291,
+      "look": "Mid",
+      "triangles": 112856,
+      "peakStrainPct": 79.76,
+      "severeEdges": 9,
+      "visibleEdges": [
+        [
+          1945,
+          1948
+        ],
+        [
+          1948,
+          1944
+        ],
+        [
+          1945,
+          5762
+        ]
+      ],
+      "worstEdge": [
+        6234,
+        5762
+      ],
+      "severeDirectedPct": 38.41,
+      "severeAnyPct": 93.28,
+      "severeMeanPct": 17.55,
+      "worstDirectedPct": 0,
+      "worstMeanPct": 1.04,
+      "opposedCount": 4,
+      "opposedDirectedPct": 0,
+      "opposedAnyPct": 89.42,
+      "opposedMeanPct": 0.56,
+      "opposedSelfOnlyAnyPct": 89.42
+    },
+    {
+      "frame": 298,
+      "look": "Final",
+      "triangles": 82839,
+      "peakStrainPct": 79.93,
+      "severeEdges": 5,
+      "visibleEdges": [
+        [
+          6026,
+          6028
+        ],
+        [
+          6016,
+          6028
+        ],
+        [
+          6027,
+          6018
+        ],
+        [
+          6016,
+          6027
+        ]
+      ],
+      "worstEdge": [
+        6026,
+        6028
+      ],
+      "severeDirectedPct": 82.15,
+      "severeAnyPct": 100,
+      "severeMeanPct": 32.21,
+      "worstDirectedPct": 100,
+      "worstMeanPct": 15.54,
+      "opposedCount": 0,
+      "opposedDirectedPct": null,
+      "opposedAnyPct": null,
+      "opposedMeanPct": null,
+      "opposedSelfOnlyAnyPct": null
+    },
+    {
+      "frame": 299,
+      "look": "Final",
+      "triangles": 82839,
+      "peakStrainPct": 89.17,
+      "severeEdges": 6,
+      "visibleEdges": [
+        [
+          5747,
+          5745
+        ],
+        [
+          6016,
+          6028
+        ],
+        [
+          6027,
+          6018
+        ],
+        [
+          6016,
+          6027
+        ]
+      ],
+      "worstEdge": [
+        6026,
+        6028
+      ],
+      "severeDirectedPct": 75.06,
+      "severeAnyPct": 90.19,
+      "severeMeanPct": 23.39,
+      "worstDirectedPct": 0,
+      "worstMeanPct": 0,
+      "opposedCount": 2,
+      "opposedDirectedPct": 0,
+      "opposedAnyPct": 0,
+      "opposedMeanPct": 0,
+      "opposedSelfOnlyAnyPct": 100
+    }
+  ],
+  "cone": [
+    {
+      "frame": 291,
+      "probeCount": 4068,
+      "anySamples": [
+        3,
+        3,
+        7,
+        7
+      ],
+      "directions": [
+        689,
+        502,
+        2714,
+        2028
+      ]
+    },
+    {
+      "frame": 299,
+      "probeCount": 226,
+      "anySamples": [
+        3,
+        0,
+        8,
+        1
+      ],
+      "directions": [
+        100,
+        0,
+        167,
+        1
+      ]
+    }
+  ]
+}

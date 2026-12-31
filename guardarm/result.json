@@ -1,0 +1,139 @@
+{
+  "guardSeconds": 12.458332061767578,
+  "activeSeconds": 12.458333015441895,
+  "guardFrame": 297.9999694824219,
+  "activeFrame": 297.99999237060547,
+  "earlyWindowFrames": 0.000030517578125,
+  "poses": 513,
+  "rows": [
+    {
+      "frame": 0,
+      "plainMM": 0,
+      "gatedMM": 0,
+      "peakWeight": 0,
+      "gatedWeight": 0
+    },
+    {
+      "frame": 7,
+      "plainMM": 0,
+      "gatedMM": 0,
+      "peakWeight": 0,
+      "gatedWeight": 0
+    },
+    {
+      "frame": 101,
+      "plainMM": 0,
+      "gatedMM": 0,
+      "peakWeight": 0,
+      "gatedWeight": 0
+    },
+    {
+      "frame": 291,
+      "plainMM": 0,
+      "gatedMM": 0,
+      "peakWeight": 0,
+      "gatedWeight": 0
+    },
+    {
+      "frame": 297.99,
+      "plainMM": 0,
+      "gatedMM": 0,
+      "peakWeight": 0,
+      "gatedWeight": 0
+    },
+    {
+      "frame": 297.999,
+      "plainMM": 0,
+      "gatedMM": 0,
+      "peakWeight": 0,
+      "gatedWeight": 0
+    },
+    {
+      "frame": 297.99999,
+      "plainMM": 2.1962230014354147,
+      "gatedMM": 0,
+      "peakWeight": 0.8964266683906317,
+      "gatedWeight": 0
+    },
+    {
+      "frame": 297.9999694824219,
+      "plainMM": 0,
+      "gatedMM": 0,
+      "peakWeight": 0,
+      "gatedWeight": 0
+    },
+    {
+      "frame": 297.99999237060547,
+      "plainMM": 2.44997482688068,
+      "gatedMM": 0,
+      "peakWeight": 1,
+      "gatedWeight": 0
+    },
+    {
+      "frame": 297.999999,
+      "plainMM": 2.4499713699747128,
+      "gatedMM": 0,
+      "peakWeight": 0.9999989900942641,
+      "gatedWeight": 0
+    },
+    {
+      "frame": 298,
+      "plainMM": 2.4499708485257656,
+      "gatedMM": 2.4499708485257656,
+      "peakWeight": 0.9999988377567126,
+      "gatedWeight": 0.9999988377567126
+    },
+    {
+      "frame": 300,
+      "plainMM": 0,
+      "gatedMM": 0,
+      "peakWeight": 0,
+      "gatedWeight": 0
+    },
+    {
+      "frame": 7,
+      "plainMM": 0,
+      "gatedMM": 0,
+      "peakWeight": 0,
+      "gatedWeight": 0
+    },
+    {
+      "frame": 298,
+      "plainMM": 2.4499708485257656,
+      "gatedMM": 2.4499708485257656,
+      "peakWeight": 0.9999988377567126,
+      "gatedWeight": 0.9999988377567126
+    },
+    {
+      "frame": 0,
+      "plainMM": 0,
+      "gatedMM": 0,
+      "peakWeight": 0,
+      "gatedWeight": 0
+    }
+  ],
+  "worst": {
+    "frame": 297.99999237060547,
+    "plainMM": 2.44997482688068,
+    "gatedMM": 0,
+    "peakWeight": 1,
+    "gatedWeight": 0
+  },
+  "roundtrip": {
+    "errorMM": 0.001960251158505009,
+    "rmsMM": 0.000552893775958475,
+    "new": 0,
+    "removed": 0,
+    "maxLengthRise": 0,
+    "sumLengthDelta": -0.5822692874559152,
+    "newOpposed": 0,
+    "minCos": 0.9884109357078807,
+    "minArea": 0.843765766808207,
+    "maxArea": 1.4200291547625707,
+    "peakMM": 2.4499708485257825,
+    "maxVisibleRise": 0.010214269106278095,
+    "maxP95Rise": 0,
+    "endMM": 0,
+    "extraBytes": 2972
+  }
+}

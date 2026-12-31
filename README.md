@@ -94,6 +94,12 @@ Use a private scratch checkout for extraction. The tests below read the same rev
 | [Startup](stalls/) and [deferred diagnostics](delayed/) | Run each check.mjs with Node to verify instrumentation before measuring the private viewer. |
 | [Opening frames](continuity/) | Use measure.py with the reference, delay and buffer modes, then stagger/measure.py. Give extract.py the run directories in the documented order. |
 | [Foot contact](grounding/) | Run extract.mjs with the sole study’s inputs. Recompute the sampled gaps and speed in the study worker. |
+| [Camera exposure](wearvis/), [static transfer](finalarm/) and [crossing length](deptharm/) | Separate visible edges from hidden surfaces. Compare the six-vertex weight edit with the original across 497 poses. |
+| [Offline rendering](offarm/) | Reproduce a one-frame surface and shadow position comparison, then check a pair of 720p OpenGL renders. Patches apply to a scratch copy. |
+| [Forced Final](guardarm/) | A guarded key narrows the interval before frame 298. A viewer check clears the weights at earlier poses, including after a backward seek. |
+| [Baked playback](bakeview/) | Use the 33-key GLB in a private copy of the original viewer. Compare the camera, close-up and orbit views, then measure warm playback around the switch. |
+| [Browser close-up](affview/) and [morph export](bakearm/) | Compare held views, then inspect sparse morph targets and the Three.js CPU round trip. |
+| [Fold correction](arcfix/) | Reproduce two local fits in the Final look and scrub 513 samples. The two-frame trial has no effect beyond the tested interval. |
 | [Elbow motion](worn/) and [skinning](skin09/) | Compare body and combined mesh strain in the original r09 viewer. Separately measure displacement at 11 poses under a different skinning method. |
 | [Deep bend](bend/), [visibility](exposed/) and [between frames](pose/) | Stress-test the alternate Tripo armor with transferred motion. See pose/README.md to reproduce both corrective fits. These meshes differ from the viewer. |
 | [Joint loops](topology/) | Compare two original OBJ exports with rigged GLBs. Trace the loops and check edge strain at 361 poses per rig. L and R denote elbows. |

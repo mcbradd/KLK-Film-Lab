@@ -1,0 +1,8 @@
+--- a/film_render.py
++++ b/film_render.py
+@@ -172,4 +172,5 @@
+  flags=[]
+  if shadow:flags.append("SHADOW")
++ if r.get("sparseMorph"):flags.append("SPARSE_MORPH")
+  if r['nBones']:flags+=["SKIN","NB "+str(r["nBones"])]
+  if 'color' in r['attrs']:flags.append('VCOL')

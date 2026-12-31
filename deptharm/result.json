@@ -1,0 +1,58 @@
+{
+  "poses": 497,
+  "baseline": {
+    "pairs": 7565,
+    "tiny": 228,
+    "large": 1417,
+    "deep": 361,
+    "medianMM": 58.91345453582651,
+    "peakMM": 62.03401793542809,
+    "longestMM": 22.6766631884567,
+    "depthProxyMM": 8.956434325845189,
+    "totalMM": 25511.87615105993
+  },
+  "trial": {
+    "pairs": 5381,
+    "tiny": 31,
+    "large": 1498,
+    "deep": 1016,
+    "medianMM": 46.55151188739538,
+    "peakMM": 48.312027639847486,
+    "longestMM": 13.070133262493414,
+    "depthProxyMM": 5.73444074741393,
+    "totalMM": 21851.03658928463
+  },
+  "added": {
+    "pairs": 1615,
+    "tiny": 25,
+    "large": 564,
+    "deep": 0,
+    "medianMM": 10.432304383373747,
+    "peakMM": 34.24907477986045,
+    "longestMM": 12.853268962977609,
+    "depthProxyMM": 4.000307672256962,
+    "totalMM": 6391.147706877417
+  },
+  "removed": {
+    "pairs": 3799,
+    "tiny": 182,
+    "large": 561,
+    "deep": 361,
+    "medianMM": 21.450286542745417,
+    "peakMM": 26.16697182447338,
+    "longestMM": 12.503346208486164,
+    "depthProxyMM": 8.956434325845189,
+    "totalMM": 9727.961684320102
+  },
+  "worseFrames": 94,
+  "worstFrame": 298.875,
+  "worstIncreaseMM": 24.517310401751416,
+  "persistentPairs": [
+    9,
+    9
+  ],
+  "persistentShare": [
+    0.5932498551136065,
+    0.8442384956393274
+  ]
+}

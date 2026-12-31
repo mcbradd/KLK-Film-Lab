@@ -1,0 +1,56 @@
+{
+  "slug": "offarm",
+  "title": "Seven elbow vertices in the offline renderer",
+  "question": "Can the offline surface and shadow passes use the same animated elbow positions as Three.js?",
+  "method": "Copy the revision 09 render directory into private scratch space and keep a second unmodified copy. Apply the three patches with git apply --ignore-space-change in the first copy. Set FILM_ROOT to the folder containing Senketsu-09.html, FILM_SOURCE to the directory containing film.js, TRIAL_GLB to the four-target trial GLB and THREE_VENDOR to the local studies directory with Three.js r188. Run node sample.mjs and python -B verify.py from the patched directory using the supplied scripts. The sampler computes seven local positions before skinning. The two passes use the same 28-float array indexed by vertex ID. Compare CPU float32 transforms with Three.js getVertexPosition. For the OpenGL check use a private copy of the manifest with absolute asset paths and the trial GLB as film. Set MODULES to the node_modules directory with Three.js r188 and esbuild. Run each film_render.py with the manifest, film.js, output directory and --samples 299 --scale 1. Name the two output directories original and patched, then run pixels.py from their parent with NumPy and Pillow.",
+  "finding": "At frame 299 exactly seven of 6,443 vertices changed. Maximum world error fell from 1.098 mm to 0.000155 mm. Surface and shadow normalized device coordinate errors were 2.19e-7 and 7.47e-8. The seven entries occupy 112 bytes as floats. A matched OpenGL comparison on the RTX 4090 changed 199 of 921,600 pixels in a 23 by 27 pixel region. Of these, 66 changed by more than two levels in at least one channel.",
+  "limitation": "The numerical test emulates vertex transforms on CPU with textures stubbed. The actual OpenGL comparison uses full textures and measures final RGB changes. It does not isolate shadow pixels or verify browser pixel parity. Only frame 299 and one four-target layout were tested. The patch handles position targets only.",
+  "next": "Verify the return to zero at frame 300 and fractional shutter samples before integrating the patch.",
+  "sources": [
+    {
+      "title": "sample.js.patch",
+      "url": "./offarm/sample.js.patch",
+      "note": "Per-frame position transport"
+    },
+    {
+      "title": "surface.vert.patch",
+      "url": "./offarm/surface.vert.patch",
+      "note": "Shared shadow and surface shader"
+    },
+    {
+      "title": "film_render.py.patch",
+      "url": "./offarm/film_render.py.patch",
+      "note": "Per-draw shader variant"
+    },
+    {
+      "title": "sample.mjs",
+      "url": "./offarm/sample.mjs",
+      "note": "Three.js reference sample"
+    },
+    {
+      "title": "verify.py",
+      "url": "./offarm/verify.py",
+      "note": "CPU projection comparison"
+    },
+    {
+      "title": "pixels.py",
+      "url": "./offarm/pixels.py",
+      "note": "OpenGL image comparison"
+    },
+    {
+      "title": "trace.json",
+      "url": "./offarm/trace.json",
+      "note": "Vertex error measurements"
+    },
+    {
+      "title": "pixels.json",
+      "url": "./offarm/pixels.json",
+      "note": "Image difference counts"
+    },
+    {
+      "title": "test.mjs",
+      "url": "./offarm/test.mjs",
+      "note": "Summary replay"
+    }
+  ]
+}

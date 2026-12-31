@@ -1,0 +1,13 @@
+{
+  "slug":"guardarm",
+  "title":"Guarding the elbow correction before the Final switch",
+  "question":"Can the corrected actor preserve an early forced Final view, even immediately before frame 298?",
+  "method":"Insert a zero-weight key one float32 time step before the first active key in a separate copy of the four-target GLB. The actor clock uses the displayed frame plus one at 24 fps. Load the original, guarded copy and guarded copy with a strict frame check through the film module and Three.js r188. Force the Final look at 15 times including repeated backward seeks. Compare every body vertex against the original. The strict driver clears the four morph influences immediately after sampling whenever the requested frame is less than 298. Recheck the 513 active poses against the dense revised correction.",
+  "finding":"The zero guard falls at frame 297.999969482421875 and the first active key at 297.999992370605469. The GLB alone preserves the original body at frames 0, 7, 101, 291, 297.99 and 297.999. At 297.99999 the body moves by 2.196223 mm. The strict driver gives exactly zero deviation at every tested earlier frame, including repeated seeks. At 298 both versions move the elbow by 2.449971 mm and at 300 both return to zero. The guarded GLB adds 2,972 bytes. The active interval retains 0.001960 mm peak error with no new crossings or opposed faces.",
+  "limitation":"The first two keys bracket a short ramp before the intended switch. The exact cut depends on the driver and the unrounded frame value. The test uses CPU vertex queries in Node. Browser shading and GPU interpolation remain untested.",
+  "next":"Verify a forced Final seek and the wardrobe switch in the browser with the strict frame check enabled.",
+  "sources":[
+    {"title":"Four-target bake","url":"./bakearm/result.json","note":"The first active weight key in the original bake extends backwards when sampled before its start."},
+    {"title":"Reproduction guide","url":"./guardarm/README.md","note":"Replay the numeric evidence or regenerate the guarded copy in a private workspace."}
+  ]
+}

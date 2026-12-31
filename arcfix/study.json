@@ -1,0 +1,55 @@
+{
+  "title": "A seven-vertex correction at the Final switch",
+  "question": "Can the left elbow open at frame 298 without moving the hand or increasing local intersections during the next two frames?",
+  "method": "Take seven vertices from four crossing triangles and their neighbor. Apply one shared linear transform and translation around vertex 6028 after skinning. Fade smoothly to the original shape at frame 300. Fit a stronger version and a version with a tighter triangle area limit. Test both at 513 poses spaced 1/256 frame apart. Compare the same 84 edges and count proper crossings between the local patch and the body. The four focus edges were visible in the directed camera at frame 298.",
+  "finding": "At the switch, the 95th percentile of edge strain fell from 55.07% to 48.73% with the stronger fit and 52.72% with the tighter fit. Neither added a crossing pair or an opposed face at any sample. The stronger fit allowed a triangle to grow by 88.6% relative to the original pose. The tighter version limited growth to 42.0% and moved vertices by at most 2.45 mm. Both left the hand fixed.",
+  "limitation": "Existing crossings remain. Sampling does not guarantee clearance between poses. The largest increase for an individual focus edge was about 0.01 percentage point. The fits use the exact original motion in world coordinates. Another performance or a moving actor root would require a new check. The geometric test cannot establish an improvement in the shot.",
+  "next": "Compare the two folds in the directed shot and close-up. Verify a compact morph export after loading it back into the browser.",
+  "sources": [
+    {
+      "title": "Reproduction guide",
+      "url": "./arcfix/README.md",
+      "note": "Pinned inputs, fitting procedure and column definitions"
+    },
+    {
+      "title": "Sample table",
+      "url": "./arcfix/samples.mjs",
+      "note": "The original, stronger and tighter results at the same instants."
+    },
+    {
+      "title": "Pose extraction",
+      "url": "./arcfix/extract.mjs",
+      "note": "Three.js r188 motion and skin matrices"
+    },
+    {
+      "title": "Seven-vertex transform",
+      "url": "./arcfix/affine.py",
+      "note": "Applied after skinning and faded before frame 300."
+    },
+    {
+      "title": "First fit",
+      "url": "./arcfix/protect.py",
+      "note": "Constrained fit to the deep bend"
+    },
+    {
+      "title": "Area-limited fit",
+      "url": "./arcfix/revise.py",
+      "note": "Second fit initialized from the first"
+    },
+    {
+      "title": "Verification",
+      "url": "./arcfix/measure.py",
+      "note": "Surface normals, intersections, hand displacement and strain"
+    },
+    {
+      "title": "Camera exposure",
+      "url": "./wearvis/result.json",
+      "note": "Select the exposed edges in the actual shot."
+    },
+    {
+      "title": "Static weight transfer",
+      "url": "./finalarm/result.json",
+      "note": "The earlier correction introduced new crossings."
+    }
+  ]
+}

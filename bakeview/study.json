@@ -1,0 +1,14 @@
+{
+  "title": "Browser playback of the baked elbow",
+  "question": "Does the sparse morph animation preserve the revised correction without introducing stalls?",
+  "method": "Substitute the baked actor into a private copy of the original viewer. Compare held frames 298, 298.5, 299 and 300 at 1920 × 1080 in the directed view, an elbow close-up and a 30 degree yaw and 12 degree pitch orbit. Check 513 poses and 14 repeated or reversed scrubs. Run three paired warm passes from frame 296 through 304, reversing order for the second pair. Record animation callback gaps, held submission times and WebGL elapsed timer queries. Compare the directed and tight captures against the earlier revised pose-space reference.",
+  "finding": "The baked actor moved at most 2.4499708 mm. All weights reached zero by frame 300 and the three views matched the original exactly there. The directed images differed from the revised reference by at most one RGB level. In the tight frame 298 comparison two pixels differed by more than ten levels. Each warm pass had 21 callbacks and 20 completed timer queries. The longest callback gap was 16.9 ms. Median GPU times were 0.240–0.246 ms for the original and 0.241–0.247 ms for the bake.",
+  "limitation": "The timer query measures submitted WebGL work. It excludes presentation and monitor timing. The final query in each pass had no subsequent poll. These are short warm windows on one headless Chrome configuration. The hidden Final mesh retains the first key before frame 298. The orbit view compares the original and baked actors only.",
+  "next": "Verify the finished release on a second device and inspect the elbow while orbiting continuously.",
+  "sources": [
+    {"title":"Viewer comparison","url":"./bakeview/measure.py","note":"Pass the original private viewer and baked actor GLB paths. Requires Chrome and Python Playwright."},
+    {"title":"Image and pose analysis","url":"./bakeview/analyze.py","note":"Pass the private comparison directory and the earlier revised comparison directory. Requires NumPy and Pillow."},
+    {"title":"Numeric observations","url":"./bakeview/trace.json","note":"Callback, timer, scrub, displacement and image difference measurements."},
+    {"title":"Revised source trial","url":"./affview/result.json","note":"Prior pose-space reference for the directed and close-up comparisons."}
+  ]
+}

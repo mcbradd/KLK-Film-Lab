@@ -2,6 +2,15 @@ const swapArea=d=>['Median reduction in held swap area · %',d.groups.filter(g=>
 const primeBars=(d,k='peakGapMS')=>[({peakGapMS:'Longest callback gap · ms',restoreMS:'Preparation through frame zero · ms',openingSamples:'Callbacks during contact',keyToFirstMS:'Play to first callback return · ms'})[k],d.trials.map(r=>[({'2':'F2','14':'F14',both:'Both',none:'None',off:'Hidden',peak:'Ring'})[r.prime]+' '+(r.profile+1),r[k]])]
 const ringLabels=['Wrist','By 6.2','By 8']
 export const plots={
+ offarm:(d,k='worldMM')=>[({worldMM:'Position error · mm',surfaceNdc:'Surface error · NDC × 1 million',shadowNdc:'Shadow error · NDC × 1 million'})[k],d.samples.map((r,i)=>[i?'Patched':'Original',r[k]*(k==='worldMM'?1:1000000)])],
+ guardarm:d=>['Forced Final displacement · mm',[297.999,297.99999,298,300].flatMap((f,i)=>{const r=d.rows.find(t=>t.frame===f),label=['A','B','298','300'][i];return [[label+' GLB',r.plainMM],[label+' gate',r.gatedMM]]})],
+ bakeview:(d,k='peakGapMS')=>[({peakGapMS:'Longest callback gap · ms',gpuMedianMS:'Median GPU query · ms',gpuPeakMS:'Longest GPU query · ms',cpuMedianMS:'Median callback duration · ms'})[k],d.trials.map(t=>[(t.name==='original'?'Base':'GLB')+' '+t.pair,t[k]])],
+ bakearm:(d,k='errorMM')=>[({errorMM:'Peak error · micrometres',new:'New crossing pairs over time',newOpposed:'New opposed faces over time'})[k],d.revised.trials.filter(r=>r.rank===4).map(r=>[r.keys+' keys',r[k]*(k==='errorMM'?1000:1)])],
+ affview:(d,k='directed')=>['Pixels changing by over 10 levels',d.candidates.flatMap((c,i)=>c.views.filter(v=>v.view===k).map(v=>[(i?'Tight ':'Strong ')+v.frame,v.gt10]))],
+ arcfix:d=>['Edge strain at frame 298 · p95 (%)',[['Original',d.protected.atSwitch[0]],['Strong',d.protected.atSwitch[1]],['Tight',d.revised.atSwitch[1]]]],
+ deptharm:(d,k='medianMM')=>[({medianMM:'Median per pose · mm',peakMM:'Peak combined length · mm',longestMM:'Longest single crossing · mm',large:'Segments at least 5 mm long'})[k],[['Original',d.baseline[k]],['Weights',d.trial[k]]]],
+ finalarm:(d,k='new')=>[({new:'New crossings across sampled poses',removed:'Removed crossings across poses',negative:'New opposed faces across poses',highest:'Maximum strain · %',peakMM:'Peak displacement · mm'})[k],d.trials.map(r=>[r.scale?'×'+r.scale.toFixed(5).replace(/0+$/,'').replace(/\.$/,''):'Original',r[k]])],
+ wearvis:(d,k='severeDirectedPct')=>[({severeDirectedPct:'Severe edge length in shot · %',severeMeanPct:'Mean visible edge length · %',severeAnyPct:'Visible from any direction · %',worstDirectedPct:'Worst edge in shot · %'})[k],d.frames.map(f=>[f.look+' '+f.frame,f[k]])],
  worn:d=>['Worst body strain · p95 (%)',Object.entries(d.looks).map(([name,v])=>[name,v.bodyP95.value])],
  skin09:(d,k='elbowMM')=>['Peak displacement · mm',d.rows.map(r=>[r.look+' '+r.frame,r[k]])],
  pose:(d,k='addedSamples')=>[({addedSamples:'Samples with new crossings · %',higherStrain:'Samples with higher p95 strain · %',peakAfter:'Worst corrected strain · p95 (%)'})[k],d.slice().sort((a,b)=>a.step-b.step).map(r=>[(r.name.startsWith('outer')?'Lock':'Fit')+' ×'+r.step,k==='peakAfter'?r[k]:r[k]*100/r.samples])],
@@ -138,6 +147,11 @@ export const plots={
 export async function plot(id,host){
  host.replaceChildren()
  if(!plots[id])return
+ if(id==='arcfix'){
+  const {default:series}=await import('./arcfix/samples.mjs')
+  if(host.dataset.study===id)armChart(host,series)
+  return
+ }
  if(id==='worn'){
   const data=await (await fetch('worn/result.json')).json()
   if(host.dataset.study===id)wornChart(host,data)
@@ -186,7 +200,7 @@ export async function plot(id,host){
  }
  const data=await (await fetch(id+'/result.json')).json()
  if(host.dataset.study!==id)return
- if(['gpu09','poster','blocks','tempo','offscreen','response','size','timestamps','grounding','continuity','glow','ignition','mark','slew','spark','later','fullprime','start','bend','pose','skin09','exposed'].includes(id)){
+ if(['gpu09','poster','blocks','tempo','offscreen','response','size','timestamps','grounding','continuity','glow','ignition','mark','slew','spark','later','fullprime','start','bend','pose','skin09','exposed','wearvis','deptharm','finalarm','affview','bakearm','bakeview','offarm'].includes(id)){
   const controls=document.createElement('form')
   controls.className='timing'
   controls.onsubmit=e=>e.preventDefault()
@@ -201,6 +215,13 @@ export async function plot(id,host){
   }
   const primeMetrics=[['peakGapMS','Callback gap'],['restoreMS','Preparation'],['openingSamples','Contact samples'],['keyToFirstMS','First return']]
   const metrics={
+   offarm:[['worldMM','World position'],['surfaceNdc','Surface projection'],['shadowNdc','Shadow projection']],
+   bakeview:[['peakGapMS','Callback gap'],['gpuMedianMS','GPU median'],['gpuPeakMS','GPU peak'],['cpuMedianMS','CPU median']],
+   affview:[['directed','Directed shot'],['tight','Elbow close-up']],
+   bakearm:[['errorMM','Vertex error'],['new','New crossings'],['newOpposed','Opposed faces']],
+   wearvis:[['severeDirectedPct','Directed shot'],['severeMeanPct','Orbit mean'],['severeAnyPct','Any angle'],['worstDirectedPct','Worst edge']],
+   finalarm:[['new','New crossings'],['removed','Removed crossings'],['negative','New opposed faces'],['highest','Peak strain'],['peakMM','Displacement']],
+   deptharm:[['medianMM','Median length'],['peakMM','Peak total'],['longestMM','Longest segment'],['large','Long segments']],
    bend:[['frame7Pct','Frame 7'],['peakP95Pct','Worst pose'],['handDriftMM','Hand drift']],
    pose:[['addedSamples','New crossings'],['higherStrain','Worse strain'],['peakAfter','Peak strain']],
    exposed:[['severeVisibleAnyPct','Any angle'],['severeVisibleMeanPct','Average view'],['severeLocalAnyPct','Elbow only']],
@@ -232,12 +253,19 @@ export async function plot(id,host){
    bars(host,...(metrics?plots[id](data,view.value,threshold?.value):plots[id](data,+view.value,effects.value)))
    const summary=document.createElement('small')
    summary.setAttribute('role','status')
-   summary.textContent=id==='pose'?'Fit uses the eight deepest whole frames. Lock protects vertices involved in crossings at eighth frames. ×32 samples every 1/32 frame.':id==='bend'?'DQ blends rotations and translations using dual quaternions. Local DQ fades out over the elbow patch.':id==='skin09'?'Differences from the original viewer at 11 poses. A larger change does not imply an improvement.':id==='exposed'?'Any angle counts a surface once if it appeared from at least one direction. Elbow only ignores blockers beyond 90 mm.':id==='start'?'Each pair compares frame 2 alone with frames 2, 66, 156 and 300. Both schedules wait for the GPU and a fresh clock.':id==='fullprime'?'Each run starts with frame 2 or 14, then prepares 66, 156 and 300 on the original viewer.':ring?'Wrist follows the original anchor. The other two start at contact and return to the wrist by frame 6.2 or 8.':id==='mark'?'Shot uses the directed camera. Low uses an oblique view near the feet.':id==='slew'?'Percentages limit correction relative to elapsed time. Resume allows a forward jump after the pause.':id==='spark'?'Hidden draws frame 2 without the ring. Ring draws it with the effect. Each run uses a fresh profile.':id==='later'?'F2 and F14 prepare one pose. Both prepares the two poses in order. Each number identifies the run.':id==='continuity'?'Time from Play, except for preparation. The two staggered runs used the same settings.':id==='grounding'?'The contact patch is an experimental addition to the stage.':id==='timestamps'?'Recorded in muted Chrome. Use the silent test below for your own device.':id==='size'?'Close views use fivefold zoom. Coverage excludes stage effects.':id==='response'?'Browser captures show film pixels. Display scanout timing remains unknown.':id==='tempo'?(view.value==='medianCut'?'These counts include all motion across the last half frame.':'Changes are measured relative to the same scene without the extra strips.'):id==='offscreen'?'Callbacks and submitted frames do not establish when the display changed.':id==='poster'?'The interrupted run started after one of four poses. A and B are separate runs.':id==='blocks'?'GPU storage includes every mip level. Download compares the packaged maps before embedding.':'The first two rows show the original viewer opening first. The last two reverse the order.'
+   summary.textContent=id==='offarm'?'Frame 299. The patch applies seven positions before skinning. Projection errors use millionths of normalized device coordinates.':id==='bakeview'?'Three warm pairs at 1080p. Each pass covers frames 296–304 and includes 20 completed GPU queries. Callback gaps do not measure monitor dwell.':id==='affview'?'Compare each frame with the original at 1080p. The strongest repeat noise was eight levels.':id==='bakearm'?'The tighter fit uses four morph targets. At 17 keys a new crossing appears. The 33-key version passed the sampled checks.':id==='wearvis'?'Edges changing length by 50% or more are weighted by rest length. Worst edge uses three sample points.':id==='finalarm'?'At ×1 the six weights move by ten percentage points each. Counts include repeated occurrences across poses.':id==='deptharm'?'A smaller median can hide a larger overlap in the directed shot. At 298 the revised weights introduced 9.10 mm of crossings.':id==='pose'?'Fit uses the eight deepest whole frames. Lock protects vertices involved in crossings at eighth frames. ×32 samples every 1/32 frame.':id==='bend'?'DQ blends rotations and translations using dual quaternions. Local DQ fades out over the elbow patch.':id==='skin09'?'Differences from the original viewer at 11 poses. A larger change does not imply an improvement.':id==='exposed'?'Any angle counts a surface once if it appeared from at least one direction. Elbow only ignores blockers beyond 90 mm.':id==='start'?'Each pair compares frame 2 alone with frames 2, 66, 156 and 300. Both schedules wait for the GPU and a fresh clock.':id==='fullprime'?'Each run starts with frame 2 or 14, then prepares 66, 156 and 300 on the original viewer.':ring?'Wrist follows the original anchor. The other two start at contact and return to the wrist by frame 6.2 or 8.':id==='mark'?'Shot uses the directed camera. Low uses an oblique view near the feet.':id==='slew'?'Percentages limit correction relative to elapsed time. Resume allows a forward jump after the pause.':id==='spark'?'Hidden draws frame 2 without the ring. Ring draws it with the effect. Each run uses a fresh profile.':id==='later'?'F2 and F14 prepare one pose. Both prepares the two poses in order. Each number identifies the run.':id==='continuity'?'Time from Play, except for preparation. The two staggered runs used the same settings.':id==='grounding'?'The contact patch is an experimental addition to the stage.':id==='timestamps'?'Recorded in muted Chrome. Use the silent test below for your own device.':id==='size'?'Close views use fivefold zoom. Coverage excludes stage effects.':id==='response'?'Browser captures show film pixels. Display scanout timing remains unknown.':id==='tempo'?(view.value==='medianCut'?'These counts include all motion across the last half frame.':'Changes are measured relative to the same scene without the extra strips.'):id==='offscreen'?'Callbacks and submitted frames do not establish when the display changed.':id==='poster'?'The interrupted run started after one of four poses. A and B are separate runs.':id==='blocks'?'GPU storage includes every mip level. Download compares the packaged maps before embedding.':'The first two rows show the original viewer opening first. The last two reverse the order.'
    host.append(summary)
   }
   controls.onchange=refresh
   refresh()
- }else bars(host,...plots[id](data))
+ }else{
+  bars(host,...plots[id](data))
+  if(id==='guardarm'){
+   const note=document.createElement('small')
+   note.textContent='A is frame 297.999. B is frame 297.99999. The gate clears morph weights only before frame 298.'
+   host.append(note)
+  }
+ }
 }
 function bars(host,caption,values){
  const title=document.createElement('small');title.textContent=caption;host.append(title)
@@ -338,4 +366,71 @@ function wornChart(host,{rows,looks}){
  range.oninput=show
  range.value=rows.findIndex(r=>r[0]===291)
  show()
+}
+
+function armChart(host,series){
+ const panel=document.createElement('section')
+ panel.className='clearance'
+ panel.innerHTML=`<form class="timing">
+  <label>Compare<select aria-label="Compare">
+   <option value="strain">Edge strain</option>
+   <option value="area">Area growth</option>
+   <option value="move">Movement</option>
+   <option value="overlap">Intersection length</option>
+  </select></label></form>
+  <small class="extent"></small>
+  <svg viewBox="0 0 380 135" role="img" aria-label="Two frames of elbow motion. Measurements below track the slider.">
+   <path fill="none" stroke="#657084" d="M10 12H370M10 62H370M10 112H370"/>
+   <g></g><line y1="8" y2="115" stroke="white" stroke-dasharray="3 3"/>
+   <g fill="#d0d9e4" font-size="14"><text x="10" y="132">298</text><text x="190" y="132" text-anchor="middle">299</text><text x="370" y="132" text-anchor="end">300</text></g>
+  </svg>
+  <input type="range" min="0" max="512" step="1" value="0" aria-label="Fold sample">
+  <output></output>`
+ const $=s=>panel.querySelector(s),seek=$('input'),menu=$('select')
+ const modes={
+  strain:['Length change · p95 (%)',60,(r,base)=>r[base?8:9],'95% of the 84 edges changed length by this percentage or less.'],
+  area:['Largest area increase · %',100,(r,base)=>base?0:(r[7]-1)*100,'Each triangle is compared with the original at the same pose. The tighter fit limits growth around the fold.'],
+  move:['Largest shift · mm',3,(r,base)=>base?0:r[12],'Both corrections fade to zero by frame 300. The hand stays fixed.'],
+  overlap:['Combined crossing length · mm',15,(r,base)=>r[base?1:2],'The three curves nearly coincide. Existing intersections remain. Neither correction increased the total at any sample.']
+ }
+ const labels=['Original','Strong','Tight'],colors=['#b5c3da','#ffad73','#70e8dc']
+ const note=document.createElement('p')
+ note.style.cssText='color:#c5ceda;font-size:14px'
+ const sets=[series.protected,series.protected,series.revised]
+ host.append(panel)
+ function draw(){
+  const [title,limit,read,description]=modes[menu.value]
+  const [bottom,top]=menu.value==='strain'?[46,56]:[0,limit]
+  panel.querySelector('.extent').textContent='Line chart · '+bottom+'–'+top+({strain:'%',area:'%',move:' mm',overlap:' mm'})[menu.value]
+  $('g').replaceChildren()
+  sets.forEach((rows,j)=>{
+   const line=document.createElementNS('http://www.w3.org/2000/svg','polyline')
+   line.setAttribute('points',rows.map((r,i)=>[10+360*i/512,112-100*(read(r,j===0)-bottom)/(top-bottom)]).join(' '))
+   line.setAttribute('fill','none')
+   line.setAttribute('stroke-width','2.5')
+   line.setAttribute('stroke',colors[j])
+   if(j!==2)line.setAttribute('stroke-dasharray',j?'6 3':'2 3')
+   $('g').append(line)
+  })
+  note.textContent=description
+  show()
+ }
+ function show(){
+  const i=+seek.value,[title,limit,read]=modes[menu.value]
+  const frame='Frame '+(298+i/256)
+  seek.setAttribute('aria-valuetext',frame)
+  $('output').textContent=frame
+  for(const a of ['x1','x2'])$('line').setAttribute(a,10+360*i/512)
+  while(host.lastChild!==panel)host.lastChild.remove()
+  bars(host,title,sets.map((rows,j)=>[labels[j],read(rows[i],j===0)]))
+  host.querySelectorAll(':scope>div').forEach((row,j)=>{
+   row.firstChild.style.color=colors[j]
+   row.querySelector('i').style.background=colors[j]
+   row.querySelector('i').style.width=(100*read(sets[j][i],j===0)/(menu.value==="strain"?100:limit))+'%'
+  })
+  host.append(note)
+ }
+ menu.onchange=draw
+ seek.oninput=show
+ draw()
 }

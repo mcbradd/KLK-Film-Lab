@@ -1,0 +1,31 @@
+{
+  "slug": "bakearm",
+  "title": "Four morph targets for the Final elbow",
+  "question": "Can a compact GLB preserve the seven-vertex correction through the wardrobe switch?",
+  "method": "Invert the weighted skin matrix at each corrected vertex and each of 513 poses from frames 298 through 300. Factor the resulting 513 by 21 displacement matrix with singular value decomposition. Test twelve ranks and six linear key grids using float32 targets and weights. Recheck local body intersections, opposed normals and p95 edge strain. Require less than 0.002 mm peak error for the compact selection. Export four sparse position targets and 33 signed weight keys into a private GLB copy. Load it through the actual film module with Three.js r188 and evaluate the posed vertices again. The actor clock runs one frame ahead of the displayed time. Round the last time key down by one float32 step to guarantee zero influence at frame 300.",
+  "finding": "The tighter correction survived the Three.js round trip with 0.001960 mm maximum error and 0.000553 mm RMS error. The GLB grew by 2,952 bytes. The round trip introduced no crossing pairs or opposed faces, increased neither total crossing length nor p95 strain at any sampled pose, and returned exactly to the original geometry at frame 300. Four targets with only 17 keys introduced a crossing. The stronger correction needed 65 keys for the same error threshold at rank four.",
+  "limitation": "The result uses CPU vertex queries in Node with the original film module. It does not establish browser rendering, shading, GPU precision or visual improvement. The maximum area ratio reached 1.420029, slightly above the fitted 1.42 target. Existing crossings remain. The test excludes coplanar contact and faces sharing a welded vertex. Signed weights require a player that preserves negative values. The first morph value can also affect Final when that look is forced before frame 298. Automatic playback hides Final until the switch.",
+  "next": "Compare the original and corrected shot in the browser, with special attention to elbow shading and shadow motion.",
+  "sources": [
+    {
+      "title": "Seven-vertex correction",
+      "url": "./arcfix/result.json",
+      "note": "The revised and protected solutions supply the two world-space displacement histories."
+    },
+    {
+      "title": "Reproduction guide",
+      "url": "./bakearm/README.md",
+      "note": "Private geometry generation and public numeric replay."
+    },
+    {
+      "title": "Three.js r188 · Surface",
+      "url": "https://github.com/mrdoob/three.js/blob/r188/src/renderers/shaders/ShaderLib/meshphysical.glsl.js#L41-L42",
+      "note": "The position morph runs before skinning in this shader. Verify custom passes separately."
+    },
+    {
+      "title": "Three.js r188 · Depth",
+      "url": "https://github.com/mrdoob/three.js/blob/r188/src/renderers/shaders/ShaderLib/depth.glsl.js#L34-L35",
+      "note": "The position morph runs before skinning in this shader. Verify custom passes separately."
+    }
+  ]
+}

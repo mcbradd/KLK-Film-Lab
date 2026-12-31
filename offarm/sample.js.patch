@@ -1,0 +1,30 @@
+--- a/sample.js
++++ b/sample.js
+@@ -56,5 +56,14 @@
+   if(!fx)for(const k of ['map','normalMap','roughnessMap','metalnessMap','emissiveMap','aoMap'])maps[k]=tex(m[k]);
+   else if(m.uniforms.noiseField) maps.noiseField=tex(m.uniforms.noiseField.value);
+-  shader.push({name:obj.name||m.name,fx,blend:m.transparent?m.blending:0,side:m.side,basic:!!m.isMeshBasicMaterial,skinned:obj.isSkinnedMesh??false,nBones:obj.skeleton?.bones.length??0,
++  const targets=g.morphAttributes.position;
++  if(targets?.length){
++   if(!g.morphTargetsRelative||targets.length!==4||fx)throw Error('Unsupported morph layout');
++   const ids=[];
++   for(let i=0;i<g.attributes.position.count;i++)
++    if(targets.some(t=>t.getX(i)||t.getY(i)||t.getZ(i)))ids.push(i);
++   if(ids.length!==7)throw Error('Expected seven morph vertices');
++   obj.userData.offlineMorphIds=ids;
++  }
++  shader.push({sparseMorph:!!targets?.length,name:obj.name||m.name,fx,blend:m.transparent?m.blending:0,side:m.side,basic:!!m.isMeshBasicMaterial,skinned:obj.isSkinnedMesh??false,nBones:obj.skeleton?.bones.length??0,
+    vs:m.vertexShader,fs:m.fragmentShader,attrs,index:encode(ix),instances:g.instanceCount||1,maps});
+   order.push([obj.name,m.type,Math.floor(ix.length/3),obj.skeleton?.bones.length||0]);
+@@ -92,4 +101,11 @@
+       row.bones=encode(obj.skeleton.boneMatrices);
+     }
++    if(obj.userData.offlineMorphIds){
++      row.morphPatch=obj.userData.offlineMorphIds.flatMap(i=>{
++        const v=new T.Vector3().fromBufferAttribute(g.attributes.position,i);
++        g.morphAttributes.position.forEach((t,j)=>v.addScaledVector(new T.Vector3().fromBufferAttribute(t,i),obj.morphTargetInfluences[j]));
++        return [i,...v.toArray()];
++      });
++    }
+     return row;
+   });

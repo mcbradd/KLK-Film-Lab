@@ -1,0 +1,24 @@
+--- a/surface.vert
++++ b/surface.vert
+@@ -10,5 +10,14 @@
+ out vec3 wp,wn;
+ out vec4 vc;
++#ifdef SPARSE_MORPH
++uniform float morphPatch[28];
++#endif
+ void main(){
++ vec3 localPosition=position;
++ #ifdef SPARSE_MORPH
++ for(int i=0;i<28;i+=4){
++  if(gl_VertexID==int(morphPatch[i]))localPosition=vec3(morphPatch[i+1],morphPatch[i+2],morphPatch[i+3]);
++ }
++ #endif
+  mat4 transform=modelMatrix;
+  #ifdef SKIN
+@@ -17,5 +26,5 @@
+  transform=modelMatrix*bindMatrixInverse*s*bindMatrix;
+  #endif
+- wp=(transform*vec4(position,1.)).xyz;
++ wp=(transform*vec4(localPosition,1.)).xyz;
+  wn=normalize(transpose(inverse(mat3(transform)))*normal);
+  st=uv;
