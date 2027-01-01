@@ -1,0 +1,65 @@
+{
+  "title": "Scrub a folding fan",
+  "question": "Can a reader recover two exact Float32 keys across a block boundary without keeping all the decoded poses?",
+  "method": "Bake 97 keys on a 2,037-vertex satin fan. Each block has one full position row. Store each remaining row as signed differences between its Float32 bit patterns and the block anchor. Two bits per word select a signed payload of one to four bytes. A byte-offset table locates every row. Keep only two decoded slots. Compare positions and recomputed normals word for word with the full sequence. Test block sizes 2, 4, 8 and 16 with 193 forward, reverse, repeated hold and mixed seeks per schedule.",
+  "finding": "The 97-key track with eight-key blocks used 2,011,971 bytes including offsets and two slots, down from 2,371,068 for full rows. No tested position or normal word differed. The repeated hold at 31.875 decoded two rows across the entire schedule. Mixed jumps decoded 373 rows. On Node 24.16.0 and an Intel Core i9-13900K, median position sampling for 193 jumps took 11.19 ms packed and 1.20 ms full across nine runs.",
+  "limitation": "These byte counts exclude the encoder, topology, shared display arrays, renderer and runtime overhead. The demo generates the sequence locally when selecting storage. Browser sample time is a single position read and interpolation, while the recorded CPU benchmark measures batches. Neither establishes phone performance, GPU memory use or download size. Exactness refers to the baked keys and linear interpolation, not the unbaked motion.",
+  "next": "Try repeated seeks near one boundary with a preloaded third slot. Compare retained bytes and sampling work against a two-slot reader before adding prefetch.",
+  "sources": [
+    {
+      "title": "Orbit the fan",
+      "url": "./fanseek/index.html",
+      "note": "Switch storage, jump and return to the held join."
+    },
+    {
+      "title": "Fan motion",
+      "url": "./fanseek/fan.mjs",
+      "note": "Generate the surface, topology and position-derived normals."
+    },
+    {
+      "title": "Indexed reader",
+      "url": "./fanseek/codec.mjs",
+      "note": "Read two exact position rows without decoding intervening rows."
+    },
+    {
+      "title": "Word comparison",
+      "url": "./fanseek/test.mjs",
+      "note": "Run node fanseek/test.mjs to verify the full position and normal arrays."
+    },
+    {
+      "title": "Stored measurements",
+      "url": "./fanseek/result.json",
+      "note": "Track bytes, decoded rows and logical bytes read across four schedules."
+    },
+    {
+      "title": "Timing harness",
+      "url": "./fanseek/bench.mjs",
+      "note": "Run node fanseek/bench.mjs for a fresh CPU sample."
+    },
+    {
+      "title": "Recorded timings",
+      "url": "./fanseek/timing.json",
+      "note": "Nine measured batches per mode after three warmups."
+    },
+    {
+      "title": "Browser checks",
+      "url": "./fanseek/browser.py",
+      "note": "Supply the site root URL for layout, orbit and fallback checks."
+    },
+    {
+      "title": "Earlier clip experiment",
+      "url": "./clipjoin/index.html",
+      "note": "The earlier integer track duplicated boundary rows."
+    },
+    {
+      "title": "Mesh compression",
+      "url": "https://github.com/zeux/meshoptimizer#mesh-compression",
+      "note": "Meshoptimizer describes the storage and decoder tradeoff. This fan uses its own temporal format."
+    },
+    {
+      "title": "Compressed buffer views",
+      "url": "https://github.com/KhronosGroup/glTF/blob/main/extensions/2.0/Vendor/EXT_meshopt_compression/README.md",
+      "note": "The glTF extension provides context for byte-oriented attribute storage. This experiment does not implement the extension."
+    }
+  ]
+}

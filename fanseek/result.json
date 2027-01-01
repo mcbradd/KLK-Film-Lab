@@ -1,0 +1,135 @@
+{
+  "vertices": 2037,
+  "keys": 97,
+  "fullBytes": 2371068,
+  "trials": [
+    {
+      "block": 2,
+      "storage": 2129644,
+      "slotBytes": 48888,
+      "indexBytes": 392,
+      "runs": {
+        "forward": {
+          "seeks": 193,
+          "joins": 48,
+          "decoded": 97,
+          "bytesRead": 3253676
+        },
+        "reverse": {
+          "seeks": 193,
+          "joins": 48,
+          "decoded": 97,
+          "bytesRead": 3253676
+        },
+        "hold": {
+          "seeks": 193,
+          "joins": 193,
+          "decoded": 2,
+          "bytesRead": 66533
+        },
+        "jump": {
+          "seeks": 193,
+          "joins": 90,
+          "decoded": 373,
+          "bytesRead": 12536377
+        }
+      }
+    },
+    {
+      "block": 4,
+      "storage": 2028851,
+      "slotBytes": 48888,
+      "indexBytes": 392,
+      "runs": {
+        "forward": {
+          "seeks": 193,
+          "joins": 24,
+          "decoded": 97,
+          "bytesRead": 3739539
+        },
+        "reverse": {
+          "seeks": 193,
+          "joins": 24,
+          "decoded": 97,
+          "bytesRead": 3739539
+        },
+        "hold": {
+          "seeks": 193,
+          "joins": 193,
+          "decoded": 2,
+          "bytesRead": 68143
+        },
+        "jump": {
+          "seeks": 193,
+          "joins": 45,
+          "decoded": 373,
+          "bytesRead": 14419618
+        }
+      }
+    },
+    {
+      "block": 8,
+      "storage": 2011971,
+      "slotBytes": 48888,
+      "indexBytes": 392,
+      "runs": {
+        "forward": {
+          "seeks": 193,
+          "joins": 12,
+          "decoded": 97,
+          "bytesRead": 4015987
+        },
+        "reverse": {
+          "seeks": 193,
+          "joins": 12,
+          "decoded": 97,
+          "bytesRead": 4015987
+        },
+        "hold": {
+          "seeks": 193,
+          "joins": 193,
+          "decoded": 2,
+          "bytesRead": 69322
+        },
+        "jump": {
+          "seeks": 193,
+          "joins": 22,
+          "decoded": 373,
+          "bytesRead": 15499763
+        }
+      }
+    },
+    {
+      "block": 16,
+      "storage": 2039860,
+      "slotBytes": 48888,
+      "indexBytes": 392,
+      "runs": {
+        "forward": {
+          "seeks": 193,
+          "joins": 6,
+          "decoded": 97,
+          "bytesRead": 4190540
+        },
+        "reverse": {
+          "seeks": 193,
+          "joins": 6,
+          "decoded": 97,
+          "bytesRead": 4190540
+        },
+        "hold": {
+          "seeks": 193,
+          "joins": 193,
+          "decoded": 2,
+          "bytesRead": 70109
+        },
+        "jump": {
+          "seeks": 193,
+          "joins": 11,
+          "decoded": 373,
+          "bytesRead": 16169173
+        }
+      }
+    }
+  ]
+}
