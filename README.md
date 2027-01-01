@@ -41,6 +41,8 @@ Revision 09 captures use `Senketsu-09.html` with SHA-256 `53543e8cf5484e31cb74a3
 
 ## Research paths
 
+- [Watch what happens after the stop](https://mcbradd.github.io/KLK-Film-Lab/inertia/). Freeze the rail at frame 12 and follow the hem or the hair tips. Change damping and compare the swing with a rigid copy.
+
 - [Compare the three hinges](https://mcbradd.github.io/KLK-Film-Lab/bindroll/). Tilt the resting axes and see why copying a bend can miss the wrist target.
 
 - [Orbit two arms in 3D](https://mcbradd.github.io/KLK-Film-Lab/reach/) to see how a guess about a hidden wrist can make the elbow snap. Turn to the side and change the depth.

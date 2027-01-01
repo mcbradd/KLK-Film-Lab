@@ -2,6 +2,10 @@ const swapArea=d=>['Median reduction in held swap area · %',d.groups.filter(g=>
 const primeBars=(d,k='peakGapMS')=>[({peakGapMS:'Longest callback gap · ms',restoreMS:'Preparation through frame zero · ms',openingSamples:'Callbacks during contact',keyToFirstMS:'Play to first callback return · ms'})[k],d.trials.map(r=>[({'2':'F2','14':'F14',both:'Both',none:'None',off:'Hidden',peak:'Ring'})[r.prime]+' '+(r.profile+1),r[k]])]
 const ringLabels=['Wrist','By 6.2','By 8']
 export const plots={
+ inertia:d=>['Overshoot after the stop by damping setting · mm',[
+  ...d.cloth.trials.map(t=>['Cloth '+t.damping,t.overshootMM]),
+  ...d.hair.trials.map(t=>['Hair '+t.damping,t.overshootMM])
+ ]],
  bindroll:d=>['Peak wrist-center gap · mm',[
   ...d.trials.map(t=>['Copy '+t.roll+'°',t.copyPeakMM]),['Rebased',Math.max(...d.trials.map(t=>t.rebasedPeakMM))]
  ]],

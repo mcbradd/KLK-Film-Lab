@@ -146,6 +146,18 @@ with sync_playwright() as p:
   if name=='#loomphase':
    plot=page.locator('#plot')
    assert plot.locator('div>span:last-child').all_inner_texts()==['0','0','52,279']
+  if name=='#inertia':
+   plot=page.locator('#plot')
+   report=json.loads(value)
+   expected_rows=[t['overshootMM'] for kind in ('cloth','hair') for t in report[kind]['trials']]
+   displayed=plot.locator('div>span:last-child').all_inner_texts()
+   assert len(displayed)==len(expected_rows)==6
+   assert all(abs(float(a)-b)<=0.00501 for a,b in zip(displayed,expected_rows))
+   assert page.locator('#refs a[href="./inertia/index.html"]').count()==1
+   assert page.locator('#demo[href="./inertia/"]').is_visible()
+   page.set_viewport_size({'width':320,'height':640})
+   assert plot.evaluate('e=>e.scrollWidth<=e.clientWidth')
+   page.set_viewport_size({'width':1440,'height':900})
   if name=='#bindroll':
    plot=page.locator('#plot')
    assert plot.locator('div>span:last-child').all_inner_texts()==['0','123.55','238.69','337.55','0']

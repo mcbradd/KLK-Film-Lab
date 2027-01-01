@@ -1,0 +1,97 @@
+{
+  "fps": 24,
+  "frames": 73,
+  "stopFrame": 12,
+  "cloth": {
+    "cols": 19,
+    "rows": 21,
+    "replayExact": true,
+    "trials": [
+      {
+        "damping": 2,
+        "peakLagMM": 429.624,
+        "peakFrame": 9,
+        "stopLagMM": 267.423,
+        "overshootMM": 343.115,
+        "finalErrorMM": 22.14,
+        "lastSixMaxStepMM": 10.793,
+        "maxStretchPct": 1.975,
+        "maxCompressionPct": 1.009,
+        "maxPinErrorMM": 0,
+        "maxDiagonalStretchPct": 27.179,
+        "maxDiagonalCompressionPct": 37.899
+      },
+      {
+        "damping": 5,
+        "peakLagMM": 448.496,
+        "peakFrame": 9,
+        "stopLagMM": 354.56,
+        "overshootMM": 116.759,
+        "finalErrorMM": 0.117,
+        "lastSixMaxStepMM": 0.326,
+        "maxStretchPct": 1.001,
+        "maxCompressionPct": 1.269,
+        "maxPinErrorMM": 0,
+        "maxDiagonalStretchPct": 24.545,
+        "maxDiagonalCompressionPct": 32.376
+      },
+      {
+        "damping": 11,
+        "peakLagMM": 483.643,
+        "peakFrame": 10,
+        "stopLagMM": 443.527,
+        "overshootMM": 0,
+        "finalErrorMM": 0.025,
+        "lastSixMaxStepMM": 0.076,
+        "maxStretchPct": 1.175,
+        "maxCompressionPct": 0.947,
+        "maxPinErrorMM": 0,
+        "maxDiagonalStretchPct": 28.284,
+        "maxDiagonalCompressionPct": 39.632
+      }
+    ]
+  },
+  "hair": {
+    "cols": 15,
+    "rows": 17,
+    "replayExact": true,
+    "trials": [
+      {
+        "damping": 2,
+        "peakLagMM": 426.306,
+        "peakFrame": 10,
+        "stopLagMM": 332.318,
+        "overshootMM": 414.35,
+        "finalErrorMM": 24.291,
+        "lastSixMaxStepMM": 12.682,
+        "maxStretchPct": 0,
+        "maxCompressionPct": 0,
+        "maxPinErrorMM": 0
+      },
+      {
+        "damping": 5,
+        "peakLagMM": 455.81,
+        "peakFrame": 10,
+        "stopLagMM": 403.984,
+        "overshootMM": 181.196,
+        "finalErrorMM": 0.602,
+        "lastSixMaxStepMM": 0.189,
+        "maxStretchPct": 0,
+        "maxCompressionPct": 0,
+        "maxPinErrorMM": 0
+      },
+      {
+        "damping": 11,
+        "peakLagMM": 490.336,
+        "peakFrame": 11,
+        "stopLagMM": 470.716,
+        "overshootMM": 0,
+        "finalErrorMM": 0.095,
+        "lastSixMaxStepMM": 0.002,
+        "maxStretchPct": 0,
+        "maxCompressionPct": 0,
+        "maxPinErrorMM": 0
+      }
+    ]
+  }
+}

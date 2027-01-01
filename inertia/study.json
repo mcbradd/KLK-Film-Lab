@@ -1,0 +1,18 @@
+{
+  "title":"After the stop",
+  "question":"When a clamp comes to rest, how far do the hem and the hair tips swing past it? What changes if you increase damping?",
+  "method":"Move the clamp 640 mm to the right over half a second, then hold it still from frame 12 through 72 at 24 fps. Compare each simulated point with a rigid copy that travels with the clamp. Average the horizontal differences along the bottom row. Lag measures how far that row trails the rigid copy. Overshoot measures its farthest travel ahead of the copy after the stop. Repeat at damping rates of 2, 5 and 11 per second. The solver pins the top row and applies gravity, drag and a spring toward the moving rest shape. It takes seven substeps per frame for the 19 × 21 cloth grid and five for the 15 hair chains of 17 points each.",
+  "finding":"More damping reduced the swing but left the ends farther behind at the stop. At 5 per second, the hem trailed by 355 mm and the hair tips by 404 mm at frame 12. They then swung past the rigid copy by 117 mm and 181 mm. At 11 per second neither average crossed ahead in the sampled frames. The tradeoff was a larger initial gap of 444 mm for cloth and 471 mm for hair.",
+  "limitation":"These are two synthetic examples with different shapes, springs and time steps. Compare damping within each example. An average can hide individual tips moving in opposite directions. The cloth can shear substantially. Its rows and columns stretched by about 1.975% at most across the sampled frames, while diagonals stretched by as much as 28.3% and shortened by as much as 39.6%. This check skips motion between frames. The solver omits collisions.",
+  "next":"At damping 2, inspect the last six frames before replay. Both examples are still moving. Try a longer hold, then check individual tips and folds against a moving shoulder.",
+  "sources":[
+    {"title":"Compare rigid and simulated motion","url":"./inertia/index.html","note":"Choose cloth or hair, select At the stop and play forward. Try the same view at both ends of the damping slider."},
+    {"title":"Position solver","url":"./inertia/solve.mjs","note":"Original implementation with coupled length constraints down each chain and extra links across the cloth."},
+    {"title":"Repeat the experiment","url":"./inertia/test.mjs","note":"Call run() to measure the six trials and repeat both default simulations to check the stored poses."},
+    {"title":"Motion measurements","url":"./inertia/result.json","note":"Horizontal offsets and point travel in millimeters, edge length changes in percent and clamp drift in millimeters."},
+    {"title":"Browser checks","url":"./inertia/browser.py","note":"Run with Python, Playwright, Chrome and the site root URL."},
+    {"title":"Position Based Dynamics","url":"https://matthias-research.github.io/pages/publications/posBasedDyn.pdf","note":"Müller and colleagues explain how to correct predicted positions directly to satisfy constraints."},
+    {"title":"XPBD","url":"https://matthias-research.github.io/pages/publications/XPBD.pdf","note":"Macklin, Müller and Chentanez describe how compliance can make stiffness less sensitive to solver settings. The demo uses simpler position corrections without XPBD compliance."},
+    {"title":"Small Steps in Physics Simulation","url":"https://matthias-research.github.io/pages/publications/smallsteps.pdf","note":"Macklin and colleagues compare smaller XPBD steps with extra iterations in one larger step. This demo fixes the number of substeps for each material and varies damping."}
+  ]
+}

@@ -23,7 +23,7 @@ export const lessons = [
     why:['The star clasp holds the cloth in place. Increase the wind to send a wave down the fabric.','The free end travels farther than the fabric near the pin. Pause to inspect the folds.'],
     tip:'Start a piece of secondary motion with its attachment. Keep that point still, increase the motion toward the tip and delay each fold slightly.',
     test:'This is a hand-designed traveling wave. It shows how a wind control can work. A cloth solver also has to handle stretch, weight and collisions.',
-    studies:['wind','take','fraction','strip','cloth','loomphase','cache']
+    studies:['wind','take','fraction','strip','cloth','loomphase','cache','inertia']
   },{
     id:'grip',title:'Grip tracking',accent:'#ffbd6e',
     ask:'Can the claw hold a moving part? Compare a copied pose with a joint solver, then push the part out of reach.',
@@ -55,7 +55,7 @@ export const lessons = [
     why:['Part of the strand sinks through the shoulder. Turn sideways to see where it disappears.','The gold lock lifts away from the shoulder. Scrub to check for a pink contact marker.'],
     tip:'Correct the smallest area that fixes the contact. Raising all the hair can introduce new collisions elsewhere. Check the full width of a strand between poses.',
     test:'The rounded shoulder stands in for the collision surface. This authored bend illustrates a local correction. The earlier film test needed a local lift. The newer hair passed its shoulder checks without one.',
-    studies:['filament','hair','hairfit','quathair','spinclock','subhair','strength','morph','decoded','nape','falloff','profile','perspective','hairfollow','layerseek','coverage2026','strandfit']
+    studies:['filament','hair','hairfit','quathair','spinclock','subhair','strength','morph','decoded','nape','falloff','profile','perspective','hairfollow','layerseek','coverage2026','strandfit','inertia']
   },{
     id:'lens',title:'Lens choice',accent:'#ff9772',
     ask:'Zoom in on the gate. Watch where the mountain sits behind it as the edges of the shot fall away.',

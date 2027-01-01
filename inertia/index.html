@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="../mark.svg">
+<link rel="stylesheet" href="../vendor/font.css">
+<title>After the stop · Film Lab</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--ink:#f8f6f2;--sub:#bac7d8;--edge:#374a64;--apricot:#ffae78;--mint:#75e2d0;accent-color:var(--apricot);scrollbar-color:#586d8b #0c111e}
+body{max-width:1090px;width:93%;margin:clamp(14px,3vh,34px) auto 30px;color:var(--ink);background:#0c111e;font:17px/1.5 Figtree,system-ui,sans-serif}
+::selection{color:#101520;background:var(--apricot)}
+a{color:var(--apricot);text-underline-offset:.2em}
+a:hover{color:white}
+header,.top,.actions,figcaption,.foot{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header,.foot{font-size:15px}
+header{padding-bottom:12px;border-bottom:1px solid var(--edge)}
+header a{display:flex;align-items:center;gap:8px;text-decoration:none;min-height:32px}
+header img{width:31px}
+h1{font-size:clamp(32px,4vw,52px);line-height:1.06;letter-spacing:-.035em;margin:0;text-wrap:balance}
+p{color:var(--sub);margin:8px 0 0;max-width:67ch}
+.top{margin:22px 0 20px}
+button{font:600 16px Figtree,system-ui,sans-serif;color:inherit;min-height:44px;border-radius:24px;border:1px solid #516681;background:#1a2940;padding:7px 17px;cursor:pointer;white-space:nowrap}
+button:hover{background:#2d435d}
+button[aria-pressed=true],#play{background:var(--apricot);color:#22170f;border-color:transparent}
+button[aria-pressed=true]:hover,#play:hover{background:#ffc49e}
+button:active{transform:translateY(1px)}
+:focus-visible{outline:3px solid var(--mint);outline-offset:3px}
+#types{padding:3px;display:flex;background:#18263b;border-radius:26px}
+#types button{border:0;min-width:90px;background:transparent}
+#types button:hover{background:#314865}
+#types button[aria-pressed=true]{background:var(--ink);color:#111e31}
+#stage{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:12px;cursor:grab;user-select:none;touch-action:pan-y}
+#stage:active{cursor:grabbing}
+figure{margin:0;min-width:0;background:radial-gradient(ellipse at 46% 45%,#304561,#1b2a41 68%,#132036);border:1px solid var(--edge);border-radius:16px;overflow:hidden}
+figcaption{padding:13px 18px 0;font-weight:640;font-size:18px}
+figure+figure figcaption{color:var(--mint)}
+.viewport{height:clamp(290px,46vh,445px)}
+canvas{pointer-events:none;position:absolute;inset:0;width:100%;height:100%}
+.foot{margin:9px 2px 17px;color:var(--sub)}
+#status{color:var(--apricot);font-weight:600}
+.controls{display:grid;grid-template-columns:1.15fr 1fr;gap:8px 40px;padding:15px 0 10px;border-top:1px solid var(--edge);border-bottom:1px solid var(--edge)}
+.actions{justify-content:start;gap:8px}
+#play{min-width:92px}
+label{display:grid;grid-template-columns:auto 1fr 62px;gap:14px;align-items:center}
+input{margin:0;width:100%;min-width:0;height:44px;cursor:pointer}
+output{font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}
+.controls output{color:var(--apricot)}
+#reset{margin-left:auto}
+footer{margin-top:14px;font-size:16px}
+footer p{max-width:82ch}
+#failure img{width:100%}
+[hidden]{display:none!important}
+@media(max-width:920px){
+.top{gap:14px}.controls{grid-template-columns:1fr;gap:4px}
+.viewport{height:39vw}
+}
+@media(max-width:670px){
+body{font-size:16px}
+.top{display:block;margin:15px 0 12px}
+#types{margin-top:12px;width:max-content}
+#types button{min-width:84px}
+#stage{gap:5px}
+figure{border-radius:10px}
+figcaption{padding:9px 9px 0;font-size:15px}
+.viewport{height:52vw}
+.foot{font-size:14px;gap:6px;margin-bottom:11px}
+.actions{gap:6px;display:grid;grid-template-columns:1fr 1.12fr 1.2fr}
+button{font-size:15px;padding:5px 8px}
+#play{min-width:0}
+#reset{margin:0}
+label{gap:8px;font-size:15px}
+.controls{padding:10px 0 5px}
+}
+@media(max-width:380px){button{font-size:14px;padding:5px}.foot{font-size:13px}.actions{gap:4px}figcaption{font-size:14px}}
+@media(max-height:500px) and (min-width:671px){.viewport{height:49vh}.top{margin:12px 0}header{padding-bottom:0}}
+</style>
+</head>
+<body>
+<header><a href="../"><img src="../mark.svg" alt=""> Film Lab</a><a href="../appendix.html#inertia">Method and results ↗</a></header>
+<main>
+<div class="top"><div><h1>After the stop</h1><p>Both clamps stop at frame 12. Watch what keeps moving.</p></div>
+<div id="types" role="group" aria-label="Material"><button id="cloth" aria-pressed="true">Cloth</button><button id="hair" aria-pressed="false">Hair</button></div></div>
+<div id="stage" tabindex="0" role="group" aria-label="Linked 3D views. Drag or use the left and right arrows to orbit.">
+<figure><figcaption>Rigid attachment</figcaption><div class="viewport"></div></figure>
+<figure><figcaption>Simulated motion</figcaption><div class="viewport"></div></figure>
+<canvas aria-hidden="true"></canvas>
+</div>
+<div id="failure" hidden><img src="./held.webp" alt="The rigid cloth hangs straight while the simulated fabric trails to the left at the stop."><p>Static comparison at frame 12. Open this page with WebGL 2 enabled to play the simulation.</p></div>
+<div id="tools">
+<div class="foot"><output id="status"></output><span>Drag to orbit both views</span></div>
+<div class="controls">
+<div class="actions"><button id="play">Play</button><button id="hold">At the stop</button><button id="reset">Reset camera</button></div>
+<label for="frame">Frame<input id="frame" type="range" min="0" max="72" value="12"><output id="count" for="frame"></output></label>
+<label for="damp">Damping<input id="damp" type="range" min="2" max="11" value="5"><output id="value" for="damp">5 /s</output></label>
+<p id="note">Lower the damping and replay to see a longer swing.</p>
+</div>
+</div>
+<footer><p id="scope">The left sample moves as one piece. On the right, only the top is attached. Your browser calculates the swing, then stores the poses so you can inspect them in either direction.</p></footer>
+</main>
+<script type="module" src="./demo.mjs"></script>
+</body></html>
