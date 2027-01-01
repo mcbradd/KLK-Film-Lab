@@ -15,7 +15,7 @@ const catalog=json(new URL('catalog.json',root))
 assert.deepEqual(Object.keys(catalog).sort(),Object.keys(plots).sort())
 const {lessons}=await import('./lessons.js')
 for(const lesson of lessons)assert.ok(lesson.studies.every(id=>catalog[id]),lesson.id)
-const same=['seamgrid','padseam','support','griparc','pressure','silktorque','foldpair','sleevehair','inertia','bindroll','reach','pairshift','strandfit','coverage2026','clipjoin','loomphase','spinclock','lidprecision','rafresume','layerseek','hairfollow','neck-sanity','precision','hairfinal','recovery','haircap','hairpose','hairmark','touchqa','touchfix','tapstudy','gesture','joinview','joinplay','assembly','neckview','neckjoin','texseam','throat','chinlight','headcheck','chinproof','chinshape','chinview','chinfit','jaw','midface','skyfix','stability','travel','wavemotion','waveguard','wavefade','wavefilm','waveseat','wave','heartturn','heart','surround','island','fringe','eyetime','eyeview','blinkfit','iris','seamblink','sight','lids','glance','eyetrack','offarm','guardarm','bakeview','bakearm','affview','arcfix','deptharm','finalarm','wearvis','worn','skin09','pose','exposed','bend','start','topology','early','blind','reopen','neck','fullprime','glow', 'ignition', 'handoff', 'spark', 'later', 'feedback', 'rigfit', 'mark', 'slew','grounding','continuity','pull','shared', 'size', 'response', 'timestamps', 'sole','tempo', 'offscreen', 'housing', 'perspective', 'waist', 'filaments','pivot','profile','falloff','sleeve','route09', 'nape', 'scenebc', 'stalls', 'delayed', 'seams09', 'wrap','half','midplay','resident','poster','guides','blocks','transfer09','arc','clocks','preload','neutral','gpu09','taper','sustain','prime','rates','framing','seat','sound09','threads','actor','decoded','prop','socket','morph','strength','filament','retry','spacing','layers','preference','hinge','subhair','mute','quathair','clearance','elbow','grip','studio','hair','hairfit','rig','blade','revision','mount','wings','gaze','ground','transport','clock','sync']
+const same=['satinloop','seamgrid','padseam','support','griparc','pressure','silktorque','foldpair','sleevehair','inertia','bindroll','reach','pairshift','strandfit','coverage2026','clipjoin','loomphase','spinclock','lidprecision','rafresume','layerseek','hairfollow','neck-sanity','precision','hairfinal','recovery','haircap','hairpose','hairmark','touchqa','touchfix','tapstudy','gesture','joinview','joinplay','assembly','neckview','neckjoin','texseam','throat','chinlight','headcheck','chinproof','chinshape','chinview','chinfit','jaw','midface','skyfix','stability','travel','wavemotion','waveguard','wavefade','wavefilm','waveseat','wave','heartturn','heart','surround','island','fringe','eyetime','eyeview','blinkfit','iris','seamblink','sight','lids','glance','eyetrack','offarm','guardarm','bakeview','bakearm','affview','arcfix','deptharm','finalarm','wearvis','worn','skin09','pose','exposed','bend','start','topology','early','blind','reopen','neck','fullprime','glow', 'ignition', 'handoff', 'spark', 'later', 'feedback', 'rigfit', 'mark', 'slew','grounding','continuity','pull','shared', 'size', 'response', 'timestamps', 'sole','tempo', 'offscreen', 'housing', 'perspective', 'waist', 'filaments','pivot','profile','falloff','sleeve','route09', 'nape', 'scenebc', 'stalls', 'delayed', 'seams09', 'wrap','half','midplay','resident','poster','guides','blocks','transfer09','arc','clocks','preload','neutral','gpu09','taper','sustain','prime','rates','framing','seat','sound09','threads','actor','decoded','prop','socket','morph','strength','filament','retry','spacing','layers','preference','hinge','subhair','mute','quathair','clearance','elbow','grip','studio','hair','hairfit','rig','blade','revision','mount','wings','gaze','ground','transport','clock','sync']
 const cases={}
 for(const [id,plot] of Object.entries(plots)){
  const directory=new URL(id+'/',root)
@@ -179,6 +179,15 @@ assert.equal(cases.joinplay.drift+cases.joinplay.error,0)
 assert.equal(cases.joinview.seam[5].mean,2.294)
 assert.equal(cases.gesture.checks.length,2)
 assert.equal(cases.tapstudy.summary.missing,40)
+const satin=cases.satinloop.trials
+assert.deepEqual(satin.map(t=>t.roll),[0,90,180])
+assert.deepEqual(satin.map(t=>t.fixed.minWidthPercent),[2.229558,2.920151,3.105911])
+for(const {fixed,carried} of satin){
+ assert.equal(fixed.peakFrame,48)
+ assert.equal(fixed.segment,37)
+ assert.ok(carried.maxTurnDeg<4.3 && carried.minWidthPercent>99.93)
+ assert.ok(carried.maxHalfFrameDeg<1.6 && fixed.maxHalfFrameDeg>34)
+}
 const grids=cases.seamgrid.trials
 assert.deepEqual(grids.map(t=>t.bits),[4,8,12,16])
 assert.deepEqual(grids.map(t=>t.separate.gapMM),[2.74738121,.15912724,.00999641,.00063372])

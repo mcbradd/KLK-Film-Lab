@@ -1,0 +1,57 @@
+{
+  "stations": 121,
+  "poses": 193,
+  "trials": [
+    {
+      "roll": 0,
+      "fixed": {
+        "maxTurnDeg": 177.444903,
+        "peakFrame": 48,
+        "segment": 37,
+        "minWidthPercent": 2.229558,
+        "maxHalfFrameDeg": 34.562306
+      },
+      "carried": {
+        "maxTurnDeg": 3.952117,
+        "peakFrame": 13,
+        "segment": 9,
+        "minWidthPercent": 99.940532,
+        "maxHalfFrameDeg": 1.589684
+      }
+    },
+    {
+      "roll": 90,
+      "fixed": {
+        "maxTurnDeg": 176.653277,
+        "peakFrame": 48,
+        "segment": 37,
+        "minWidthPercent": 2.920151,
+        "maxHalfFrameDeg": 34.560076
+      },
+      "carried": {
+        "maxTurnDeg": 4.06255,
+        "peakFrame": 11.5,
+        "segment": 10,
+        "minWidthPercent": 99.937163,
+        "maxHalfFrameDeg": 1.589643
+      }
+    },
+    {
+      "roll": 180,
+      "fixed": {
+        "maxTurnDeg": 176.440316,
+        "peakFrame": 48,
+        "segment": 37,
+        "minWidthPercent": 3.105911,
+        "maxHalfFrameDeg": 34.560821
+      },
+      "carried": {
+        "maxTurnDeg": 4.255713,
+        "peakFrame": 9.5,
+        "segment": 9,
+        "minWidthPercent": 99.931046,
+        "maxHalfFrameDeg": 1.589688
+      }
+    }
+  ]
+}

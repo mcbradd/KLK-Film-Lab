@@ -1,0 +1,21 @@
+{
+  "title":"Keep the ribbon from flipping",
+  "question":"How do you preserve the artist’s twist as a moving loop points straight up?",
+  "method":"Animate one open spiral over 96 frames. The brass grip reverses at frame 48. Sample 121 sections and set a 52° starting roll. On the left, cross a vertical vector with each tangent to find the width direction. On the right, rotate the previous direction through the shortest turn between tangents. Then add 0°, 90° or 180° of roll along either strip. At 193 half-frame samples, including the repeated loop endpoint, measure neighboring width directions and the same direction over time. Check the distance between the gold and silver hem midpoints in each interval as a percentage of the original width.",
+  "finding":"With 90° of added roll, adjacent sections turned up to 176.65° using the vertical reference. At frame 48 the narrowest span shrank to 2.92%. Carrying the orientation through each bend limited the largest turn to 4.06° and kept at least 99.94% of the span across the loop. The largest change at one station over half a frame fell from 34.56° to 1.59°. At the grip both versions start with the same orientation.",
+  "limitation":"Both methods retain full width at the sampled sections. The pinch happens between them. At frame 48 the tangent points straight up halfway between stations 37 and 38, counting from zero. Doubling the segment count puts a sample exactly there and makes the fixed reference undefined. The carried frame assumes a valid root and no exactly opposite neighboring tangents. The loop has separate ends. This test does not model cloth forces, stiffness, self-contact or hand collisions.",
+  "next":"Try a second grip with an imposed end angle. Spread the remaining twist along the strip and check both hems for contact during a rapid change of direction.",
+  "sources":[
+    {"title":"Orbit the loop","url":"./satinloop/index.html","note":"Select Turn and Zoom to bend. Change the roll, then look behind the teal face."},
+    {"title":"Frame construction","url":"./satinloop/motion.mjs","note":"Moving centerline, tangent rotation, added roll and width between stations."},
+    {"title":"Satin surface","url":"./satinloop/model.mjs","note":"Two-sided woven strip with a gold edge and a grip aligned to the first section."},
+    {"title":"Linked views","url":"./satinloop/demo.mjs","note":"Both cameras follow the same bend when zoomed."},
+    {"title":"Replay the measurement","url":"./satinloop/test.mjs","note":"Verify the loop, shared grip, perpendicular width and a finer sample of the guide."},
+    {"title":"Saved measurements","url":"./satinloop/result.json","note":"Three roll settings with spatial and temporal turns in degrees."},
+    {"title":"Independent mesh check","url":"./satinloop/mesh-check.mjs","note":"Run node satinloop/mesh-check.mjs to check actual vertex buffers, triangle areas, roll and the exactly vertical case."},
+    {"title":"Browser checks","url":"./satinloop/browser.py","note":"Supply the site root URL to check orbit, scrubbing, playback, appearance and fallback."},
+    {"title":"Compare the fixed guide","url":"./silktorque/index.html","note":"The earlier satin study isolates a gust traveling along a fixed curve."},
+    {"title":"Parallel Transport Approach to Curve Framing","url":"https://scholarworks.iu.edu/dspace/items/39fbe931-c2c8-43a1-9c9d-a207b92d551e","note":"Hanson and Ma describe carrying orientation along a space curve."},
+    {"title":"Computation of rotation minimizing frames","url":"https://hub.hku.hk/handle/10722/152386","note":"Wang and colleagues compare methods for approximating minimal twist. This demonstration uses the shortest tangent rotation."}
+  ]
+}
