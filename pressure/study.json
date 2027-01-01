@@ -1,0 +1,17 @@
+{
+  "title":"Pressure across a cuff seam",
+  "question":"Can a moving press cross a split seam without pulling the opposite side inward?",
+  "method":"Move a 10 mm radius sphere through a 0.8 radian arc around a 30 mm radius cuff. A squared sine pulse reaches 4 mm of pressure depth at frame 64. Compare a shrinking ring, a Gaussian measured along an unwrapped strip, radial projection onto a sphere padded by 0.25 mm, and a Gaussian using periodic chord distance with a 9 to 14 mm taper and up to 0.12 mm clearance allowance. Sample 129 poses. For each, subtract the sphere radius from the shortest distance to any of the 7,168 triangles. Measure the maximum opening between duplicate seam vertices, the displacement at the opposite midpoint and the largest absolute length change on axial or circumferential grid edges. Repeat in reverse, in seeded random order, then hold frame 64 ten times and advance one frame.",
+  "finding":"The whole ring pulled the far side in by 4 mm and overlapped the sphere by 0.241 mm. The unwrapped strip opened a 4 mm seam. Direct sphere projection changed a grid edge by 55.96%. With local spread the seam stayed closed within 0.000001 mm, the far side stayed fixed and the gap ranged from 0.0025 to 0.126 mm. The largest edge change was 14.32%. All 269 repeated poses per method matched exactly and the cuff returned to rest.",
+  "limitation":"The clearance allowance leaves a small visible gap in a close view. The test uses a single ideal cylinder with no backing, thickness, friction or fabric stiffness. Grid edge changes are not principal strains. Triangle distances cover the sampled poses only. The exact replay check compares CPU positions, while the display uses single precision. The clock drives a geometric shape with no simulated history.",
+  "next":"Repeat with a backed two-layer cuff. Compare a baked, strain-limited solve against the local spread and check fractional interpolation around the seam.",
+  "sources":[
+    {"title":"Orbit the two cuffs","url":"./pressure/index.html","note":"Choose Opposite side at frame 64. Then select Split seam and turn back to the gold edges."},
+    {"title":"Pressure fields","url":"./pressure/solve.mjs","note":"Inspect the four radial offsets and the duplicate seam vertices."},
+    {"title":"3D comparison","url":"./pressure/demo.mjs","note":"The two views use the same clock and orbit."},
+    {"title":"Repeat the measurement","url":"./pressure/test.mjs","note":"Call run() to check every triangle, grid edge and repeated pose."},
+    {"title":"Recorded results","url":"./pressure/result.json","note":"Negative minimum gaps indicate penetration."},
+    {"title":"Browser checks","url":"./pressure/browser.py","note":"Supply the site root URL to test touch orbit, fractional seeking, reverse playback and fallback."},
+    {"title":"Codimensional Incremental Potential Contact","url":"https://ipc-sim.github.io/C-IPC/","note":"The authors describe a method for thin structures with friction and strain limits. The current demonstration uses independent geometric offsets."}
+  ]
+}

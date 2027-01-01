@@ -1,0 +1,51 @@
+{
+  "poses": 129,
+  "triangles": 7168,
+  "seeks": 269,
+  "trials": [
+    {
+      "method": "ring",
+      "minGapMM": -0.241078,
+      "maxGapMM": 0.009003,
+      "peakPressGapMM": -0.241078,
+      "peakSeamMM": 0,
+      "oppositeMM": 4,
+      "peakEdgeChangePercent": 13.333333,
+      "identicalSeeks": true,
+      "reset": true
+    },
+    {
+      "method": "unwrapped",
+      "minGapMM": -4,
+      "maxGapMM": 0.008358,
+      "peakPressGapMM": -4,
+      "peakSeamMM": 4,
+      "oppositeMM": 0,
+      "peakEdgeChangePercent": 13.06741,
+      "identicalSeeks": true,
+      "reset": true
+    },
+    {
+      "method": "local",
+      "minGapMM": -0.029202,
+      "maxGapMM": 0.211607,
+      "peakPressGapMM": 0.176597,
+      "peakSeamMM": 1.42109e-14,
+      "oppositeMM": 0,
+      "peakEdgeChangePercent": 55.959185,
+      "identicalSeeks": true,
+      "reset": true
+    },
+    {
+      "method": "spread",
+      "minGapMM": 0.002475,
+      "maxGapMM": 0.125911,
+      "peakPressGapMM": 0.100406,
+      "peakSeamMM": 1.06581e-14,
+      "oppositeMM": 0,
+      "peakEdgeChangePercent": 14.31575,
+      "identicalSeeks": true,
+      "reset": true
+    }
+  ]
+}
