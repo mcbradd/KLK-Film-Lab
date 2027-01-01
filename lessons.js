@@ -23,7 +23,7 @@ export const lessons = [
     why:['The star clasp holds the cloth in place. Increase the wind to send a wave down the fabric.','The free end travels farther than the fabric near the pin. Pause to inspect the folds.'],
     tip:'Start a piece of secondary motion with its attachment. Keep that point still, increase the motion toward the tip and delay each fold slightly.',
     test:'This is a hand-designed traveling wave. It shows how a wind control can work. A cloth solver also has to handle stretch, weight and collisions.',
-    studies:['wind','take','fraction','strip','cloth','cache']
+    studies:['wind','take','fraction','strip','cloth','loomphase','cache']
   },{
     id:'grip',title:'Grip tracking',accent:'#ffbd6e',
     ask:'Can the claw hold a moving part? Compare a copied pose with a joint solver, then push the part out of reach.',

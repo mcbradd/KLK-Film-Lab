@@ -143,6 +143,9 @@ with sync_playwright() as p:
    assert '300.37' in plot.inner_text()
    plot.get_by_label('Jaw frame').press('ArrowRight')
    assert '49.25' in plot.locator('output').inner_text()
+  if name=='#loomphase':
+   plot=page.locator('#plot')
+   assert plot.locator('div>span:last-child').all_inner_texts()==['0','0','52,279']
   if name=='#spinclock':
    plot=page.locator('#plot')
    assert plot.locator('div>span:last-child').all_inner_texts()==['180','0','0']

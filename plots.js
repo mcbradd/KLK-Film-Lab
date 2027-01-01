@@ -2,6 +2,7 @@ const swapArea=d=>['Median reduction in held swap area · %',d.groups.filter(g=>
 const primeBars=(d,k='peakGapMS')=>[({peakGapMS:'Longest callback gap · ms',restoreMS:'Preparation through frame zero · ms',openingSamples:'Callbacks during contact',keyToFirstMS:'Play to first callback return · ms'})[k],d.trials.map(r=>[({'2':'F2','14':'F14',both:'Both',none:'None',off:'Hidden',peak:'Ring'})[r.prime]+' '+(r.profile+1),r[k]])]
 const ringLabels=['Wrist','By 6.2','By 8']
 export const plots={
+ loomphase:d=>['Peak changed pixels per pose',[['Flat uniform',Math.max(...d.map(r=>r.flat))],['Attribute',Math.max(...d.map(r=>r.attribute))],['Clock +0.25 s',Math.max(...d.map(r=>r.control))]]],
  spinclock:d=>['Peak heading error · degrees',d.map(r=>[r.mode,r.peakDegrees])],
  lidprecision:d=>['Poses with triangle area warnings out of 64',d.totals.map(v=>[v.label,v.warningFrames])],
  rafresume:d=>['Whole-frame reversals · 180 resumes per interval',d.trials.map(v=>[v.intervalMs+' ms',v.wholeBins])],
