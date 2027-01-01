@@ -1,0 +1,19 @@
+{
+  "title":"The shrinking rotor",
+  "question":"Can a rigid wheel miss its mark even when the first and last poses match?",
+  "method":"Slide a pivot from +50 to −50 mm along X while a 150 mm link turns from +60° to −60° about Z at constant speed. The wheel is 80 mm across. Compare three ways to fill the gap between two keys. First, blend the world positions of all points on the link and gripper. Second, keep the link on that track but rotate the rigid gripper about its linearly moving center. Third, interpolate the sliding pivot and use quaternion spherical interpolation for the link rotation, carrying the gripper at a fixed offset. Sample frames 0 to 96 in quarter steps at a playback rate of 24 frames per second. Check the link length, six wheel diameters and the wheel center against a separate sine and cosine calculation. Repeat each pose in scrambled order and in reverse.",
+  "finding":"All three methods matched at the ends. Halfway through, blending points shortened the link to 75 mm and shrank the wheel to 40 mm across. Keeping the gripper rigid restored the 80 mm diameter. Both tracks still missed the intended center by 75 mm. Turning about the sliding pivot preserved both dimensions and followed the intended center to within 0.000001 mm at all 385 samples. Each method reproduced its measurements and gripper transforms exactly on 770 repeated visits.",
+  "limitation":"This synthetic mechanism has one rotation axis and a known linear slide. A different timing curve or hidden revolution would require more information. The first method models a blend between world-space meshes. A glTF LINEAR rotation sampler uses quaternion interpolation. The measurements use double-precision transforms and ideal rim points. They exclude jaw pressure, mesh collisions and display precision.",
+  "next":"Test the grip during a change of direction. Compare independent world-space keys with a fixed offset from a turning wrist, then check actual contact between the glove and handle.",
+  "sources":[
+    {"title":"Orbit the grippers","url":"./griparc/index.html","note":"Hold halfway and try Keep the wheel rigid. The left hub still falls below the arc."},
+    {"title":"Motion model","url":"./griparc/motion.mjs","note":"Two endpoint matrices, local rotation and the independent reference curve."},
+    {"title":"Mechanical model","url":"./griparc/machine.mjs","note":"The rail, gripper and rotor use original procedural geometry."},
+    {"title":"3D comparison","url":"./griparc/demo.mjs","note":"The two views share a camera and playback clock."},
+    {"title":"Replay the measurements","url":"./griparc/test.mjs","note":"Call run() to verify both endpoints, the analytic chord contraction, pose order and center path."},
+    {"title":"Recorded results","url":"./griparc/result.json","note":"Each trial includes nine sample poses and extremes from the complete sweep."},
+    {"title":"Browser checks","url":"./griparc/browser.py","note":"Supply the site root URL to exercise touch, camera controls, playback, seeking and fallback."},
+    {"title":"glTF spherical linear interpolation","url":"https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html#interpolation-slerp","note":"The rotation sampler takes the shorter path between two quaternion keys."},
+    {"title":"Three.js Quaternion","url":"https://threejs.org/docs/pages/Quaternion.html","note":"The two rigid wheel modes share the same spherical rotation interpolation."}
+  ]
+}

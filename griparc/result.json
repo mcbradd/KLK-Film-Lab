@@ -1,0 +1,167 @@
+{
+  "units": "mm",
+  "poses": 385,
+  "repeatedPoses": 770,
+  "diametersPerPose": 6,
+  "trials": [
+    {
+      "method": "points",
+      "peakMiss": 75,
+      "minimumDiameter": 40,
+      "shortestArm": 75,
+      "samples": [
+        {
+          "frame": 0,
+          "miss": 0,
+          "diameter": 80
+        },
+        {
+          "frame": 12,
+          "miss": 32.244615,
+          "diameter": 65.574385
+        },
+        {
+          "frame": 24,
+          "miss": 55.815702,
+          "diameter": 52.915026
+        },
+        {
+          "frame": 36,
+          "miss": 70.176477,
+          "diameter": 43.588989
+        },
+        {
+          "frame": 48,
+          "miss": 75,
+          "diameter": 40
+        },
+        {
+          "frame": 60,
+          "miss": 70.176477,
+          "diameter": 43.588989
+        },
+        {
+          "frame": 72,
+          "miss": 55.815702,
+          "diameter": 52.915026
+        },
+        {
+          "frame": 84,
+          "miss": 32.244615,
+          "diameter": 65.574385
+        },
+        {
+          "frame": 96,
+          "miss": 0,
+          "diameter": 80
+        }
+      ]
+    },
+    {
+      "method": "center",
+      "peakMiss": 75,
+      "minimumDiameter": 80,
+      "shortestArm": 75,
+      "samples": [
+        {
+          "frame": 0,
+          "miss": 0,
+          "diameter": 80
+        },
+        {
+          "frame": 12,
+          "miss": 32.244615,
+          "diameter": 80
+        },
+        {
+          "frame": 24,
+          "miss": 55.815702,
+          "diameter": 80
+        },
+        {
+          "frame": 36,
+          "miss": 70.176477,
+          "diameter": 80
+        },
+        {
+          "frame": 48,
+          "miss": 75,
+          "diameter": 80
+        },
+        {
+          "frame": 60,
+          "miss": 70.176477,
+          "diameter": 80
+        },
+        {
+          "frame": 72,
+          "miss": 55.815702,
+          "diameter": 80
+        },
+        {
+          "frame": 84,
+          "miss": 32.244615,
+          "diameter": 80
+        },
+        {
+          "frame": 96,
+          "miss": 0,
+          "diameter": 80
+        }
+      ]
+    },
+    {
+      "method": "pivot",
+      "peakMiss": 0,
+      "minimumDiameter": 80,
+      "shortestArm": 150,
+      "samples": [
+        {
+          "frame": 0,
+          "miss": 0,
+          "diameter": 80
+        },
+        {
+          "frame": 12,
+          "miss": 0,
+          "diameter": 80
+        },
+        {
+          "frame": 24,
+          "miss": 0,
+          "diameter": 80
+        },
+        {
+          "frame": 36,
+          "miss": 0,
+          "diameter": 80
+        },
+        {
+          "frame": 48,
+          "miss": 0,
+          "diameter": 80
+        },
+        {
+          "frame": 60,
+          "miss": 0,
+          "diameter": 80
+        },
+        {
+          "frame": 72,
+          "miss": 0,
+          "diameter": 80
+        },
+        {
+          "frame": 84,
+          "miss": 0,
+          "diameter": 80
+        },
+        {
+          "frame": 96,
+          "miss": 0,
+          "diameter": 80
+        }
+      ]
+    }
+  ]
+}
