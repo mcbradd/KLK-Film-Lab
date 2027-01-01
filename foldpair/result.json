@@ -1,0 +1,177 @@
+{
+  "fps": 24,
+  "frames": 73,
+  "steps": 4,
+  "segmentsPerLock": 28,
+  "trials": [
+    {
+      "liftMM": 0,
+      "oldDepthMM": 0,
+      "oldFrames": 0,
+      "edgeRiskFrames": 0,
+      "perLockFrames": [
+        0,
+        0
+      ],
+      "minGapMM": 14.92,
+      "tipShiftMM": 0,
+      "maxAbsLengthChangePct": 0.067
+    },
+    {
+      "liftMM": 10,
+      "oldDepthMM": 0,
+      "oldFrames": 0,
+      "edgeRiskFrames": 0,
+      "perLockFrames": [
+        0,
+        0
+      ],
+      "minGapMM": 5.67,
+      "tipShiftMM": 0,
+      "maxAbsLengthChangePct": 0.067
+    },
+    {
+      "liftMM": 20,
+      "oldDepthMM": 0,
+      "oldFrames": 0,
+      "edgeRiskFrames": 13,
+      "perLockFrames": [
+        0,
+        0
+      ],
+      "minGapMM": 4.219,
+      "tipShiftMM": 1.838,
+      "maxAbsLengthChangePct": 0.124
+    },
+    {
+      "liftMM": 30,
+      "oldDepthMM": 3.376,
+      "oldFrames": 11,
+      "edgeRiskFrames": 12,
+      "perLockFrames": [
+        11,
+        6
+      ],
+      "minGapMM": 4.153,
+      "tipShiftMM": 3.052,
+      "maxAbsLengthChangePct": 0.234
+    },
+    {
+      "liftMM": 40,
+      "oldDepthMM": 12.986,
+      "oldFrames": 21,
+      "edgeRiskFrames": 9,
+      "perLockFrames": [
+        19,
+        20
+      ],
+      "minGapMM": 4.071,
+      "tipShiftMM": 3.623,
+      "maxAbsLengthChangePct": 0.33
+    },
+    {
+      "liftMM": 50,
+      "oldDepthMM": 22.699,
+      "oldFrames": 27,
+      "edgeRiskFrames": 7,
+      "perLockFrames": [
+        25,
+        26
+      ],
+      "minGapMM": 3.992,
+      "tipShiftMM": 5.573,
+      "maxAbsLengthChangePct": 0.394
+    },
+    {
+      "liftMM": 60,
+      "oldDepthMM": 32.506,
+      "oldFrames": 31,
+      "edgeRiskFrames": 7,
+      "perLockFrames": [
+        29,
+        31
+      ],
+      "minGapMM": 3.877,
+      "tipShiftMM": 9.857,
+      "maxAbsLengthChangePct": 0.473
+    },
+    {
+      "liftMM": 70,
+      "oldDepthMM": 42.313,
+      "oldFrames": 35,
+      "edgeRiskFrames": 6,
+      "perLockFrames": [
+        32,
+        34
+      ],
+      "minGapMM": 3.816,
+      "tipShiftMM": 15.158,
+      "maxAbsLengthChangePct": 0.509
+    },
+    {
+      "liftMM": 80,
+      "oldDepthMM": 52.12,
+      "oldFrames": 38,
+      "edgeRiskFrames": 5,
+      "perLockFrames": [
+        35,
+        38
+      ],
+      "minGapMM": 3.772,
+      "tipShiftMM": 21.388,
+      "maxAbsLengthChangePct": 0.686
+    },
+    {
+      "liftMM": 90,
+      "oldDepthMM": 61.927,
+      "oldFrames": 40,
+      "edgeRiskFrames": 4,
+      "perLockFrames": [
+        37,
+        40
+      ],
+      "minGapMM": 3.752,
+      "tipShiftMM": 28.333,
+      "maxAbsLengthChangePct": 0.857
+    },
+    {
+      "liftMM": 100,
+      "oldDepthMM": 71.734,
+      "oldFrames": 42,
+      "edgeRiskFrames": 3,
+      "perLockFrames": [
+        38,
+        42
+      ],
+      "minGapMM": 3.701,
+      "tipShiftMM": 36.129,
+      "maxAbsLengthChangePct": 0.997
+    },
+    {
+      "liftMM": 110,
+      "oldDepthMM": 81.59,
+      "oldFrames": 44,
+      "edgeRiskFrames": 3,
+      "perLockFrames": [
+        40,
+        44
+      ],
+      "minGapMM": 3.652,
+      "tipShiftMM": 44.476,
+      "maxAbsLengthChangePct": 1.416
+    },
+    {
+      "liftMM": 120,
+      "oldDepthMM": 91.464,
+      "oldFrames": 44,
+      "edgeRiskFrames": 4,
+      "perLockFrames": [
+        42,
+        44
+      ],
+      "minGapMM": 3.593,
+      "tipShiftMM": 53.423,
+      "maxAbsLengthChangePct": 1.486
+    }
+  ]
+}

@@ -146,6 +146,19 @@ with sync_playwright() as p:
   if name=='#loomphase':
    plot=page.locator('#plot')
    assert plot.locator('div>span:last-child').all_inner_texts()==['0','0','52,279']
+  if name=='#foldpair':
+   plot=page.locator('#plot')
+   trials=json.loads(value)['trials']
+   displayed=plot.locator('div>span:last-child').all_inner_texts()
+   assert len(displayed)==len(trials)==13
+   assert all(abs(float(a)-t['oldDepthMM'])<=0.00501 for a,t in zip(displayed,trials))
+   assert plot.locator('div>span:first-child').all_inner_texts()==[str(t['liftMM'])+' mm' for t in trials]
+   assert page.locator('#refs a[href="./foldpair/index.html"]').count()==1
+   assert page.locator('#demo[href="./foldpair/"]').is_visible()
+   assert page.locator('#study .line button').inner_text()=='Run test'
+   page.set_viewport_size({'width':320,'height':640})
+   assert plot.evaluate('e=>e.scrollWidth<=e.clientWidth')
+   page.set_viewport_size({'width':1440,'height':900})
   if name=='#sleevehair':
    plot=page.locator('#plot')
    trials=json.loads(value)['trials']

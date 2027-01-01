@@ -1,0 +1,18 @@
+{
+  "title": "When the fabric folds",
+  "question": "If both roots stay still, can two locks of hair keep their saved motion when a crease travels beneath them?",
+  "method": "Pin two locks over a rippled swatch. Record their motion in a breeze. Add a traveling crest and a smaller trailing fold, then recalculate the motion with the same pins and breeze. Sweep the crest amplitude from 0 to 120 mm in 10 mm steps. Each lock has 28 segments. Each frame uses four steps of damped motion with 30 passes of bend, length and vertical contact corrections per step. Split each saved centerline at every cloth facet boundary to measure the greatest vertical depth below the surface. For the new motion, check that each centerline stays above the surface. Then measure the nearest distance from every segment to the extruded cloth profile and subtract the larger of its two endpoint radii.",
+  "finding": "The first tested crease to cross a saved centerline was 30 mm high. At 110 mm, at least one lock crossed in 44 of 73 poses and the deepest point lay 81.59 mm below the fabric. Recalculating moved one tip by up to 44.48 mm. Across all 13 runs the recalculated envelopes stayed at least 3.59 mm clear at the displayed poses. The largest segment length change was 1.49%.",
+  "limitation": "This synthetic swatch follows an analytic height profile across its width. It can stretch and cannot fold back on itself. The locks move independently without friction or mutual contact. Dashes refer to centerlines. Edge risk counts poses where both centerlines stay above the fabric but at least one enclosing capsule touches it. Some of that capsule is empty space. The clearance check encloses the recalculated fibers in capsules. It covers the 73 displayed poses at 24 fps and makes no claim between poses.",
+  "next": "Test folds that vary along both fabric axes. Check hair against the moving triangles between poses and track whether one lock pushes into the other.",
+  "sources": [
+    {"title":"Orbit the folding swatch","url":"./foldpair/index.html","note":"Hold the peak fold and lower its height to zero to compare the saved motion with the recalculated paths."},
+    {"title":"Fold and strand motion","url":"./foldpair/solve.mjs","note":"The same sampled profile drives the moving surface and both locks."},
+    {"title":"Envelope clearance","url":"./foldpair/clearance.mjs","note":"Check the tapered locks against the actual cloth profile independently of the solver’s node corrections."},
+    {"title":"3D comparison","url":"./foldpair/demo.mjs","note":"The linked cameras show the same crease with two hair paths. Dashes mark buried centerlines."},
+    {"title":"Repeat the sweep","url":"./foldpair/test.mjs","note":"Call run() to remeasure crossings, clearance, tip displacement and length changes."},
+    {"title":"Recorded measurements","url":"./foldpair/result.json","note":"Compare each lock separately and both locks together at 13 fold heights."},
+    {"title":"Browser checks","url":"./foldpair/browser.py","note":"Supply the site root URL to verify linked views, playback, touch orbit, seeking and fallback."},
+    {"title":"Earlier rigid sleeve test","url":"./sleevehair/index.html","note":"Compare the moving crease with an entire sleeve rising under one lock."}
+  ]
+}
