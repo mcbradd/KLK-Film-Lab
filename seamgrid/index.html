@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="../mark.svg">
+<link rel="stylesheet" href="../vendor/font.css">
+<title>Why a seam splits after export · Film Lab</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--sub:#c2d1e2;--accent:#ffb687;--mint:#81e5d5;--line:#38506d;accent-color:var(--accent)}
+body{margin:clamp(14px,3vh,32px) auto 30px;width:93%;max-width:1080px;background:#0c111e;color:#f8f6f2;font:17px/1.45 Figtree,system-ui,sans-serif}
+header,.tools,.controls,.actions,label{display:flex;align-items:center;gap:9px}
+header,.tools,.controls{justify-content:space-between;flex-wrap:wrap}
+header{padding-bottom:12px;border-bottom:1px solid var(--line);font-size:15px}
+header img{width:31px;vertical-align:middle;margin-right:6px}
+a{color:var(--accent);text-underline-offset:.2em}
+header a{text-decoration:none}
+h1{font-size:clamp(32px,4vw,48px);line-height:1.06;letter-spacing:-.034em;margin:20px 0 8px}
+p{color:var(--sub);margin:8px 0;max-width:80ch}
+button,select{min-height:44px;border-radius:24px;color:inherit;border:1px solid #516681;background:#1b2b43;font:600 16px Figtree,system-ui,sans-serif;padding:7px 15px;cursor:pointer}
+button:hover,select:hover{background:#2c435e}
+button[aria-pressed=true]{border-color:var(--mint);color:var(--mint)}
+#play{min-width:88px;background:var(--accent);color:#20180e;border-color:transparent}
+:focus-visible{outline:3px solid var(--mint);outline-offset:3px}
+.tools{margin:16px 0 12px}
+#stage{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:12px;cursor:grab;user-select:none;touch-action:pan-y pinch-zoom}
+#stage:active{cursor:grabbing}
+figure{margin:0;min-width:0;background:radial-gradient(ellipse at 46% 45%,#314b64,#17253a 68%,#101b2f);border:1px solid var(--line);border-radius:16px;overflow:hidden;text-align:center}
+figcaption{padding:12px 6px 0;font-weight:660;font-size:19px}
+figure+figure figcaption,.mint{color:var(--mint)}
+figure:first-child figcaption,.gold{color:var(--accent)}
+.viewport{height:clamp(236px,min(43vh,40vw),415px)}
+canvas{pointer-events:none;position:absolute;inset:0;width:100%;height:100%}
+figure output{font-variant-numeric:tabular-nums;display:block;font-size:16px;font-weight:560;padding:0 4px 13px}
+.controls{padding:12px 0;margin:14px 0;border-block:1px solid var(--line);gap:12px 25px}
+.controls label{flex:1;min-width:210px}
+input[type=range]{width:100%;min-width:0;margin:0;height:44px;cursor:pointer}
+#count{text-align:right;min-width:90px;color:var(--accent);font-variant-numeric:tabular-nums}
+#failure img{width:100%;border-radius:16px;display:block}
+#hint{color:inherit}
+#failure:not([hidden])~#hint,#failure:not([hidden])~#detail{display:none}
+[hidden]{display:none!important}
+@media(max-width:740px){.controls label{flex-basis:100%}.tools{gap:7px}button,select{padding:7px 12px;font-size:15px}.controls{gap:4px}}
+@media(max-width:600px){
+  #stage{gap:5px}.viewport{height:44vw}figure{border-radius:12px}figcaption{font-size:clamp(13px,3.7vw,15px);padding:10px 2px 0}figure output{font-variant-numeric:tabular-nums;font-size:13px}
+  body{font-size:16px}h1{margin-top:14px}.tools,.controls{margin:8px 0}.actions{gap:5px}button,select{font-size:14px;padding:6px 8px}#play{min-width:70px}header{font-size:14px}.controls{padding:8px 0}
+}
+@media(max-height:500px) and (min-width:601px){.viewport{height:49vh}h1{font-size:30px;margin:10px 0 0}.tools{margin:8px 0}header{padding-bottom:4px}.controls{margin:6px 0;padding:4px 0}}
+.gold{color:#ffd452}.pink{color:#ff8dd6}.mint{color:#70ffcb}
+#mark{width:19px;height:19px;accent-color:#70ffcb}
+#zoom{min-width:126px}
+.legend{display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px;font-size:16px}
+.legend label{min-height:44px}
+.legend span{font-weight:650}
+#failure:not([hidden])~.legend{display:none}
+@media(max-width:740px){#zoom{min-width:100px}.legend{gap:2px 9px;font-size:14px}}
+@media(max-width:450px){.tools .actions{flex:1;justify-content:space-between}#zoom{min-width:99px}.legend label{width:100%}#bits{max-width:114px}}
+</style>
+</head>
+<body>
+<header><a href="../"><img src="../mark.svg" alt="">Film Lab</a><a href="../appendix.html#seamgrid">Method and results ↗</a></header>
+<main>
+<h1>Why a seam splits after export</h1>
+<p>The source seam is closed. Rounding each pad’s heights separately can pull matching edges apart.</p>
+<div id="tools" hidden class="tools">
+<div class="actions"><label>Precision<select id="bits"><option value="4">4 bit</option><option value="8">8 bit</option><option value="12">12 bit</option><option value="16">16 bit</option></select></label><button id="zoom">Whole pads</button></div>
+<div class="actions"><button id="front">Front</button><button id="oblique">Oblique</button><button id="back">Back</button><button id="reset">Reset camera</button></div>
+</div>
+<div id="stage" hidden tabindex="0" role="group" aria-label="Drag or use arrow keys to orbit both views. Space plays or pauses. Home resets the camera.">
+<figure><figcaption>Separate grids</figcaption><div class="viewport"></div><output id="first"></output></figure>
+<figure><figcaption>Shared grid</figcaption><div class="viewport"></div><output id="second"></output></figure>
+<canvas aria-hidden="true"></canvas>
+</div>
+<div id="failure"><img src="held.webp" alt="At coarse precision, separate grids leave gaps and overlaps along the left crease. A shared grid keeps the right crease aligned."><p>The two edges round to the same height when the pads use one grid.</p><p>Enable JavaScript and WebGL 2 to compare precision and play.</p></div>
+<div class="legend"><label><input type="checkbox" id="mark" checked>Mark the crease</label><span class="gold">Gap</span><span class="pink">Overlap</span><span class="mint">Aligned</span></div>
+<div id="controls" hidden class="controls">
+<div class="actions"><button id="play">Play</button><button id="reverse">Reverse</button><button id="start">Start</button><button id="half">Halfway</button></div>
+<label for="frame">Frame<input type="range" id="frame" min="0" max="48" step="0.25" value="0"><output id="count" for="frame"></output></label>
+</div>
+<p id="hint">Play the bend, then try 8 bits. Drag to orbit. Turn off the stripe to see the actual opening.</p>
+<p id="detail">The 4-bit stress test gives each pad just 16 heights. One grid keeps both sides in step, even when it makes the contour rougher. The stripe marks contact with a fixed width. The gap label shows the widest opening along the crease. <a href="../appendix.html#seamgrid">See the measurements</a>.</p>
+</main>
+<script type="module" src="demo.mjs"></script>
+</body>
+</html>

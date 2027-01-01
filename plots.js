@@ -2,6 +2,7 @@ const swapArea=d=>['Median reduction in held swap area · %',d.groups.filter(g=>
 const primeBars=(d,k='peakGapMS')=>[({peakGapMS:'Longest callback gap · ms',restoreMS:'Preparation through frame zero · ms',openingSamples:'Callbacks during contact',keyToFirstMS:'Play to first callback return · ms'})[k],d.trials.map(r=>[({'2':'F2','14':'F14',both:'Both',none:'None',off:'Hidden',peak:'Ring'})[r.prime]+' '+(r.profile+1),r[k]])]
 const ringLabels=['Wrist','By 6.2','By 8']
 export const plots={
+ seamgrid:d=>['Largest gap with separate grids · µm',d.trials.map(t=>[t.bits+' bit',+(t.separate.gapMM*1000).toFixed(3)])],
  padseam:d=>['Central opening at full squeeze · mm²',d.trials.map((t,i)=>[['Even','Half correction','Full correction'][i],t.peakAreaMM2])],
  support:d=>['Largest hip drop with both boots planted · mm',Object.entries(d).map(([width,t])=>[width+' mm',t.biased.peak_drop_mm])],
  griparc:d=>['Largest center miss · mm',d.trials.map((t,i)=>[['Blend points','Rigid wheel','Moving pivot'][i],t.peakMiss])],

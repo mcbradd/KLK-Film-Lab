@@ -1,0 +1,115 @@
+{
+  "samples": 193,
+  "localMM": [
+    [
+      -16.799999237060547,
+      30.53690528869629
+    ],
+    [
+      -30.53690528869629,
+      6.536905765533447
+    ],
+    [
+      -30.53690528869629,
+      6.536905765533447
+    ]
+  ],
+  "sharedMM": [
+    -30.53690528869629,
+    30.53690528869629
+  ],
+  "trials": [
+    {
+      "bits": 4,
+      "separate": {
+        "gapMM": 2.74738121,
+        "overlapMM": 2.61476195,
+        "peakErrorMM": 1.57721996,
+        "rmsErrorMM": 0.70248985,
+        "open": 193,
+        "crossed": 193,
+        "peakFrame": 0,
+        "peakX": 0
+      },
+      "together": {
+        "gapMM": 0,
+        "overlapMM": 0,
+        "peakErrorMM": 2.03575516,
+        "rmsErrorMM": 1.00415133,
+        "open": 0,
+        "crossed": 0,
+        "peakFrame": 0,
+        "peakX": 0
+      }
+    },
+    {
+      "bits": 8,
+      "separate": {
+        "gapMM": 0.15912724,
+        "overlapMM": 0.1612606,
+        "peakErrorMM": 0.09273529,
+        "rmsErrorMM": 0.03907488,
+        "open": 193,
+        "crossed": 193,
+        "peakFrame": 7,
+        "peakX": -36
+      },
+      "together": {
+        "gapMM": 0,
+        "overlapMM": 0,
+        "peakErrorMM": 0.11971474,
+        "rmsErrorMM": 0.05761004,
+        "open": 0,
+        "crossed": 0,
+        "peakFrame": 0,
+        "peakX": 0
+      }
+    },
+    {
+      "bits": 12,
+      "separate": {
+        "gapMM": 0.00999641,
+        "overlapMM": 0.01014042,
+        "peakErrorMM": 0.00576687,
+        "rmsErrorMM": 0.00245052,
+        "open": 193,
+        "crossed": 193,
+        "peakFrame": 11,
+        "peakX": -1
+      },
+      "together": {
+        "gapMM": 0,
+        "overlapMM": 0,
+        "peakErrorMM": 0.00745678,
+        "rmsErrorMM": 0.00354476,
+        "open": 0,
+        "crossed": 0,
+        "peakFrame": 0,
+        "peakX": 0
+      }
+    },
+    {
+      "bits": 16,
+      "separate": {
+        "gapMM": 0.00063372,
+        "overlapMM": 0.00061923,
+        "peakErrorMM": 0.00036097,
+        "rmsErrorMM": 0.00015344,
+        "open": 193,
+        "crossed": 193,
+        "peakFrame": 10,
+        "peakX": -24
+      },
+      "together": {
+        "gapMM": 0,
+        "overlapMM": 0,
+        "peakErrorMM": 0.00046587,
+        "rmsErrorMM": 0.00022343,
+        "open": 0,
+        "crossed": 0,
+        "peakFrame": 0,
+        "peakX": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "title": "Why a seam splits after export",
+  "question": "When two meshes share a moving edge, does rounding their heights separately pull the edge apart?",
+  "method": "Start with the closed pads from study 203. Bend them together over 48 keys. Hold horizontal positions and depth fixed. Round boundary heights on a grid that spans each pad’s range across the clip, then repeat with one grid spanning all three pads. Decode to 32-bit floats and interpolate between keys. At 4, 8, 12 and 16 bits, check both 36 mm branches of the Y every quarter frame. The 193 samples include the repeated endpoint. Measure vertical separation and overlap at every matching 1 mm station. Compare boundary heights with the unrounded bend, including the outer edges.",
+  "finding": "At 8 bits, separate grids opened a gap up to 0.159 mm and pushed the pads into each other by up to 0.161 mm. A shared grid kept both branches aligned at every tested precision. The wider range also made the steps between heights larger. At 8 bits the root mean square height error rose from 0.039 to 0.058 mm. Increasing precision alone left a measurable gap even at 16 bits.",
+  "limitation": "The 4-bit example exaggerates the effect. This test rounds one coordinate of matched profiles and uses the same interpolation on every pad. It does not write a glTF file, predict an exporter’s settings or test a skinned character. A shared grid cannot repair mismatched topology or skin weights. The fixed-width stripe shows the sign of the error on the central 72 mm, including differences too small to see at screen resolution.",
+  "next": "Try a common grid around the touching parts only. Export the bent seam with separate transforms and compare decoded positions after skinning. Check the contour and contact independently.",
+  "sources": [
+    {"title":"Bend the seam","url":"./seamgrid/index.html","note":"Try 8 bits and toggle the inspection stripe to compare the visible and measured differences."},
+    {"title":"Build the starting seam","url":"./padseam/index.html","note":"Study 203 closes the original gap before rounding."},
+    {"title":"Height encoder","url":"./seamgrid/motion.mjs","note":"Fixed clip bounds, integer height codes, interpolation and signed clearance."},
+    {"title":"Inspection stripe","url":"./seamgrid/stripe.mjs","note":"Split each interval where the sign changes. Mark both faces at a fixed width."},
+    {"title":"Shared cameras","url":"./seamgrid/demo.mjs","note":"One clock drives both copies of the original pad model."},
+    {"title":"Replay the comparison","url":"./seamgrid/test.mjs","note":"Check all four precisions, the unrounded source, reverse seeking and the loop."},
+    {"title":"Saved measurements","url":"./seamgrid/result.json","note":"Peak gap, crossing, peak position error and root mean square error in millimetres."},
+    {"title":"Independent mesh check","url":"./seamgrid/mesh-check.mjs","note":"Run node seamgrid/mesh-check.mjs to measure the actual Three.js buffers at all 1,544 quantized samples."},
+    {"title":"Browser checks","url":"./seamgrid/browser.py","note":"Supply the site root URL to check the rendered signals, precision selector, touch and fallback."},
+    {"title":"Khronos mesh quantization","url":"https://github.com/KhronosGroup/glTF/blob/main/extensions/2.0/Khronos/KHR_mesh_quantization/README.md#encoding-quantized-data","note":"The implementation notes describe the trade-off between local precision and agreement at boundaries."},
+    {"title":"glTF linear interpolation","url":"https://github.com/KhronosGroup/glTF/blob/main/specification/2.0/Specification.adoc#interpolation-lerp","note":"The trial uses this weighted average on decoded heights."}
+  ]
+}
