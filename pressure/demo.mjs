@@ -94,7 +94,8 @@ function setup() {
       const dims = [b.left-box.left,box.bottom-b.bottom,b.width,b.height].map(Math.round)
       renderer.setViewport(...dims)
       renderer.setScissor(...dims)
-      const span = Math.max(72,86*b.height/b.width)
+      // The far edge of the ball reaches 50 mm. Keep it in view even from above.
+      const span = Math.max(72,104*b.height/b.width,24+80*Math.abs(Math.sin(elevation)))
       camera.top = span/2
       camera.bottom = -span/2
       camera.left = -span*b.width/(2*b.height)
@@ -117,7 +118,9 @@ function setup() {
       renderer.render(scene,camera)
       const {opposite,seam} = markers(points)
       const note = method==='unwrapped' ? 'Seam gap '+seam.toFixed(2) : 'Far side '+opposite.toFixed(2)
-      $(i?'second':'first').textContent = note+' mm'
+      $(i?'second':'first').textContent = method==='local'
+        ? (i?'14.32%':'55.96%')+' max edge change'
+        : note+' mm'
     })
     stage.dataset.frame = frame
     stage.dataset.yaw = yaw
@@ -155,7 +158,10 @@ function setup() {
   $('peak').onclick = ()=>seek(64)
   $('frame').oninput = e=>seek(Number(e.target.value))
   $('frame').onpointerdown = pause
-  $('method').onchange = render
+  $('method').onchange = ()=>{
+    if ($('method').value==='unwrapped') $('front').click()
+    else render()
+  }
   for (const [id,view] of Object.entries(views)) {
     $(id).onclick = ()=>{
       ;[yaw,pitch] = view

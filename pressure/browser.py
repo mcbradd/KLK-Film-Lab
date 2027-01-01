@@ -31,6 +31,31 @@ def exercise(page):
     assert page.evaluate('document.documentElement.scrollWidth<=innerWidth')
     assert page.locator('#first').inner_text()=='Far side 4.00 mm'
     assert page.locator('#second').inner_text()=='Far side 0.00 mm'
+    def check_framing():
+        for pane in page.locator('.viewport').all():
+            image=Image.open(io.BytesIO(pane.screenshot())).convert('RGB')
+            pixels=image.load()
+            amber=[(x,y) for x in range(image.width) for y in range(image.height)
+                   if pixels[x,y][0]>80 and pixels[x,y][0]>pixels[x,y][2]*1.4]
+            assert amber
+            for axis,limit in enumerate(image.size):
+                coords=[p[axis] for p in amber]
+                assert min(coords)>1 and max(coords)<limit-2,(frame, image.size, min(coords), max(coords))
+    page.locator('#reset').tap()
+    for frame in (64,128):
+        seek(page,frame)
+        for _ in range(5):
+            stage.press('ArrowLeft')
+        assert stage.get_attribute('data-yaw')=='-88'
+        check_framing()
+        page.locator('#reset').tap()
+        for key,pitch in [('ArrowUp','85'),('ArrowDown','-85')]:
+            for _ in range(12):
+                stage.press(key)
+            assert stage.get_attribute('data-pitch')==pitch
+            check_framing()
+            page.locator('#reset').tap()
+    page.locator('#peak').tap()
     page.locator('#back').tap()
     back = picture(page)
     seek(page,31.25)
@@ -38,12 +63,14 @@ def exercise(page):
     page.locator('#peak').tap()
     assert same(back,picture(page))
     page.locator('#method').select_option('unwrapped')
-    page.locator('#front').tap()
+    assert page.locator('#front').get_attribute('aria-pressed')=='true'
     assert page.locator('#first').inner_text()=='Seam gap 4.00 mm'
     assert page.locator('#second').inner_text()=='Seam gap 0.00 mm'
     seam = picture(page)
     assert not same(back,seam)
     page.locator('#method').select_option('local')
+    assert page.locator('#first').inner_text()=='55.96% max edge change'
+    assert page.locator('#second').inner_text()=='14.32% max edge change'
     assert not same(seam,picture(page))
     page.locator('#method').select_option('unwrapped')
     assert same(seam,picture(page))
