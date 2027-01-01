@@ -1,0 +1,35 @@
+{
+  "title": "Eyelid precision on a turning strip",
+  "question": "Can a small residual stream preserve thin eyelid triangles during a blink and head turn?",
+  "method": "Generate a curved strip with 25 columns and three rows. The inner band is 0.05 mm wide and the outer band is 1.2 mm wide. Animate one blink, yaw and pitch across 64 poses. Round world coordinates to micrometres, then round to a 0.2 mm grid stored as signed 16-bit integers. Select every corner of triangles under 0.04 square mm at pose zero. Store a shared bit mask and signed 8-bit residuals per selected coordinate to recover the 0.001 mm grid. Compare 3D triangle areas with the unrounded pose. Flag changes over 50% and count ratios below one billionth as collapses.",
+  "finding": "All 64 coarse poses had warnings. Across 6,144 triangle samples, 3,074 triggered warnings and 2,126 collapsed. With extra precision on 50 of 75 vertices, both counts fell to zero. Maximum area error on the thin band fell from 620.448% to 2.202%. The mask and residuals added 9,610 bytes to 28,800 bytes of raw coordinates.",
+  "limitation": "The wider band still reached 49.993% area error. The 50% threshold is a study choice. Area magnitude can miss flipped triangles. The fixed mask may miss faces that shrink later. Byte counts exclude topology, headers and compression. This synthetic geometry test measures neither rendered appearance nor playback performance.",
+  "next": "Select corners across the full motion, then check signed orientation, eyelid contact and the compressed payload before testing a close-up.",
+  "sources": [
+    {
+      "title": "Inspect a pose",
+      "url": "./lidprecision/index.html",
+      "note": "Scrub the warning plot and compare area errors for both decoding methods."
+    },
+    {
+      "title": "Strip and coordinate codec",
+      "url": "./lidprecision/strip.mjs",
+      "note": "Original geometry, static mask and signed residual round trip."
+    },
+    {
+      "title": "Reproduce the area test",
+      "url": "./lidprecision/test.mjs",
+      "note": "Import run() to regenerate every sample and byte count."
+    },
+    {
+      "title": "Pose counts",
+      "url": "./lidprecision/result.json",
+      "note": "Warnings per pose and peak errors across both bands."
+    },
+    {
+      "title": "Browser verification",
+      "url": "./lidprecision/browser.py",
+      "note": "Run with Playwright and Chrome. Pass the site root for a deployed check."
+    }
+  ]
+}

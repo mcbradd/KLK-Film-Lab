@@ -15,7 +15,7 @@ const catalog=json(new URL('catalog.json',root))
 assert.deepEqual(Object.keys(catalog).sort(),Object.keys(plots).sort())
 const {lessons}=await import('./lessons.js')
 for(const lesson of lessons)assert.ok(lesson.studies.every(id=>catalog[id]),lesson.id)
-const same=['rafresume','layerseek','hairfollow','neck-sanity','precision','hairfinal','recovery','haircap','hairpose','hairmark','touchqa','touchfix','tapstudy','gesture','joinview','joinplay','assembly','neckview','neckjoin','texseam','throat','chinlight','headcheck','chinproof','chinshape','chinview','chinfit','jaw','midface','skyfix','stability','travel','wavemotion','waveguard','wavefade','wavefilm','waveseat','wave','heartturn','heart','surround','island','fringe','eyetime','eyeview','blinkfit','iris','seamblink','sight','lids','glance','eyetrack','offarm','guardarm','bakeview','bakearm','affview','arcfix','deptharm','finalarm','wearvis','worn','skin09','pose','exposed','bend','start','topology','early','blind','reopen','neck','fullprime','glow', 'ignition', 'handoff', 'spark', 'later', 'feedback', 'rigfit', 'mark', 'slew','grounding','continuity','pull','shared', 'size', 'response', 'timestamps', 'sole','tempo', 'offscreen', 'housing', 'perspective', 'waist', 'filaments','pivot','profile','falloff','sleeve','route09', 'nape', 'scenebc', 'stalls', 'delayed', 'seams09', 'wrap','half','midplay','resident','poster','guides','blocks','transfer09','arc','clocks','preload','neutral','gpu09','taper','sustain','prime','rates','framing','seat','sound09','threads','actor','decoded','prop','socket','morph','strength','filament','retry','spacing','layers','preference','hinge','subhair','mute','quathair','clearance','elbow','grip','studio','hair','hairfit','rig','blade','revision','mount','wings','gaze','ground','transport','clock','sync']
+const same=['lidprecision','rafresume','layerseek','hairfollow','neck-sanity','precision','hairfinal','recovery','haircap','hairpose','hairmark','touchqa','touchfix','tapstudy','gesture','joinview','joinplay','assembly','neckview','neckjoin','texseam','throat','chinlight','headcheck','chinproof','chinshape','chinview','chinfit','jaw','midface','skyfix','stability','travel','wavemotion','waveguard','wavefade','wavefilm','waveseat','wave','heartturn','heart','surround','island','fringe','eyetime','eyeview','blinkfit','iris','seamblink','sight','lids','glance','eyetrack','offarm','guardarm','bakeview','bakearm','affview','arcfix','deptharm','finalarm','wearvis','worn','skin09','pose','exposed','bend','start','topology','early','blind','reopen','neck','fullprime','glow', 'ignition', 'handoff', 'spark', 'later', 'feedback', 'rigfit', 'mark', 'slew','grounding','continuity','pull','shared', 'size', 'response', 'timestamps', 'sole','tempo', 'offscreen', 'housing', 'perspective', 'waist', 'filaments','pivot','profile','falloff','sleeve','route09', 'nape', 'scenebc', 'stalls', 'delayed', 'seams09', 'wrap','half','midplay','resident','poster','guides','blocks','transfer09','arc','clocks','preload','neutral','gpu09','taper','sustain','prime','rates','framing','seat','sound09','threads','actor','decoded','prop','socket','morph','strength','filament','retry','spacing','layers','preference','hinge','subhair','mute','quathair','clearance','elbow','grip','studio','hair','hairfit','rig','blade','revision','mount','wings','gaze','ground','transport','clock','sync']
 const cases={}
 for(const [id,plot] of Object.entries(plots)){
  const directory=new URL(id+'/',root)
@@ -179,6 +179,12 @@ assert.equal(cases.joinplay.drift+cases.joinplay.error,0)
 assert.equal(cases.joinview.seam[5].mean,2.294)
 assert.equal(cases.gesture.checks.length,2)
 assert.equal(cases.tapstudy.summary.missing,40)
+const lidCase=cases.lidprecision
+assert.deepEqual(lidCase.totals.map(t=>[t.warningFrames,t.collapsed]),[[64,2126],[0,0]])
+assert.equal(lidCase.baseBytes,28800)
+assert.equal(lidCase.residualBytes,9610)
+assert.equal(lidCase.trace.length,64)
+assert.ok(lidCase.totals[1].thinErrorPercent<2.3)
 const resume=cases.rafresume
 assert.deepEqual(resume.totals,{runs:900,stale:675,backwards:540,fixedBackwards:0,wholeBins:123,freshMismatch:0,ends:900})
 assert.deepEqual(resume.repeat,{replacements:75,activeReplacements:15,pausedCallbacks:90,endpointChecks:15})

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Eyelid precision on a turning strip</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#151b29;color:#f2f4f8;font:16px/1.5 system-ui,sans-serif}
+main{max-width:880px;margin:auto;padding:24px 16px}
+a,.coarse{color:#ffba80}
+.corrected{color:#72e4c3}
+h1{font-size:clamp(24px,4vw,35px);line-height:1.2}
+p{color:#c7cdde;max-width:70ch}
+label{display:flex;justify-content:space-between}
+input{width:100%;accent-color:#ffb574;height:36px;margin:0}
+canvas{display:block;width:100%;background:#20293c;border-radius:8px;cursor:crosshair}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:4px 0 12px}
+.pair canvas{cursor:default;background:#0c1322;border:1px solid #3f495e}
+figure{margin:0}figcaption{font-size:14px;font-weight:600;margin-bottom:5px}
+.note{font-size:14px;margin-top:10px}h2{font:600 16px system-ui;margin:18px 0 8px}
+@media(max-width:540px){.pair{grid-template-columns:1fr;gap:10px}}
+table{width:100%;border-collapse:collapse;text-align:right;font-variant-numeric:tabular-nums}
+td,th{padding:10px 0;border-bottom:1px solid #3d4659}
+th:first-child{text-align:left}
+@media(max-width:500px){table{font-size:14px}}
+</style>
+<main>
+<a href="../appendix.html#lidprecision">Back to the study</a>
+<h1>Why a thin eyelid can disappear</h1>
+<p>Scrub this synthetic blink. On a 0.2 mm grid, points on opposite edges of the lid can land in the same place. Saving an extra byte per coordinate for 50 of the 75 vertices restores the narrow band.</p>
+<label for="pose">Pose <output id="frame">0 / 63</output></label>
+<input id="pose" type="range" min="0" max="63" value="0">
+<div class="pair">
+<figure><figcaption class="coarse">0.2 mm grid</figcaption><canvas id="base" width="840" height="272" aria-label="Coarse strip with marked collapses"></canvas></figure>
+<figure><figcaption class="corrected">0.001 mm on the thin band</figcaption><canvas id="fine" width="840" height="272" aria-label="Strip with precision restored on the rim"></canvas></figure>
+</div>
+<p class="note">The two views use the same scale and show the decoded triangles. Pink dots mark faces that collapse in 3D. The thin band is just 0.05 mm wide.</p>
+<h2>Faces with more than 50% area change per pose</h2>
+<canvas id="plot" width="848" height="200" aria-label="Warning counts over 64 poses. Select a bar to inspect its pose."></canvas>
+<table>
+<thead><tr><th scope="col">Current pose</th><th scope="col" class="coarse">Grid</th><th scope="col" class="corrected">Residual</th></tr></thead>
+<tbody id="rows"></tbody>
+</table>
+<p id="bytes"></p>
+<p>Compare area magnitudes against the unrounded strip. A triangle can flip while keeping its area. The wider band still approaches the warning threshold.</p>
+</main>
+<script type="module" src="./demo.mjs"></script>
+</html>
