@@ -2,6 +2,9 @@ const swapArea=d=>['Median reduction in held swap area · %',d.groups.filter(g=>
 const primeBars=(d,k='peakGapMS')=>[({peakGapMS:'Longest callback gap · ms',restoreMS:'Preparation through frame zero · ms',openingSamples:'Callbacks during contact',keyToFirstMS:'Play to first callback return · ms'})[k],d.trials.map(r=>[({'2':'F2','14':'F14',both:'Both',none:'None',off:'Hidden',peak:'Ring'})[r.prime]+' '+(r.profile+1),r[k]])]
 const ringLabels=['Wrist','By 6.2','By 8']
 export const plots={
+ reach:d=>['Largest change in elbow velocity · ° per frame',[
+  ...d.trials.map(t=>['Lock '+t.guess+'%',t.locked.peakFlexDelta2Deg]),['Ease 100%',d.trials[2].free.peakFlexDelta2Deg]
+ ]],
  pairshift:d=>['Same total with different pairs · poses out of 41',d.rows.map((r,i)=>[['Swap','Rigid','Lift R'][i],r.hidden])],
  loomphase:d=>['Peak changed pixels per pose',[['Flat uniform',Math.max(...d.map(r=>r.flat))],['Attribute',Math.max(...d.map(r=>r.attribute))],['Clock +0.25 s',Math.max(...d.map(r=>r.control))]]],
  strandfit:d=>['Added overlaps by rounding method',d.rows.map((r,i)=>[['Nearest','Angle','Joint'][i],r.added])],

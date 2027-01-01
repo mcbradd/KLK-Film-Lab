@@ -1,0 +1,21 @@
+{
+  "title": "The hidden wrist",
+  "question": "Can a smooth guess about a hidden wrist make the visible elbow snap?",
+  "method": "Compare two 300 mm rods joined at an elbow over 49 poses. Fix the shoulder and keep the wrist 480 mm to the right on one orthographic camera ray. Bend the green elbow smoothly from 56° to 48° and back. Derive wrist depth from that bend. During full shutter closure, add a fourth-power cosine pulse to this depth. At 100% the guessed depth peaks 0.003 mm below the deepest reachable point on the ray. Solve the red elbow above the midpoint to reach the guess. The bend plane turns with the wrist. Compare successive changes in flex using the absolute second difference over three samples. Check both lengths and reconstruct the wrist independently from the first rod and flex. Repeat with half and zero pulse, shuffled seeks and finer samples around the reversal.",
+  "finding": "The red arm meets the guessed wrist exactly. At the deepest guess its elbow bends from 17.94° to 0.28° and back in two frames. At frame 24 the change between consecutive one-frame bend increments reaches 35.32° per frame, versus 0.068° for the green arm. From the side the green wrist misses the mark by 95.34 mm. From the front both wrist centers project to the same point throughout. With no extra depth both motions agree.",
+  "limitation": "This is a designed stress case near full reach. The smooth bend is an authored alternative with known timing. Neither path recovers a true hidden wrist from an image. The visible elbow itself could constrain the choice. The reversal is steep but continuous. The sampled change depends on frame spacing. These rods have no shoulder motion, skin or contact requirements. Playback slows each step to 150 ms.",
+  "next": "Check the visible elbow against nearby poses before relaxing a guessed wrist depth. For an actual grip, keep the contact constraint and test a shoulder adjustment separately.",
+  "sources": [
+    {"title":"Orbit both arms","url":"./reach/index.html","note":"Compare frames 23 through 25. Switch to Side view and change the depth guess."},
+    {"title":"Original arm motion","url":"./reach/arm.mjs","note":"Closed-form geometry with a fixed upward bend direction and changing plane."},
+    {"title":"Replay the checks","url":"./reach/test.mjs","note":"Call run() to repeat all trials and the subframe test. Frame step is in source samples."},
+    {"title":"Bend and wrist traces","url":"./reach/result.json","note":"Angles in degrees, distances in millimeters. The second differences use unit frame spacing. The substep table gives the change of signed velocity at the midpoint."},
+    {"title":"Browser checks","url":"./reach/browser.py","note":"Run with Python, Playwright, Chrome and the site root URL. Phone widths and touch are emulated."},
+    {"title":"Ozz two-bone sample","url":"https://github.com/guillaumeblanc/ozz-animation/blob/master/samples/two_bone_ik/README.md","note":"The sample explains how relaxing a target near extension can avoid a snap."},
+    {"title":"Ozz target softening","url":"https://github.com/guillaumeblanc/ozz-animation/blob/master/src/animation/runtime/ik_two_bone_job.cc","note":"The MIT-licensed implementation softens reach along a target vector. Our separate fixture changes only camera depth and uses a prescribed elbow arc."},
+    {"title":"MHFormer","url":"https://arxiv.org/abs/2111.12707","note":"Li and colleagues discuss ambiguity and self-occlusion when inferring 3D from a single video. This study does not run their estimator."},
+    {"title":"DiffPose","url":"https://github.com/bastianwandt/DiffPose","note":"The authors model multiple plausible poses. No code, data or weights from that project were used."},
+    {"title":"BussIK-js","url":"https://github.com/jsdf/BussIK-js/blob/master/src/lib/Jacobian.js","note":"An alternative implementation of damped iterative IK. The two-rod comparison uses its own analytic solution and imports no solver code."},
+    {"title":"BussIK-js video lead on X","url":"https://x.com/ur_friend_james/status/990874071549198336","note":"Linked from the project README. The post was unavailable for direct review. No result depends on it."}
+  ]
+}

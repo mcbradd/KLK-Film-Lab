@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../vendor/font.css">
+<title>The hidden wrist · Film Lab</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--paper:#f8f6f2;--muted:#bac7d8;--line:#344761;--warm:#ffae78;--sea:#71e6d4}
+body{margin:clamp(16px,4vh,42px) auto;width:min(93%,1120px);background:#0c111e;color:var(--paper);font:17px/1.45 Figtree,system-ui,sans-serif}
+a{color:var(--warm);text-underline-offset:4px}
+header,figcaption,.actions,.tips{display:flex;align-items:center;justify-content:space-between;gap:8px}
+header,footer,.tips{font-size:15px}
+h1{font-size:clamp(32px,4vw,52px);letter-spacing:-.045em;line-height:1.05;margin:.57em 0 .22em}
+p{margin:0 0 1em;color:var(--muted)}
+#stage{display:grid;grid-template-columns:1fr 1fr;gap:12px;position:relative;touch-action:pan-y;cursor:grab}
+#stage:active{cursor:grabbing}
+figure{margin:0;min-width:0;border:1px solid var(--line);border-radius:16px;background:radial-gradient(ellipse at 51% 52%,#293f5e,#172539 70%,#121e32);overflow:hidden}
+figcaption,.tips{padding:14px 18px 0;font-weight:650}
+figcaption{color:#ff9e89;font-size:20px}
+figure+figure figcaption{color:var(--sea)}
+figcaption output{font-size:16px;font-weight:500;color:var(--paper)}
+output{white-space:nowrap;font-variant-numeric:tabular-nums}
+.viewport{aspect-ratio:2.55;position:relative}
+.tips{color:var(--muted);font-weight:500;padding:0 18px 14px}
+.tips output{color:var(--paper)}
+canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.controls{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin:18px 0 10px}
+label{display:grid;grid-template-columns:auto 1fr 4.5em;align-items:center;gap:10px}
+label output{text-align:right;color:var(--warm)}
+input{margin:0;min-width:0;width:100%;height:44px;accent-color:var(--warm)}
+.track{display:flex;background:linear-gradient(to right,transparent 0 33.33%,#2b445e 33.33% 66.66%,transparent 66.66%) center/100% 24px no-repeat}
+button{min-height:44px;flex:1;border:1px solid #52647e;color:inherit;background:#19263b;cursor:pointer;border-radius:24px;font:inherit;padding:6px}
+button:hover{border-color:var(--warm)}
+button[aria-pressed=true]{background:#32455f;border-color:#a3b6d2}
+#play{color:#0c111e;background:var(--warm);border-color:var(--warm);font-weight:650}
+:focus-visible{outline:3px solid white;outline-offset:3px}
+#hint{color:var(--paper);margin:12px 0}
+footer{border-top:1px solid var(--line);padding-top:14px}
+footer p{margin-bottom:.5em}
+#still{max-width:100%;display:block}
+[hidden]{display:none!important}
+@media(max-width:760px){
+body{font-size:16px}
+#stage,.controls{grid-template-columns:1fr;gap:8px}
+figcaption,.tips{padding:8px 12px 0;font-size:16px}
+figcaption output,.tips{font-size:14px}
+.tips{padding:0 12px 8px}
+.viewport{max-height:195px}
+.controls{gap:2px;margin-top:5px}
+h1{margin-top:.42em}
+p{margin-bottom:.6em}
+button{font-size:15px}
+}
+</style>
+<header><a href="../appendix.html#reach">← Film Lab research</a><a href="result.json">Pose data</a></header>
+<main>
+<h1>The hidden wrist</h1>
+<p>Watch the elbow when the shutter covers the wrist. Drag either arm to look behind it.</p>
+<div id="stage" tabindex="0" role="group" aria-label="Linked 3D views. Use left and right arrows to orbit.">
+<figure><figcaption>Lock the wrist <output id="lockAngle"></output></figcaption>
+<div class="viewport"></div>
+<div class="tips">Follow the guessed depth <output id="lockGap">On target</output></div></figure>
+<figure><figcaption>Ease the elbow <output id="freeAngle"></output></figcaption>
+<div class="viewport"></div>
+<div class="tips">Keep a gentle bend <output id="freeGap"></output></div></figure>
+<canvas aria-hidden="true"></canvas>
+</div>
+<div id="fallback" hidden>
+<img id="still" alt="At frame 24 the red arm is nearly straight. The green arm keeps a 48 degree bend.">
+<p>WebGL is unavailable. This still shows the front view at frame 24 with the deepest guess. The green wrist falls 95 mm short.</p>
+</div>
+<div class="controls">
+<div>
+<div class="actions"><button id="play">Play</button><button id="replay">Replay</button><button id="snap">Frame 24</button></div>
+<label>Frame <span class="track"><input id="frame" type="range" min="0" max="48" value="24"></span><output id="number" for="frame"></output></label>
+</div>
+<div>
+<div class="actions"><button id="front">Front view</button><button id="side">Side view</button></div>
+<label>Depth guess <input id="guess" type="range" min="0" max="100" value="100"><output id="percent" for="guess"></output></label>
+</div>
+</div>
+<p id="hint"></p>
+</main>
+<footer>
+<p>The blue band on the frame slider marks frames 16–32 with the shutter closed. Dots trace the last six elbow positions. The white ring marks the wrist target.</p>
+<p>At 0% both arms agree. At 100% the guess takes the red arm almost to full reach. Both wrist centers line up from the front at every frame. A real grip would need its own contact check. <a href="../appendix.html#reach">Method and limits</a></p>
+</footer>
+<script type="module" src="./demo.mjs"></script>
+</html>
