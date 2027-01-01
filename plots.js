@@ -2,6 +2,7 @@ const swapArea=d=>['Median reduction in held swap area · %',d.groups.filter(g=>
 const primeBars=(d,k='peakGapMS')=>[({peakGapMS:'Longest callback gap · ms',restoreMS:'Preparation through frame zero · ms',openingSamples:'Callbacks during contact',keyToFirstMS:'Play to first callback return · ms'})[k],d.trials.map(r=>[({'2':'F2','14':'F14',both:'Both',none:'None',off:'Hidden',peak:'Ring'})[r.prime]+' '+(r.profile+1),r[k]])]
 const ringLabels=['Wrist','By 6.2','By 8']
 export const plots={
+ spincloth:d=>['Minimum center width · %',d.trials.flatMap(t=>t.measures.map(m=>[t.spin+'° · '+m.method,m.minimum]))],
  fanseek:d=>['Position track and decoded slots · bytes',[['Full rows',d.fullBytes],...d.trials.map(t=>[t.block+' keys per block',t.storage])]],
  padcontact:d=>['Gap at full bend · % of nominal base width',d.trials.flatMap(t=>[[t.method+' · upper',t.bent.upper],[t.method+' · lower',t.bent.lower]])],
  fingertip:d=>['Minimum volume retained · %',d.trials.map(t=>[t.angle+'° · '+t.segments+' segments',t.minimum])],

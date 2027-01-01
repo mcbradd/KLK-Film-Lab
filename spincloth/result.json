@@ -1,0 +1,172 @@
+{
+  "poses": 241,
+  "stations": 65,
+  "vertices": 715,
+  "trials": [
+    {
+      "spin": 90,
+      "keys": 4,
+      "measures": [
+        {
+          "method": "Chord",
+          "midpoint": 70.7107,
+          "minimum": 70.7107,
+          "minAnyStation": 70.7107,
+          "signedTravel": 90,
+          "maxHeadingError": 5.6809,
+          "maxError": 0.188
+        },
+        {
+          "method": "Local",
+          "midpoint": 100,
+          "minimum": 100,
+          "minAnyStation": 100,
+          "signedTravel": 90,
+          "maxHeadingError": 0,
+          "maxError": 0
+        },
+        {
+          "method": "Adaptive",
+          "midpoint": 96.5926,
+          "minimum": 96.5926,
+          "minAnyStation": 96.5926,
+          "signedTravel": 90,
+          "maxHeadingError": 6.389,
+          "maxError": 0.0895
+        }
+      ]
+    },
+    {
+      "spin": 120,
+      "keys": 5,
+      "measures": [
+        {
+          "method": "Chord",
+          "midpoint": 50,
+          "minimum": 50,
+          "minAnyStation": 50,
+          "signedTravel": 120,
+          "maxHeadingError": 2.2506,
+          "maxError": 0.2799
+        },
+        {
+          "method": "Local",
+          "midpoint": 100,
+          "minimum": 100,
+          "minAnyStation": 100,
+          "signedTravel": 120,
+          "maxHeadingError": 0,
+          "maxError": 0
+        },
+        {
+          "method": "Adaptive",
+          "midpoint": 100,
+          "minimum": 96.5926,
+          "minAnyStation": 96.5926,
+          "signedTravel": 120,
+          "maxHeadingError": 6.0292,
+          "maxError": 0.0798
+        }
+      ]
+    },
+    {
+      "spin": 180,
+      "keys": 7,
+      "measures": [
+        {
+          "method": "Chord",
+          "midpoint": 0,
+          "minimum": 0,
+          "minAnyStation": 0,
+          "signedTravel": null,
+          "maxHeadingError": null,
+          "maxError": 0.5275
+        },
+        {
+          "method": "Local",
+          "midpoint": 100,
+          "minimum": 100,
+          "minAnyStation": 100,
+          "signedTravel": 180,
+          "maxHeadingError": 0,
+          "maxError": 0
+        },
+        {
+          "method": "Adaptive",
+          "midpoint": 100,
+          "minimum": 96.5927,
+          "minAnyStation": 96.5927,
+          "signedTravel": 180,
+          "maxHeadingError": 5.2468,
+          "maxError": 0.0654
+        }
+      ]
+    },
+    {
+      "spin": 240,
+      "keys": 9,
+      "measures": [
+        {
+          "method": "Chord",
+          "midpoint": 50,
+          "minimum": 50,
+          "minAnyStation": 1.6648,
+          "signedTravel": -120,
+          "maxHeadingError": 180,
+          "maxError": 0.7841
+        },
+        {
+          "method": "Local",
+          "midpoint": 100,
+          "minimum": 100,
+          "minAnyStation": 100,
+          "signedTravel": 240,
+          "maxHeadingError": 0,
+          "maxError": 0
+        },
+        {
+          "method": "Adaptive",
+          "midpoint": 100,
+          "minimum": 96.5926,
+          "minAnyStation": 96.5926,
+          "signedTravel": 240,
+          "maxHeadingError": 4.5516,
+          "maxError": 0.0543
+        }
+      ]
+    },
+    {
+      "spin": 360,
+      "keys": 13,
+      "measures": [
+        {
+          "method": "Chord",
+          "midpoint": 100,
+          "minimum": 100,
+          "minAnyStation": 48.1754,
+          "signedTravel": 0,
+          "maxHeadingError": 180,
+          "maxError": 1.0423
+        },
+        {
+          "method": "Local",
+          "midpoint": 100,
+          "minimum": 100,
+          "minAnyStation": 100,
+          "signedTravel": 360,
+          "maxHeadingError": 0,
+          "maxError": 0
+        },
+        {
+          "method": "Adaptive",
+          "midpoint": 100,
+          "minimum": 96.5926,
+          "minAnyStation": 96.5926,
+          "signedTravel": 360,
+          "maxHeadingError": 3.4645,
+          "maxError": 0.0402
+        }
+      ]
+    }
+  ]
+}

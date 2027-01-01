@@ -1,0 +1,55 @@
+{
+  "title": "When satin spins between keys",
+  "question": "Can a moving ribbon retain its width and its intended spin between sparse position keys?",
+  "method": "Animate 65 horizontal sections of a 715-vertex satin strip. The center slides sideways while each station turns about the vertical axis. The ends travel 66% as far as the middle. Drive the roll and translation with a smooth clock that speeds up in the middle. Compare straight interpolation between two endpoint meshes, direct evaluation of the unwrapped local roll and linear interpolation between poses spaced every 30° of center travel. Sample 241 times for each turn. Measure width between opposite hem vertices and sum signed changes in heading at the center.",
+  "finding": "At 180° the two-key midpoint collapsed to zero width. Seven adaptive keys retained at least 96.59% of center width, with up to 5.25° of heading error. The two-key center reversed to −120° for an intended 240° turn. At 360° it kept full center width but traveled 0° and the ends narrowed to 48.18%. The local roll kept full width. Both local and adaptive methods preserved total center travel in all five tests.",
+  "limitation": "The local track has the authored angular path and cannot infer a hidden revolution from endpoints. The adaptive track uses that path to place keys and does not reproduce the timing exactly. Signed travel is undefined at the collapsed center. The strip uses prescribed horizontal sections, not a cloth solver. The readings cover vertex geometry and exclude simulation, lighting and performance.",
+  "next": "Try a changing spin axis with a moving centerline. Track the angle error and hem length at every station before reducing the key count.",
+  "sources": [
+    {
+      "title": "Orbit the satin",
+      "url": "./spincloth/index.html",
+      "note": "Compare Halfway and Between keys. Try 360° and watch the red and teal faces."
+    },
+    {
+      "title": "Section motion",
+      "url": "./spincloth/motion.mjs",
+      "note": "The angle clock, unwrapped local roll and adaptive key placement."
+    },
+    {
+      "title": "Satin mesh",
+      "url": "./spincloth/model.mjs",
+      "note": "The shared vertex buffer, edge markers and two-sided shader."
+    },
+    {
+      "title": "Linked views",
+      "url": "./spincloth/demo.mjs",
+      "note": "Scrub and orbit all three methods together."
+    },
+    {
+      "title": "Geometry checks",
+      "url": "./spincloth/test.mjs",
+      "note": "Run node spincloth/test.mjs to check signed travel and width."
+    },
+    {
+      "title": "Measurements",
+      "url": "./spincloth/result.json",
+      "note": "Center width, minimum at any station, angular error and maximum vertex error in model units."
+    },
+    {
+      "title": "Browser checks",
+      "url": "./spincloth/browser.py",
+      "note": "Supply the site root URL to test playback, scrubbing, orbit, layout and fallback."
+    },
+    {
+      "title": "Spin timing",
+      "url": "./spinclock/index.html",
+      "note": "The earlier fixed-axis experiment isolates signed travel between quaternion keys."
+    },
+    {
+      "title": "glTF interpolation",
+      "url": "https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html#interpolation-slerp",
+      "note": "The specification distinguishes linear position blending from quaternion interpolation. This example evaluates scalar roll directly."
+    }
+  ]
+}
