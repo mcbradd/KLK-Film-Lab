@@ -1,0 +1,60 @@
+{
+  "samples": 193,
+  "depthMM": 32,
+  "trials": [
+    {
+      "weight": 0,
+      "sightMM2": {
+        "front": 160.2,
+        "oblique": 0,
+        "back": 160.2,
+        "reset": 106.362
+      },
+      "peakGapMM": 12,
+      "peakAreaMM2": 160.2,
+      "peakVoidMM3": 5126.4,
+      "minClearanceMM": 0,
+      "topChangeMM": 0,
+      "closedSamples": 0,
+      "firstClosed": null,
+      "lastClosed": null,
+      "reopenedSamples": 80
+    },
+    {
+      "weight": 0.5,
+      "sightMM2": {
+        "front": 80.1,
+        "oblique": 0,
+        "back": 80.1,
+        "reset": 32.47
+      },
+      "peakGapMM": 6,
+      "peakAreaMM2": 80.1,
+      "peakVoidMM3": 2563.2,
+      "minClearanceMM": 0,
+      "topChangeMM": 0,
+      "closedSamples": 0,
+      "firstClosed": null,
+      "lastClosed": null,
+      "reopenedSamples": 80
+    },
+    {
+      "weight": 1,
+      "sightMM2": {
+        "front": 0,
+        "oblique": 0,
+        "back": 0,
+        "reset": 0
+      },
+      "peakGapMM": 0,
+      "peakAreaMM2": 0,
+      "peakVoidMM3": 0,
+      "minClearanceMM": 0,
+      "topChangeMM": 0,
+      "closedSamples": 33,
+      "firstClosed": 20,
+      "lastClosed": 28,
+      "reopenedSamples": 80
+    }
+  ]
+}

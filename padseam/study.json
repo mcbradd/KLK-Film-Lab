@@ -1,0 +1,20 @@
+{
+  "title": "Close the Y seam",
+  "question": "Can the middle of one pad fill the gap at a three-way seam while its top edge stays put?",
+  "method": "Move the lower pads inward by 6 mm each and close 14 mm of vertical separation. All three pads shorten by 20% away from the seam. Over the middle 40 mm, lower the orange underside by a tapered correction of up to 12 mm. Its weight follows the cube of the squeeze. Compare zero, half and full correction at 193 quarter-frame samples each. Check vertical clearance at every strip breakpoint and the lateral split between the lower pads. At peak squeeze, integrate the central opening between the straight segments spaced 1 mm apart. Extrude that section 32 mm. Trace parallel sightlines through the full depth at 8,000 columns on the near face, then repeat with half as many.",
+  "finding": "The even squeeze leaves a 12 mm gap. Half correction reduces it to 6 mm. Full correction closes the central opening for all 33 samples from frame 20 through 28, then releases without changing the upper edge relative to the even squeeze. Camera angle can fool the eye. The open seam exposes 160.2 mm² of background through the front face head-on, 106.36 mm² at the starting angle and none at the oblique preset.",
+  "limitation": "These pads have matching profiles along a straight seam. The correction adds 12 mm of local thickness at the center relative to the even squeeze. It models an artist’s chosen shape and makes no prediction about pressure, material volume or sealing. The sightline estimate measures area on the near face. It excludes shading, screen resolution and the outer corners.",
+  "next": "Offset one lower pad and bend the seam along its depth. Look for overlap and reopening at both ends before relying on a single correction.",
+  "sources": [
+    {"title":"Orbit the seam","url":"./padseam/index.html","note":"Compare Front and Oblique at full squeeze, then scrub past frame 28."},
+    {"title":"Profiles and rays","url":"./padseam/motion.mjs","note":"Compression, tapered displacement, contact and line of sight."},
+    {"title":"Pad construction","url":"./padseam/model.mjs","note":"Indexed caps, extruded sides and original woven textures."},
+    {"title":"Shared controls","url":"./padseam/demo.mjs","note":"One camera and clock for both panels."},
+    {"title":"Replay the comparison","url":"./padseam/test.mjs","note":"Check the moving sections and integrate the peak gap."},
+    {"title":"Measured results","url":"./padseam/result.json","note":"Includes the intermediate correction and all four views."},
+    {"title":"Independent mesh check","url":"./padseam/mesh-check.mjs","note":"Run node padseam/mesh-check.mjs from the repository root. It reconstructs the gap from the triangle vertices at all 579 poses and checks the returning positions."},
+    {"title":"Browser checks","url":"./padseam/browser.py","note":"Supply the site root URL to check renders, controls and fallback."},
+    {"title":"Pose Space Deformation","url":"https://scribblethink.org/Work/PSD/PSD.pdf","note":"Lewis, Cordner and Fong describe mapping pose parameters to local displacements."},
+    {"title":"Example-based Shape Deformation","url":"https://www.skinning.org/example-based.pdf","note":"Lewis explains shaping with pose examples. This study uses one hand-defined profile and one squeeze parameter."}
+  ]
+}
