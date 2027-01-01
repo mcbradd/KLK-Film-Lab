@@ -1,0 +1,40 @@
+{
+  "title": "Why a fingertip shrinks",
+  "question": "How many keys preserve the shape of a fingertip as it bends between two pads?",
+  "method": "Rotate one closed finger segment about a hinge by 90° or 120°. Interpolate each vertex between the two endpoint poses, then repeat with 2, 3, 4, 6 and 12 equal angular intervals. Measure the enclosed volume from signed triangle volumes at 121 evenly spaced times. Divide the distance from hinge to tip by its original length. The pads rotate rigidly to show the intended path.",
+  "finding": "A single straight path retained 50% of the original volume halfway through a 90° turn and 25% through a 120° turn. The corresponding tip radii were 70.71% and 50%. At 120° four segments preserved full volume at halfway because that pose was a key. Between keys the minimum fell to 93.30%. Twelve segments held at least 99.24%.",
+  "limitation": "The model uses a single hinge and rigid endpoint poses. The volume excludes the nail, stationary base and pads. The base overlaps the segment at the joint. The pads are visual guides and can intersect the surface. This test does not simulate compression or measure contact forces.",
+  "next": "Compare the same turn with a rotating joint and a blended knuckle. Check contact at each subdivision midpoint before choosing the key spacing.",
+  "sources": [
+    {
+      "title": "Orbit the finger",
+      "url": "./fingertip/index.html",
+      "note": "Choose Halfway and First dip to compare a key with the gap beside it."
+    },
+    {
+      "title": "Shape and motion",
+      "url": "./fingertip/model.mjs",
+      "note": "Generate the closed surface, interpolate vertices and measure volume."
+    },
+    {
+      "title": "Linked views",
+      "url": "./fingertip/demo.mjs",
+      "note": "Replay the bend and orbit both comparisons."
+    },
+    {
+      "title": "Geometry checks",
+      "url": "./fingertip/test.mjs",
+      "note": "Run node fingertip/test.mjs to compare triangle volumes against the exact planar scale factor."
+    },
+    {
+      "title": "Measurements",
+      "url": "./fingertip/result.json",
+      "note": "Halfway volume, minimum volume and minimum radius as percentages."
+    },
+    {
+      "title": "Browser checks",
+      "url": "./fingertip/browser.py",
+      "note": "Supply the site root URL for layout, playback and fallback checks."
+    }
+  ]
+}

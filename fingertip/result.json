@@ -1,0 +1,89 @@
+{
+  "samples": 121,
+  "trials": [
+    {
+      "angle": 90,
+      "segments": 1,
+      "halfway": 50,
+      "minimum": 50,
+      "radius": 70.7107
+    },
+    {
+      "angle": 90,
+      "segments": 2,
+      "halfway": 100,
+      "minimum": 85.3553,
+      "radius": 92.388
+    },
+    {
+      "angle": 90,
+      "segments": 3,
+      "halfway": 93.3013,
+      "minimum": 93.3013,
+      "radius": 96.5926
+    },
+    {
+      "angle": 90,
+      "segments": 4,
+      "halfway": 100,
+      "minimum": 96.194,
+      "radius": 98.0785
+    },
+    {
+      "angle": 90,
+      "segments": 6,
+      "halfway": 100,
+      "minimum": 98.2963,
+      "radius": 99.1445
+    },
+    {
+      "angle": 90,
+      "segments": 12,
+      "halfway": 100,
+      "minimum": 99.5722,
+      "radius": 99.7859
+    },
+    {
+      "angle": 120,
+      "segments": 1,
+      "halfway": 25,
+      "minimum": 25,
+      "radius": 50
+    },
+    {
+      "angle": 120,
+      "segments": 2,
+      "halfway": 100,
+      "minimum": 75,
+      "radius": 86.6025
+    },
+    {
+      "angle": 120,
+      "segments": 3,
+      "halfway": 88.3022,
+      "minimum": 88.3022,
+      "radius": 93.9693
+    },
+    {
+      "angle": 120,
+      "segments": 4,
+      "halfway": 100,
+      "minimum": 93.3013,
+      "radius": 96.5926
+    },
+    {
+      "angle": 120,
+      "segments": 6,
+      "halfway": 100,
+      "minimum": 96.9846,
+      "radius": 98.4808
+    },
+    {
+      "angle": 120,
+      "segments": 12,
+      "halfway": 100,
+      "minimum": 99.2404,
+      "radius": 99.6195
+    }
+  ]
+}
