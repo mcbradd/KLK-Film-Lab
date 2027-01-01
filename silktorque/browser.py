@@ -23,6 +23,19 @@ def exercise(p):
     p.evaluate('document.fonts.ready')
     assert p.evaluate('document.documentElement.scrollWidth<=innerWidth')
     stage=p.locator('#stage')
+    # A callback timestamp just before the Play tap must not undo a seek.
+    assert p.evaluate("""()=>{
+        const real=window.requestAnimationFrame, play=document.querySelector('#play')
+        let callback
+        try{
+            window.requestAnimationFrame=fn=>{callback=fn;return 0}
+            const stale=performance.now()-8
+            play.click()
+            callback(stale)
+            play.click()
+            return document.querySelector('#stage').dataset.frame
+        } finally { window.requestAnimationFrame=real }
+    }""")=='21'
     old,new=shot(p,0),shot(p,1)
     p.locator('#next').tap()
     assert stage.get_attribute('data-frame')=='22'

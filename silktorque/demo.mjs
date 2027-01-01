@@ -144,7 +144,8 @@ function setup(){
   function pause(){cancelAnimationFrame(handle);playing=false;$('play').textContent=frame===last?'Replay':'Play'}
   function tick(t){
     if(!playing)return
-    const f=Math.min(last,Math.max(0,Math.floor((t-anchor)*fps/1000)))
+    // The first callback timestamp can predate the Play tap.
+    const f=Math.min(last,Math.max(frame,Math.floor((t-anchor)*fps/1000)))
     if(f!==frame){frame=f;render()}
     if(frame===last)pause()
     else handle=requestAnimationFrame(tick)
