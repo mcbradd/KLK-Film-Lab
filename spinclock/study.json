@@ -1,0 +1,25 @@
+{
+  "title": "Fast spins between keys",
+  "question": "Can a sparse rotation cache preserve a complete revolution?",
+  "method": "Author twelve intervals around one axis. Ten advance 8° each and two advance 240° and 360°. Alternate quaternion signs and interpolate along the shorter arc. Compare one step per interval, steps of at most 30° and twelve steps per interval. Measure heading error and signed travel at 120 samples per interval.",
+  "finding": "The 13-key cache traveled −40° and reached 180° of heading error. Both the 31-key adaptive cache and the 145-key dense cache traveled 680° with zero peak error to six decimal places.",
+  "limitation": "The subdivision uses known source travel. Endpoints alone cannot reveal a hidden revolution. The trial assumes constant angular speed within each interval and a fixed axis. Key counts exclude storage overhead.",
+  "next": "Check changing axes and acceleration against a dense source before reducing joint tracks.",
+  "sources": [
+    {
+      "title": "Try the three tracks",
+      "url": "./spinclock/index.html",
+      "note": "Scrub through frames 5 to 7 or play at reduced speed."
+    },
+    {
+      "title": "Replay the measurements",
+      "url": "./spinclock/test.mjs",
+      "note": "Run the exported run function with Node."
+    },
+    {
+      "title": "glTF rotation interpolation",
+      "url": "https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html#interpolation-slerp",
+      "note": "The sign correction selects the shorter arc."
+    }
+  ]
+}

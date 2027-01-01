@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fast spins · KLK Film Lab</title>
+<style>
+body{margin:6vh auto;padding:0 16px;background:#080e18;color:#edf4ff;font:16px/1.5 system-ui;max-width:700px}
+a{color:#8ee8ef}canvas,input{width:100%}button{font:inherit;padding:8px 18px;border-radius:10px;background:#8ee8ef;color:#081727}
+</style>
+<a href="../">Film Lab</a>
+<h1>Fast spins between keys</h1>
+<p>Compare three caches. The two fast turns start at frames 5 and 6. The dense track follows the authored motion.</p>
+<canvas width="690" height="270" aria-label="Three rotating pointers"></canvas>
+<label>Frame <output>5.50</output><input type="range" min="0" max="12" step="0.01" value="5.5"></label>
+<button>Play</button>
+<script type="module">
+import {cache, heading, run} from './test.mjs'
+const canvas = document.querySelector('canvas')
+const ctx = canvas.getContext('2d')
+const slider = document.querySelector('input')
+const button = document.querySelector('button')
+const tracks = run().map(row => ({...row, keysData: cache(row.mode)}))
+let start = null
+function draw() {
+  const time = slider.valueAsNumber
+  document.querySelector('output').value = time.toFixed(2)
+  ctx.clearRect(0,0,690,270)
+  ctx.textAlign = 'center'
+  ctx.font = '24px system-ui'
+  tracks.forEach((track,i) => {
+    ctx.save()
+    ctx.translate(115 + 230*i,110)
+    ctx.fillStyle = '#edf4ff'
+    ctx.fillText(track.mode,0,122)
+    ctx.fillText(track.keys + ' keys',0,152)
+    ctx.strokeStyle = '#42526b'
+    ctx.beginPath()
+    ctx.arc(0,0,92,0,Math.PI*2)
+    ctx.stroke()
+    ctx.rotate(heading(track.keysData,time)*Math.PI/180)
+    ctx.fillStyle = i ? '#8ee8ef' : '#ffad73'
+    ctx.fillRect(-5,-80,10,80)
+    ctx.beginPath()
+    ctx.arc(0,-80,12,0,Math.PI*2)
+    ctx.fill()
+    ctx.restore()
+  })
+}
+function pause() {
+  start = null
+  button.textContent = 'Play'
+}
+function tick(now) {
+  if (start === null) return
+  slider.value = Math.min(12,(now-start)/400)
+  draw()
+  if (slider.valueAsNumber === 12) pause()
+  else requestAnimationFrame(tick)
+}
+button.onclick = () => {
+  if (start !== null) return pause()
+  if (slider.valueAsNumber === 12) slider.value = 0
+  start = performance.now()-400*slider.valueAsNumber
+  button.textContent = 'Pause'
+  requestAnimationFrame(tick)
+}
+slider.oninput = () => { pause(); draw() }
+draw()
+</script>
+</html>

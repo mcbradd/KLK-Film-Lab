@@ -129,6 +129,7 @@ Use a private scratch checkout for extraction. The tests below read the same rev
 | [Deep bend](bend/), [visibility](exposed/) and [between frames](pose/) | Stress-test the alternate Tripo armor with transferred motion. See pose/README.md to reproduce both corrective fits. These meshes differ from the viewer. |
 | [Joint loops](topology/) | Compare two original OBJ exports with rigged GLBs. Trace the loops and check edge strain at 361 poses per rig. L and R denote elbows. |
 | [Transformation cuts](blind/) | Project the actor across 32 views. Compare the switch with the following sixteenth of a frame. No effects or depth ordering. |
+| [Fast spins](spinclock/) · [Rotation samples](spinclock/result.json) | Compare shortest-arc interpolation with adaptive subdivision during two synthetic turns. |
 | [Eyelid precision](lidprecision/) · [Measured areas](lidprecision/result.json) | Compare a coarse position grid with selective extra precision on an animated synthetic strip. Check the remaining error on the wider band. |
 | [Fractional resume](rafresume/) · [Callback samples](rafresume/browser.json) | Compare signed and clamped elapsed time, then run `python rafresume/browser.py <site-root>` to verify the browser controls. |
 | [Full movie after early input](start/) | Run three pairs of 1080p trials. Compare gaps through frame 360 after a short or full warmup. |
