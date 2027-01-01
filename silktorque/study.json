@@ -1,0 +1,16 @@
+{
+  "title":"A twist in satin",
+  "question":"Can a short gust near one end turn the ribbon at the other end after the gust stops?",
+  "method":"Clamp both ends of an S-shaped guide with 81 stations. Drive a Gaussian patch centered at station 17 with a squared sine pulse lasting 0.65 seconds. In the kinematic version the pulse sets the local angle directly in radians. In the coupled version it applies torque, with springs between neighboring angles, a weak return to rest and viscous damping. Integrate at 360 steps per second. At full gust, record the largest positive turn away from rest at seven stations across 121 poses at 30 fps. Repeat at 720 steps per second and compare every angle.",
+  "finding":"The coupled peak traveled from station 17 at frame 18 to station 65 at frame 42, a delay of 0.8 seconds. At station 65 the coupled turn reached 18.85° while the direct turn rounded to 0.00°. Halving the time step changed displayed angles by at most 0.11° to two decimal places. The clamps stayed fixed.",
+  "limitation":"The guide cannot bend or collide. Spacing follows the guide parameter and the springs have illustrative coefficients. The drive shares timing and location across both versions, with different units and peak amplitudes. The plot measures rotation, not highlight brightness. The shader approximates satin with directional reflections on a two-sided surface.",
+  "next":"Measure edge stretch and check for contact on a guide that bends during the gust.",
+  "sources":[
+    {"title":"Orbit both ribbons","url":"./silktorque/index.html","note":"Freeze frame 29 and reduce the gust to zero to see how far the turn traveled."},
+    {"title":"Torsion model","url":"./silktorque/solve.mjs","note":"Inspect the patch, clamped boundaries and discrete spring update."},
+    {"title":"Ribbon surface and light","url":"./silktorque/demo.mjs","note":"Follow the edge binding as each section rolls and the mesh normals change."},
+    {"title":"Repeat the measurement","url":"./silktorque/test.mjs","note":"Call run() to measure peak timing, rotation and time step sensitivity."},
+    {"title":"Recorded results","url":"./silktorque/result.json","note":"Compare the seven station samples at full gust."},
+    {"title":"Browser checks","url":"./silktorque/browser.py","note":"Supply the site root URL to test seeking, touch orbit, frame stepping, gust control and fallback."}
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "fps": 30,
+  "trials": [
+    {
+      "station": 17,
+      "frame": 18,
+      "peakDeg": 71.92,
+      "localPeakDeg": 57.2
+    },
+    {
+      "station": 25,
+      "frame": 20,
+      "peakDeg": 61.53,
+      "localPeakDeg": 15.9
+    },
+    {
+      "station": 33,
+      "frame": 24,
+      "peakDeg": 48.31,
+      "localPeakDeg": 0.34
+    },
+    {
+      "station": 41,
+      "frame": 29,
+      "peakDeg": 37.96,
+      "localPeakDeg": 0
+    },
+    {
+      "station": 49,
+      "frame": 33,
+      "peakDeg": 30.07,
+      "localPeakDeg": 0
+    },
+    {
+      "station": 57,
+      "frame": 37,
+      "peakDeg": 23.81,
+      "localPeakDeg": 0
+    },
+    {
+      "station": 65,
+      "frame": 42,
+      "peakDeg": 18.85,
+      "localPeakDeg": 0
+    }
+  ],
+  "halvedStepChangeDeg": 0.11,
+  "clampDeg": 0
+}

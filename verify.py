@@ -146,6 +146,16 @@ with sync_playwright() as p:
   if name=='#loomphase':
    plot=page.locator('#plot')
    assert plot.locator('div>span:last-child').all_inner_texts()==['0','0','52,279']
+  if name=='#silktorque':
+   plot=page.locator('#plot')
+   trials=json.loads(value)['trials']
+   assert plot.locator('div>span:last-child').all_inner_texts()==[str(t['frame']) for t in trials]
+   assert plot.locator('div>span:first-child').all_inner_texts()==['Point '+str(t['station']) for t in trials]
+   assert page.locator('#refs a[href="./silktorque/index.html"]').count()==1
+   assert page.locator('#demo[href="./silktorque/"]').is_visible()
+   page.set_viewport_size({'width':320,'height':640})
+   assert plot.evaluate('e=>e.scrollWidth<=e.clientWidth')
+   page.set_viewport_size({'width':1440,'height':900})
   if name=='#foldpair':
    plot=page.locator('#plot')
    trials=json.loads(value)['trials']

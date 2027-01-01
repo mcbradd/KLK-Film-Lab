@@ -41,6 +41,7 @@ Revision 09 captures use `Senketsu-09.html` with SHA-256 `53543e8cf5484e31cb74a3
 
 ## Research paths
 
+- [A twist in satin](https://mcbradd.github.io/KLK-Film-Lab/silktorque/). Follow the sheen after the gust ends and compare the [peak turn at seven points](https://mcbradd.github.io/KLK-Film-Lab/appendix.html#silktorque).
 - [When the fabric folds](https://mcbradd.github.io/KLK-Film-Lab/foldpair/). Keep both roots fixed and send a crease beneath two loose locks. Compare the saved paths with the new motion and see the [clearance measurements](https://mcbradd.github.io/KLK-Film-Lab/appendix.html#foldpair).
 - [When the sleeve rises](https://mcbradd.github.io/KLK-Film-Lab/sleevehair/). Raise the sleeve and compare the saved hair motion with a new simulation that accounts for the sleeve. Check the measured overlap in the [appendix](https://mcbradd.github.io/KLK-Film-Lab/appendix.html#sleevehair).
 - [Watch what happens after the stop](https://mcbradd.github.io/KLK-Film-Lab/inertia/). Freeze the rail at frame 12 and follow the hem or the hair tips. Change damping and compare the swing with a rigid copy.
