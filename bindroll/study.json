@@ -1,0 +1,18 @@
+{
+  "title":"The twisted hinge",
+  "question":"If two arms share every bone name, length and resting joint position, why can the same motion miss the cuff?",
+  "method":"Build a two-link arm with three joints named shoulder, elbow and wrist, with the wrist as an endpoint. Use offsets of 288 and 240 mm along local X. Roll the target elbow’s rest axes around X. Swing the shoulder in two axes and bend the source elbow through 0–84° and back over 61 poses. In one target copy the rotation keys. In the other solve each key as inverse(target rest) × source rest × source key, with both rest transforms relative to the parent. Multiply down the chain. Measure the distance from each wrist to the source wrist in 3D. Check the copied gap independently as a chord of radius 240 × sin(bend) spanning the roll angle. Scramble the frame order and repeat at 47° roll in quarter-frame steps.",
+  "finding":"When straight, all wrist centers coincide. At the deepest bend the copied wrist misses by 123.553 mm at 30° roll and 238.685 mm at 60°. With zero roll there is no miss. The rebased wrist stays within 0.000001 mm throughout the sampled poses, and the complete wrist transforms agree within numerical precision.",
+  "limitation":"This synthetic example isolates a change in local rest rotation. It preserves the source pose in matching parent coordinates. Different offsets, scale inheritance, constraints, a changed hierarchy or a requirement to keep the target’s own rest orientation need separate treatment. The ring marks the desired center. There is no skin, collision or finger solve. Playback runs at 15 poses per second.",
+  "next":"Compare the local rest transforms before copying animation. Check the wrist with the arm bent, then verify the grip and surrounding skin on the receiving rig.",
+  "sources":[
+    {"title":"Orbit the three arms","url":"./bindroll/index.html","note":"Try a straight arm, a deep bend and zero roll."},
+    {"title":"Local transforms","url":"./bindroll/arm.mjs","note":"Original Three.js rig with parent motion and a single adjustable rest rotation."},
+    {"title":"Replay the checks","url":"./bindroll/test.mjs","note":"Call run() to verify lengths, matrix agreement, random access and the independent chord calculation."},
+    {"title":"Wrist traces","url":"./bindroll/result.json","note":"Distances in millimeters at frames 0 through 60, rounded to three decimals."},
+    {"title":"Browser checks","url":"./bindroll/browser.py","note":"Run with Python, Chrome, Playwright and the site root URL. Touch input is emulated."},
+    {"title":"Microsoft Rocketbox","url":"https://github.com/microsoft/Microsoft-Rocketbox","note":"The avatar library is an example of animation reuse across characters. This study uses its own synthetic inputs and makes no measurement of the library."},
+    {"title":"Blender Bone.matrix_local","url":"https://docs.blender.org/api/current/bpy.types.Bone.html#bpy.types.Bone.matrix_local","note":"The rest matrix is relative to the armature. For a child, multiply on the left by the inverse of its parent’s rest matrix to obtain the local rest transform."},
+    {"title":"Blender PoseBone.matrix_basis","url":"https://docs.blender.org/api/current/bpy.types.PoseBone.html#bpy.types.PoseBone.matrix_basis","note":"The pose basis describes the transform relative to the parent and the bone’s rest state. The rigid example assumes ordinary inheritance and no constraints."}
+  ]
+}

@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../vendor/font.css">
+<title>The twisted hinge · Film Lab</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--paper:#f8f6f2;--muted:#bac7d8;--line:#344761;--warm:#ffae78;--sea:#71e6d4}
+body{margin:clamp(16px,4vh,42px) auto;width:min(93%,1140px);background:#0c111e;color:var(--paper);font:17px/1.45 Figtree,system-ui,sans-serif}
+a{color:var(--warm);text-underline-offset:4px}
+header,figcaption,.actions{display:flex;align-items:center;justify-content:space-between;gap:8px}
+header,footer{font-size:15px}
+h1{font-size:clamp(32px,4vw,52px);letter-spacing:-.045em;line-height:1.05;margin:.57em 0 .22em}
+p{margin:0 0 1em;color:var(--muted)}
+#stage{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;position:relative;touch-action:pan-y;cursor:grab;user-select:none}
+#stage:active{cursor:grabbing}
+figure{margin:0;min-width:0;border:1px solid var(--line);border-radius:16px;background:radial-gradient(ellipse at 51% 52%,#293f5e,#172539 70%,#121e32);overflow:hidden}
+figcaption{padding:16px 16px 0;font-weight:650;color:var(--warm);font-size:19px}
+figure+figure figcaption{color:#ff9e89}
+figure:last-of-type figcaption{color:var(--sea)}
+figcaption output{font-size:15px;font-weight:500;color:var(--paper)}
+output{white-space:nowrap;font-variant-numeric:tabular-nums}
+.viewport{aspect-ratio:1.29;position:relative}
+canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.controls{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin:18px 0 10px}
+label{display:grid;grid-template-columns:auto 1fr 4em;align-items:center;gap:10px}
+label output{text-align:right;color:var(--warm)}
+input{margin:0;min-width:0;width:100%;height:44px;accent-color:var(--warm)}
+button{min-height:44px;flex:1;border:1px solid #52647e;color:inherit;background:#19263b;cursor:pointer;border-radius:24px;font:inherit;padding:6px}
+button:hover{border-color:var(--warm)}
+button[aria-pressed=true]{background:#32455f;border-color:#a3b6d2}
+#play{color:#0c111e;background:var(--warm);border-color:var(--warm);font-weight:650}
+:focus-visible{outline:3px solid white;outline-offset:3px}
+#hint{color:var(--paper);margin:12px 0}
+footer{border-top:1px solid var(--line);padding-top:14px}
+footer p{margin-bottom:.5em}
+#still{max-width:100%;display:block}
+[hidden]{display:none!important}
+@media(max-width:900px){
+figcaption,figcaption output{padding:6px 8px 0;font-size:15px}
+figcaption output{font-size:14px;padding:0}
+#stage{gap:6px}
+}
+@media(max-width:710px){
+body{font-size:16px}
+#stage,.controls{grid-template-columns:1fr;gap:6px}
+figure{display:grid;grid-template-columns:32% 1fr;align-items:center}
+figcaption{display:grid;padding:0 0 0 12px;gap:2px;font-size:16px}
+.viewport{aspect-ratio:1.76;max-height:145px;width:100%}
+.controls{gap:2px;margin-top:9px}
+h1{margin-top:.42em}
+p{margin-bottom:.6em}
+button{font-size:15px}
+}
+</style>
+<header><a href="../appendix.html#bindroll">← Film Lab research</a><a href="result.json">Pose data</a></header>
+<main>
+<h1>The twisted hinge</h1>
+<p>Same bone names, same lengths. Move Elbow roll to tilt the red hinge and watch where the wrist lands.</p>
+<div id="stage" tabindex="0" role="group" aria-label="Three linked arm views. Drag or use left and right arrows to orbit.">
+<figure><figcaption>Original <output id="bend"></output></figcaption><div class="viewport"></div></figure>
+<figure><figcaption>Copied <output id="copy"></output></figcaption><div class="viewport"></div></figure>
+<figure><figcaption>Rebased <output id="rebased"></output></figcaption><div class="viewport"></div></figure>
+<canvas aria-hidden="true"></canvas>
+</div>
+<div id="fallback" hidden>
+<img id="still" alt="At the deepest bend the red wrist sits above its target. The brass and green wrists stay inside the white rings.">
+<p>WebGL is unavailable. This still shows a 60° roll at frame 30. The copied wrist misses by 239 mm.</p>
+</div>
+<div class="controls">
+<div>
+<div class="actions"><button id="play">Play</button><button id="straight">Straight</button><button id="snap">Deep bend</button></div>
+<label>Frame <input id="frame" type="range" min="0" max="60" value="30"><output id="number" for="frame"></output></label>
+</div>
+<div>
+<div class="actions"><button id="front">Studio view</button><button id="side">Side view</button></div>
+<label>Elbow roll <input id="roll" type="range" min="0" max="90" value="60"><output id="degrees" for="roll"></output></label>
+</div>
+</div>
+<p id="hint"></p>
+</main>
+<footer>
+<p>Drag any arm to orbit all three. The white ring follows the original wrist. The dots mark the gap between wrist centers when they separate by more than 70 mm.</p>
+<p>The red arm copies the same bend around a tilted hinge. The green arm converts the motion into the new hinge’s coordinates first. Try a straight arm, then a deep bend. <a href="../appendix.html#bindroll">Method and limits</a></p>
+</footer>
+<script type="module" src="./demo.mjs"></script>
+</html>

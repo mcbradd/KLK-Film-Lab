@@ -41,6 +41,8 @@ Revision 09 captures use `Senketsu-09.html` with SHA-256 `53543e8cf5484e31cb74a3
 
 ## Research paths
 
+- [Compare the three hinges](https://mcbradd.github.io/KLK-Film-Lab/bindroll/). Tilt the resting axes and see why copying a bend can miss the wrist target.
+
 - [Orbit two arms in 3D](https://mcbradd.github.io/KLK-Film-Lab/reach/) to see how a guess about a hidden wrist can make the elbow snap. Turn to the side and change the depth.
 
 - [Compare crossing pairs](https://mcbradd.github.io/KLK-Film-Lab/pairshift/) as one flap clears and another cuts through. Check the rigid control and try a one-tip revision.
