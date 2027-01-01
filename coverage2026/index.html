@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Strands across a blink · Film Lab</title>
+<style>
+*{box-sizing:border-box}
+body{background:#0c111e;color:#f8f6f2;font:16px/1.5 system-ui,sans-serif;margin:3vh auto;width:min(92%,880px)}
+a,output,strong{color:#ffae78}
+h1{font-size:clamp(25px,4vw,42px);letter-spacing:-.04em;margin:.28em 0 0}
+h2{font-size:1.2em;margin:1.5em 0 .3em}
+p{color:#b3bcca;margin:.5em 0 1.1em}
+section{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+figure{margin:0}
+figure>div{position:relative}
+.inspect figure>div::after{content:"";position:absolute;left:66.52%;bottom:74.31%;transform:translate(-50%,50%);width:19px;height:19px;border:2px solid #ffae78;border-radius:50%;box-shadow:0 0 0 1px #0c111e;pointer-events:none}
+canvas{display:block;width:100%;height:auto;image-rendering:pixelated;background:#172233;border-radius:8px}
+figcaption{font-size:15px;margin-bottom:6px;font-weight:650}
+.controls{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:17px 0 6px}
+button{font:inherit;background:#1b263c;border:1px solid #4a566d;color:inherit;border-radius:20px;padding:7px 15px;min-height:42px;cursor:pointer}
+button:first-child{background:#ffae78;border-color:#ffae78;color:#111624;font-weight:650;min-width:84px}
+button:hover{border-color:#ffae78}
+label{display:grid;align-items:center;grid-template-columns:4em 1fr 4em;gap:8px}
+input{min-width:0;width:100%;height:36px;accent-color:#ffae78}
+output{font-variant-numeric:tabular-nums;text-align:right}
+aside{background:#141e30;padding:12px 16px;border-radius:10px;line-height:1.6;margin-top:8px}
+#status:empty{display:none}
+@media(max-width:550px){section{grid-template-columns:1fr;gap:8px}figcaption{font-size:14px}p{font-size:15px}body{margin-top:10px}.controls{gap:6px}button{padding:6px 11px}}
+</style>
+<main>
+<a href="../">Film Lab</a>
+<h1>Strands across a blink</h1>
+<p>Play the two-second loop. Watch the fine ends of the dark strands as they cross the copper iris. Turn the strands behind the eye to check what disappears.</p>
+<section>
+<figure><figcaption id="base">Four samples per pixel</figcaption><div><canvas id="control" width="112" height="72" aria-label="Control rendering"></canvas></div></figure>
+<figure><figcaption>Square-pixel filter</figcaption><div><canvas id="candidate" width="112" height="72" aria-label="Filtered rendering"></canvas></div></figure>
+</section>
+<p role="status" id="status"></p>
+<div class="controls">
+<button id="play" type="button">Play</button>
+<button id="blink" type="button">Blink</button>
+<button id="failure" type="button">Missed pixel</button>
+<button id="reset" type="button">Reset</button>
+</div>
+<label>Frame<input id="time" type="range" min="0" max="47" value="12"><output id="frame" for="time"></output></label>
+<label>Turn<input id="angle" type="range" min="-180" max="180" value="0"><output id="degrees" for="angle"></output></label>
+<aside>Strand coverage error against 256 samples per pixel<br>
+<strong id="stats">Comparing…</strong></aside>
+<p id="detail" hidden></p>
+<h2>What changes inside a pixel?</h2>
+<p>A narrow strand can pass between all four sample positions. The filter estimates the area between its two edges inside each square pixel. The strand can then darken just a fraction of the pixel, even when it misses the center.</p>
+<p>Both views enlarge the same 112 × 72 grid. The test measures only strand coverage. One unit of error is the equivalent of missing or adding one whole pixel across the image. Pause to compare with the dense reference. Corners, overlapping strands and tips can still cause errors.</p>
+<a href="./study.json">Study notes</a> · <a href="./result.json">Measurements</a>
+</main>
+<script type="module" src="./demo.mjs"></script>
+</html>

@@ -1,0 +1,45 @@
+{
+  "title": "Thin strands across a blink",
+  "question": "Can a strand thinner than a pixel keep its coverage as it moves across an eye?",
+  "method": "In WebGL 2, turn nine synthetic, tapered ribbons in front of a flat depth panel. Compare a center sample, four hardware samples and a filter that estimates the area between the two strand edges inside each square pixel. Average 16 × 16 opaque samples per pixel for the reference. Test 48 poses at 24 fps from −55°, 0° and 55°. Sum absolute coverage errors over each 112 × 72 image and over a moving geometric pupil region. For motion, compare signed coverage changes over 141 adjacent pairs. Repeat all poses in reverse and force every ribbon behind the panel as a depth check.",
+  "finding": "Mean image error fell from 63.22 pixel equivalents with four samples to 5.00 with the filter. Mean error in the changes between frames fell from 86.33 to 5.98. Inside that region, mean image error fell from 3.92 to 0.32. The worst individual pixel was less accurate in 70 of 144 poses. At frame 43 and −55°, the filter missed a pixel with 99.6% reference coverage. All 576 reverse comparisons matched and all twelve depth checks were clear.",
+  "limitation": "This synthetic eye is a flat illustration. The pupil region includes the catchlight and inner lid border. The reference uses the same projected segments and a finite sample grid. The filter assumes parallel edges inside each pixel and leaves segment ends unfiltered. Taper, intersections and depth boundaries can break that assumption. Opposing errors cancel in net pupil area, which was less accurate in 28 poses. One desktop Chrome run and tiny timer batches cannot predict film performance or phone behavior.",
+  "next": "Compare joined segments against independent strip ends at the marked pixel. Check depth crossings and tinted overlapping strands before testing a full groom.",
+  "sources": [
+    {
+      "title": "Play the comparison",
+      "url": "./coverage2026/index.html",
+      "note": "Choose Missed pixel to inspect the largest filtered error in the recorded test."
+    },
+    {
+      "title": "Coverage shader",
+      "url": "./coverage2026/raster.mjs",
+      "note": "The shader integrates two parallel edges against the projected footprint of a square pixel."
+    },
+    {
+      "title": "Measurement procedure",
+      "url": "./coverage2026/measure.mjs",
+      "note": "Repeats each pose in reverse, then checks a hidden control and records optional timer batches."
+    },
+    {
+      "title": "Chrome replay",
+      "url": "./coverage2026/browser.py",
+      "note": "Run with the directory URL and a fresh output directory. Includes desktop and emulated touch controls."
+    },
+    {
+      "title": "Coverage trace",
+      "url": "./coverage2026/result.json",
+      "note": "Each row starts with degrees, frame and pupil pixel count. The next three arrays follow modes. Each contains summed absolute error, summed error in frame changes, summed absolute pupil error, absolute net pupil error and peak pixel error, in byte levels. Divide by 255 for pixel equivalents. The first pose at each angle has no frame pair. Timer values are nanoseconds per batch."
+    },
+    {
+      "title": "Fast prefiltered lines",
+      "url": "https://developer.nvidia.com/gpugems/gpugems2/part-iii-high-quality-rendering/chapter-22-fast-prefiltered-lines",
+      "note": "Conservative raster support inspired the expanded strip. The study derives its own area formula."
+    },
+    {
+      "title": "AMD TressFX strand coverage",
+      "url": "https://github.com/GPUOpen-Effects/TressFX/blob/master/src/Shaders/TressFXRendering.hlsl#L593-L639",
+      "note": "A precedent for evaluating projected strand edges. The lab uses a different filter."
+    }
+  ]
+}

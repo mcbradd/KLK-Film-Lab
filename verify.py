@@ -146,6 +146,11 @@ with sync_playwright() as p:
   if name=='#loomphase':
    plot=page.locator('#plot')
    assert plot.locator('div>span:last-child').all_inner_texts()==['0','0','52,279']
+  if name=='#coverage2026':
+   plot=page.locator('#plot')
+   assert plot.locator('div>span:last-child').all_inner_texts()==['176.88','63.22','5']
+   assert page.locator('#refs a[href="./coverage2026/index.html"]').count()==1
+   assert page.locator('#demo[href="./coverage2026/"]').is_visible()
   if name=='#clipjoin':
    plot=page.locator('#plot')
    assert plot.locator('div>span:last-child').all_inner_texts()==['75','0']
