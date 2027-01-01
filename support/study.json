@@ -1,0 +1,60 @@
+{
+  "title": "Keep both feet down",
+  "question": "Can a pelvis correction keep both ankles planted without a sharp change in vertical travel?",
+  "method": "Sample a two-second shift at 96 Hz, or 193 poses including both ends. The pelvis travels 470 mm sideways. The hip sockets sit 180 mm apart and ankle targets sit 420, 720 or 1000 mm apart. Two 450 mm links bend forward with reach limited to 890 mm. The left rig pulls an unreachable ankle toward its hip. The right lowers both hips together to meet the stricter leg’s height limit, averages that ceiling over 13 centered samples and subtracts the largest amount by which the average exceeds it. The test also checks a hard ceiling, a quadratic envelope and an average without the subtraction. It revisits every pose in reverse. The viewer plays at half speed and scrubs in quarter frames at a nominal 24 fps.",
+  "finding": "At 720 mm spacing, independent clamping caused up to 49.22 mm of slip and 82.56 mm of lift. The shared ceiling held both plants but produced a 4.97 mm peak second difference in pelvis height per sample. The quadratic envelope raised that to 6.44 mm. Averaging reduced it to 0.44 mm but reintroduced 0.82 mm of lift. Subtracting the largest excess preserved that smoother trajectory and eliminated slip and lift to numerical precision. The full lateral travel survived, at the cost of up to 114.15 mm of pelvis lowering.",
+  "limitation": "The correction affects the whole interval and needs future samples. At 1000 mm spacing the drop exceeds 230 mm. The model uses a frontal hip path, fixed ankle targets and level rigid boots. The forward bend is an illustrative choice. It has no sole roll, skin deformation, collision or mass model. Lateral travel alone does not establish balance.",
+  "next": "Compare the same technique on a moving rig as one boot releases. Check head height and knee silhouette from the side. Narrow the stance if the drop changes the intended pose.",
+  "sources": [
+    {
+      "title": "Orbit the legs",
+      "url": "./support/index.html",
+      "note": "Select Boot at peak shift to compare sole height against each fixed target."
+    },
+    {
+      "title": "Motion model",
+      "url": "./support/motion.mjs",
+      "note": "The five height curves, ankle clamping and forward knee solve."
+    },
+    {
+      "title": "Miniature",
+      "url": "./support/model.mjs",
+      "note": "Original rigid shells, ankle markers and soft procedural shadows."
+    },
+    {
+      "title": "Linked cameras",
+      "url": "./support/demo.mjs",
+      "note": "Both views share a clock and orbit. The boot view follows one floor target."
+    },
+    {
+      "title": "Replay the measurements",
+      "url": "./support/test.mjs",
+      "note": "The worker checks both links, reach, plant and reverse seeking."
+    },
+    {
+      "title": "Saved measurements",
+      "url": "./support/result.json",
+      "note": "All three stances and five methods, rounded to six decimal places."
+    },
+    {
+      "title": "Compare with Python",
+      "url": "./support/test.py",
+      "note": "Run this independent sweep beside result.json using the Python standard library."
+    },
+    {
+      "title": "Browser checks",
+      "url": "./support/browser.py",
+      "note": "Supply the site root URL to check the visible markers, playback, touch controls, worker and fallback."
+    },
+    {
+      "title": "Footskate cleanup for motion capture editing",
+      "url": "https://graphics.cs.wisc.edu/Papers/2002/KSG02/",
+      "note": "The authors allow small leg length changes. This independent trial holds link lengths fixed."
+    },
+    {
+      "title": "Ozz foot IK sample",
+      "url": "https://github.com/guillaumeblanc/ozz-animation/blob/master/samples/foot_ik/README.md",
+      "note": "The sample discusses pelvis height and two-link IK. The test uses its own analytic geometry."
+    }
+  ]
+}
