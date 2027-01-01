@@ -193,9 +193,19 @@ function mount(){
   guess.oninput=draw
   stage.onpointerdown=e=>{
     if(!e.isPrimary)return
-    drag={id:e.pointerId,x:e.clientX,start:yaw}
+    drag={id:e.pointerId,x:e.clientX,y:e.clientY,start:yaw}
     stage.setPointerCapture(e.pointerId)
   }
+  // A horizontal fling can swallow the next button click. Claim only
+  // single-finger orbits so a vertical swipe can still scroll the page.
+  stage.addEventListener('touchmove',e=>{
+    if(!drag||!e.cancelable||e.touches.length!==1)return
+    const finger=e.touches[0]
+    const dx=Math.abs(finger.clientX-drag.x),dy=Math.abs(finger.clientY-drag.y)
+    if(Math.max(dx,dy)<4)return
+    drag.horizontal??=dx>dy
+    if(drag.horizontal)e.preventDefault()
+  },{passive:false})
   stage.onpointermove=e=>{
     if(drag?.id===e.pointerId)rotate(drag.start+Math.round((e.clientX-drag.x)*270/slots[0].clientWidth))
   }

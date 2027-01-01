@@ -51,17 +51,31 @@ with sync_playwright() as pw:
         coords=stage.bounding_box()
         x,y = coords['x']+28,coords['y']+72
         touch=page.context.new_cdp_session(page)
-        for kind,dx in [('touchStart',0),('touchMove',32),('touchMove',86),('touchEnd',0)]:
-            pts=[] if kind=='touchEnd' else [{'x':x+dx,'y':y}]
+        def finger(kind, x, y):
+            pts=[] if kind=='touchEnd' else [{'x':x,'y':y}]
             touch.send('Input.dispatchTouchEvent',{'type':kind,'touchPoints':pts})
-        page.wait_for_function('Number(document.querySelector("#stage").dataset.yaw)>20')
-        assert frame.input_value()=='24'
-        yaw=stage.get_attribute('data-yaw')
-        page.locator('#play').press('Space')
-        page.wait_for_function('Number(document.querySelector("#frame").value)>24')
-        page.locator('#play').press('Space')
-        assert stage.get_attribute('data-yaw')==yaw
-        assert page.locator('#play').inner_text()=='Play'
+
+        # Tap Play immediately after release, before any wait or locator lookup.
+        button=page.locator('#play').bounding_box()
+        page.evaluate('''() => {
+          window.playClicks=0
+          document.querySelector('#play').addEventListener('click',()=>playClicks++)
+        }''')
+        for n,direction in enumerate((1,-1,1,-1)):
+            start=x+100
+            before=stage.get_attribute('data-yaw')
+            for kind,dx in [('touchStart',0),('touchMove',32),('touchMove',86),('touchEnd',0)]:
+                finger(kind,start+direction*dx,y)
+            finger('touchStart',button['x']+32,button['y']+20)
+            finger('touchEnd',0,0)
+            page.wait_for_function('Number(document.querySelector("#frame").value)>24',timeout=3000)
+            yaw=stage.get_attribute('data-yaw')
+            assert yaw!=before and page.locator('#play').inner_text()=='Pause'
+            page.locator('#play').tap()
+            assert stage.get_attribute('data-yaw')==yaw
+            assert page.locator('#play').inner_text()=='Play'
+            assert page.evaluate('playClicks')==2*(n+1)
+            page.locator('#snap').press('Enter')
         page.locator('#replay').press('Space')
         assert int(frame.input_value())<12
         page.locator('#snap').press('Enter')
@@ -80,6 +94,18 @@ with sync_playwright() as pw:
         }""")
         for i, row in enumerate(rows):
             assert all(abs(a-b)<.051 for a,b in zip(row,trial['trace'][(i*19+11)%49]))
+        if width==320:
+            page.set_viewport_size({'width':320,'height':568})
+            for index in (0,1):
+                page.evaluate('window.scrollTo(0,0)')
+                rect=page.locator('.viewport').nth(index).bounding_box()
+                y=rect['y']+70
+                finger('touchStart',110,y)
+                for dy in range(15,91,15):
+                    finger('touchMove',110,y-dy)
+                page.wait_for_timeout(120)
+                finger('touchEnd',0,0)
+                page.wait_for_function('window.scrollY>20',timeout=2000)
         assert not errors,errors
         page.close()
     page=browser.new_page()
