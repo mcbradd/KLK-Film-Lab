@@ -2,6 +2,7 @@ const swapArea=d=>['Median reduction in held swap area · %',d.groups.filter(g=>
 const primeBars=(d,k='peakGapMS')=>[({peakGapMS:'Longest callback gap · ms',restoreMS:'Preparation through frame zero · ms',openingSamples:'Callbacks during contact',keyToFirstMS:'Play to first callback return · ms'})[k],d.trials.map(r=>[({'2':'F2','14':'F14',both:'Both',none:'None',off:'Hidden',peak:'Ring'})[r.prime]+' '+(r.profile+1),r[k]])]
 const ringLabels=['Wrist','By 6.2','By 8']
 export const plots={
+ sleevehair:d=>['Peak overlap at sampled frames with reused motion · mm',d.trials.map(t=>[t.travelMM+' mm',t.oldOverlapMM])],
  inertia:d=>['Overshoot after the stop by damping setting · mm',[
   ...d.cloth.trials.map(t=>['Cloth '+t.damping,t.overshootMM]),
   ...d.hair.trials.map(t=>['Hair '+t.damping,t.overshootMM])
@@ -528,6 +529,7 @@ function bars(host,caption,values){
  for(const [key,n] of values){
   const row=document.createElement('div'),label=document.createElement('span'),track=document.createElement('div'),bar=document.createElement('i'),amount=document.createElement('span')
   label.textContent=key.replace(/([a-z])([A-Z])/g,'$1 $2')
+  if (/^\d+(?:\.\d+)? mm$/.test(key)) label.style.textTransform='none'
   amount.textContent=n.toLocaleString('en-US',{maximumFractionDigits: n<0.01?6:n<1?3:2})
   bar.style.width=(n/max*100)+'%'
   track.append(bar);row.append(label,track,amount);host.append(row)

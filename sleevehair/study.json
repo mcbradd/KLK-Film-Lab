@@ -1,0 +1,50 @@
+{
+  "title": "When the sleeve rises",
+  "question": "Can a lock of hair keep its saved motion after an artist raises the sleeve beneath it?",
+  "method": "First simulate a pinned lock with the sleeve down. Keep that motion for the left view. Run the same motion again on the right with the sleeve rising over 30 frames, holding for 12 and lowering over 30. At 24 fps, take six simulation steps per frame. Each step applies drag and a spring toward a wind-shifted rest shape, then 16 passes of bend, length and contact corrections. Test 13 lifts from 0 to 300 mm. Enclose each of the 26 hair segments in a capsule as wide as its larger end. Measure the signed gap from each capsule to a cylinder of radius 76 mm. Between frames, project both segment endpoints at both times onto a common outward direction in sleeve space. Linear interpolation stays inside the convex hull of those four points. If all four projections exceed the combined radii, that entire interval stays clear.",
+  "finding": "At 275 mm of lift the saved hair envelope intersected the sleeve in 52 of 73 poses. Its deepest overlap was 91.06 mm. The new motion displaced the tip by up to 45.67 mm and kept at least 1.89 mm of clearance at the displayed poses. All 13 fresh runs stayed clear over every linear interval, with a conservative lower bound above 0.62 mm. The first tested lift to show an overlap in the old motion was 75 mm.",
+  "limitation": "One synthetic lock slides against a smooth, rigid sleeve. The envelope includes empty space between fibers, so the overlap value measures the proxy, while the dashed line marks only the centerline inside the cylinder. No friction, cloth folds, self-contact or other locks are simulated. Segment lengths changed by up to 1.92% at the displayed poses. The interval check covers linear interpolation of saved positions and sleeve centers. It does not certify the internal solver trajectory, curved interpolation or a character mesh.",
+  "next": "Change the sleeve contour and add a second lock. Check the visible fibers against actual folds during lifting and release, then repeat the interval test with the interpolation used in playback.",
+  "sources": [
+    {
+      "title": "Inspect the sleeve",
+      "url": "./sleevehair/index.html",
+      "note": "At peak lift, reduce travel to zero. Increase it again and orbit to inspect the contact."
+    },
+    {
+      "title": "Hair solver",
+      "url": "./sleevehair/solve.mjs",
+      "note": "Original motion model, sleeve path and contact envelopes in millimeters."
+    },
+    {
+      "title": "Rendered comparison",
+      "url": "./sleevehair/demo.mjs",
+      "note": "The views share a camera. Each fiber cross section fits inside the local hair envelope."
+    },
+    {
+      "title": "Repeat the geometric checks",
+      "url": "./sleevehair/test.mjs",
+      "note": "Call run() to regenerate all 13 trials, check deterministic replay and verify the separating planes."
+    },
+    {
+      "title": "Measurements",
+      "url": "./sleevehair/result.json",
+      "note": "Maximum overlap and tip displacement, minimum clearance, length variation and bounds between poses."
+    },
+    {
+      "title": "Browser checks",
+      "url": "./sleevehair/browser.py",
+      "note": "Supply the site root URL to check playback, scrubbing, emulated touch, restored images and the WebGL fallback."
+    },
+    {
+      "title": "Position Based Dynamics",
+      "url": "https://matthias-research.github.io/pages/publications/posBasedDyn.pdf",
+      "note": "Müller and colleagues describe projecting predicted points onto constraints. This study uses original corrections for a single lock."
+    },
+    {
+      "title": "Small Steps in Physics Simulation",
+      "url": "https://matthias-research.github.io/pages/publications/smallsteps.pdf",
+      "note": "Macklin and colleagues examine substeps in XPBD. The example fixes the substep count and uses simpler position corrections."
+    }
+  ]
+}

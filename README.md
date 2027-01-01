@@ -41,6 +41,7 @@ Revision 09 captures use `Senketsu-09.html` with SHA-256 `53543e8cf5484e31cb74a3
 
 ## Research paths
 
+- [When the sleeve rises](https://mcbradd.github.io/KLK-Film-Lab/sleevehair/). Raise the sleeve and compare the saved hair motion with a new simulation that accounts for the sleeve. Check the measured overlap in the [appendix](https://mcbradd.github.io/KLK-Film-Lab/appendix.html#sleevehair).
 - [Watch what happens after the stop](https://mcbradd.github.io/KLK-Film-Lab/inertia/). Freeze the rail at frame 12 and follow the hem or the hair tips. Change damping and compare the swing with a rigid copy.
 
 - [Compare the three hinges](https://mcbradd.github.io/KLK-Film-Lab/bindroll/). Tilt the resting axes and see why copying a bend can miss the wrist target.
