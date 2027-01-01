@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../vendor/font.css">
+<title>Same count, different fold · Film Lab</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--line:#37455c;--muted:#b3bcca;--ink:#f8f6f2;--warm:#ffae78;--keep:#75e6d2}
+body{margin:clamp(14px,4vh,48px) auto;width:min(93%,1080px);background:#0c111e;color:var(--ink);font:17px/1.45 Figtree,system-ui,sans-serif}
+a,output{color:var(--warm)}
+a{text-underline-offset:4px}
+header{display:flex;align-items:center;justify-content:space-between;font-size:15px}
+h1{letter-spacing:-.045em;font-size:clamp(29px,4.7vw,52px);line-height:1.1;margin:.52em 0 .16em}
+p{margin:0 0 1em;color:var(--muted)}
+main{display:grid;grid-template-columns:30% minmax(0,1fr);gap:4%;align-items:start}
+aside,article{min-width:0}
+figure{margin:0;background:radial-gradient(ellipse at 50% 46%,#223656,#151f33 65%,#101b2c);border:1px solid #2d3e59;border-radius:14px;overflow:hidden}
+svg{display:block;width:100%;height:auto}
+figcaption{display:flex;justify-content:space-between;align-items:center;padding:13px 16px 0;font-weight:650;gap:6px}
+figure small{font-size:15px;font-weight:500;color:var(--muted)}
+#summary{font-weight:650;letter-spacing:-.01em;font-size:clamp(16px,2vw,21px);padding:0 8px 14px;text-align:center}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;margin:8px 0 12px}
+td,th{text-align:right;padding:7px 0;border-bottom:1px solid var(--line)}
+td:first-child,th:first-child{text-align:left}
+th{font-size:14px;font-weight:500;color:var(--muted)}
+td:first-child{font-weight:650}
+td[data-state=New]{color:var(--warm)}
+td[data-state=Kept]{color:var(--keep)}
+td[data-state=Cleared]{color:#c5cfe5}
+td[data-state=Clear]{color:var(--muted)}
+aside p{font-size:15px}
+#actions{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 12px}
+button{font:inherit;font-size:16px;line-height:1;color:inherit;cursor:pointer;border:1px solid #4e607b;background:#1b283d;border-radius:25px;padding:10px 17px;min-height:44px}
+button:hover{border-color:var(--warm)}
+button[aria-pressed=true]{background:var(--warm);border-color:var(--warm);color:#0c111e;font-weight:650}
+:focus-visible{outline:3px solid white;outline-offset:3px}
+label{display:grid;grid-template-columns:auto 1fr 4.2em;gap:12px;align-items:center;margin:5px 0 2px}
+input{margin:0;width:100%;min-width:0;height:44px;accent-color:var(--warm)}
+output{text-align:right;font-variant-numeric:tabular-nums}
+#hint{font-size:16px;min-height:2.9em;margin:0}
+footer{border-top:1px solid var(--line);margin-top:1em;padding-top:.85em;font-size:15px}
+footer p{margin:0 0 .4em}
+@media(max-width:760px){
+body{font-size:16px}
+main{display:flex;flex-direction:column-reverse;gap:5px}
+article,aside{width:100%}
+aside figure{display:none}
+#actions{display:grid;grid-template-columns:repeat(4,1fr);gap:5px;margin-bottom:6px}
+button{padding:6px 2px;font-size:14px}
+#hint{font-size:15px}
+figcaption{padding:9px 12px 0}
+#summary{padding:0 4px 9px}
+table{margin-top:0}
+}
+</style>
+<header><a href="../appendix.html#pairshift">← Film Lab research</a><a href="result.json">Pair data</a></header>
+<h1>Same count, different fold</h1>
+<p>Three flaps move against a sheet. Watch where each one cuts through as you change the pose.</p>
+<main>
+<aside>
+<figure><figcaption>Reference <small>2 crossings</small></figcaption><svg id="base" viewBox="0 0 780 400" role="img" aria-label="Flaps P and Q cut the sheet at A and B. R is clear."></svg></figure>
+<table aria-label="Triangle pairs compared with the reference">
+<thead><tr><th>Pair</th><th>Reference</th><th>Now</th></tr></thead>
+<tbody>
+<tr><td>A–P</td><td>Crossing</td><td id="P"></td></tr>
+<tr><td>B–Q</td><td>Crossing</td><td id="Q"></td></tr>
+<tr><td>C–R</td><td>Clear</td><td id="R"></td></tr>
+</tbody>
+</table>
+<p>Solid lines show crossings. A dashed line marks a crossing that cleared since the reference pose.</p>
+</aside>
+<article>
+<figure>
+<figcaption><span id="view"></span><small>See-through view</small></figcaption>
+<svg id="scene" viewBox="0 0 780 400" role="img"></svg>
+<div id="summary" role="status"></div>
+</figure>
+<label>Pose <input type="range" min="0" max="40" step="1" value="40" id="step"><output for="step" id="number"></output></label>
+<div id="actions">
+<button id="start">Reference</button>
+<button id="swap">Swap</button>
+<button id="rigid">Rigid</button>
+<button id="lift">Lift R</button>
+</div>
+<p id="hint"></p>
+</article>
+</main>
+<footer>
+<p>Each letter names one triangle. The test compares every pose with pose 0. It skips faces that share a vertex and checks only the sampled poses.</p>
+<p>A crossing can move across a triangle edge and change IDs. Inspect its location before calling it a new defect. <a href="../appendix.html#pairshift">Read the method and limits</a></p>
+</footer>
+<script type="module" src="./demo.mjs"></script>
+</html>

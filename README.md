@@ -41,6 +41,8 @@ Revision 09 captures use `Senketsu-09.html` with SHA-256 `53543e8cf5484e31cb74a3
 
 ## Research paths
 
+- [Compare crossing pairs](https://mcbradd.github.io/KLK-Film-Lab/pairshift/) as one flap clears and another cuts through. Check the rigid control and try a one-tip revision.
+
 - Compare [held poses](https://mcbradd.github.io/KLK-Film-Lab/#playback) and [continuous motion](https://mcbradd.github.io/KLK-Film-Lab/#orbit). Trace counts cover the local browser and GPU identified in each capture.
 - Follow the [clock simulation](https://mcbradd.github.io/KLK-Film-Lab/#sync), [observed seeks](https://mcbradd.github.io/KLK-Film-Lab/#transport) and [patched comparison](https://mcbradd.github.io/KLK-Film-Lab/#clock). Speaker output still needs separate verification.
 - Compare [scarf response](https://mcbradd.github.io/KLK-Film-Lab/#strip) and [random access](https://mcbradd.github.io/KLK-Film-Lab/#cache). A pose cache and a simulation checkpoint have different uses.

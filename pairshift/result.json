@@ -1,0 +1,178 @@
+{
+  "poses": 123,
+  "transformed": 123,
+  "rows": [
+    {
+      "mode": "swap",
+      "end": {
+        "total": 2,
+        "kept": [
+          "A–P"
+        ],
+        "added": [
+          "C–R"
+        ],
+        "cleared": [
+          "B–Q"
+        ]
+      },
+      "hidden": 14,
+      "trace": [
+        "A–P B–Q",
+        "A–P B–Q",
+        "A–P B–Q",
+        "A–P B–Q",
+        "A–P B–Q",
+        "A–P B–Q",
+        "A–P B–Q",
+        "A–P B–Q",
+        "A–P B–Q",
+        "A–P B–Q",
+        "A–P B–Q",
+        "A–P B–Q",
+        "A–P B–Q",
+        "A–P B–Q",
+        "A–P B–Q C–R",
+        "A–P B–Q C–R",
+        "A–P B–Q C–R",
+        "A–P B–Q C–R",
+        "A–P B–Q C–R",
+        "A–P B–Q C–R",
+        "A–P B–Q C–R",
+        "A–P B–Q C–R",
+        "A–P B–Q C–R",
+        "A–P B–Q C–R",
+        "A–P B–Q C–R",
+        "A–P B–Q C–R",
+        "A–P B–Q C–R",
+        "A–P C–R",
+        "A–P C–R",
+        "A–P C–R",
+        "A–P C–R",
+        "A–P C–R",
+        "A–P C–R",
+        "A–P C–R",
+        "A–P C–R",
+        "A–P C–R",
+        "A–P C–R",
+        "A–P C–R",
+        "A–P C–R",
+        "A–P C–R",
+        "A–P C–R"
+      ]
+    },
+    {
+      "mode": "rigid",
+      "end": {
+        "total": 2,
+        "kept": [
+          "A–P",
+          "B–Q"
+        ],
+        "added": [],
+        "cleared": []
+      },
+      "hidden": 0,
+      "trace": [
+        "A–P B–Q",
+        "A–P B–Q",
+        "A–P B–Q",
+        "A–P B–Q",
+        "A–P B–Q",
+        "A–P B–Q",
+        "A–P B–Q",
+        "A–P B–Q",
+        "A–P B–Q",
+        "A–P B–Q",
+        "A–P B–Q",
+        "A–P B–Q",
+        "A–P B–Q",
+        "A–P B–Q",
+        "A–P B–Q",
+        "A–P B–Q",
+        "A–P B–Q",
+        "A–P B–Q",
+        "A–P B–Q",
+        "A–P B–Q",
+        "A–P B–Q",
+        "A–P B–Q",
+        "A–P B–Q",
+        "A–P B–Q",
+        "A–P B–Q",
+        "A–P B–Q",
+        "A–P B–Q",
+        "A–P B–Q",
+        "A–P B–Q",
+        "A–P B–Q",
+        "A–P B–Q",
+        "A–P B–Q",
+        "A–P B–Q",
+        "A–P B–Q",
+        "A–P B–Q",
+        "A–P B–Q",
+        "A–P B–Q",
+        "A–P B–Q",
+        "A–P B–Q",
+        "A–P B–Q",
+        "A–P B–Q"
+      ]
+    },
+    {
+      "mode": "lift",
+      "end": {
+        "total": 1,
+        "kept": [
+          "A–P"
+        ],
+        "added": [],
+        "cleared": [
+          "B–Q"
+        ]
+      },
+      "hidden": 0,
+      "trace": [
+        "A–P B–Q",
+        "A–P B–Q",
+        "A–P B–Q",
+        "A–P B–Q",
+        "A–P B–Q",
+        "A–P B–Q",
+        "A–P B–Q",
+        "A–P B–Q",
+        "A–P B–Q",
+        "A–P B–Q",
+        "A–P B–Q",
+        "A–P B–Q",
+        "A–P B–Q",
+        "A–P B–Q",
+        "A–P B–Q",
+        "A–P B–Q",
+        "A–P B–Q",
+        "A–P B–Q",
+        "A–P B–Q",
+        "A–P B–Q",
+        "A–P B–Q",
+        "A–P B–Q",
+        "A–P B–Q",
+        "A–P B–Q",
+        "A–P B–Q",
+        "A–P B–Q",
+        "A–P B–Q",
+        "A–P",
+        "A–P",
+        "A–P",
+        "A–P",
+        "A–P",
+        "A–P",
+        "A–P",
+        "A–P",
+        "A–P",
+        "A–P",
+        "A–P",
+        "A–P",
+        "A–P",
+        "A–P"
+      ]
+    }
+  ]
+}

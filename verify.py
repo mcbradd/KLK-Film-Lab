@@ -146,6 +146,11 @@ with sync_playwright() as p:
   if name=='#loomphase':
    plot=page.locator('#plot')
    assert plot.locator('div>span:last-child').all_inner_texts()==['0','0','52,279']
+  if name=='#pairshift':
+   plot=page.locator('#plot')
+   assert plot.locator('div>span:last-child').all_inner_texts()==['14','0','0']
+   assert page.locator('#refs a[href="./pairshift/index.html"]').count()==1
+   assert page.locator('#demo[href="./pairshift/"]').is_visible()
   if name=='#strandfit':
    plot=page.locator('#plot')
    assert plot.locator('div>span:last-child').all_inner_texts()==['123','125','11']
