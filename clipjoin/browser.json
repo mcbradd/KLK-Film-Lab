@@ -1,0 +1,27 @@
+{
+  "chrome": "159.0.8154.113",
+  "widths": [
+    320,
+    900
+  ],
+  "cycles": 3,
+  "each": {
+    "head": [
+      7.9375,
+      27.75,
+      39.875,
+      39.625
+    ],
+    "frames": 769,
+    "allocatedSlots": 2,
+    "sent": 683,
+    "mainDetached": 683,
+    "workerDetached": 683,
+    "accepted": 681,
+    "discarded": 2,
+    "shown": 41,
+    "loading": false,
+    "owned": 2,
+    "afterClose": 0
+  }
+}

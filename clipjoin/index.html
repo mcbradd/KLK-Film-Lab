@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The last fraction · KLK Film Lab</title>
+<link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box}
+body{background:#09131b;color:#f2f6f9;font:16px/1.5 system-ui;margin:clamp(18px,5vh,52px) auto;padding:0 16px;max-width:780px}
+a{color:#80e3e5}h1{font-size:clamp(1.8rem,6vw,3.1rem);line-height:1.07;letter-spacing:-.04em;margin:22px 0 12px}p{margin:10px 0 20px;color:#c0ccd4}
+figure{margin:0;background:#0e202c;border:1px solid #2a4554;border-radius:12px;overflow:hidden}
+canvas{display:block;width:100%;height:auto}figcaption,label{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+figcaption{padding:10px 14px;font-weight:600;font-size:.93rem;border-top:1px solid #2a4554}
+strong,output,.blue{color:#88eef0}.orange{color:#ffb887}
+label{margin-top:16px;font-weight:600}input{display:block;width:100%;height:38px;accent-color:#92edef;margin:0;cursor:pointer}
+.controls{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 14px}
+button{border:1px solid #447083;border-radius:8px;padding:9px 14px;min-height:44px;background:#122b3b;color:inherit;font:inherit;font-weight:600;cursor:pointer}
+button:first-child{background:#8becee;color:#10202a;min-width:90px}
+button:hover{border-color:white}button:focus-visible{outline:3px solid #ffb887}
+output,figcaption,#readout{font-variant-numeric:tabular-nums}
+#readout{color:#b8cad8;font-size:.93rem}
+small{display:block;max-width:68ch;color:#a5b8c4}
+</style>
+</head>
+<body>
+<a href="../appendix.html#clipjoin">← Playback studies</a>
+<h1>The last fraction of a frame</h1>
+<p>At frame 7.9375, the orange outline has run out of keys. The blue ribbon keeps moving because its clip includes frame 8. Step across the join to see them meet.</p>
+<figure>
+<canvas width="1344" height="640" aria-label="Moving ribbon with a dashed outline of the held pose"></canvas>
+<figcaption><span class="blue">Shared key · <span id="exact"></span></span><span class="orange">Hold last · <span id="miss"></span></span></figcaption>
+</figure>
+<label for="time">Frame <output for="time"></output></label>
+<input id="time" type="range" min="0" max="48" step="0.0625" value="7.9375">
+<div class="controls"><button id="play">Play</button><button id="step">Step 1/16</button><button id="join">Before join</button><button id="replace">Replace seek</button></div>
+<p id="readout" role="status">Preparing the first clip…</p>
+<small>Play advances at four frames per second. Replace seek requests a distant clip and immediately jumps back. Distances measure the largest 3D vertex error against the original keys. The orange outline shows both edges of the held ribbon.</small>
+<script type="module" src="./demo.mjs"></script>
+</body>
+</html>

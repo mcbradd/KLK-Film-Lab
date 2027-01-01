@@ -132,6 +132,7 @@ Use a private scratch checkout for extraction. The tests below read the same rev
 | [Woven phase](loomphase/) · [Pixel comparisons](loomphase/result.json) | Compare three shader clock paths across 96 synthetic strip poses. |
 | [Fast spins](spinclock/) · [Rotation samples](spinclock/result.json) | Compare shortest-arc interpolation with adaptive subdivision during two synthetic turns. |
 | [Eyelid precision](lidprecision/) · [Measured areas](lidprecision/result.json) | Compare a coarse position grid with selective extra precision on an animated synthetic strip. Check the remaining error on the wider band. |
+| [Clip boundaries](clipjoin/) · [Seek samples](clipjoin/result.json) | Scrub a packed ribbon across a cut. Run `python clipjoin/browser.py <site-root>` for the two-buffer worker test. |
 | [Fractional resume](rafresume/) · [Callback samples](rafresume/browser.json) | Compare signed and clamped elapsed time, then run `python rafresume/browser.py <site-root>` to verify the browser controls. |
 | [Full movie after early input](start/) | Run three pairs of 1080p trials. Compare gaps through frame 360 after a short or full warmup. |
 | [Early Play](early/) | Measure a trusted Space press in fresh profiles. Input timing, callback coverage and the first changed image answer different questions. |

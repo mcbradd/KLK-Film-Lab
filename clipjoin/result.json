@@ -1,0 +1,23 @@
+{
+  "trials": [
+    {
+      "guard": false,
+      "samples": 769,
+      "misses": 75,
+      "peakMM": 8.544118,
+      "packedBytes": 21450
+    },
+    {
+      "guard": true,
+      "samples": 769,
+      "misses": 0,
+      "peakMM": 0,
+      "packedBytes": 23400
+    }
+  ],
+  "sourceBytes": 38220,
+  "decodedBytes": 7020,
+  "vertices": 130,
+  "clips": 6,
+  "span": 8
+}

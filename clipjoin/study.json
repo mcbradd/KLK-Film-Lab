@@ -1,0 +1,45 @@
+{
+  "title": "Seeking across compressed geometry clips",
+  "question": "Can one clip supply the exact pose just before the next clip starts?",
+  "method": "Bake 49 keys of a twisting ribbon with 130 vertices in tenths of a millimetre. Split at eight-frame intervals. Encode each clip with an independent signed 16-bit XYZ anchor and signed byte deltas. Compare a clip that holds its last available key with a clip that also stores the next boundary key. Visit every sixteenth of a frame out of order. Compare each vertex with linear interpolation of the original integer keys. In the separate browser demo, transfer one of two decoded buffers to a worker for each miss and keep the other available for display. Reject a late result when the requested clip has changed.",
+  "finding": "Holding the last key missed 75 of 769 poses across five joins, with a peak displacement of 8.544118 mm. Five extra rows cost 1,950 bytes and restored every sampled pose. The six packed clips use 23,400 bytes together, down from 38,220 bytes for the single integer track. Each decoded slot uses 7,020 bytes. In each of three Chrome trials, 683 round trips detached both senders in turn. Two requests became obsolete and neither changed the pose. The reader allocated two slots and held zero after teardown.",
+  "limitation": "Exactness is relative to the integer keys and their linear interpolation. Authored curves, rotations and moving contacts require separate checks. The example rejects deltas outside the signed byte range. The worker builds all packed clips locally. The slot budget excludes the encoder, packed track, pose arrays, rendering and browser overhead. Buffer detachment tests ownership only. No network, GPU residency, phone timing or uninterrupted frame delivery is measured.",
+  "next": "Test a real cache with larger deltas, bounded prefetch and a slow connection. Measure deadline misses at forward, reverse and loop joins before adopting the layout.",
+  "sources": [
+    {
+      "title": "Try the boundary",
+      "url": "./clipjoin/index.html",
+      "note": "Scrub the last fraction before frame eight. Compare the held edge with the moving ribbon and replace a pending seek."
+    },
+    {
+      "title": "Reproduce the measurements",
+      "url": "./clipjoin/test.mjs",
+      "note": "Import run() in Node or use the appendix rerun button. The browser worker uses the same packer and decoder."
+    },
+    {
+      "title": "Browser ownership test",
+      "url": "./clipjoin/browser.py",
+      "note": "Run python clipjoin/browser.py with a site root and Chrome. Exercise out-of-order seeks and sender detachment."
+    },
+    {
+      "title": "Recorded browser run",
+      "url": "./clipjoin/browser.json",
+      "note": "The two widths exercise the controls. Three worker trials at the wider width produced identical counters."
+    },
+    {
+      "title": "HTML transfer algorithm",
+      "url": "https://html.spec.whatwg.org/multipage/structured-data.html#structuredserializewithtransfer",
+      "note": "Transferring an ArrayBuffer detaches it at the sender. This says nothing about physical memory reclamation."
+    },
+    {
+      "title": "meshoptimizer worker source",
+      "url": "https://github.com/zeux/meshoptimizer/blob/f098fa617d9e063e47b1729a05bd15ba6e1db9e7/js/meshopt_decoder.mjs#L130-L160",
+      "note": "The decoder associates requests with IDs and transfers typed array buffers. This trial uses an independent fixed-width delta codec and reuses two slots."
+    },
+    {
+      "title": "glTF linear interpolation",
+      "url": "https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html#interpolation-lerp",
+      "note": "Adjacent values define a linear sample. The custom ribbon stream is separate from glTF."
+    }
+  ]
+}

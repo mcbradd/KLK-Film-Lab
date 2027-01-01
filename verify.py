@@ -146,6 +146,9 @@ with sync_playwright() as p:
   if name=='#loomphase':
    plot=page.locator('#plot')
    assert plot.locator('div>span:last-child').all_inner_texts()==['0','0','52,279']
+  if name=='#clipjoin':
+   plot=page.locator('#plot')
+   assert plot.locator('div>span:last-child').all_inner_texts()==['75','0']
   if name=='#spinclock':
    plot=page.locator('#plot')
    assert plot.locator('div>span:last-child').all_inner_texts()==['180','0','0']
