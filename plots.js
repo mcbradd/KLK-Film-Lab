@@ -3,6 +3,7 @@ const primeBars=(d,k='peakGapMS')=>[({peakGapMS:'Longest callback gap · ms',res
 const ringLabels=['Wrist','By 6.2','By 8']
 export const plots={
  loomphase:d=>['Peak changed pixels per pose',[['Flat uniform',Math.max(...d.map(r=>r.flat))],['Attribute',Math.max(...d.map(r=>r.attribute))],['Clock +0.25 s',Math.max(...d.map(r=>r.control))]]],
+ strandfit:d=>['Added overlaps by rounding method',d.rows.map((r,i)=>[['Nearest','Angle','Joint'][i],r.added])],
  coverage2026:d=>['Mean coverage error in pixels',d.modes.map((name,j)=>[name,d.trace.reduce((s,r)=>s+r[3+j][0],0)/(255*d.trace.length)])],
  clipjoin:d=>['Poses with a mismatch',d.trials.map(t=>[t.guard?'Shared key':'Hold last',t.misses])],
  spinclock:d=>['Peak heading error · degrees',d.map(r=>[r.mode,r.peakDegrees])],

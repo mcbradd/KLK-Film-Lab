@@ -1,0 +1,55 @@
+{
+  "title": "Rounding a strand from root to tip",
+  "question": "At two bytes per direction, does keeping each joint near its intended location reduce both tip drift and accidental contact?",
+  "method": "Encode 49 keys of a 28-link guide at 24 fps. Compare rounding to the nearest octahedral grid coordinates with two searches over the same four surrounding codes. One minimizes each local direction error. The other carries forward the accumulated position error and minimizes the next joint displacement. Decode two neighboring keys before blending and normalizing directions, then accumulate the same link lengths. Compare against float32 directions over 385 eighth-frame poses. Project each tip through 24 camera angles. For each pose test 288 independent static spheres against all segments. Report added and missed overlaps relative to the float track. Revisit every pose out of order.",
+  "finding": "Every compressed direction track used 2,744 bytes against 16,464 for float directions, plus 112 shared bytes of lengths. Joint-aware rounding cut mean tip drift from 0.1810 to 0.0292 mm against angular rounding. Peak projected drift fell from 1.4815 to 0.2331 pixels. Added overlaps fell from 125 to 11 and missed overlaps fell from 44 to 12. All 1,155 shuffled poses reproduced exactly. Peak local angle error rose from 0.612° to 0.992°. At frame 8.625 the joint-aware track moved the tip closer but pushed a middle link 0.0135 mm into sphere 48.",
+  "limitation": "One analytic synthetic guide. These 110,880 pose and sphere comparisons deliberately stress tiny clearances and include 6,473 overlaps in the float reference. They measure classification changes at samples, not continuous collision prevention. Projection uses a 1,000-pixel-tall camera at 500 mm with a 35° vertical field of view. CPU arithmetic in Node and Chrome cannot establish GPU cost, image quality or runtime precision in a shader.",
+  "next": "Check the worst joint and tip cases with float32 accumulation in a vertex shader. Test a new guide against moving obstacles before using the codec in a shot.",
+  "sources": [
+    {
+      "title": "Orbit the strand",
+      "url": "./strandfit/index.html",
+      "note": "Start at frame 8.625 and switch between angle and joint rounding. The ring marks the closest point. Step one eighth of a frame to see the crossing clear."
+    },
+    {
+      "title": "Interactive gauge",
+      "url": "./strandfit/demo.mjs",
+      "note": "Recompute the nearest position on all 28 links. The orbitable diagram uses orthographic projection. The recorded projection test uses perspective."
+    },
+    {
+      "title": "Guide and encoders",
+      "url": "./strandfit/strand.mjs",
+      "note": "The encoders do not see the spheres. Each stationary center is offset from one of three link midpoints at twelve anchor times, in four directions and two nominal gaps of 0.05 and 0.20 mm."
+    },
+    {
+      "title": "Sampler",
+      "url": "./strandfit/measure.mjs",
+      "note": "Measures the point-to-segment gap using a 12 mm combined radius. A negative value counts once per pose and sphere. The step error is the mean difference in tip displacement vectors between whole frames."
+    },
+    {
+      "title": "Recorded measurements",
+      "url": "./strandfit/result.json",
+      "note": "Includes the first case with a closer tip and a change from above 0.01 mm clearance to over 0.01 mm penetration, while the angular track remained clear."
+    },
+    {
+      "title": "Independent clearance check",
+      "url": "./strandfit/test.mjs",
+      "note": "Reruns the study and verifies the counterexample using a second distance calculation."
+    },
+    {
+      "title": "Chrome replay",
+      "url": "./strandfit/browser.py",
+      "note": "Run with Python, Playwright and installed Chrome. The script starts a temporary local server."
+    },
+    {
+      "title": "A Survey of Efficient Representations for Independent Unit Vectors",
+      "url": "https://jcgt.org/published/0003/02/01/paper.pdf#page=13",
+      "note": "Cigolle and colleagues describe four neighboring octahedral choices. We change the selection criterion to account for all preceding segments."
+    },
+    {
+      "title": "Meshoptimizer discussion on packing directions",
+      "url": "https://github.com/zeux/meshoptimizer/discussions/874",
+      "note": "Two-channel packing motivated this storage comparison. The experiment uses a custom direction stream and does not benchmark meshoptimizer."
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,">
+<title>A closer tip can still clip · Film Lab</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--ink:#f8f6f2;--muted:#b3bcca;--accent:#ffae78;--clear:#80e1d4;--hit:#ff91a0}
+body{margin:3vh auto;width:min(92%,940px);font:16px/1.5 system-ui,sans-serif;color:var(--ink);background:#0c111e}
+h1{font-size:clamp(26px,4.2vw,46px);line-height:1.1;letter-spacing:-.04em;margin:.4em 0 .22em}
+a,output{color:var(--accent)}
+p{color:var(--muted);margin:.5em 0 1.1em}
+section{display:grid;grid-template-columns:34% 1fr;gap:clamp(16px,3vw,34px);align-items:center}
+figure{margin:0;min-width:0}
+canvas{background:#151f32;display:block;border-radius:13px;width:100%;height:354px;touch-action:pan-y;cursor:grab}
+canvas:active{cursor:grabbing}
+label{display:grid;grid-template-columns:auto 1fr 4em;gap:12px;align-items:center;margin-top:5px}
+input{min-width:0;width:100%;accent-color:var(--accent);height:36px;margin:0}
+output{text-align:right;font-variant-numeric:tabular-nums}
+h2{font-size:20px;letter-spacing:-.015em;margin:.25em 0}
+aside{min-width:0}
+table{font-size:15px;font-variant-numeric:tabular-nums;border-collapse:collapse;width:100%}
+th,td{text-align:right;padding:.4em .1em}
+th{color:var(--muted);font-size:13px;font-weight:550}
+tr{border-bottom:1px solid #344157}
+tr:last-child{border:0}
+th:first-child,td:first-child{text-align:left;width:40%}
+tr[data-selected]{background:#1b2940}
+button{font:inherit;padding:7px 14px;border:1px solid #4a566d;background:#1b263c;color:inherit;cursor:pointer;min-height:42px;border-radius:22px}
+button:hover{border-color:var(--accent)}
+td button{border:0;color:inherit;line-height:1.15;text-align:left;width:100%;background:none;border-radius:4px;padding:5px 6px}
+td button::before{content:"○";color:var(--muted);margin-right:7px}
+td button[aria-pressed=true]::before{content:"●";color:var(--accent)}
+#play{color:#0c111e;background:var(--accent);font-weight:620;min-width:80px}
+.actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+#sample{font-weight:600;color:var(--ink);margin:12px 0}
+#track{border-radius:9px;background:linear-gradient(to right,#382330 49.8%,#dfe6ef 49.8%,#dfe6ef 50.2%,#153033 50.2%);height:18px;position:relative;margin-top:10px}
+#marker{width:11px;height:24px;position:absolute;top:-3px;border-radius:4px;border:2px solid #0c111e;transform:translateX(-50%);background:#fff}
+.scale{display:flex;justify-content:space-between;font-size:13px;line-height:1.4;margin-top:5px;color:var(--muted)}
+.clear{color:var(--clear)}
+.hit{color:var(--hit)}
+footer{border-top:1px solid #344157;margin:1.2em 0;padding-top:.8em}
+@media(max-width:670px){
+section{grid-template-columns:1fr;gap:4px}
+canvas{height:230px}
+body{margin-top:10px}
+p{font-size:15px}
+table{font-size:14px}
+td,th{padding:.25em 0}
+td button{padding:4px 2px}
+.actions button{padding:5px 11px}
+}
+@media(max-width:370px){.actions{gap:4px}.actions button{padding:5px 8px;font-size:14px}#play{min-width:56px}td button::before{margin-right:3px}}
+</style>
+<main>
+<a href="../">Film Lab</a>
+<h1>A closer tip can still clip</h1>
+<p>At frame 8.625, Joint cuts tip error ninefold but pushes link 10 inside the sphere. Select Angle to see it clear.</p>
+<section>
+<figure>
+<canvas id="view" aria-label="Turnable strand and sphere with a ring marking the nearest point"></canvas>
+<label>Orbit<input type="range" id="yaw" min="-180" max="180" value="0"><output for="yaw" id="degrees"></output></label>
+</figure>
+<aside>
+<h2>Distance from the sphere</h2>
+<table aria-label="Tip error and clearance in millimetres">
+<thead><tr><th>Rounding</th><th>Tip error, mm</th><th>Gap, mm</th></tr></thead>
+<tbody id="rows"></tbody>
+</table>
+<div id="track"><span id="marker"></span></div>
+<div class="scale"><span class="hit" id="left"></span><span>Contact</span><span class="clear" id="right"></span></div>
+<p id="sample"></p>
+<div class="actions">
+<button id="play">Play</button><button id="next">+⅛ frame</button><button id="reset">Show crossing</button>
+</div>
+<label>Frame<input type="range" id="time" min="0" max="48" step=".125" value="8.625"><output for="time" id="frame"></output></label>
+</aside>
+</section>
+<footer>
+<h2>Why the tip can mislead</h2>
+<p>Both methods store two bytes per direction and keep every link the same length. <b>Angle</b> picks the closest direction at each link. <b>Joint</b> uses the next link to compensate for the drift already built up along the strand. It can trade a small change in angle for a better tip position.</p>
+<p>The ring follows the closest point on the strand. The gauge magnifies the signed distance there and adjusts its scale as you move. Negative values mean the strand is inside. Step forward by one eighth of a frame to see it clear the surface.</p>
+<p>This synthetic test uses one stationary sphere at index 48, the 49th of 288. The strand is drawn over the sphere so you can follow the ring. Turning the camera leaves the measured 3D gap unchanged.</p>
+<a href="study.json">Study notes</a> · <a href="result.json">Recorded measurements</a>
+</footer>
+</main>
+<script type="module" src="./demo.mjs"></script>
+</html>

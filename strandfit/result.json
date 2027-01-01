@@ -1,0 +1,92 @@
+{
+  "frames": 385,
+  "angles": 24,
+  "links": 28,
+  "probes": 288,
+  "baseline": 6473,
+  "sourceBytes": 16464,
+  "lengthBytes": 112,
+  "rows": [
+    {
+      "method": "round",
+      "bytes": 2744,
+      "tipMean": 0.195744,
+      "tipMax": 0.762793,
+      "stepError": 0.341982,
+      "maxAngle": 0.905382,
+      "maxLength": 1.5987211554602254e-14,
+      "maxPixels": 2.931699,
+      "maxDepth": 0.343039,
+      "added": 123,
+      "missed": 50,
+      "near": 87,
+      "far": 36,
+      "checks": 385,
+      "worst": {
+        "time": 40,
+        "obstacle": 262,
+        "original": 0.05,
+        "decoded": -0.343039
+      }
+    },
+    {
+      "method": "angular",
+      "bytes": 2744,
+      "tipMean": 0.181015,
+      "tipMax": 0.447089,
+      "stepError": 0.296254,
+      "maxAngle": 0.611967,
+      "maxLength": 1.687538997430238e-14,
+      "maxPixels": 1.481499,
+      "maxDepth": 0.272142,
+      "added": 125,
+      "missed": 44,
+      "near": 93,
+      "far": 32,
+      "checks": 385,
+      "worst": {
+        "time": 40,
+        "obstacle": 254,
+        "original": 0.05,
+        "decoded": -0.272142
+      }
+    },
+    {
+      "method": "endpoint",
+      "bytes": 2744,
+      "tipMean": 0.029234,
+      "tipMax": 0.060941,
+      "stepError": 0.049803,
+      "maxAngle": 0.992039,
+      "maxLength": 1.5987211554602254e-14,
+      "maxPixels": 0.233085,
+      "maxDepth": 0.038316,
+      "added": 11,
+      "missed": 12,
+      "near": 8,
+      "far": 3,
+      "checks": 385,
+      "worst": {
+        "time": 9,
+        "obstacle": 68,
+        "original": 0.003745,
+        "decoded": -0.038316
+      }
+    }
+  ],
+  "counter": {
+    "time": 8.625,
+    "obstacle": 48,
+    "original": 0.013638,
+    "gaps": [
+      0.048535,
+      0.079942,
+      -0.013493
+    ],
+    "tips": [
+      0.095344,
+      0.182546,
+      0.019978
+    ]
+  }
+}
