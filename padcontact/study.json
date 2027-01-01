@@ -1,0 +1,40 @@
+{
+  "title": "Close the lower seam",
+  "question": "Can two pads approach the same upper seam while leaving different gaps below?",
+  "method": "Bend a synthetic three-segment finger over 121 samples. Both descending pads rotate through the same 1.34 radians around their own hinges. A fixed bridge overlaps each pad at its upper end. The first trial adds 0.10 units of maximum inward reach on the tip only. The second adds 0.28 on the tip and 0.22 on the base. Read the paired upper and lower vertices in world space and divide their separation by the nominal base pad width of 1.08 units.",
+  "finding": "At full bend both upper pairs measured 1.48% of the base pad width. The lower pair measured 39.69% with the tip alone and 3.33% when both pads reached farther inward. Across all 121 samples in each cycle the descending pads remained on opposite sides of the central plane and no triangle in either pad collapsed.",
+  "limitation": "The second trial changes both the total reach and how it is distributed. The two marker pairs sample specific locations. The bridge and nail overlap the pads. The fixture uses prescribed deformation and does not model anatomy, physical contact or tissue forces.",
+  "next": "Hold total reach fixed and vary the split between the two pads. Compare the resulting profiles and check separation across the full contact patch.",
+  "sources": [
+    {
+      "title": "Orbit the curl",
+      "url": "./padcontact/index.html",
+      "note": "Compare both sides at full bend, then scrub back to the open pose."
+    },
+    {
+      "title": "Shape and motion",
+      "url": "./padcontact/model.mjs",
+      "note": "Rounded profiles, hinges, inward reach and marker placement."
+    },
+    {
+      "title": "Linked views",
+      "url": "./padcontact/demo.mjs",
+      "note": "One camera renders both views of the bend cycle."
+    },
+    {
+      "title": "Mesh checks",
+      "url": "./padcontact/test.mjs",
+      "note": "Run node padcontact/test.mjs to verify world-space vertex separation, central plane clearance and positive triangle areas."
+    },
+    {
+      "title": "Measurements",
+      "url": "./padcontact/result.json",
+      "note": "Distances as percentages of base width and triangle areas in square model units."
+    },
+    {
+      "title": "Browser checks",
+      "url": "./padcontact/browser.py",
+      "note": "Supply the site root URL to check replay, scrubbing, orbit, layout and fallback."
+    }
+  ]
+}

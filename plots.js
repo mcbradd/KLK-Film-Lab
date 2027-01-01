@@ -2,6 +2,7 @@ const swapArea=d=>['Median reduction in held swap area · %',d.groups.filter(g=>
 const primeBars=(d,k='peakGapMS')=>[({peakGapMS:'Longest callback gap · ms',restoreMS:'Preparation through frame zero · ms',openingSamples:'Callbacks during contact',keyToFirstMS:'Play to first callback return · ms'})[k],d.trials.map(r=>[({'2':'F2','14':'F14',both:'Both',none:'None',off:'Hidden',peak:'Ring'})[r.prime]+' '+(r.profile+1),r[k]])]
 const ringLabels=['Wrist','By 6.2','By 8']
 export const plots={
+ padcontact:d=>['Gap at full bend · % of nominal base width',d.trials.flatMap(t=>[[t.method+' · upper',t.bent.upper],[t.method+' · lower',t.bent.lower]])],
  fingertip:d=>['Minimum volume retained · %',d.trials.map(t=>[t.angle+'° · '+t.segments+' segments',t.minimum])],
  satinloop:d=>['Narrowest span between hems · %',d.trials.flatMap(t=>[['Fixed '+t.roll+'°',t.fixed.minWidthPercent],['Carried '+t.roll+'°',t.carried.minWidthPercent]])],
  seamgrid:d=>['Largest gap with separate grids · µm',d.trials.map(t=>[t.bits+' bit',+(t.separate.gapMM*1000).toFixed(3)])],

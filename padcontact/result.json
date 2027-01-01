@@ -1,0 +1,35 @@
+{
+  "samples": 121,
+  "trials": [
+    {
+      "method": "Tip only",
+      "open": {
+        "upper": 156.4101,
+        "lower": 270.0374
+      },
+      "bent": {
+        "upper": 1.4815,
+        "lower": 39.6866
+      },
+      "peakUpper": 156.4101,
+      "peakLower": 270.0374,
+      "minimumPlaneClearance": 0.727,
+      "minimumTriangleArea": 0.000078154
+    },
+    {
+      "method": "Shared",
+      "open": {
+        "upper": 156.4101,
+        "lower": 270.0374
+      },
+      "bent": {
+        "upper": 1.4815,
+        "lower": 3.3333
+      },
+      "peakUpper": 156.4101,
+      "peakLower": 270.0374,
+      "minimumPlaneClearance": 0.7202,
+      "minimumTriangleArea": 0.000078154
+    }
+  ]
+}
